@@ -1,0 +1,120 @@
+{
+  "id": "W-T1-LADEKONTROLLE",
+  "titel": "Batterieleuchte leuchtet während der Fahrt",
+  "teil": 1,
+  "lernfeld": "LF06",
+  "system": "Ladestromsystem",
+  "dauerMin": 15,
+  "kunde": "Seit gestern leuchtet während der Fahrt die rote Batterieleuchte. Heute früh hat der Anlasser schon langsam gedreht.",
+  "fahrzeug": "Pkw, Baujahr 2014, Benziner, Drehstromgenerator 140 A mit Multifunktionsregler",
+  "schritte": [
+    {
+      "typ": "info",
+      "titel": "Auftrag annehmen",
+      "text": "Die Ladekontrollleuchte zeigt an, dass der Generator **keine oder zu wenig Spannung** liefert. Die Batterie wird dann nur noch entladen – das erklärt den langsamen Anlasser.",
+      "grafik": "generator-ladekreis.svg"
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Erster Schritt",
+      "frage": "Womit beginnst du?",
+      "optionen": [
+        "Sichtprüfung Keilrippenriemen, dann Batterie prüfen und Ladespannung messen",
+        "Generator sofort ausbauen",
+        "Batterie ersetzen",
+        "Kontrollleuchte im Kombiinstrument tauschen"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Ein gerissener oder rutschender Riemen ist eine häufige und schnell gefundene Ursache. Ohne gute Batterie ist die Ladespannungsmessung nicht aussagekräftig."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Messprotokoll bewerten",
+      "text": "Bewerte die Messwerte (Batterie vorher geladen und getestet: gut).",
+      "punkte": 4,
+      "zeilen": [
+        {
+          "pruefpunkt": "Keilrippenriemen: Zustand und Spannung",
+          "sollwert": "keine Risse, Spannung i. O.",
+          "istwert": "i. O.",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Ladespannung an der Batterie, Motor 2000 1/min",
+          "sollwert": "13,8–14,8 V",
+          "istwert": "12,45 V",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Spannungsfall Generator B+ → Batterie+ (unter Last)",
+          "sollwert": "≤ 0,4 V",
+          "istwert": "0,06 V",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Spannungsfall Generatorgehäuse → Batterie− (unter Last)",
+          "sollwert": "≤ 0,2 V",
+          "istwert": "0,04 V",
+          "richtig": "io"
+        }
+      ],
+      "erklaerung": "Riemen und Leitungen sind in Ordnung. Trotzdem steigt die Spannung bei laufendem Motor nicht über die Batteriespannung – der Generator selbst liefert nichts."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Diagnose",
+      "frage": "Was ist die wahrscheinliche Ursache?",
+      "optionen": [
+        "Generator bzw. Regler defekt (z. B. Kohlebürsten verschlissen)",
+        "Batterie defekt",
+        "Masseband korrodiert",
+        "Keilrippenriemen rutscht"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Antrieb und Leitungen sind geprüft und in Ordnung. Damit bleibt der Generator mit Regler."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Nach dem Generatortausch",
+      "frage": "Was machst du nach dem Einbau des neuen Generators?",
+      "optionen": [
+        "Ladespannung erneut messen, Batterie ggf. nachladen, Fehlerspeicher prüfen",
+        "Nichts, der neue Generator ist geprüft",
+        "Nur die Kontrollleuchte beobachten",
+        "Die Batterie abklemmen und den Motor laufen lassen"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Erst die Nachmessung beweist, dass der Fehler behoben ist. Die Batterie wurde vorher tief entladen und sollte geladen werden. Niemals bei laufendem Motor die Batterie abklemmen – Spannungsspitzen können Steuergeräte zerstören."
+    },
+    {
+      "typ": "fachgespraech",
+      "titel": "Fachgespräch",
+      "frage": "Der Prüfer fragt: „Warum haben Sie zusätzlich die Spannungsfälle an B+ und Masse gemessen, bevor Sie den Generator getauscht haben?“",
+      "musterantwort": "Wenn die Plusleitung vom Generator zur Batterie oder die Masseverbindung einen Übergangswiderstand hat, kommt die Ladespannung nicht an der Batterie an – obwohl der Generator in Ordnung ist. Ein unnötiger Generatortausch wäre teuer für den Kunden. Erst wenn Riemen, Leitungen und Masse in Ordnung sind, ist der Generator sicher die Ursache.",
+      "stichworte": [
+        "Übergangswiderstand in Leitung/Masse möglich",
+        "Generator könnte in Ordnung sein",
+        "Unnötiger Tausch vermeiden / Kosten",
+        "Erst Umfeld prüfen, dann Bauteil"
+      ],
+      "punkte": 4
+    },
+    {
+      "typ": "abschluss",
+      "titel": "Dokumentation",
+      "frage": "Welcher Eintrag gehört auf den Arbeitsauftrag?",
+      "optionen": [
+        "Ladekontrollleuchte an: Riemen i. O., Ladespannung 12,45 V (Soll 13,8–14,8 V), Spannungsfall B+ 0,06 V und Masse 0,04 V i. O. Generator erneuert, Ladespannung jetzt 14,2 V, Batterie nachgeladen, Fehlerspeicher geprüft.",
+        "Lichtmaschine kaputt, getauscht.",
+        "Batterieleuchte geprüft, Kunde soll beobachten.",
+        "Generator erneuert."
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Nur der erste Eintrag zeigt, warum der Generator getauscht wurde und dass die Reparatur erfolgreich war."
+    }
+  ]
+}

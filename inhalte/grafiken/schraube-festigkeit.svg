@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 226" font-family="-apple-system, system-ui, sans-serif" font-size="13"><rect width="420" height="226" rx="12" fill="#ffffff"/>
+  <text x="210" y="24" text-anchor="middle" font-size="12.5" font-weight="700" fill="#263238">Festigkeitsklasse am Schraubenkopf</text>
+  <polygon points="110,60 170,60 200,112 170,164 110,164 80,112" fill="#b0bec5" stroke="#263238" stroke-width="2"/>
+  <text x="140" y="120" text-anchor="middle" font-size="26" font-weight="700" fill="#263238">10.9</text>
+  <path d="M210 112 H240" stroke="#90a4ae" stroke-width="2"/>
+  <text x="250" y="70" text-anchor="start" font-size="12" font-weight="700" fill="#263238">10 × 100 =</text><text x="250" y="88" text-anchor="start" font-size="11.5" font-weight="400" fill="#263238">Zugfestigkeit 1000 N/mm²</text>
+  <text x="250" y="122" text-anchor="start" font-size="12" font-weight="700" fill="#263238">.9 → 90 % davon =</text><text x="250" y="140" text-anchor="start" font-size="11.5" font-weight="400" fill="#263238">Streckgrenze 900 N/mm²</text>
+  <text x="210" y="196" text-anchor="middle" font-size="10.5" font-weight="400" fill="#455a64">Je höher die Zahl, desto höher belastbar. Immer die vorgeschriebene</text>
+  <text x="210" y="212" text-anchor="middle" font-size="10.5" font-weight="400" fill="#455a64">Festigkeitsklasse einbauen – nie eine schwächere Schraube.</text></svg>

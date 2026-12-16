@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 262" font-family="-apple-system, system-ui, sans-serif" font-size="13">
+  <rect width="400" height="260" rx="12" fill="#ffffff"/>
+  <style>
+    .fluss { fill: none; stroke: #1565c0; stroke-width: 3; stroke-dasharray: 2 14; stroke-linecap: round; animation: fliessen 1.2s linear infinite; }
+    .glanz { animation: leuchten 1.2s ease-in-out infinite alternate; }
+    @keyframes fliessen { to { stroke-dashoffset: -32; } }
+    @keyframes leuchten { from { opacity: 0.35; } to { opacity: 0.8; } }
+    @media (prefers-reduced-motion: reduce) { .fluss, .glanz { animation: none; } }
+  </style>
+
+  <!-- Plusleitung (rot) -->
+  <path d="M70 70 V40 H330 V95" fill="none" stroke="#c0392b" stroke-width="4"/>
+  <!-- Rückleitung über Masse (braun) -->
+  <path d="M330 165 V215 M70 150 V215" fill="none" stroke="#6d4c41" stroke-width="4"/>
+  <!-- Batterie -->
+  <rect x="40" y="70" width="60" height="80" rx="6" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <line x1="55" y1="100" x2="85" y2="100" stroke="#263238" stroke-width="4"/>
+  <line x1="62" y1="115" x2="78" y2="115" stroke="#263238" stroke-width="4"/>
+  <text x="70" y="94" text-anchor="middle" font-weight="700" fill="#c0392b">+</text>
+  <text x="70" y="138" text-anchor="middle" font-weight="700">−</text>
+  <text x="110" y="105" font-weight="700">Batterie</text>
+  <text x="110" y="121">12 V</text>
+  <!-- Sicherung -->
+  <rect x="135" y="30" width="44" height="20" rx="4" fill="#fff8e1" stroke="#263238" stroke-width="2"/>
+  <line x1="139" y1="40" x2="175" y2="40" stroke="#263238" stroke-width="2"/>
+  <text x="157" y="70" text-anchor="middle">Sicherung</text>
+  <!-- Schalter (Bremslichtschalter) -->
+  <circle cx="225" cy="40" r="4" fill="#263238"/>
+  <circle cx="265" cy="40" r="4" fill="#263238"/>
+  <rect x="221" y="34" width="48" height="12" fill="#ffffff"/>
+  <line x1="225" y1="40" x2="265" y2="40" stroke="#263238" stroke-width="3"/>
+  <circle cx="225" cy="40" r="4" fill="#263238"/>
+  <circle cx="265" cy="40" r="4" fill="#263238"/>
+  <text x="245" y="70" text-anchor="middle">Bremslicht-</text>
+  <text x="245" y="85" text-anchor="middle">schalter</text>
+  <!-- Lampe -->
+  <circle cx="330" cy="130" r="35" fill="#fff59d" stroke="#263238" stroke-width="2"/>
+  <line x1="305" y1="105" x2="355" y2="155" stroke="#263238" stroke-width="2"/>
+  <line x1="355" y1="105" x2="305" y2="155" stroke="#263238" stroke-width="2"/>
+  <text x="288" y="185" text-anchor="end" font-weight="700">Bremsleuchte</text>
+  <text x="288" y="201" text-anchor="end">12 V / 21 W</text>
+  <!-- Leuchten der Lampe -->
+  <circle class="glanz" cx="330" cy="130" r="48" fill="#ffeb3b"/>
+  <circle cx="330" cy="130" r="35" fill="#fff59d" stroke="#263238" stroke-width="2"/>
+  <line x1="305" y1="105" x2="355" y2="155" stroke="#263238" stroke-width="2"/>
+  <line x1="355" y1="105" x2="305" y2="155" stroke="#263238" stroke-width="2"/>
+  <!-- Masse -->
+  <line x1="50" y1="215" x2="350" y2="215" stroke="#6d4c41" stroke-width="4"/>
+  <line x1="185" y1="215" x2="185" y2="228" stroke="#263238" stroke-width="2"/>
+  <line x1="170" y1="228" x2="200" y2="228" stroke="#263238" stroke-width="3"/>
+  <line x1="175" y1="234" x2="195" y2="234" stroke="#263238" stroke-width="3"/>
+  <line x1="180" y1="240" x2="190" y2="240" stroke="#263238" stroke-width="3"/>
+  <text x="208" y="240">Masse (Karosserie), Kl. 31</text>
+  <!-- Stromrichtung -->
+  <path d="M190 20 l12 0 m-5 -5 l5 5 l-5 5" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+  <text x="196" y="14" text-anchor="middle" fill="#1565c0" font-size="11">Strom</text>
+  <!-- Stromfluss: Plus -> Sicherung -> Schalter -> Lampe -> Masse -> Batterie minus -->
+  <path class="fluss" d="M70 70 V40 H330 V95 M330 165 V215 H70 V150"/>
+  <text x="200" y="255" text-anchor="middle" font-size="11" fill="#546e7a">Bremspedal getreten: Schalter zu, Strom fließt</text>
+</svg>

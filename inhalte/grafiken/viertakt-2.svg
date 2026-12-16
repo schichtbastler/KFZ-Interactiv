@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 284" font-family="-apple-system, system-ui, sans-serif" font-size="13"><rect width="420" height="284" rx="12" fill="#ffffff"/><defs><marker id="pf" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#ef6c00"/></marker></defs>
+  <style>@media (prefers-reduced-motion: reduce){animate{display:none}}</style>
+  <text x="170" y="16" text-anchor="middle" font-size="1" font-weight="400" fill="#263238"></text>
+  <rect x="110" y="50" width="120" height="190" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <rect x="112" y="60" width="116" height="110" fill="#90caf9"><animate attributeName="height" values="110;50;110" keyTimes="0;0.7;1" dur="2.4s" repeatCount="indefinite"/></rect>
+  <path d="M140 20 V50" stroke="#263238" stroke-width="4"/><path d="M126 50 H154" stroke="#263238" stroke-width="6" stroke-linecap="round"/><path d="M200 20 V50" stroke="#263238" stroke-width="4"/><path d="M186 50 H214" stroke="#263238" stroke-width="6" stroke-linecap="round"/>
+  <rect x="112" y="170" width="116" height="40" rx="4" fill="#78909c" stroke="#263238"><animate attributeName="y" values="170;110;170" keyTimes="0;0.7;1" dur="2.4s" repeatCount="indefinite"/></rect>
+  <text x="140" y="16" text-anchor="middle" font-size="10" font-weight="400" fill="#263238">Einlass</text><text x="200" y="16" text-anchor="middle" font-size="10" font-weight="400" fill="#263238">Auslass</text>
+  <text x="285" y="80" text-anchor="start" font-size="15" font-weight="700" fill="#263238">2. Verdichten</text>
+  <text x="285" y="104" text-anchor="start" font-size="12" font-weight="400" fill="#263238">Kolben nach oben ↑</text>
+  <text x="210" y="258" text-anchor="middle" font-size="10.5" font-weight="400" fill="#455a64">Beide Ventile zu,</text><text x="210" y="272" text-anchor="middle" font-size="10.5" font-weight="400" fill="#455a64">Kolben geht nach oben: Füllung wird verdichtet.</text></svg>

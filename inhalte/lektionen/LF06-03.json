@@ -1,0 +1,202 @@
+{
+  "id": "LF06-03",
+  "lernfeld": "LF06",
+  "titel": "Starter und Startsystem",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion verstehst du, wie der Starter den Motor andreht, und kannst Fehler im Startsystem systematisch eingrenzen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Schlüssel drehen – und nur ein **Klacken**. Oder gar nichts. Oder der Starter dreht, aber viel zu langsam."
+        },
+        {
+          "typ": "text",
+          "text": "Jedes dieser Fehlerbilder führt zu einer anderen Ursache. Um sie zu finden, musst du wissen, was im Starter Schritt für Schritt passiert."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Der Starter ist der größte Stromverbraucher im Auto: beim Starten fließen je nach Motor weit über hundert Ampere."
+        }
+      ]
+    },
+    {
+      "titel": "Der Startvorgang",
+      "bloecke": [
+        {
+          "typ": "schrittfolge",
+          "titel": "So spurt der Starter ein",
+          "schritte": [
+            {
+              "datei": "starter-1.svg",
+              "text": "**Schritt 1:** Zündschlüssel auf Start. Über Klemme 50 bekommt der **Magnetschalter** Strom. Einzugs- und Haltewicklung bauen ein Magnetfeld auf."
+            },
+            {
+              "datei": "starter-2.svg",
+              "text": "**Schritt 2:** Der Magnetschalter zieht den Anker an. Über den Einrückhebel wird das **Ritzel** in den Zahnkranz geschoben. Gleichzeitig schließt der **Hauptkontakt**: Klemme 30 wird mit dem Startermotor verbunden."
+            },
+            {
+              "datei": "starter-3.svg",
+              "text": "**Schritt 3:** Der hohe Startstrom fließt, der Startermotor dreht das Ritzel – und damit den Zahnkranz am Schwungrad und den Motor."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Einzugs- und Haltewicklung",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Zum Anziehen braucht der Magnetschalter viel Kraft: Beide Wicklungen arbeiten zusammen. Sobald der Hauptkontakt geschlossen ist, wird die Einzugswicklung überbrückt, nur die schwächere **Haltewicklung** hält das Ritzel eingespurt."
+            },
+            {
+              "typ": "text",
+              "text": "Springt der Motor an, dreht der Zahnkranz schneller als das Ritzel. Ein **Freilauf** im Ritzel verhindert, dass der Motor den Starter zu hoch dreht. Lässt du den Schlüssel los, zieht eine Feder das Ritzel zurück."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Fehlerbilder deuten",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Nichts passiert, kein Klacken",
+              "erklaerung": "Kein Strom an Klemme 50: Zündschloss, Wählhebel-/Kupplungsschalter, Relais, Wegfahrsperre, Leitung. Oder Batterie völlig leer."
+            },
+            {
+              "begriff": "Nur ein Klacken",
+              "erklaerung": "Magnetschalter zieht an, aber der Motor dreht nicht: Hauptkontakt verbrannt, Batterie schwach oder Übergangswiderstand an Hauptleitung/Masseband."
+            },
+            {
+              "begriff": "Starter dreht zu langsam",
+              "erklaerung": "Batterie schwach, Spannungsfall in den Hauptleitungen, Starter verschlissen, Motoröl zu zäh (Kälte)."
+            },
+            {
+              "begriff": "Starter dreht, Motor nicht",
+              "erklaerung": "Ritzel spurt nicht ein oder Freilauf rutscht durch – oft begleitet von einem hohen Heulgeräusch."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Erst immer die **Batterie** prüfen. Eine schwache Batterie erzeugt fast jedes Fehlerbild im Startsystem."
+        }
+      ]
+    },
+    {
+      "titel": "Messen am Startsystem",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "Spannungsfall an den Hauptleitungen",
+          "schritte": [
+            "Zündung so einstellen, dass der Motor nicht anspringt (Herstellervorgabe, z. B. Kraftstoffpumpe oder Einspritzung abschalten).",
+            "Plusseite: rote Spitze an Batterie-Plus, schwarze an Klemme 30 des Starters. Starten.",
+            "Masseseite: rote Spitze am Startergehäuse, schwarze an Batterie-Minus. Starten.",
+            "Richtwert: je Seite nur wenige Zehntel Volt (oft max. ca. 0,5 V) – genauer Wert laut Hersteller.",
+            "Höhere Werte: Klemmen, Kabelschuhe und Massebänder reinigen und festziehen bzw. ersetzen."
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Zusätzlich misst du während des Startens die **Batteriespannung**: Sie sollte nicht unter ca. 9,6 V einbrechen (Richtwert bei Raumtemperatur)."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Beim Starten dreht der Motor: nicht in Riemen, Lüfter oder bewegliche Teile greifen. Messleitungen so verlegen, dass sie nicht in drehende Teile geraten. Bei Automatik Wählhebel auf P, Handbremse an."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Klemme 50 steuert den Magnetschalter, der Hauptkontakt verbindet Klemme 30 mit dem Startermotor."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Klacken ohne Drehen: Hauptstrom kommt nicht an – Batterie, Hauptleitungen, Masseband, Hauptkontakt."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Spannungsfall an Plus- und Masseleitung unter Last messen."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Über welche Klemme wird der Magnetschalter des Starters angesteuert?",
+      "optionen": [
+        "Klemme 50",
+        "Klemme 30",
+        "Klemme 15",
+        "Klemme 31"
+      ],
+      "richtig": 0,
+      "erklaerung": "Klemme 50 ist die Starteransteuerung vom Zündschloss bzw. Startrelais.",
+      "seite": 1,
+      "id": "LF06-03-F1"
+    },
+    {
+      "frage": "Was passiert, wenn der Magnetschalter anzieht?",
+      "optionen": [
+        "Das Ritzel wird eingespurt und der Hauptkontakt schließt",
+        "Die Batterie wird geladen",
+        "Der Motor wird abgeschaltet",
+        "Der Generator wird erregt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Magnetschalter schiebt über den Einrückhebel das Ritzel in den Zahnkranz und schließt den Hauptkontakt zum Startermotor.",
+      "seite": 1,
+      "id": "LF06-03-F2"
+    },
+    {
+      "frage": "Beim Starten hört man nur ein Klacken, der Motor dreht nicht. Die Batterie ist voll. Was prüfst du?",
+      "optionen": [
+        "Spannungsfall an Hauptleitung, Masseband und Hauptkontakt",
+        "Die Bremsflüssigkeit",
+        "Die Sicherung des Radios",
+        "Den Reifendruck"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Klacken zeigt: Klemme 50 und Magnetschalter arbeiten. Der Hauptstrom kommt nicht an – typische Stellen sind Kabelverbindungen, Masseband und verbrannte Hauptkontakte.",
+      "seite": 2,
+      "id": "LF06-03-F3"
+    },
+    {
+      "frage": "Wie misst du den Spannungsfall an der Masseseite des Starters?",
+      "optionen": [
+        "Rote Spitze am Startergehäuse, schwarze an Batterie-Minus, während des Startens",
+        "Rote Spitze an Batterie-Plus, schwarze an Batterie-Minus bei Motor aus",
+        "Im Ohm-Bereich zwischen Gehäuse und Karosserie bei laufendem Starter",
+        "Mit der Strommesszange an Klemme 50"
+      ],
+      "richtig": 0,
+      "erklaerung": "Spannungsfall immer unter Last: während des Startvorgangs zwischen den beiden Enden der Masseverbindung messen.",
+      "seite": 3,
+      "id": "LF06-03-F4"
+    },
+    {
+      "frage": "Wofür sorgt der Freilauf im Ritzel?",
+      "optionen": [
+        "Der angesprungene Motor kann den Starter nicht zu schnell antreiben",
+        "Das Ritzel spurt schneller ein",
+        "Der Starter wird gekühlt",
+        "Die Batterie wird geschont"
+      ],
+      "richtig": 0,
+      "erklaerung": "Springt der Motor an, dreht der Zahnkranz schneller. Der Freilauf trennt dann, damit der Startermotor nicht überdreht wird.",
+      "seite": 1,
+      "id": "LF06-03-F5"
+    }
+  ]
+}

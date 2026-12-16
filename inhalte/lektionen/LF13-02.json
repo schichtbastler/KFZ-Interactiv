@@ -1,0 +1,272 @@
+{
+  "id": "LF13-02",
+  "lernfeld": "LF13",
+  "titel": "Getriebe, Achsantrieb und Antriebswellen",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du erklären, wie Getriebe, Ausgleichsgetriebe und Antriebswellen zusammenarbeiten, typische Schäden an Schaltgetrieben und Gelenkwellen erkennen und beim Getriebeölwechsel sicher vorgehen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Verbrennungsmotor kann nicht ab 0 1/min losfahren und liefert nur in einem bestimmten Drehzahlbereich genug Kraft. Genau dafür braucht das Fahrzeug ein **Getriebe**: Es **wandelt Drehmoment und Drehzahl** so um, wie es die Fahrsituation verlangt – viel Zugkraft zum Anfahren im 1. Gang, niedrige Drehzahl zum sparsamen Rollen auf der Autobahn."
+        },
+        {
+          "typ": "text",
+          "text": "Das Verhältnis zwischen der **Antriebsdrehzahl** (Eingangswelle) und der **Abtriebsdrehzahl** (Ausgangswelle) heißt **Übersetzung i**. Die einfache Formel lautet: **i = Drehzahl Antrieb : Drehzahl Abtrieb**."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Einfaches Rechenbeispiel zur Übersetzung",
+          "schritte": [
+            "**Gegeben:** Die Getriebeeingangswelle dreht mit 3000 1/min, die Ausgangswelle im gewählten Gang mit 1000 1/min.",
+            "**Rechnung:** i = 3000 1/min : 1000 1/min = **3 : 1** (oft kurz als i = 3 geschrieben).",
+            "**Bedeutung:** Die Drehzahl wird auf ein Drittel verringert (**Übersetzung ins Langsame**). Dafür steigt das Drehmoment am Ausgang auf etwa das Dreifache (ohne Berücksichtigung der Reibungsverluste) – ideal zum Anfahren oder am Berg."
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Das Getriebe wandelt **Drehmoment und Drehzahl**. Ist **i größer als 1**, sinkt die Drehzahl und die Zugkraft steigt. Ist **i kleiner als 1** (z. B. im höchsten Gang), dreht der Ausgang schneller als der Eingang – der Motor läuft sparsamer."
+        }
+      ]
+    },
+    {
+      "titel": "Schaltgetriebe und Synchronisierung",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Im klassischen **Schaltgetriebe** sitzen mehrere Zahnradpaare für die einzelnen Gänge. Damit beim Schalten nicht zwei unterschiedlich schnell drehende Zahnräder laut aufeinanderkrachen, besitzt fast jeder Vorwärtsgang eine **Synchronisierung**."
+        },
+        {
+          "typ": "text",
+          "text": "Die Synchronisierung besteht unter anderem aus **Synchronkörper**, **Schiebemuffe** und **Synchronring** (oft aus Messing oder mit spezieller Reibschicht). Beim Einlegen eines Gangs drückt der Synchronring gegen den Konus des Gangrads und bremst oder beschleunigt es durch Reibung sanft auf die gleiche Drehzahl. Erst wenn beide Teile gleich schnell laufen, rutscht die Schiebemuffe sauber ein."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kratzen / Schaltgeräusche",
+              "erklaerung": "Entsteht oft durch **verschlissene Synchronringe**, falsches Getriebeöl oder eine **nicht sauber trennende Kupplung** (z. B. Luft in der Kupplungshydraulik)."
+            },
+            {
+              "begriff": "Gang springt heraus",
+              "erklaerung": "Tritt meist beim Gasgeben oder Gaswegnehmen (Lastwechsel) auf. Ursachen sind oft verschlissene Schaltmuffen bzw. Hinterschneidungen, defekte Arretierungen, falsch eingestellte Schaltseile oder stark verschlissene Getriebelager."
+            },
+            {
+              "begriff": "Schwergängige Schaltung",
+              "erklaerung": "Oft gar kein Getriebeschaden, sondern festgegammelte **Schaltseile**, ausgeschlagenes Schaltgestänge oder veraltetes bzw. falsches Getriebeöl."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler bei Schaltproblemen",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Wenn ein Kunde über hakelige Gänge klagt, vermuten manche sofort einen teuren Getriebeschaden. Prüfe aber immer zuerst die einfachen Dinge außen am Getriebe: trennt die **Kupplung** vollständig, ist der **Getriebeölstand** in Ordnung und laufen **Schaltgestänge bzw. Schaltseile** leicht und ohne Spiel?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Automatische Getriebe und Getriebeöl",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Immer mehr Pkw fahren ohne Kupplungspedal. In der Werkstatt begegnen dir vor allem drei Bauarten von **automatischen Getrieben** – du solltest sie kurz unterscheiden können:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Wandlerautomat (Stufenautomat)",
+              "erklaerung": "Nutzt einen **hydrodynamischen Drehmomentwandler** (Kraftübertragung über Öl) zum sanften Anfahren und Planetenradsätze für die Gänge."
+            },
+            {
+              "begriff": "Doppelkupplungsgetriebe (DKG / DSG)",
+              "erklaerung": "Arbeitet mit zwei Teilgetrieben und zwei Kupplungen (eine für gerade, eine für ungerade Gänge). Der nächste Gang liegt schon bereit – das Schalten erfolgt fast ohne Zugkraftunterbrechung."
+            },
+            {
+              "begriff": "Stufenloses Getriebe (CVT)",
+              "erklaerung": "Verändert die Übersetzung stufenlos über eine Kette oder ein Schubgliederband zwischen verstellbaren Kegelscheiben – ohne feste Gangstufen."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Beim **Getriebeölwechsel** und bei der **Ölstandsprüfung** darfst du niemals nach Gefühl arbeiten. Halte dich exakt an die **Herstellervorgabe**: Ölsorte, Wechselintervall, vorgeschriebene **Öltemperatur** (oft mit dem **Diagnosetester** auslesen) und ob der Motor beim Prüfen laufen muss, unterscheiden sich je nach Getriebe stark."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Falsches Getriebeöl zerstört Getriebe!** Ein falsches Öl kann Synchronringe im Schaltgetriebe zum Rutschen bringen oder Kupplungen und Ventile im Automatikgetriebe dauerhaft schädigen."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Achte beim Ablassen auf **heißes Getriebeöl** (Verbrühungsgefahr – Schutzhandschuhe und Schutzbrille tragen) und fange Altöl sauber auf. Muss ein Getriebe aus- oder eingebaut werden, nutze immer einen geeigneten **Getriebeheber** – niemals allein von Hand abfangen!"
+        }
+      ]
+    },
+    {
+      "titel": "Achsantrieb und Ausgleichsgetriebe",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Hinter dem eigentlichen Schalt- oder Automatikgetriebe sitzt der **Achsantrieb** (mit einer festen weiteren Übersetzung) zusammen mit dem **Ausgleichsgetriebe**, auch **Differenzial** genannt. Bei Frontantrieb ist es meist direkt mit im Getriebegehäuse verbaut, bei Heckantrieb sitzt es an der Hinterachse."
+        },
+        {
+          "typ": "text",
+          "text": "Warum braucht ein Auto überhaupt ein Differenzial? In einer **Kurve** legt das kurvenäußere Rad einen längeren Weg zurück als das kurveninnere Rad – es muss sich also **schneller drehen**. Ohne Ausgleichsgetriebe würden die Reifen auf der Straße radieren, der Antriebsstrang würde sich stark verspannen und das Fahrzeug ließe sich kaum lenken."
+        },
+        {
+          "typ": "grafik",
+          "datei": "differenzial.svg",
+          "alt": "Schematische Draufsicht auf ein Ausgleichsgetriebe: Das Antriebskegelrad (Ritzel) treibt das große Tellerrad an. Am Tellerrad sitzt das Ausgleichsgehäuse mit zwei Ausgleichskegelrädern, die in das linke und rechte Achswellenkegelrad greifen. Daneben zeigen zwei Skizzen die Geradeausfahrt (beide Räder drehen gleich schnell, Ausgleichsräder stehen im Gehäuse still) und die Kurvenfahrt (das äußere Rad dreht schneller, die Ausgleichsräder drehen sich um ihre eigene Achse)."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Antriebskegelrad (Ritzel) und Tellerrad",
+              "erklaerung": "Bilden den Achsantrieb. Sie leiten die Drehbewegung um und sorgen für eine feste Endübersetzung."
+            },
+            {
+              "begriff": "Ausgleichsgehäuse (Differenzialkorb)",
+              "erklaerung": "Ist fest mit dem Tellerrad verbunden und trägt die Achse für die Ausgleichskegelräder."
+            },
+            {
+              "begriff": "Ausgleichskegelräder",
+              "erklaerung": "Bei Geradeausfahrt stehen sie im Gehäuse still und nehmen beide Seiten gleich schnell mit. In Kurven drehen sie sich um sich selbst und gleichen den Drehzahlunterschied aus."
+            },
+            {
+              "begriff": "Achswellenkegelräder",
+              "erklaerung": "Sitzen links und rechts an den Ausgängen zu den Antriebswellen und geben die Kraft an die Räder weiter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Antriebswellen, Gleichlaufgelenke und Allrad",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Von den Ausgängen des Ausgleichsgetriebes führen die **Antriebswellen** (Gelenkwellen) zu den angetriebenen Rädern. Weil Räder beim Fahren ständig **ein- und ausfedern** und an der Vorderachse zusätzlich **gelenkt** werden, brauchen die Wellen bewegliche **Gleichlaufgelenke** (sie übertragen die Drehzahl auch bei starkem Knickwinkel gleichmäßig, ohne zu ruckeln)."
+        },
+        {
+          "typ": "text",
+          "text": "Jedes Gleichlaufgelenk ist mit einer Gummimanschette (**Achsmanschette**) geschützt und mit speziellem Gelenkfett gefüllt. Bei jeder Inspektion prüfst du die Manschetten genau auf Risse und austretendes Fett. Ist eine Manschette gerissen, schleudert das **Fett heraus** und **Wasser sowie Schmutz dringen ein** – das Gelenk läuft trocken und verschleißt sehr schnell."
+        },
+        {
+          "typ": "text",
+          "text": "Typisches Erkennungszeichen in der Werkstatt: Ein deutliches, rhythmisches **Knacken bei Kurvenfahrt mit stark eingeschlagener Lenkung** (meist beim Anfahren oder Beschleunigen) weist fast immer auf ein verschlissenes äußeres Gleichlaufgelenk hin."
+        },
+        {
+          "typ": "text",
+          "text": "Bei Fahrzeugen mit **Allradantrieb** werden alle vier Räder angetrieben. Hier ist es besonders wichtig, dass alle vier Reifen einen möglichst **gleichen Abrollumfang** haben (gleiche Reifengröße und möglichst geringe Profiltiefenunterschiede nach Herstellervorgabe). Stark unterschiedliche Umfänge führen zu dauerhaften Drehzahlunterschieden und können Verteilergetriebe oder Allradkupplung überhitzen und beschädigen."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Sichere das Fahrzeug vor allen Arbeiten am Antriebsstrang zuverlässig **gegen Wegrollen** (auf der Hebebühne Aufnahmepunkte prüfen, am Boden Unterlegkeile nutzen). Werden Antriebswellen oder Achsmuttern gelöst: Schrauben und Muttern, die nur einmal verwendet werden dürfen, **erneuern** und mit Drehmoment bzw. Drehwinkel **nach Herstellervorgabe** anziehen."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler bei der Achsmanschette",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Manche prüfen Achsmanschetten nur mit einem flüchtigen Blick von unten. Drehe das Rad bzw. lenke ganz ein und drücke die Falten der Manschette vorsichtig auseinander – feine Risse sitzen oft tief in den Falten, und kleine Fettspritzer an der Felgeninnenseite oder am Querlenker sind das erste Warnzeichen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Das Getriebe wandelt **Drehmoment und Drehzahl** (i = Drehzahl Antrieb : Drehzahl Abtrieb). Getriebeölwechsel und Ölstandsprüfung erfolgen immer exakt **nach Herstellervorgabe** (Ölsorte, Temperatur, ggf. Diagnosetester)."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Das **Ausgleichsgetriebe (Differenzial)** ermöglicht in Kurven unterschiedliche Raddrehzahlen zwischen kurveninnerem und kurvenäußerem Rad, damit sich der Antriebsstrang nicht verspannt."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Gerissene Achsmanschetten** sofort ersetzen, bevor Fett austritt und Schmutz das Gleichlaufgelenk zerstört (typisches Zeichen: **Knacken bei eingeschlagener Lenkung**). Beim **Allradantrieb** auf gleichen Abrollumfang aller Reifen achten."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Die Eingangswelle eines Getriebes dreht mit 3600 1/min, die Ausgangswelle mit 1200 1/min. Welche Übersetzung i liegt vor und was bewirkt sie?",
+      "optionen": [
+        "i = 0,33 : 1 – die Ausgangswelle dreht schneller und die Zugkraft sinkt.",
+        "i = 4,8 : 1 – Drehzahl und Drehmoment bleiben unverändert.",
+        "i = 3 : 1 – die Drehzahl wird auf ein Drittel gesenkt und das Drehmoment steigt an.",
+        "i = 1 : 3 – der Motor läuft dreimal langsamer als die Räder."
+      ],
+      "richtig": 2,
+      "erklaerung": "Mit i = Drehzahl Antrieb : Drehzahl Abtrieb gilt 3600 : 1200 = 3 : 1. Bei einer Übersetzung größer 1 sinkt die Drehzahl und das Drehmoment steigt (Übersetzung ins Langsame).",
+      "seite": 0,
+      "id": "LF13-02-F1"
+    },
+    {
+      "frage": "Beim Hochschalten vom 2. in den 3. Gang kracht es im Schaltgetriebe deutlich. Welche Ursache passt am ehesten zu diesem Fehlerbild?",
+      "optionen": [
+        "Verschlissener Synchronring im 3. Gang oder eine nicht sauber trennende Kupplung",
+        "Ein zu hoher Luftdruck in den Hinterreifen",
+        "Ein verschmutzter Innenraumfilter",
+        "Eine fehlende Radkappe an der Vorderachse"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Synchronisierung gleicht vor dem Einlegen des Gangs die Drehzahlen an. Ist der Synchronring verschlissen oder trennt die Kupplung nicht sauber, entstehen typische Schaltgeräusche.",
+      "seite": 1,
+      "id": "LF13-02-F2"
+    },
+    {
+      "frage": "Worauf musst du beim Ölwechsel und bei der Ölstandsprüfung eines Automatik- oder Doppelkupplungsgetriebes unbedingt achten?",
+      "optionen": [
+        "Es kann immer gewöhnliches Motoröl bis zur Einfüllschraube aufgefüllt werden.",
+        "Der Ölstand wird grundsätzlich nur bei eiskaltem, abgestelltem Fahrzeug geprüft.",
+        "Altöl wird bei Automatikgetrieben nie gewechselt und nie geprüft.",
+        "Ölsorte, genaue Öltemperatur (oft über Diagnosetester) und Prüfablauf müssen exakt nach Herstellervorgabe eingehalten werden."
+      ],
+      "richtig": 3,
+      "erklaerung": "Bei modernen Getrieben verändert sich das Ölvolumen stark mit der Temperatur, und schon kleine Abweichungen oder die falsche Ölsorte können Kupplungen, Ventile oder Synchronringe beschädigen.",
+      "seite": 2,
+      "id": "LF13-02-F3"
+    },
+    {
+      "frage": "Welche Hauptaufgabe hat das Ausgleichsgetriebe (Differenzial) im Achsantrieb?",
+      "optionen": [
+        "Es trennt beim Schalten den Motor vom Getriebe.",
+        "Es gleicht bei Kurvenfahrt die unterschiedlichen Drehzahlen zwischen dem schnelleren kurvenäußeren und dem langsameren kurveninneren Rad aus.",
+        "Es bremst bei Glätte automatisch beide Vorderräder ab.",
+        "Es regelt die Betriebstemperatur des Getriebeöls."
+      ],
+      "richtig": 1,
+      "erklaerung": "In einer Kurve legt das äußere Rad einen größeren Weg zurück als das innere. Die Ausgleichskegelräder im Differenzial lassen beide Räder unterschiedlich schnell drehen, ohne dass sich der Antrieb verspannt.",
+      "seite": 3,
+      "id": "LF13-02-F4"
+    },
+    {
+      "frage": "Ein Kunde meldet ein deutliches Knacken an der Vorderachse beim Anfahren mit stark eingeschlagener Lenkung. Auf der Bühne siehst du Fett an der Felgeninnenseite. Was ist die wahrscheinlichste Ursache?",
+      "optionen": [
+        "Ein defekter Schalldämpfer an der Abgasanlage",
+        "Zu viel Bremsflüssigkeit im Ausgleichsbehälter",
+        "Eine gerissene Achsmanschette mit dadurch verschlissenem äußerem Gleichlaufgelenk",
+        "Ein falsch angelerntes indirektes Reifendruck-Kontrollsystem"
+      ],
+      "richtig": 2,
+      "erklaerung": "Durch die gerissene Manschette ist das Schmierfett ausgetreten und Schmutz sowie Feuchtigkeit sind eingedrungen. Das verschlissene äußere Gleichlaufgelenk knackt typischerweise bei starkem Lenkeinschlag.",
+      "seite": 4,
+      "id": "LF13-02-F5"
+    }
+  ]
+}

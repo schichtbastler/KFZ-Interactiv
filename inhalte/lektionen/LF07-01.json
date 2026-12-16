@@ -1,0 +1,181 @@
+{
+  "id": "LF07-01",
+  "lernfeld": "LF07",
+  "titel": "Die Kupplung: Aufbau, Funktion, Fehler",
+  "dauerMin": 18,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du erklären, wie eine Einscheiben-Trockenkupplung funktioniert, typische Fehlerbilder deuten und weißt, was beim Kupplungswechsel wichtig ist.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die Kupplung verbindet den Motor mit dem Getriebe – und trennt ihn wieder: zum Anfahren, zum Schalten und im Stand."
+        },
+        {
+          "typ": "text",
+          "text": "Bei Schaltgetrieben ist das meist eine **Einscheiben-Trockenkupplung**. Sie arbeitet mit **Reibung**: Eine Scheibe wird zwischen Schwungrad und Druckplatte eingeklemmt."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Die Kupplung ist ein Verschleißteil. Ihre Lebensdauer hängt stark von der Fahrweise ab."
+        }
+      ]
+    },
+    {
+      "titel": "So funktioniert sie",
+      "bloecke": [
+        {
+          "typ": "schrittfolge",
+          "titel": "Einkuppeln und auskuppeln",
+          "schritte": [
+            {
+              "datei": "kupplung-1.svg",
+              "text": "**Eingekuppelt:** Die **Tellerfeder** drückt die **Druckplatte** gegen die **Kupplungsscheibe** und diese gegen das **Schwungrad**. Die Scheibe sitzt verzahnt auf der Getriebewelle – das Motordrehmoment wird übertragen."
+            },
+            {
+              "datei": "kupplung-2.svg",
+              "text": "**Ausgekuppelt:** Das Pedal betätigt über Hydraulik oder Seil das **Ausrücklager**. Es drückt auf die Zungen der Tellerfeder, die Druckplatte hebt ab, die Scheibe dreht frei. Motor und Getriebe sind getrennt."
+            }
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kupplungsscheibe",
+              "erklaerung": "Mit Reibbelägen, oft mit Torsionsdämpfer (Federn) gegen Schwingungen."
+            },
+            {
+              "begriff": "Zweimassenschwungrad",
+              "erklaerung": "In vielen Fahrzeugen: zwei Schwungmassen mit Federn dazwischen, dämpfen Drehschwingungen des Motors. Auf Verschleiß prüfen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Fehlerbilder",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kupplung rutscht",
+              "erklaerung": "Drehzahl steigt, Fahrzeug beschleunigt kaum, Brandgeruch. Ursache: Belag verschlissen oder verölt, schwache Tellerfeder, Hydraulik gibt nicht frei."
+            },
+            {
+              "begriff": "Kupplung rupft",
+              "erklaerung": "Ruckeln beim Anfahren. Ursache: verölter oder verglaster Belag, defekte Motor-/Getriebelager, Schäden am Zweimassenschwungrad."
+            },
+            {
+              "begriff": "Kupplung trennt nicht",
+              "erklaerung": "Gänge lassen sich schwer einlegen, kratzen. Ursache: Luft in der Hydraulik, Scheibe klemmt auf der Verzahnung, Geberzylinder/Nehmerzylinder defekt."
+            },
+            {
+              "begriff": "Geräusche beim Treten",
+              "erklaerung": "Ausrücklager defekt."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Kupplungsstaub nicht mit Druckluft abblasen: Bremsenreiniger bzw. feuchte Reinigung und Absaugung verwenden."
+        }
+      ]
+    },
+    {
+      "titel": "Prüfen und wechseln",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "Kupplung auf Rutschen prüfen (Probefahrt)",
+          "schritte": [
+            "Im hohen Gang bei niedriger Drehzahl fahren.",
+            "Vollgas geben: Steigt die Drehzahl, ohne dass die Geschwindigkeit entsprechend zunimmt, rutscht die Kupplung."
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Beim Wechsel",
+              "erklaerung": "Kupplungsscheibe, Druckplatte und Ausrücklager meist als **Satz** erneuern. Zweimassenschwungrad prüfen."
+            },
+            {
+              "begriff": "Zentrieren",
+              "erklaerung": "Kupplungsscheibe mit Zentrierdorn ausrichten, damit sich das Getriebe montieren lässt."
+            },
+            {
+              "begriff": "Druckplatte",
+              "erklaerung": "Schrauben über Kreuz in Stufen mit Drehmoment anziehen."
+            },
+            {
+              "begriff": "Undichtigkeit",
+              "erklaerung": "Ursache für verölten Belag (z. B. Wellendichtring an der Kurbelwelle) unbedingt mit beheben."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein verölter Belag kommt wieder, wenn die Undichtigkeit nicht beseitigt wird."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Welches Bauteil presst die Kupplungsscheibe im eingekuppelten Zustand an?",
+      "optionen": [
+        "Die Tellerfeder über die Druckplatte",
+        "Das Ausrücklager",
+        "Der Nehmerzylinder",
+        "Das Getriebe"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Tellerfeder in der Druckplatte erzeugt die Anpresskraft. Das Ausrücklager wird nur zum Auskuppeln betätigt.",
+      "seite": 1,
+      "id": "LF07-01-F1"
+    },
+    {
+      "frage": "Ein Kunde berichtet: Drehzahl steigt beim Beschleunigen, das Auto wird kaum schneller. Was ist wahrscheinlich?",
+      "optionen": [
+        "Die Kupplung rutscht",
+        "Die Kupplung trennt nicht",
+        "Das Ausrücklager ist defekt",
+        "Die Batterie ist schwach"
+      ],
+      "richtig": 0,
+      "erklaerung": "Typisches Bild einer rutschenden Kupplung, oft mit Brandgeruch.",
+      "seite": 2,
+      "id": "LF07-01-F2"
+    },
+    {
+      "frage": "Die Gänge lassen sich nur mit Kratzen einlegen. Was prüfst du zuerst?",
+      "optionen": [
+        "Kupplungshydraulik auf Luft bzw. Undichtigkeit",
+        "Den Reifendruck",
+        "Die Zündkerzen",
+        "Die Lichtmaschine"
+      ],
+      "richtig": 0,
+      "erklaerung": "Trennt die Kupplung nicht vollständig, dreht die Getriebewelle weiter. Häufig ist Luft in der Hydraulik.",
+      "seite": 2,
+      "id": "LF07-01-F3"
+    },
+    {
+      "frage": "Warum musst du beim Kupplungswechsel wegen eines verölten Belags auch nach der Undichtigkeit suchen?",
+      "optionen": [
+        "Sonst ist der neue Belag bald wieder verölt",
+        "Weil das Öl die Druckplatte rostet",
+        "Das ist nicht nötig",
+        "Damit das Getriebe leichter geht"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ursache beseitigen, sonst kommt der Kunde mit demselben Fehler wieder.",
+      "seite": 3,
+      "id": "LF07-01-F4"
+    }
+  ]
+}

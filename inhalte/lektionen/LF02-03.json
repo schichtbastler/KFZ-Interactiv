@@ -1,0 +1,224 @@
+{
+  "id": "LF02-03",
+  "lernfeld": "LF02",
+  "titel": "Das Multimeter richtig bedienen",
+  "dauerMin": 18,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kannst du Spannung, Strom und Widerstand sicher messen, wählst die richtigen Buchsen und Messbereiche und vermeidest typische Bedienfehler.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Das Multimeter ist dein wichtigstes Prüfwerkzeug – in der Prüfung Teil 1 brauchst du es bei fast jeder Aufgabe. Wer es falsch anschließt, misst Unsinn oder zerstört die Sicherung im Messgerät."
+        },
+        {
+          "typ": "text",
+          "text": "Drei Fragen vor jeder Messung: **Was will ich messen?** **Wo stecken die Messleitungen?** **Welcher Messbereich?**"
+        },
+        {
+          "typ": "merksatz",
+          "text": "Spannung parallel, Strom in Reihe, Widerstand nur stromlos."
+        }
+      ]
+    },
+    {
+      "titel": "Spannung messen",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "multimeter-spannung.svg",
+          "alt": "Multimeter im Spannungsbereich: rote Leitung in der Buchse V/Ω, schwarze in COM, Anzeige 12,37 V. Die Prüfspitzen liegen parallel am Bauteil."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Buchsen",
+              "erklaerung": "Rot in **V/Ω**, schwarz in **COM**."
+            },
+            {
+              "begriff": "Einstellung",
+              "erklaerung": "**V⎓** (Gleichspannung) für das Bordnetz. V~ nur für Wechselspannung, z. B. am Induktivgeber."
+            },
+            {
+              "begriff": "Anschluss",
+              "erklaerung": "**Parallel**: Die Prüfspitzen kommen an zwei Punkte, der Stromkreis bleibt geschlossen."
+            },
+            {
+              "begriff": "Vorzeichen",
+              "erklaerung": "Ein Minus in der Anzeige heißt nur: Leitungen vertauscht."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum keine Prüflampe an Steuergeräteleitungen?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Eine Prüflampe zieht Strom. An Sensor- und Steuerleitungen kann das Steuergerät dadurch beschädigt werden oder falsche Werte speichern."
+            },
+            {
+              "typ": "text",
+              "text": "Das Multimeter hat im Spannungsbereich einen sehr hohen Innenwiderstand (meist rund 10 MΩ) und belastet die Leitung praktisch nicht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Strom messen",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "multimeter-strom.svg",
+          "alt": "Multimeter im Strombereich: rote Leitung in der Buchse 10 A, schwarze in COM, Anzeige 1,74 A. Das Messgerät liegt in Reihe im Stromkreis."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Buchsen",
+              "erklaerung": "Rot in **A** (z. B. 10 A) bzw. **mA** für kleine Ströme, schwarz in **COM**."
+            },
+            {
+              "begriff": "Anschluss",
+              "erklaerung": "**In Reihe**: Stromkreis auftrennen, das Messgerät wird ein Teil des Stromkreises."
+            },
+            {
+              "begriff": "Grenzen",
+              "erklaerung": "Die 10-A-Buchse ist meist nur kurzzeitig belastbar – Angaben auf dem Gerät beachten. Größere Ströme mit der **Strommesszange** messen."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Nie mit der Leitung in der A-Buchse Spannung messen! Das Messgerät ist dann ein Kurzschluss: Die interne Sicherung brennt durch, im schlimmsten Fall wird das Gerät oder die Leitung beschädigt."
+        }
+      ]
+    },
+    {
+      "titel": "Widerstand und Durchgang",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Nur stromlos",
+              "erklaerung": "Bauteil vom Stromkreis trennen. Fremdspannung verfälscht die Messung und kann das Gerät beschädigen."
+            },
+            {
+              "begriff": "Messleitungen abziehen",
+              "erklaerung": "Prüfspitzen zusammenhalten: Die Anzeige (z. B. 0,2 Ω) ist der Widerstand der Messleitungen. Bei kleinen Werten abziehen."
+            },
+            {
+              "begriff": "Durchgangsprüfer",
+              "erklaerung": "Piept bei sehr kleinem Widerstand – praktisch für Sicherungen und Leitungen."
+            },
+            {
+              "begriff": "Grenze der Widerstandsmessung",
+              "erklaerung": "Übergangswiderstände an Steckern zeigen sich oft erst unter Last. Dafür ist die **Spannungsfallmessung** besser."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein Ohmmeter misst mit winzigem Strom. Was erst bei mehreren Ampere stört, bleibt ihm verborgen."
+        }
+      ]
+    },
+    {
+      "titel": "Üben im Simulator",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Miss im Simulator die Spannung an verschiedenen Punkten des Bremslichtkreises. Wähle unter „Fehler einbauen“ einen Fehler und finde ihn über die Messwerte."
+        },
+        {
+          "typ": "simulation",
+          "modul": "stromkreis",
+          "einstellungen": {
+            "modus": "frei"
+          }
+        },
+        {
+          "typ": "merksatz",
+          "text": "Messwert ohne Sollwert sagt nichts. Vergleiche immer: Was müsste hier anliegen?"
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Spannung: V/Ω und COM, parallel messen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Strom: A-Buchse und COM, in Reihe messen – oder Strommesszange."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Widerstand nur am stromlosen Bauteil, Messleitungswiderstand beachten."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Du willst die Spannung an einer Lampe messen. Wie schließt du das Multimeter an?",
+      "optionen": [
+        "Rot in V/Ω, schwarz in COM, parallel zur Lampe",
+        "Rot in 10 A, schwarz in COM, in Reihe",
+        "Rot in COM, schwarz in V/Ω, in Reihe",
+        "Beide Leitungen in COM"
+      ],
+      "richtig": 0,
+      "erklaerung": "Spannung wird parallel gemessen, die rote Leitung steckt in V/Ω.",
+      "seite": 1,
+      "id": "LF02-03-F1"
+    },
+    {
+      "frage": "Was passiert, wenn du mit der roten Leitung in der A-Buchse an die Batteriepole gehst?",
+      "optionen": [
+        "Kurzschluss über das Messgerät – die Sicherung im Gerät brennt durch",
+        "Die Anzeige zeigt die Batteriespannung",
+        "Gar nichts",
+        "Die Batterie wird geladen"
+      ],
+      "richtig": 0,
+      "erklaerung": "In der A-Buchse hat das Messgerät fast keinen Widerstand. An einer Spannungsquelle ist das ein Kurzschluss.",
+      "seite": 2,
+      "id": "LF02-03-F2"
+    },
+    {
+      "frage": "Du hältst die Prüfspitzen im Ohm-Bereich zusammen und liest 0,3 Ω ab. Was bedeutet das?",
+      "optionen": [
+        "Das ist der Widerstand der Messleitungen, du ziehst ihn bei kleinen Messwerten ab",
+        "Das Gerät ist defekt",
+        "Die Batterie im Gerät ist leer",
+        "Es misst eine Spannung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Messleitungen haben selbst einen kleinen Widerstand. Bei kleinen Werten fällt er ins Gewicht.",
+      "seite": 3,
+      "id": "LF02-03-F3"
+    },
+    {
+      "frage": "Warum misst du Übergangswiderstände besser über den Spannungsfall als mit dem Ohmmeter?",
+      "optionen": [
+        "Sie zeigen sich oft erst, wenn der volle Betriebsstrom fließt",
+        "Weil das Ohmmeter zu ungenau ist",
+        "Weil der Spannungsfall immer 0 V ist",
+        "Weil man dafür nichts abklemmen muss und es schneller geht"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Ohmmeter misst mit sehr kleinem Strom. Ein korrodierter Kontakt fällt oft erst unter Last auf.",
+      "seite": 3,
+      "id": "LF02-03-F4"
+    }
+  ]
+}

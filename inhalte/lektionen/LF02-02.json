@@ -1,0 +1,262 @@
+{
+  "id": "LF02-02",
+  "lernfeld": "LF02",
+  "titel": "Bremsmechanik und Bremshydraulik",
+  "dauerMin": 20,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion verstehst du, wie die hydraulische Bremse die Fußkraft verstärkt, kannst Scheibenbremsen prüfen und weißt, worauf es bei Bremsflüssigkeit ankommt.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die Bremse ist **das** Sicherheitsbauteil am Auto. In der Prüfung Teil 1 ist die **Bremsmechanik** eines der Systeme, an denen du prüfen, messen und Teile tauschen musst."
+        },
+        {
+          "typ": "text",
+          "text": "Hier lernst du, warum ein leichter Tritt aufs Pedal ein zwei Tonnen schweres Auto stoppt – und wie du Scheiben, Beläge und Bremsflüssigkeit beurteilst."
+        },
+        {
+          "typ": "merksatz",
+          "text": "An der Bremse gibt es kein „wird schon passen“: Jeder Messwert wird mit der Herstellerangabe verglichen."
+        }
+      ]
+    },
+    {
+      "titel": "Hydraulik: Druck überträgt Kraft",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "bremse-hydraulik.svg",
+          "alt": "Hydraulikschema: Der kleine Kolben im Hauptbremszylinder erzeugt Druck in der Bremsflüssigkeit, der große Kolben im Radzylinder drückt mit viel größerer Kraft auf den Belag."
+        },
+        {
+          "typ": "text",
+          "text": "Der Kolben im **Hauptbremszylinder** drückt auf die Bremsflüssigkeit. Der Druck ist im ganzen System **überall gleich groß**. Am Rad wirkt er auf einen **größeren Kolben** – und erzeugt dort eine viel größere Kraft."
+        },
+        {
+          "typ": "formel",
+          "formel": "p = F : A",
+          "legende": [
+            "p = Druck in N/mm² (1 N/mm² = 10 bar)",
+            "F = Kraft in N",
+            "A = Kolbenfläche in mm², A = π × d² : 4"
+          ]
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Rechenbeispiel",
+          "schritte": [
+            "Kraft auf den Hauptbremszylinder-Kolben: F₁ = 500 N, Durchmesser d₁ = 20 mm.",
+            "Fläche: A₁ = π × 20² : 4 ≈ 314 mm².",
+            "Druck: p = 500 N : 314 mm² ≈ 1,59 N/mm² ≈ 15,9 bar.",
+            "Radkolben d₂ = 54 mm: A₂ = π × 54² : 4 ≈ 2290 mm².",
+            "Kraft am Rad: F₂ = p × A₂ ≈ 1,59 N/mm² × 2290 mm² ≈ 3645 N – über siebenmal so viel!"
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Und der Bremskraftverstärker?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Zusätzlich verstärkt der **Bremskraftverstärker** die Fußkraft, meist mit Unterdruck vom Motor oder einer Vakuumpumpe. Dazu kommt die Hebelwirkung des Pedals."
+            },
+            {
+              "typ": "text",
+              "text": "Fällt der Verstärker aus, bremst das Auto trotzdem – aber du musst sehr viel kräftiger aufs Pedal treten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Die Scheibenbremse",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "faustsattel.svg",
+          "alt": "Faustsattel: Der Kolben drückt den inneren Belag an die Scheibe, der verschiebbare Sattel zieht den äußeren Belag von der anderen Seite heran."
+        },
+        {
+          "typ": "text",
+          "text": "Beim häufigen **Faustsattel** sitzt der Kolben nur auf der Innenseite. Er drückt den inneren Belag an die Scheibe. Der Sattel ist auf **Führungsbolzen** verschiebbar und zieht dadurch den äußeren Belag von der anderen Seite heran."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Schwergängige Führungsbolzen sind ein typischer Fehler: Der äußere Belag liegt nicht richtig an und verschleißt anders als der innere."
+        }
+      ]
+    },
+    {
+      "titel": "Prüfen und messen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Bremsscheibe: Dicke",
+              "erklaerung": "Mit der Bügelmessschraube oder einem Messschieber an mehreren Stellen messen. Die **Mindestdicke** steht meist auf der Scheibe („MIN TH“)."
+            },
+            {
+              "begriff": "Bremsscheibe: Seitenschlag",
+              "erklaerung": "Mit der Messuhr bei drehender Scheibe messen. Zu viel Schlag führt zu Rubbeln beim Bremsen. Grenzwert laut Hersteller."
+            },
+            {
+              "begriff": "Bremsscheibe: Zustand",
+              "erklaerung": "Riefen, Risse, Rost am Reibring, blaue Anlauffarben (Überhitzung)."
+            },
+            {
+              "begriff": "Bremsbeläge",
+              "erklaerung": "Belagstärke innen und außen messen, Verschleißgrenze laut Hersteller. Auf ungleichmäßigen Verschleiß und Verglasung achten."
+            },
+            {
+              "begriff": "Leitungen und Schläuche",
+              "erklaerung": "Auf Korrosion, Risse, Scheuerstellen und Dichtheit prüfen."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Bremsscheiben und Beläge immer **achsweise** erneuern (beide Seiten). Nach der Montage Pedal mehrmals betätigen, bis es hart ist – erst dann fahren. Neue Beläge nach Herstellervorgabe einbremsen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Messwerte immer dokumentieren und mit dem Sollwert vergleichen: „Scheibe vorne links 22,4 mm, Mindestdicke 22,0 mm – noch zulässig.“"
+        }
+      ]
+    },
+    {
+      "titel": "Bremsflüssigkeit",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bremsflüssigkeit (z. B. DOT 4) ist **hygroskopisch**: Sie zieht mit der Zeit Wasser aus der Luft an. Dadurch sinkt ihr **Siedepunkt**."
+        },
+        {
+          "typ": "text",
+          "text": "Bei starkem Bremsen wird die Flüssigkeit heiß. Kocht das Wasser darin, bilden sich **Dampfblasen**. Dampf lässt sich zusammendrücken – das Pedal fällt durch, die Bremswirkung bricht ein."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Prüfen",
+              "erklaerung": "Mit einem Bremsflüssigkeitstester den Siedepunkt oder Wassergehalt messen."
+            },
+            {
+              "begriff": "Wechseln",
+              "erklaerung": "Nach Herstellervorgabe, häufig alle 2 Jahre."
+            },
+            {
+              "begriff": "Entlüften",
+              "erklaerung": "Nach Herstellervorgabe und Reihenfolge – bei ABS/ESP oft mit Diagnosegerät."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Bremsflüssigkeit ist **giftig** und greift Lack an. Schutzbrille und Handschuhe tragen, Spritzer sofort abwaschen, Altflüssigkeit als Sonderabfall entsorgen. Nur die vom Hersteller freigegebene Sorte einfüllen."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Druck ist überall gleich: großer Radkolben = große Spannkraft."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Scheibe: Dicke gegen MIN TH, Seitenschlag mit Messuhr. Beläge: Stärke innen und außen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Bremsflüssigkeit zieht Wasser → Siedepunkt sinkt → Dampfblasen → Pedal fällt durch."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Warum entsteht am Radkolben eine größere Kraft als am Hauptbremszylinder-Kolben?",
+      "optionen": [
+        "Weil der Radkolben eine größere Fläche hat und der Druck überall gleich ist",
+        "Weil die Bremsflüssigkeit am Rad heißer ist",
+        "Weil der Druck zum Rad hin steigt",
+        "Weil die Bremsleitung dünner wird"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Druck ist im geschlossenen System überall gleich. F = p × A: Eine größere Fläche ergibt eine größere Kraft.",
+      "seite": 1,
+      "id": "LF02-02-F1"
+    },
+    {
+      "frage": "Am Hauptbremszylinder-Kolben (A = 314 mm²) wirken 628 N. Wie groß ist der Druck?",
+      "optionen": [
+        "2 N/mm² = 20 bar",
+        "0,5 N/mm² = 5 bar",
+        "20 N/mm² = 200 bar",
+        "197 000 bar"
+      ],
+      "richtig": 0,
+      "erklaerung": "p = F : A = 628 N : 314 mm² = 2 N/mm². 1 N/mm² = 10 bar, also 20 bar.",
+      "seite": 1,
+      "id": "LF02-02-F2"
+    },
+    {
+      "frage": "Wo findest du die Mindestdicke einer Bremsscheibe?",
+      "optionen": [
+        "Meist auf der Scheibe eingeprägt (MIN TH) bzw. in den Herstellerdaten",
+        "Auf dem Bremssattel",
+        "Auf dem Reifen",
+        "Auf dem Bremsflüssigkeitsbehälter"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Mindestdicke ist meist auf der Scheibe eingeprägt, zusätzlich in den Herstellerdaten angegeben.",
+      "seite": 3,
+      "id": "LF02-02-F3"
+    },
+    {
+      "frage": "Womit misst du den Seitenschlag einer Bremsscheibe?",
+      "optionen": [
+        "Mit einer Messuhr bei drehender Scheibe",
+        "Mit dem Messschieber",
+        "Mit dem Multimeter",
+        "Mit dem Drehmomentschlüssel"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Messuhr zeigt die Auslenkung der Reibfläche während einer Umdrehung an.",
+      "seite": 3,
+      "id": "LF02-02-F4"
+    },
+    {
+      "frage": "Warum muss Bremsflüssigkeit regelmäßig gewechselt werden?",
+      "optionen": [
+        "Sie nimmt Wasser auf, dadurch sinkt der Siedepunkt",
+        "Sie wird mit der Zeit dicker",
+        "Sie verdunstet komplett",
+        "Sie verliert ihre Farbe"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bremsflüssigkeit ist hygroskopisch. Wasser senkt den Siedepunkt – bei starkem Bremsen können sich Dampfblasen bilden.",
+      "seite": 4,
+      "id": "LF02-02-F5"
+    },
+    {
+      "frage": "Bei einem Faustsattel ist der äußere Belag deutlich weniger abgenutzt als der innere. Was ist eine typische Ursache?",
+      "optionen": [
+        "Schwergängige Führungsbolzen des Sattels",
+        "Zu viel Bremsflüssigkeit",
+        "Ein zu großer Radkolben",
+        "Zu hoher Reifendruck"
+      ],
+      "richtig": 0,
+      "erklaerung": "Kann der Sattel nicht frei gleiten, wird der äußere Belag nicht richtig angezogen und verschleißt weniger.",
+      "seite": 2,
+      "id": "LF02-02-F6"
+    }
+  ]
+}

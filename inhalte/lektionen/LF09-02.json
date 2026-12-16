@@ -1,0 +1,258 @@
+{
+  "id": "LF09-02",
+  "lernfeld": "LF09",
+  "titel": "Airbag und Gurtstraffer sicher behandeln",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kennst du den Aufbau von Airbag- und Gurtstraffersystemen, hältst alle Sicherheitsregeln beim Aus- und Einbau ein und weißt, wie du Fehler sicher diagnostizierst und Module richtig lagerst.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Airbags und Gurtstraffer gehören zur **passiven Sicherheit** im Fahrzeug. Anders als aktive Systeme (wie ABS oder ESP), die einen Unfall verhindern sollen, schützen passive Systeme die Insassen, wenn es tatsächlich kracht."
+        },
+        {
+          "typ": "text",
+          "text": "Damit sich ein Airbag in wenigen Millisekunden aufbläst und der Gurt blitzschnell straff zieht, steckt in den Modulen **Pyrotechnik** (kleine Treibladungen). Sie arbeiten mit hoher Energie und müssen in der Werkstatt mit größter Vorsicht behandelt werden."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Aus- und Einbau von Airbag- und Gurtstraffer-Modulen dürfen nur von einer **entsprechend unterwiesenen bzw. fachkundigen Person** durchgeführt werden."
+        },
+        {
+          "typ": "text",
+          "text": "Auch wenn du an Sitzen, Lenkrad, Armaturenbrett oder Kabelbäumen arbeitest, triffst du ständig auf Airbag-Bauteile und gelbe Stecker. In der **Prüfung Teil 2** sind die Sicherheitsregeln dazu ein echtes Pflichtthema."
+        }
+      ]
+    },
+    {
+      "titel": "Bauteile des Rückhaltesystems",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Auf dem Lenkrad oder Armaturenbrett steht oft **SRS** (Supplemental Restraint System – zusätzliches Rückhaltesystem). Der Name sagt es schon: Der Airbag ersetzt niemals den Sicherheitsgurt, sondern schützt nur **zusammen mit dem angelegten Gurt** optimal."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Airbag-Steuergerät",
+              "erklaerung": "Das Gehirn der Anlage. Es wertet die Sensoren blitzschnell aus, zündet die passenden Module, überwacht alle Leitungen und speichert Fehler."
+            },
+            {
+              "begriff": "Crashsensoren",
+              "erklaerung": "Beschleunigungs- oder Drucksensoren (z. B. an der Fahrzeugfront oder in den Türen), die einen heftigen Aufprall und dessen Richtung erkennen."
+            },
+            {
+              "begriff": "Airbag-Module",
+              "erklaerung": "Bestehen aus Gasgenerator, gefaltetem Luftsack und Abdeckung – je nach Fahrzeug als Fahrer-, Beifahrer-, Seiten-, Kopf- oder Knieairbag."
+            },
+            {
+              "begriff": "Gurtstraffer",
+              "erklaerung": "Zieht den Sicherheitsgurt beim Aufprall sofort straff, damit der Körper fest am Sitz anliegt und nicht ungebremst nach vorn schleudert."
+            },
+            {
+              "begriff": "Gurtkraftbegrenzer",
+              "erklaerung": "Gibt ab einer bestimmten Belastung kontrolliert etwas Gurtband frei, damit der Gurt den Brustkorb des Insassen nicht verletzt."
+            },
+            {
+              "begriff": "Sitzbelegungserkennung",
+              "erklaerung": "Erkennt über Sensoren im Beifahrersitz, ob dort jemand sitzt – wichtig für die Gurtwarnung und die gezielte Ansteuerung der Beifahrer-Rückhaltesysteme."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Wird auf dem Beifahrersitz ein **rückwärtsgerichteter Kindersitz** eingebaut, muss der **Beifahrerairbag abgeschaltet** sein – je nach Fahrzeug per Schlüsselschalter, im Menü oder automatisch über eine Kindersitzerkennung. Die **Kontrollleuchte** zeigt, ob er wirklich aus ist. Sonst schlägt der auslösende Airbag den Kindersitz mit voller Wucht gegen die Rückenlehne."
+        }
+      ]
+    },
+    {
+      "titel": "Warnleuchte und sichere Diagnose",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Nach jedem Einschalten der Zündung führt das Airbag-Steuergerät einen **Selbsttest** durch. Die **Airbag-Warnleuchte** im Kombiinstrument leuchtet kurz auf und muss nach wenigen Sekunden wieder ausgehen."
+        },
+        {
+          "typ": "text",
+          "text": "Bleibt die Warnleuchte an oder geht sie während der Fahrt an, hat das Steuergerät einen Fehler erkannt und im **Fehlerspeicher** abgelegt. Das System kann dann bei einem Unfall teilweise oder komplett ausfallen. Die Fehlersuche erfolgt **ausschließlich mit dem Diagnosetester** nach Herstellervorgabe."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "**Messe niemals mit dem Multimeter den Widerstand an Airbag- oder Gurtstraffer-Zündkreisen!** Schon der kleine Messstrom eines Multimeters kann die Zündpille auslösen und dich schwer verletzen."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typische Fehlerquellen im Werkstattalltag",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Oft ist gar nicht das Airbag-Modul selbst defekt. Sehr häufig sorgen **Steckverbindungen unter den Vordersitzen** (durch häufiges Vor- und Zurückschieben) oder eine beschädigte **Wickelfeder** (Schleifring) im Lenkrad für zu hohe Übergangswiderstände und eine leuchtende Airbag-Lampe. Auch bei der Steckerkontrolle gelten immer alle Sicherheitsregeln."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Arbeitsregeln am Airbag-System",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein typischer Azubi-Fehler beim Sitz- oder Lenkradausbau: „Ich ziehe den gelben Stecker nur ganz kurz bei ausgeschalteter Zündung ab.“ Genau das ist falsch! Schon eine statische Entladung oder Spannung im Steuergerät kann gefährlich sein – außerdem entsteht sofort ein Fehler im Speicher."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Sicherheitsablauf vor Arbeiten am System",
+          "schritte": [
+            "**Qualifikation sicherstellen:** Aus- und Einbau nur durch eine unterwiesene bzw. fachkundige Person und streng nach Reparaturleitfaden.",
+            "**Zündung aus und Batterie abklemmen:** Zündung ausschalten, Schlüssel abziehen und den **Minuspol der Starterbatterie** nach Herstellervorgabe abklemmen.",
+            "**Wartezeit einhalten:** Die vorgegebene **Wartezeit nach Herstellervorgabe** vollständig abwarten, bevor du Bauteile oder Stecker anfasst.",
+            "**Statisch entladen:** Kurz an blankes Karosseriemetall fassen, damit sich deine eigene statische Aufladung abbaut.",
+            "**Stecker sicher trennen:** Erst jetzt die gelben Airbag-Stecker vorsichtig entriegeln und abziehen. Niemals Stecker bei angeklemmter Batterie trennen oder aufstecken!"
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum ist die Wartezeit nach dem Abklemmen so wichtig?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Im Airbag-Steuergerät sitzt ein **Energiespeicher (Kondensator)**. Wenn bei einem schweren Unfall die Batterie beschädigt oder abgerissen wird, liefert dieser Speicher noch kurz genug Strom, um die Airbags trotzdem zu zünden. Deshalb bleibt die Anlage direkt nach dem Abklemmen der Batterie noch eine Zeit lang scharf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Ausgebaute Module, Entsorgung und Unfall",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Auch außerhalb des Fahrzeugs enthält ein nicht ausgelöstes Modul die volle pyrotechnische Ladung. Typischer Azubi-Fehler: Das Lenkrad-Airbagmodul mit der weichen Polsterseite nach unten auf die Werkbank legen, damit die Oberfläche nicht verkratzt. Genau das kann bei einer Fehlauslösung extrem gefährlich werden!"
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Lege ausgebaute Airbag-Module **immer mit der Prallseite nach oben** ab! Zeigt die Prallseite nach unten, wird das gesamte Modul bei einer ungewollten Auslösung wie ein Geschoss nach oben geschleudert."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Richtig tragen und lagern",
+              "erklaerung": "Module immer mit der Prallseite **vom Körper weg** tragen, niemals auf dich oder Kollegen richten und nicht unbeaufsichtigt liegen lassen."
+            },
+            {
+              "begriff": "Schutz vor Schäden",
+              "erklaerung": "Module **niemals öffnen**, nicht fallen lassen, vor **Hitze**, Schweißfunken und offenen Flammen schützen und nicht mit Fett oder Reinigern behandeln."
+            },
+            {
+              "begriff": "Entsorgung",
+              "erklaerung": "Defekte oder nicht ausgelöste Module gehören niemals in den normalen Restmüll oder Schrott. Lagerung und **Entsorgung erfolgen streng nach Herstellervorgabe** und den geltenden Vorschriften."
+            },
+            {
+              "begriff": "Nach einem Unfall",
+              "erklaerung": "Alle ausgelösten Airbag-Module, Gurtstraffer, beschädigten Sensoren, Leitungen und gegebenenfalls das **Airbag-Steuergerät** müssen **nach Herstellervorgabe erneuert** werden."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum muss nach einem Unfall manchmal das Steuergerät neu?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Viele Airbag-Steuergeräte speichern nach einer Auslösung **Crashdaten** dauerhaft ab und dürfen danach nicht weiterverwendet werden. Außerdem kann das Steuergerät beim Aufprall selbst beschädigt worden sein. Ob ein Tausch nötig ist, steht immer in den **Herstellerunterlagen**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Vor Arbeiten am Airbag- oder Gurtstraffersystem immer: **Zündung aus**, **Batterie abklemmen**, **Wartezeit nach Herstellervorgabe** abwarten, **statisch entladen** und erst dann Stecker trennen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Keine Widerstandsmessung mit dem Multimeter** an Zündkreisen – das Prüfen erfolgt ausschließlich über den **Diagnosetester** nach Herstellervorgabe."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ausgebaute Airbag-Module immer mit der **Prallseite nach oben** ablegen, vom Körper weghalten, nicht öffnen, vor Hitze schützen und Teile nach Unfall sowie Entsorgung **nach Herstellervorgabe** abwickeln."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Welche Aufgabe hat der Gurtkraftbegrenzer im passiven Sicherheitssystem?",
+      "optionen": [
+        "Er trennt nach einem Unfall automatisch die Starterbatterie vom Bordnetz.",
+        "Er gibt ab einer bestimmten Belastung kontrolliert etwas Gurtband frei, um den Brustkorb vor zu hohen Kräften zu schützen.",
+        "Er schaltet den Beifahrerairbag automatisch ab, sobald die Zündung ausgeschaltet wird.",
+        "Er verhindert, dass sich der Sicherheitsgurt während der Fahrt lösen lässt."
+      ],
+      "richtig": 1,
+      "erklaerung": "Nachdem der Gurtstraffer den Körper fest am Sitz gehalten hat, begrenzt der Gurtkraftbegrenzer die maximale Kraft auf den Oberkörper, indem er ab einer definierten Last gezielt etwas Gurtband nachgibt.",
+      "seite": 1,
+      "id": "LF09-02-F1"
+    },
+    {
+      "frage": "Wie prüfst du einen Airbag-Zündkreis bei leuchtender Airbag-Warnleuchte fachgerecht?",
+      "optionen": [
+        "Mit dem Multimeter im kleinsten Ohm-Bereich direkt am abgezogenen Zündstecker.",
+        "Mit einer 12-V-Prüflampe gegen Fahrzeugmasse.",
+        "Durch kurzes Anlegen von Batteriespannung an die gelbe Leitung.",
+        "Ausschließlich über den Diagnosetester nach Herstellervorgabe – niemals mit dem Multimeter direkt am Zündkreis."
+      ],
+      "richtig": 3,
+      "erklaerung": "Schon der geringe Prüfstrom eines Multimeters kann die pyrotechnische Zündpille auslösen. Deshalb werden Zündkreise immer über den Diagnosetester geprüft.",
+      "seite": 2,
+      "id": "LF09-02-F2"
+    },
+    {
+      "frage": "Warum musst du nach dem Abklemmen der Batterie eine Wartezeit nach Herstellervorgabe einhalten, bevor du Airbag-Stecker trennst?",
+      "optionen": [
+        "Damit sich der interne Energiespeicher (Kondensator) im Airbag-Steuergerät sicher entladen kann.",
+        "Damit der Fehlerspeicher sich von selbst komplett löscht.",
+        "Damit das Motoröl in die Ölwanne zurückfließen kann.",
+        "Damit die Gurtstraffer automatisch wieder entspannt werden."
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Airbag-Steuergerät besitzt einen Kondensator als Notstromversorgung für den Unfallfall. Erst nach Ablauf der Wartezeit nach Herstellervorgabe ist diese Restenergie sicher abgebaut.",
+      "seite": 3,
+      "id": "LF09-02-F3"
+    },
+    {
+      "frage": "Wie legst du ein ausgebautes, nicht ausgelöstes Airbag-Modul sicher ab?",
+      "optionen": [
+        "Mit der Prallseite nach unten auf einem Tuch, damit die Oberfläche nicht verkratzt.",
+        "Hochkant neben dem Schweißarbeitsplatz, damit es nicht im Weg liegt.",
+        "Mit der Prallseite nach oben an einem sicheren, vor Hitze geschützten Platz.",
+        "Geöffnet auf der Werkbank, um den Gasgenerator von innen zu prüfen."
+      ],
+      "richtig": 2,
+      "erklaerung": "Ein ausgebautes Modul darf niemals geöffnet oder Hitze ausgesetzt werden und muss immer mit der Prallseite nach oben liegen – liegt es andersherum, wird es bei einer Fehlauslösung weggeschleudert.",
+      "seite": 4,
+      "id": "LF09-02-F4"
+    },
+    {
+      "frage": "Was ist unbedingt zu beachten, wenn ein rückwärtsgerichteter Kindersitz auf dem Beifahrersitz montiert wird?",
+      "optionen": [
+        "Die Sitzbelegungserkennung muss abgeklemmt werden.",
+        "Der Beifahrerairbag muss abgeschaltet sein, damit der auslösende Airbag den Kindersitz nicht gegen die Sitzlehne schleudert.",
+        "Der Sicherheitsgurt darf am Beifahrersitz nicht angelegt werden.",
+        "Die Airbag-Warnleuchte muss für die Fahrt aus dem Fehlerspeicher gelöscht werden."
+      ],
+      "richtig": 1,
+      "erklaerung": "Ein aktiver Beifahrerairbag wäre für ein Kind im rückwärtsgerichteten Kindersitz lebensgefährlich. Deshalb muss er vor der Fahrt abgeschaltet und die Kontrollleuchte geprüft werden.",
+      "seite": 1,
+      "id": "LF09-02-F5"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 296" font-family="-apple-system, system-ui, sans-serif" font-size="13"><rect width="420" height="296" rx="12" fill="#ffffff"/>
+  <text x="210" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="#263238">Simplex-Trommelbremse (Hinterachse)</text>
+  <circle cx="210" cy="160" r="118" fill="none" stroke="#78909c" stroke-width="14"/>
+  <path d="M120 110 A100 100 0 0 0 150 250" stroke="#8d6e63" stroke-width="12" fill="none"/>
+  <path d="M300 110 A100 100 0 0 1 270 250" stroke="#8d6e63" stroke-width="12" fill="none"/>
+  <path d="M128 100 A110 110 0 0 0 160 258" stroke="#90a4ae" stroke-width="6" fill="none"/>
+  <path d="M292 100 A110 110 0 0 1 260 258" stroke="#90a4ae" stroke-width="6" fill="none"/>
+  <rect x="160" y="62" width="100" height="22" rx="5" fill="#ffe0b2" stroke="#263238"/><text x="210" y="78" text-anchor="middle" font-size="10.5" font-weight="700" fill="#263238">Radbremszylinder</text>
+  <path d="M155 73 H135 M265 73 H285" stroke="#ef6c00" stroke-width="3"/>
+  <rect x="180" y="248" width="60" height="16" rx="3" fill="#cfd8dc" stroke="#263238"/><text x="210" y="282" text-anchor="middle" font-size="10.5" font-weight="400" fill="#263238">Abstützung (Anker)</text>
+  <path d="M150 210 Q210 235 270 210" stroke="#1565c0" stroke-width="3" fill="none" stroke-dasharray="5 3"/><text x="210" y="206" text-anchor="middle" font-size="10" font-weight="400" fill="#1565c0">Rückholfeder</text>
+  <path d="M150 130 H270" stroke="#6d4c41" stroke-width="4"/><text x="210" y="124" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6d4c41">Nachsteller</text>
+  <text x="60" y="170" text-anchor="middle" font-size="10.5" font-weight="700" fill="#5d4037">Bremsbacke</text><text x="362" y="170" text-anchor="middle" font-size="10.5" font-weight="700" fill="#5d4037">Bremsbacke</text>
+  <text x="390" y="60" text-anchor="end" font-size="10.5" font-weight="400" fill="#546e7a">Bremstrommel</text></svg>

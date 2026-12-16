@@ -1,0 +1,115 @@
+{
+  "id": "W-T1-STARTER",
+  "titel": "Motor dreht nicht – es klickt nur",
+  "teil": 1,
+  "lernfeld": "LF06",
+  "system": "Startsystem",
+  "dauerMin": 15,
+  "kunde": "Wenn ich den Schlüssel drehe, klickt es nur vorne im Motorraum. Licht und Radio gehen ganz normal.",
+  "fahrzeug": "Pkw, Baujahr 2012, Diesel, Schubschraubtrieb-Starter 2,0 kW",
+  "schritte": [
+    {
+      "typ": "info",
+      "titel": "Auftrag annehmen",
+      "text": "Das Klicken kommt vom **Magnetschalter**: Das Signal an Klemme 50 kommt also an. Trotzdem fließt nicht genug Strom durch den Startermotor. Ursache kann die Batterie, ein Übergangswiderstand im Hauptstromkreis oder der Starter selbst sein.",
+      "grafik": "starter-2.svg"
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Erster Schritt",
+      "frage": "Licht und Radio funktionieren. Darf man daraus schließen, dass die Batterie in Ordnung ist?",
+      "optionen": [
+        "Nein – Licht und Radio brauchen wenig Strom, der Starter mehrere hundert Ampere. Batterie testen.",
+        "Ja, dann ist die Batterie sicher gut",
+        "Ja, wenn das Radio laut spielt",
+        "Nein, aber das ist egal"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Eine schwache Batterie kann kleine Verbraucher noch versorgen, beim Starten aber zusammenbrechen."
+    },
+    {
+      "typ": "simulation",
+      "titel": "Prinzip Spannungsfall",
+      "text": "Im Simulator siehst du das Prinzip am Bremslichtkreis: Ein Übergangswiderstand auf der Masseseite „frisst“ Spannung, die dann am Verbraucher fehlt. Beim Starter ist es genauso – nur mit 100-mal höherem Strom.",
+      "modul": "stromkreis",
+      "einstellungen": {
+        "modus": "frei"
+      },
+      "hinweis": "Wähle unter „Fehler einbauen“ den korrodierten Massepunkt und miss M5 → M6."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Messprotokoll bewerten",
+      "text": "Gemessen beim Startversuch (Batterie geladen, Test: gut).",
+      "punkte": 4,
+      "zeilen": [
+        {
+          "pruefpunkt": "Ruhespannung Batterie",
+          "sollwert": "≥ 12,5 V",
+          "istwert": "12,62 V",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Spannung an Kl. 50 am Starter beim Startversuch",
+          "sollwert": "Batteriespannung liegt an",
+          "istwert": "11,3 V",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Spannungsfall Batterie+ → Starter Kl. 30",
+          "sollwert": "≤ 0,5 V",
+          "istwert": "0,31 V",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Spannungsfall Startergehäuse → Batterie−",
+          "sollwert": "≤ 0,5 V",
+          "istwert": "4,85 V",
+          "richtig": "nio"
+        }
+      ],
+      "erklaerung": "Auf der Masseseite gehen fast 5 V verloren. Dem Starter fehlt diese Spannung – er kann nicht drehen."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Diagnose",
+      "frage": "Wo sitzt der Fehler?",
+      "optionen": [
+        "Im Massepfad zwischen Motor und Batterie-Minus (z. B. Masseband korrodiert oder gebrochen)",
+        "Im Zündschloss",
+        "In der Leitung zu Klemme 50",
+        "In der Batterie"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Kl. 50 und die Plusseite sind in Ordnung, nur der Massepfad hat einen viel zu großen Spannungsfall."
+    },
+    {
+      "typ": "fachgespraech",
+      "titel": "Fachgespräch",
+      "frage": "Der Prüfer fragt: „Warum messen Sie den Spannungsfall beim Startversuch und nicht bei abgestelltem Motor?“",
+      "musterantwort": "Ein Übergangswiderstand macht sich nur bemerkbar, wenn Strom fließt. Ohne Strom fällt an ihm keine Spannung ab, die Messung würde 0 V zeigen und der Fehler bliebe unentdeckt. Beim Starten fließen mehrere hundert Ampere, deshalb werden auch kleine Widerstände sichtbar.",
+      "stichworte": [
+        "Spannungsfall nur bei Stromfluss",
+        "Ohne Last 0 V / Fehler unsichtbar",
+        "Hoher Startstrom macht kleine Widerstände sichtbar"
+      ],
+      "punkte": 3
+    },
+    {
+      "typ": "abschluss",
+      "titel": "Dokumentation",
+      "frage": "Welcher Eintrag gehört auf den Arbeitsauftrag?",
+      "optionen": [
+        "Starter klickt nur: Batterie i. O. (12,62 V, Test gut). Spannungsfall Masse beim Start 4,85 V (Soll ≤ 0,5 V). Masseband Motor–Karosserie korrodiert, erneuert. Nachmessung 0,18 V, Startvorgang i. O.",
+        "Starter getauscht.",
+        "Batterie geladen, Kunde soll beobachten.",
+        "Masse geprüft."
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Gute Dokumentation: Messwert, Sollwert, Ursache, Maßnahme und Nachmessung."
+    }
+  ]
+}

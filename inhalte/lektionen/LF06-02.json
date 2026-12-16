@@ -1,0 +1,202 @@
+{
+  "id": "LF06-02",
+  "lernfeld": "LF06",
+  "titel": "Generator und Ladestromkreis",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion weißt du, wie der Generator das Bordnetz versorgt, und kannst die Ladeanlage mit Multimeter und Ladekontrollleuchte prüfen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Während der Fahrt leuchtet plötzlich die **rote Batterie-Leuchte** im Kombiinstrument. Kurz danach fällt das Radio aus, dann der Motor. Was ist passiert?"
+        },
+        {
+          "typ": "text",
+          "text": "Der **Generator** (die „Lichtmaschine“) hat aufgehört zu laden. Das Auto fährt nur noch mit der Energie aus der Batterie – bis sie leer ist."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Läuft der Motor, versorgt der Generator das Bordnetz und lädt die Batterie."
+        }
+      ]
+    },
+    {
+      "titel": "So arbeitet die Ladeanlage",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "generator-ladekreis.svg",
+          "alt": "Blockbild der Ladeanlage: Generator erzeugt Drehstrom, Gleichrichter macht daraus Gleichstrom, Regler hält die Spannung bei ca. 14 V, versorgt Verbraucher und lädt die Batterie. Oben die Ladekontrollleuchte."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Generator",
+              "erklaerung": "Wird vom Motor über den Keilrippenriemen angetrieben und erzeugt Drehstrom (Wechselstrom)."
+            },
+            {
+              "begriff": "Gleichrichter",
+              "erklaerung": "Dioden wandeln den Wechselstrom in Gleichstrom für das Bordnetz um."
+            },
+            {
+              "begriff": "Regler",
+              "erklaerung": "Regelt die Erregung des Generators so, dass die Spannung gleich bleibt – egal wie schnell der Motor dreht."
+            },
+            {
+              "begriff": "Ladekontrollleuchte",
+              "erklaerung": "Leuchtet bei Zündung ein und Motor aus. Sie muss erlöschen, sobald der Motor läuft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Ladespannung messen",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "Prüfung mit dem Multimeter",
+          "schritte": [
+            "Batterie vorher prüfen – mit einer defekten Batterie sind die Werte nicht aussagekräftig.",
+            "Motor starten, erhöhte Leerlaufdrehzahl (z. B. ca. 2000 1/min).",
+            "An den Batteriepolen messen: typisch liegt die Ladespannung zwischen ca. 13,8 V und 14,8 V (Herstellerangabe beachten).",
+            "Große Verbraucher einschalten (Licht, Heckscheibe, Gebläse): Die Spannung darf etwas sinken, sollte aber deutlich über der Batteriespannung bleiben.",
+            "Werte unter ca. 13 V → Generator lädt nicht ausreichend. Werte deutlich über 15 V → Regler defekt, Batterie und Steuergeräte sind in Gefahr."
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Intelligentes Generatormanagement",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Viele moderne Fahrzeuge regeln den Generator per Steuergerät. Beim Beschleunigen wird die Ladespannung bewusst gesenkt (Spritsparen), beim Bremsen erhöht (Rekuperation)."
+            },
+            {
+              "typ": "text",
+              "text": "Dann misst du auch bei intaktem Generator kurzzeitig Werte unter 13 V oder über 15 V. Hier hilft nur der Blick in die Herstellerdaten oder die Diagnose über den Tester."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Typische Fehler",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Riemen",
+              "erklaerung": "Rutschender oder gerissener Keilrippenriemen: Generator dreht nicht oder zu langsam. Riemen auf Risse, Spannung und Spanner prüfen."
+            },
+            {
+              "begriff": "Regler",
+              "erklaerung": "Spannung zu hoch oder zu niedrig. Oft zusammen mit den Kohlebürsten ein Tauschteil."
+            },
+            {
+              "begriff": "Diode defekt",
+              "erklaerung": "Ladestrom zu gering, Brummen im Radio, Batterie wird langsam leer. Erkennbar mit dem Oszilloskop als Lücke im Spannungsverlauf."
+            },
+            {
+              "begriff": "Leitungen",
+              "erklaerung": "Übergangswiderstand an Generator-Plus (B+) oder an der Masse: Spannungsfall messen wie in der Lektion Spannungsfall."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Arbeiten am Generator nur bei abgeklemmter Batterie: An B+ liegt Dauerplus mit sehr hoher Strombelastbarkeit. Bei laufendem Motor nicht in den Bereich von Riemen und Lüfter greifen!"
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Generator → Gleichrichter → Regler → Bordnetz und Batterie."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ladespannung bei erhöhter Leerlaufdrehzahl typisch ca. 13,8–14,8 V, Herstellerangabe beachten."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ladekontrollleuchte: an bei Zündung ein, aus bei laufendem Motor. Bleibt sie an, lädt der Generator nicht."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Was macht der Gleichrichter im Generator?",
+      "optionen": [
+        "Er wandelt Wechselstrom in Gleichstrom",
+        "Er hält die Spannung konstant",
+        "Er treibt den Generator an",
+        "Er schaltet die Ladekontrollleuchte"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Generator erzeugt Drehstrom. Die Dioden im Gleichrichter machen daraus Gleichstrom fürs Bordnetz.",
+      "seite": 1,
+      "id": "LF06-02-F1"
+    },
+    {
+      "frage": "Welche Ladespannung misst du typischerweise an der Batterie bei laufendem Motor und erhöhter Leerlaufdrehzahl?",
+      "optionen": [
+        "Ca. 13,8–14,8 V",
+        "Ca. 12,0–12,4 V",
+        "Ca. 9,6–10,5 V",
+        "Ca. 16–18 V"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Regler hält die Bordnetzspannung bei laufendem Motor über der Batteriespannung, typisch etwa 13,8–14,8 V.",
+      "seite": 2,
+      "id": "LF06-02-F2"
+    },
+    {
+      "frage": "Die Ladekontrollleuchte bleibt bei laufendem Motor an. Was bedeutet das?",
+      "optionen": [
+        "Der Generator lädt nicht",
+        "Die Batterie ist voll",
+        "Alles in Ordnung, sie geht nach 10 Minuten aus",
+        "Die Bremsflüssigkeit ist zu niedrig"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Leuchte muss erlöschen, wenn der Generator Spannung liefert. Bleibt sie an, fehlt die Ladung – z. B. durch Riemen, Regler oder Generator.",
+      "seite": 1,
+      "id": "LF06-02-F3"
+    },
+    {
+      "frage": "Bei laufendem Motor misst du 15,9 V an der Batterie (kein Fahrzeug mit Rekuperation). Was ist wahrscheinlich defekt?",
+      "optionen": [
+        "Der Regler",
+        "Die Batterie",
+        "Der Keilrippenriemen",
+        "Eine Diode im Gleichrichter"
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine zu hohe Spannung bedeutet: Der Regler begrenzt nicht mehr. Das schädigt Batterie und Elektronik.",
+      "seite": 2,
+      "id": "LF06-02-F4"
+    },
+    {
+      "frage": "Warum prüfst du zuerst die Batterie, bevor du den Generator beurteilst?",
+      "optionen": [
+        "Eine defekte Batterie verfälscht die Messwerte der Ladeanlage",
+        "Weil die Batterie den Generator antreibt",
+        "Weil man sonst keinen Strom messen kann",
+        "Das ist nicht nötig"
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine kaputte Batterie kann die Ladespannung stark verändern. Erst mit einer guten Batterie ist die Generatormessung aussagekräftig.",
+      "seite": 2,
+      "id": "LF06-02-F5"
+    }
+  ]
+}

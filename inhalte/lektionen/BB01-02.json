@@ -1,0 +1,280 @@
+{
+  "id": "BB01-02",
+  "lernfeld": "BB01",
+  "titel": "Prüfung Teil 1: Arbeitsaufgabe und Fachgespräch",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kennst du den Ablauf der Gesellenprüfung Teil 1, weißt genau, worauf Prüfer im Fachgespräch achten, und kannst typische Prüferfragen sicher und ruhig beantworten.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die Gesellenprüfung zum Kfz-Mechatroniker ist eine **gestreckte Gesellenprüfung**. Das bedeutet: Es gibt keine klassische Zwischenprüfung mehr, die nur zur Übung dient. **Teil 1** findet vor dem Ende des 2. Ausbildungsjahres statt und zählt schon richtig mit."
+        },
+        {
+          "typ": "text",
+          "text": "Viele Azubis haben vor allem Respekt vor dem **Fachgespräch** mit den Prüfern. Wenn du aber weißt, wie das Gespräch abläuft und was die Prüfer wirklich hören wollen, kannst du hier viele Punkte holen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Prüfung Teil 1 macht 35 % deiner gesamten Gesellenprüfungsnote aus.** Ein gutes Ergebnis gibt dir ein starkes Polster für Teil 2."
+        },
+        {
+          "typ": "text",
+          "text": "Das Gute an Teil 1: Es geht um echte Werkstattarbeit, die du aus deinem Alltag kennst – genau wie bei einem normalen **Serviceauftrag** am Kundenfahrzeug."
+        }
+      ]
+    },
+    {
+      "titel": "Ablauf und Systeme in Teil 1",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Prüfung Teil 1 besteht aus einem **praktischen Teil** (Arbeitsaufgabe als Serviceauftrag) und einem **schriftlichen Teil** (Theorie und Fachrechnen). Direkt während oder im Anschluss an deine praktische Arbeit führen die Prüfer mit dir ein **situatives Fachgespräch** – das heißt, die Fragen beziehen sich auf genau die Arbeit, die du gerade gemacht hast."
+        },
+        {
+          "typ": "text",
+          "text": "Das Fachgespräch dauert **höchstens 10 Minuten**. In der praktischen Arbeitsaufgabe prüfst, misst, wartest und dokumentierst du typische Systeme am Fahrzeug."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Bordnetz",
+              "erklaerung": "Spannungsversorgung, Sicherungen, Relais, Masseverbindungen und Fehlersuche mit dem Multimeter."
+            },
+            {
+              "begriff": "Beleuchtung",
+              "erklaerung": "Sicht- und Funktionsprüfung aller Leuchten, Scheinwerfereinstellung und Spannungsfallmessung im Lampenkreis."
+            },
+            {
+              "begriff": "Ladestromsystem",
+              "erklaerung": "Prüfen von Generator (Lichtmaschine), Keilrippenriemen, Ladespannung und Batterie."
+            },
+            {
+              "begriff": "Startanlage",
+              "erklaerung": "Batteriezustand, Startspannung, Anlasserstromkreis und Klemmenbezeichnungen (z. B. Klemme 30 und 50)."
+            },
+            {
+              "begriff": "Bremsmechanik",
+              "erklaerung": "Sicht- und Verschleißprüfung an Bremsscheiben, Belägen, Bremsschläuchen, Leitungen und Bremsflüssigkeit sowie Radwechsel."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Arbeitssicherheit zählt von der ersten Minute an: Trage **Sicherheitsschuhe** und passende Arbeitskleidung, lege **Schmuck und Uhren** vor Arbeiten an der Elektrik ab, sichere das Fahrzeug gegen Wegrollen und beachte Warnhinweise an Hochvolt- oder Airbagsystemen."
+        }
+      ]
+    },
+    {
+      "titel": "So läuft das Fachgespräch ab",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Das Fachgespräch ist kein Verhör, sondern ein kurzes Werkstattgespräch unter Fachleuten. Die Prüfer wollen sehen, dass du nicht nur blind Knöpfe drückst, sondern **verstehst, warum du etwas tust**."
+        },
+        {
+          "typ": "text",
+          "text": "Worauf Prüfer besonders achten: Begründe dein **Vorgehen**, nenne wichtige **Sicherheitsregeln**, vergleiche jeden **Messwert (Istwert)** mit dem **Sollwert nach Herstellervorgabe**, nutze saubere **Fachbegriffe** und achte auf eine vollständige **Dokumentation** im Prüfprotokoll."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "So beantwortest du eine Prüferfrage souverän",
+          "schritte": [
+            "**Ruhe bewahren und ausreden lassen:** Höre die Frage komplett an. Wenn du etwas nicht verstanden hast, frage kurz und höflich nach.",
+            "**Am Bauteil orientieren:** Zeige ruhig auf das Bauteil, den Schaltplan oder dein Messprotokoll, während du erklärst.",
+            "**Istwert und Sollwert nennen:** Sag nicht nur „ist kaputt“, sondern z. B.: „Ich habe diesen Wert gemessen, der Sollwert nach Herstellervorgabe liegt aber in diesem Bereich – deshalb ist der Wert nicht in Ordnung.“",
+            "**Kurz begründen:** Erkläre in ein bis zwei Sätzen, welche Folge der Fehler hat oder warum du genau diesen Prüfschritt gewählt hast."
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Typische Fehler von Azubis: einfach **drauflos raten**, komplett **schweigen** oder **auswendig gelernte Sätze** aufsagen, die gar nichts mit dem aktuellen Fahrzeug oder Messwert zu tun haben. Prüfer merken das sofort."
+        }
+      ]
+    },
+    {
+      "titel": "Typische Prüferfragen zum Üben",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Lies zuerst jede Frage und versuche, sie **laut in eigenen Worten** zu beantworten. Klappe erst danach die Musterantwort auf und vergleiche."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum misst du bei einer schwachen Bremsleuchte den Spannungsfall statt nur den Widerstand?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Eine **Spannungsfallmessung** mache ich unter realer **Last**, also bei eingeschalteter Bremsleuchte. Dabei zeigt sich sofort, ob an einem korrodierten Stecker oder Massepunkt Spannung verloren geht. Eine Widerstandsmessung arbeitet nur mit einem winzigen Prüfstrom im stromlosen Zustand – ein schlechter Kontakt kann dabei noch gut aussehen, bricht aber unter Last zusammen."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "In welcher Reihenfolge klemmst du eine Starterbatterie ab und wieder an – und warum?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Zuerst klemme ich den **Minuspol (Masse)** ab und danach den **Pluspol**. Beim Anklemmen mache ich es genau umgekehrt: erst **Plus**, dann **Minus**. So verhindere ich einen Kurzschluss, falls mein Schraubenschlüssel beim Arbeiten am Pluspol die Fahrzeugkarosserie berührt. Vorher schalte ich die Zündung aus und beachte die Herstellervorgabe, z. B. zur Wartezeit für Steuergeräte."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Wie prüfst du den Ruhestrom am Fahrzeug richtig?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Ich schalte alle Verbraucher aus, verriegle das Fahrzeug und warte, bis alle Steuergeräte in den **Ruhemodus** gegangen sind (Wartezeit nach Herstellervorgabe). Dann messe ich den Strom mit einer geeigneten **Strommesszange** oder einem Multimeter in Reihe – beim Einsetzen des Multimeters überbrücke ich so, dass der Stromkreis nicht unterbrochen wird, sonst wachen die Steuergeräte wieder auf – und vergleiche den Istwert mit dem Sollwert nach Herstellervorgabe. Während einer Reihenmessung darf ich niemals die Zündung einschalten oder starten, sonst zerstöre ich die Sicherung im Messgerät."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Worauf achtest du beim Prüfen der Bremsflüssigkeit?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Ich prüfe den **Füllstand** zwischen Min und Max – steht er niedrig, fülle ich nicht blind nach, sondern prüfe zuerst Bremsbelagverschleiß und Dichtheit der Anlage. Außerdem prüfe ich den **Siedepunkt** bzw. Wassergehalt mit dem Prüfgerät, weil Bremsflüssigkeit **hygroskopisch** ist, also Wasser anzieht. Zu viel Wasser senkt den Siedepunkt; bei heißer Bremse können sich Dampfblasen bilden und die Bremswirkung fällt aus. Wechselintervall und Spezifikation richte ich nach Herstellervorgabe."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Wie funktioniert ein Arbeitsstromrelais und wofür stehen die Klemmen?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Mit einem kleinen **Steuerstrom** an der Spule (**Klemme 85 und 86**) zieht ein Elektromagnet einen Schaltkontakt an und schaltet so einen großen **Arbeitsstrom** von **Klemme 30** (Dauerplus) zu **Klemme 87** (Verbraucher). Der Vorteil: Der Schalter im Innenraum wird entlastet und die dicke Leitung für den hohen Strom kann kurz bleiben."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Was musst du vorbereiten, bevor du die Scheinwerfer einstellst?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Das Fahrzeug muss auf einem **ebenen, geprüften Einstellplatz** stehen. Ich prüfe den **Reifenluftdruck** nach Herstellervorgabe, stelle die **Leuchtweitenregulierung** auf Grundstellung („0“), stelle den vorgeschriebenen **Beladungszustand** her und reinige die Scheinwerfergläser. Erst danach richte ich das Scheinwerfereinstellgerät genau zum Fahrzeug aus und stelle das Neigungsmaß nach Herstellervorgabe ein."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vorbereitung und Tipps gegen Nervosität",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Nervosität vor der Prüfung ist völlig normal – das geht fast jedem Azubi so. Du kannst dir den Druck aber schon vorher stark nehmen, wenn du die Handgriffe sicher beherrschst."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "So bereitest du dich richtig vor",
+          "schritte": [
+            "**Multimeter blind beherrschen:** Übe vorher Spannungsmessung (parallel), Strommessung (in Reihe oder mit Zange) und richtige Buchsenwahl.",
+            "**Laut mitdenken üben:** Erkläre in der Werkstatt ab und zu einem Kollegen oder dir selbst laut, was du gerade prüfst und warum.",
+            "**Schaltpläne und Herstellerunterlagen lesen:** Übe das schnelle Nachschlagen von Klemmen, Sicherungen, Anzugsdrehmomenten und Sollwerten.",
+            "**Sauber dokumentieren:** Gewöhne dir an, Messwerte immer mit Einheit (z. B. V, A, mm) und Bewertung („i. O.“ / „n. i. O.“) einzutragen."
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Wenn du in der Prüfung einmal einen Wert nicht auswendig weißt, ist das kein Weltuntergang. Sag einfach ehrlich: **„Den genauen Sollwert schlage ich in den Herstellerunterlagen nach.“** Das ist fachlich viel besser als zu raten."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Prüfer wollen dich nicht reinlegen – sie wollen sehen, dass du **sicher, planvoll und sorgfältig** am Kundenfahrzeug arbeitest."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "**Prüfung Teil 1** besteht aus Serviceauftrag (mit Fachgespräch von **höchstens 10 Minuten**) und schriftlichem Teil und zählt **35 %** der Gesamtnote."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Im Fachgespräch punktest du mit klarer **Begründung**, **Arbeitssicherheit**, Vergleich von **Istwert und Sollwert nach Herstellervorgabe** und sauberer **Dokumentation**."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Niemals raten oder schweigen: Orientiere dich am Bauteil und Protokoll – und verweise bei fahrzeugabhängigen Werten ehrlich auf die **Herstellerunterlagen**."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Welches Gewicht hat Prüfung Teil 1 an der Gesamtnote und wie lange dauert das Fachgespräch höchstens?",
+      "optionen": [
+        "20 % der Gesamtnote und höchstens 30 Minuten",
+        "50 % der Gesamtnote und höchstens 20 Minuten",
+        "35 % der Gesamtnote und höchstens 10 Minuten",
+        "Teil 1 zählt noch gar nicht zur Gesamtnote."
+      ],
+      "richtig": 2,
+      "erklaerung": "Prüfung Teil 1 fließt mit 35 % in das Gesamtergebnis der Gesellenprüfung ein. Das situative Fachgespräch im Rahmen der Arbeitsaufgabe dauert höchstens 10 Minuten.",
+      "seite": 1,
+      "id": "BB01-02-F1"
+    },
+    {
+      "frage": "Womit überzeugst du die Prüfer im Fachgespräch am meisten?",
+      "optionen": [
+        "Indem du möglichst viele Zahlen aus dem Kopf rätst.",
+        "Indem du dein Vorgehen begründest, Sicherheit beachtest und Messwerte mit dem Sollwert nach Herstellervorgabe vergleichst.",
+        "Indem du nur mit „Ja“ und „Nein“ antwortest, um keine Fehler zu machen.",
+        "Indem du möglichst schnell arbeitest und das Prüfprotokoll weglässt."
+      ],
+      "richtig": 1,
+      "erklaerung": "Prüfer bewerten dein fachliches Verständnis: planvolles Vorgehen, Arbeitssicherheit, der saubere Soll-Ist-Vergleich und eine vollständige Dokumentation.",
+      "seite": 2,
+      "id": "BB01-02-F2"
+    },
+    {
+      "frage": "Warum wird beim Abklemmen einer Starterbatterie immer zuerst der Minuspol (Masse) gelöst?",
+      "optionen": [
+        "Damit beim anschließenden Lösen des Pluspols kein Kurzschluss entsteht, falls das Werkzeug die Karosserie berührt.",
+        "Weil der Minuspol immer mit einem Linksgewinde befestigt ist.",
+        "Weil sonst die Bremsflüssigkeit sofort Wasser zieht.",
+        "Damit das Multimeter eine höhere Spannung anzeigt."
+      ],
+      "richtig": 0,
+      "erklaerung": "Ist die Masseleitung zuerst getrennt, hat die Karosserie keine Verbindung mehr zum Minuspol der Batterie. Ein Abrutschen am Pluspol gegen Metall verursacht dann keinen gefährlichen Kurzschluss.",
+      "seite": 3,
+      "id": "BB01-02-F3"
+    },
+    {
+      "frage": "Welches Verhalten ist ein typischer Fehler von Azubis im Fachgespräch?",
+      "optionen": [
+        "Am Bauteil oder Schaltplan zeigen, was man gemessen hat",
+        "Höflich nachfragen, wenn man eine Frage akustisch nicht verstanden hat",
+        "Den gemessenen Istwert mit Einheit nennen",
+        "Auswendig gelernte Sätze ohne Bezug zur aktuellen Aufgabe aufsagen oder einfach raten"
+      ],
+      "richtig": 3,
+      "erklaerung": "Auswendig gelernte Phrasen ohne Bezug zum Fahrzeug oder Raten fallen sofort auf. Besser ist eine kurze, ehrliche Erklärung direkt anhand deiner Arbeit.",
+      "seite": 2,
+      "id": "BB01-02-F4"
+    },
+    {
+      "frage": "Du weißt einen fahrzeugspezifischen Sollwert im Fachgespräch nicht auswendig. Wie reagierst du am besten?",
+      "optionen": [
+        "Du schweigst und hoffst auf die nächste Frage.",
+        "Du erfindest eine plausible Zahl, damit du sicher wirkst.",
+        "Du sagst offen, dass der Wert fahrzeugabhängig ist und du ihn in den Herstellerunterlagen nachschlägst.",
+        "Du brichst die Arbeitsaufgabe sofort ab."
+      ],
+      "richtig": 2,
+      "erklaerung": "Niemand muss alle fahrzeugspezifischen Daten im Kopf haben. Ehrlich auf die Herstellerunterlagen zu verweisen zeigt genau die Arbeitsweise, die in der Werkstatt zählt.",
+      "seite": 4,
+      "id": "BB01-02-F5"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "LF14-01",
+  "lernfeld": "LF14",
+  "titel": "Zubehör fachgerecht nachrüsten",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du einen Nachrüstauftrag von der Kundenberatung bis zur Übergabe sicher planen, typische Zubehörsysteme fachgerecht und rechtssicher einbauen, die Elektrik sauber anschließen sowie Funktionen codieren und prüfen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Viele Kunden möchten ihr Fahrzeug nachträglich erweitern – zum Beispiel mit einer **Anhängevorrichtung**, einer **Rückfahrkamera**, einer **Standheizung** oder einem modernen **Infotainment-System**. Solche Nachrüstungen gehören zum festen Geschäft vieler Kfz-Werkstätten."
+        },
+        {
+          "typ": "text",
+          "text": "Beim Nachrüsten reicht es nicht, ein Teil irgendwie anzuschrauben und Strom von der nächsten Leitung abzugreifen. Moderne Fahrzeuge sind stark vernetzt, und Umbauten greifen oft in **Sicherheit**, **Elektronik** und **Zulassungsrecht** ein."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Gutes Nachrüsten beginnt lange vor dem ersten Griff zum Werkzeug: Zuerst kommen **Kundenwunsch**, **Machbarkeit**, **Rechtliches** und ein klares **Angebot**."
+        },
+        {
+          "typ": "text",
+          "text": "In dieser Lektion lernst du, wie du Nachrüstaufträge sauber vorbereitest, Leitungen sicher verlegst und das Fahrzeug vollständig geprüft an den Kunden übergibst."
+        }
+      ]
+    },
+    {
+      "titel": "Auftrag klären und Rechtliches prüfen",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bevor du Teile bestellst oder die erste Verkleidung abbaust, gehst du den Auftrag Schritt für Schritt durch. Typischer Azubi-Fehler: Ein vom Kunden mitgebrachtes Teil einfach einbauen, ohne zu prüfen, ob es überhaupt für das Fahrzeug freigegeben ist."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Ablauf vor dem Einbau",
+          "schritte": [
+            "**Kundenwunsch klären:** Genau nachfragen, was das Zubehör leisten soll (z. B. nur Fahrradträger oder schwerer Anhänger, welche Funktionen im Radio gewünscht sind).",
+            "**Machbarkeit und Herstellerfreigabe prüfen:** Anhand der Fahrzeugdaten (z. B. Fahrzeug-Identifizierungsnummer) klären, ob das Fahrzeug für das Zubehör vorbereitet und freigegeben ist – etwa ob Stütz- und Anhängelast eingetragen sind oder ein größerer Kühler nötig ist.",
+            "**Rechtliches prüfen:** Kontrollieren, ob das Zubehör die **Betriebserlaubnis** berührt und welcher Genehmigungsnachweis vorliegt.",
+            "**Angebot erstellen:** Teile, Montagematerial, Arbeitszeit, eventuelle Codierung und mögliche Abnahmekosten transparent zusammenstellen und vom Kunden freigeben lassen."
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Betriebserlaubnis",
+              "erklaerung": "Die amtliche Zulassung des Fahrzeugs für den Straßenverkehr. Unzulässige Umbauten können dazu führen, dass sie erlischt."
+            },
+            {
+              "begriff": "ABE (Allgemeine Betriebserlaubnis)",
+              "erklaerung": "Genehmigung für ein Bauteil an bestimmten Fahrzeugen. Wenn alle Auflagen erfüllt sind, ist oft keine Abnahme nötig – die ABE muss im Fahrzeug mitgeführt werden."
+            },
+            {
+              "begriff": "Teilegutachten",
+              "erklaerung": "Nach dem Einbau muss eine anerkannte Prüfstelle den ordnungsgemäßen Einbau prüfen und bestätigen (Änderungsabnahme)."
+            },
+            {
+              "begriff": "E-Prüfzeichen",
+              "erklaerung": "Europaweite Bauartgenehmigung direkt am Bauteil (Buchstabe „E“ mit Zahl im Kreis), z. B. bei Leuchten oder geprüften Anhängevorrichtungen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Typische Nachrüstungen in der Werkstatt",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Je nach Zubehör gelten ganz eigene technische Anforderungen. Arbeite dabei immer streng **nach Herstellervorgabe** – sowohl nach der Anleitung des Fahrzeugherstellers als auch des Zubehörherstellers."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Rückfahrkamera und Einparkhilfe",
+              "erklaerung": "Sensoren oder Kamera exakt nach Schablone und Einbaulage montieren, Leitungen wasserdicht durch die Karosserie führen und das System je nach Fahrzeug an das Infotainment anbinden."
+            },
+            {
+              "begriff": "Anhängevorrichtung mit fahrzeugspezifischem Elektrosatz",
+              "erklaerung": "Mechanische Befestigungspunkte, Korrosionsschutz und Anzugsdrehmomente nach Herstellervorgabe einhalten. Der **fahrzeugspezifische Elektrosatz** bindet die Anhängerbeleuchtung sauber ins Bordnetz ein (z. B. Blinkerüberwachung, Abschaltung von Einparkhilfe und Nebelschlussleuchte)."
+            },
+            {
+              "begriff": "Standheizung",
+              "erklaerung": "Einbau von Heizgerät, Kraftstoff- und Kühlmittelanbindung sowie Elektrik streng **nach Herstellervorgabe**. Die **Abgasführung** muss absolut dicht sein und so verlegt werden, dass niemals Abgase in den Innenraum gelangen können."
+            },
+            {
+              "begriff": "Infotainment- und Freisprechnachrüstung",
+              "erklaerung": "Passende Adapter für Stromversorgung, Antenne und Lenkradtasten nutzen, Mikrofon störungsfrei verlegen und Verkleidungen ohne Beschädigung von Clips oder Airbag-Bereichen montieren."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Bei einer **Standheizung** entstehen gefährliche Verbrennungsabgase. Prüfe die Abgasleitung auf absolute Dichtheit und ausreichenden Abstand zu Kraftstoffleitungen, Kabeln und Kunststoffen. Weise den Kunden klar darauf hin: Eine Standheizung darf **niemals in geschlossenen Räumen** (wie Garagen) betrieben werden – es besteht akute Vergiftungs- und Erstickungsgefahr!"
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum ein fahrzeugspezifischer Elektrosatz bei der Anhängevorrichtung?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Moderne Fahrzeuge überwachen ihre Lampen elektronisch und nutzen Assistenzsysteme wie ESP mit Gespannstabilisierung oder Einparkhilfen. Ein **fahrzeugspezifischer Elektrosatz** passt zu den Steckern und Bussystemen des Fahrzeugs – so vermeidest du Fehlermeldungen im Kombiinstrument und beschädigst keine originalen Leitungen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Elektrik sauber verlegen und absichern",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die häufigsten Reklamationen nach Nachrüstungen entstehen durch unsaubere Elektrik: flackernde Funktionen, durchgebrannte Sicherungen, eindringendes Wasser oder sogar Kabelbrände. Deshalb liest du vor dem Anschließen immer zuerst den **Stromlaufplan** des Fahrzeugs und der Nachrüst-Anleitung."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Passender Leitungsquerschnitt",
+              "erklaerung": "Der Querschnitt muss zum maximalen Strom und zur Leitungslänge passen (**nach Herstellervorgabe** bzw. Berechnung), damit die Leitung sich nicht unzulässig erwärmt und der Spannungsfall gering bleibt."
+            },
+            {
+              "begriff": "Absicherung nahe der Stromquelle",
+              "erklaerung": "Jede neue Plusleitung braucht eine passende **Sicherung** so nah wie möglich an der Batterie bzw. am Sicherungskasten. So ist auch die Leitung selbst bei einem Kurzschluss geschützt."
+            },
+            {
+              "begriff": "Scheuerfrei verlegen und befestigen",
+              "erklaerung": "Leitungen sauber entlang bestehender Kabelstränge führen, mit Kabelbindern oder Gewebeband sichern und Abstand zu heißen (Auspuff) oder beweglichen Teilen (Pedale, Lenksäule, Sitzschienen) halten."
+            },
+            {
+              "begriff": "Kabeldurchführungen abdichten",
+              "erklaerung": "Wo Kabel durch Blech oder von außen nach innen laufen, immer passende **Gummitüllen** einsetzen und sauber gegen Feuchtigkeit abdichten – sonst rosten Blechkanten und Wasser läuft in den Innenraum oder in Steuergeräte."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "**Niemals** Strom oder Signale an **sicherheitsrelevanten Leitungen** abzweigen (z. B. Airbag, Gurtstraffer, ABS/ESP oder Hochvolt)! Verzichte außerdem auf „Stromklauerei“ mit sogenannten Stromdieben an beliebigen vorhandenen Leitungen: Sie verletzen die Kupferlitzen, fördern Korrosion, überlasten fremde Stromkreise und lösen Fehler in Steuergeräten aus."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler bei Kabeldurchführungen",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Manche ziehen ein neues Kabel einfach neben einer vorhandenen Gummitülle vorbei oder schneiden die Tülle zu groß auf, ohne sie danach wieder abzudichten. Beim nächsten starken Regen läuft das Wasser an der Leitung entlang direkt in den Fußraum oder in ein darunter liegendes Steuergerät."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Codieren, prüfen und an den Kunden übergeben",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Auch wenn mechanisch und elektrisch alles fertig angeschlossen ist, funktioniert vieles heute noch nicht sofort. Neue Systeme wie Anhängersteuergerät, Rückfahrkamera oder Freisprecheinrichtung müssen oft per **Diagnosetester** im Fahrzeug **codiert bzw. freigeschaltet** werden, damit das Gateway und andere Steuergeräte sie kennen."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Abschlussarbeiten nach dem Einbau",
+          "schritte": [
+            "**Codieren / Freischalten:** Neue Funktion nach Herstellervorgabe mit dem Diagnosetester im Gateway und den betroffenen Steuergeräten anmelden.",
+            "**Funktionsprüfung:** Das nachgerüstete Zubehör und alle benachbarten Funktionen komplett testen (z. B. bei Anhängevorrichtung mit Prüfadapter alle Leuchten, Blinkerkontrolle und Abschaltung der Einparkhilfe prüfen).",
+            "**Fehlerspeicher prüfen:** Alle Steuergeräte auslesen, eventuelle Montagefehler klären und Fehlerspeicher sauber abschließen.",
+            "**Ruhestrom prüfen:** Besonders bei Verbrauchern mit **Dauerplus (Klemme 30)** nach der Einschlafzeit prüfen, ob das Fahrzeug sauber in die Busruhe geht und der Ruhestrom im Sollbereich nach Herstellervorgabe liegt.",
+            "**Dokumentation, Papiere und Kundeneinweisung:** Arbeiten dokumentieren, notwendige Papiere (z. B. ABE, Bedienungsanleitung) oder Abnahmebescheinigung bereitlegen und dem Kunden die Bedienung verständlich erklären."
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Typischer Azubi-Fehler bei der Übergabe: Dem Kunden nur den Schlüssel in die Hand drücken, ohne ihm kurz zu zeigen, wie die neue Rückfahrkamera, Standheizung oder abnehmbare Anhängevorrichtung bedient wird. Eine kurze **Kundeneinweisung** verhindert Fehlbedienungen und unnötige Reklamationen."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Vor jeder Nachrüstung klärst du **Kundenwunsch**, **Machbarkeit/Herstellerfreigabe**, **Rechtliches** (Betriebserlaubnis, ABE, Teilegutachten, E-Zeichen) und erstellst ein klares **Angebot**."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Schließe Elektrik immer nach **Stromlaufplan** an: passender Querschnitt, **Absicherung nahe der Stromquelle**, scheuerfrei verlegt, Durchführungen abgedichtet und **niemals** Abzweigungen an Airbag- oder beliebigen fremden Leitungen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Nach dem Einbau folgen **Codierung**, vollständige **Funktions- und Fehlerspeicherprüfung**, bei Dauerplus-Verbrauchern die **Ruhestromprüfung** sowie **Dokumentation**, Papiere/Abnahme und **Kundeneinweisung**."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Ein Kunde bringt eine gekaufte Anhängevorrichtung mit und möchte sie sofort montiert haben. Was prüfst du vor dem Einbau unbedingt zuerst?",
+      "optionen": [
+        "Nur ob die Farbe der Anhängevorrichtung zur Lackfarbe des Autos passt.",
+        "Ob das Teil für dieses Fahrzeug freigegeben und zulässig ist, welche Genehmigungsnachweise vorliegen und wie das Angebot samt Aufwand aussieht.",
+        "Du baust das Teil sofort an und schaust erst danach in die Papiere.",
+        "Du fragst nur, ob der Kunde am Wochenende verreisen möchte."
+      ],
+      "richtig": 1,
+      "erklaerung": "Vor jeder Nachrüstung müssen Kundenwunsch, technische Machbarkeit, Herstellerfreigabe (z. B. zulässige Anhängelast), Rechtliches (ABE/Teilegutachten/E-Zeichen) und der Kostenrahmen geklärt sein.",
+      "seite": 1,
+      "id": "LF14-01-F1"
+    },
+    {
+      "frage": "Worauf musst du beim Einbau und Betrieb einer nachgerüsteten Standheizung besonders achten?",
+      "optionen": [
+        "Die Abgasleitung darf im Innenraum enden, damit es schneller warm wird.",
+        "Die Standheizung sollte zum Testen am besten bei geschlossener Werkstatttür in einer kleinen Garage laufen.",
+        "Eine Standheizung braucht keine eigene Absicherung im Bordnetz.",
+        "Einbau nach Herstellervorgabe, die Abgasführung muss absolut dicht und vom Innenraum ferngehalten sein, und die Heizung darf nicht in geschlossenen Räumen betrieben werden."
+      ],
+      "richtig": 3,
+      "erklaerung": "Standheizungen erzeugen giftige Abgase. Deshalb sind ein fachgerechter Einbau mit dichter Abgasführung weg vom Innenraum und das Betriebsverbot in geschlossenen Räumen zwingend einzuhalten.",
+      "seite": 2,
+      "id": "LF14-01-F2"
+    },
+    {
+      "frage": "Welche Regel gilt für den fachgerechten elektrischen Anschluss eines nachgerüsteten Verbrauchers?",
+      "optionen": [
+        "Nach Stromlaufplan arbeiten, passenden Querschnitt wählen, nahe der Stromquelle absichern, scheuerfrei verlegen und niemals an sicherheitsrelevanten Leitungen abzweigen.",
+        "Die neue Plusleitung einfach mit einem Stromdieb an eine gelbe Airbag-Leitung anklemmen.",
+        "Eine Sicherung wird am besten ganz am Ende direkt am Verbraucher eingebaut.",
+        "Kabeldurchführungen im Blech bleiben offen, damit die Leitung besser gekühlt wird."
+      ],
+      "richtig": 0,
+      "erklaerung": "Nur mit passendem Querschnitt, Absicherung nahe der Stromquelle, scheuerfreier Verlegung, abgedichteten Durchführungen und ohne Abzweigungen an fremden oder sicherheitsrelevanten Leitungen bleibt das Bordnetz sicher.",
+      "seite": 3,
+      "id": "LF14-01-F3"
+    },
+    {
+      "frage": "Nach dem Einbau einer Anhängevorrichtung mit fahrzeugspezifischem Elektrosatz funktioniert das Rücklicht am Anhänger nicht richtig und die Einparkhilfe piept beim Rückwärtsfahren dauerhaft. Was wurde wahrscheinlich noch nicht erledigt?",
+      "optionen": [
+        "Die Starterbatterie wurde noch nicht durch eine größere ersetzt.",
+        "Die Reifen am Zugfahrzeug wurden noch nicht ausgewuchtet.",
+        "Die neue Anhängerfunktion muss noch per Diagnosetester im Gateway bzw. in den Steuergeräten nach Herstellervorgabe codiert und freigeschaltet werden.",
+        "Die Scheibenwaschanlage muss vorher vollständig aufgefüllt werden."
+      ],
+      "richtig": 2,
+      "erklaerung": "Viele Nachrüstsysteme werden erst erkannt, wenn sie nach Herstellervorgabe per Diagnosetester im Fahrzeug codiert bzw. freigeschaltet wurden.",
+      "seite": 4,
+      "id": "LF14-01-F4"
+    },
+    {
+      "frage": "Warum solltest du nach dem Nachrüsten eines Zubehörs mit Dauerplus-Anschluss (Klemme 30) den Ruhestrom prüfen?",
+      "optionen": [
+        "Um die maximale Motorleistung bei Vollgas zu messen.",
+        "Um sicherzustellen, dass das neue Gerät nach dem Abstellen korrekt abschaltet und die Starterbatterie nicht über Nacht entlädt.",
+        "Weil bei jedem Dauerplus-Anschluss automatisch die Betriebserlaubnis erlischt.",
+        "Um den Reifendruck über die Batterie zu kalibrieren."
+      ],
+      "richtig": 1,
+      "erklaerung": "Ein falsch angeschlossener oder nicht abschaltender Dauerplus-Verbraucher zieht dauerhaft Strom oder verhindert die Busruhe, sodass die Starterbatterie schnell leer ist.",
+      "seite": 4,
+      "id": "LF14-01-F5"
+    }
+  ]
+}

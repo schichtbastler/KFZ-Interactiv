@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 302" font-family="-apple-system, system-ui, sans-serif" font-size="13"><rect width="420" height="302" rx="12" fill="#ffffff"/><defs><marker id="pf" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#ef6c00"/></marker></defs>
+  <text x="210" y="24" text-anchor="middle" font-size="12.5" font-weight="700" fill="#263238">Eingekuppelt (Pedal losgelassen)</text>
+  <rect x="20" y="138" width="70" height="16" fill="#90a4ae"/><text x="55" y="175" text-anchor="middle" font-size="10.5" font-weight="400" fill="#263238">Kurbelwelle</text>
+  <rect x="90" y="50" width="34" height="192" rx="4" fill="#b0bec5" stroke="#263238" stroke-width="1.5"/><text x="107" y="262" text-anchor="middle" font-size="10.5" font-weight="700" fill="#263238">Schwungrad</text>
+  <rect x="126" y="72" width="14" height="148" rx="3" fill="#8d6e63" stroke="#263238"/>
+  <path d="M133 72 L150 48" stroke="#5d4037"/><text x="152" y="44" text-anchor="start" font-size="10.5" font-weight="700" fill="#5d4037">Kupplungsscheibe</text>
+  <rect x="142" y="68" width="22" height="156" rx="3" fill="#cfd8dc" stroke="#263238" stroke-width="1.5"/><text x="153" y="236" text-anchor="middle" font-size="10.5" font-weight="700" fill="#263238">Druckplatte</text>
+  <path d="M166 80 Q210 110 296 140 M166 212 Q210 182 296 152" stroke="#1565c0" stroke-width="5" fill="none"/>
+  <text x="222" y="96" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1565c0">Tellerfeder</text>
+  <rect x="300" y="132" width="26" height="28" rx="4" fill="#ffe0b2" stroke="#263238"/><text x="313" y="178" text-anchor="middle" font-size="10.5" font-weight="700" fill="#263238">Ausrücklager</text>
+  <rect x="133" y="140" width="270" height="12" fill="#78909c"/><text x="370" y="214" text-anchor="middle" font-size="10.5" font-weight="400" fill="#263238">Getriebewelle</text><path d="M370 204 V154" stroke="#78909c"/>
+  <path d="M230 250 H172" stroke="#ef6c00" stroke-width="4" marker-end="url(#pf)"/><text x="236" y="254" text-anchor="start" font-size="10.5" font-weight="400" fill="#ef6c00">Federkraft presst</text>
+  <text x="210" y="290" text-anchor="middle" font-size="11" font-weight="700" fill="#2e7d32">Scheibe eingeklemmt: Kraft wird übertragen</text></svg>

@@ -1,0 +1,131 @@
+{
+  "id": "W-T1-BREMSLICHT",
+  "titel": "Bremsleuchte links zu schwach",
+  "teil": 1,
+  "lernfeld": "LF03",
+  "system": "Beleuchtung / Bordnetz",
+  "dauerMin": 15,
+  "kunde": "Mir hat jemand an der Ampel gesagt, dass mein linkes Bremslicht kaum leuchtet. Die Birne habe ich schon selbst getauscht.",
+  "fahrzeug": "Pkw, Baujahr 2016, 12-V-Bordnetz, Glühlampen-Rückleuchten (P21W)",
+  "schritte": [
+    {
+      "typ": "info",
+      "titel": "Auftrag annehmen",
+      "text": "Lies die Kundenbeanstandung genau. Der Kunde hat die Lampe schon getauscht – ein Hinweis, dass die Ursache woanders liegt.",
+      "grafik": "stromkreis-bremsleuchte.svg"
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Erster Schritt",
+      "frage": "Was machst du als Erstes?",
+      "optionen": [
+        "Beanstandung nachvollziehen: Bremspedal betätigen lassen und beide Leuchten vergleichen",
+        "Sofort die Rückleuchte komplett tauschen",
+        "Fehlerspeicher löschen",
+        "Die Batterie laden"
+      ],
+      "richtig": 0,
+      "punkte": 1,
+      "erklaerung": "Immer zuerst die Beanstandung selbst nachvollziehen. Erst dann gezielt prüfen."
+    },
+    {
+      "typ": "reihenfolge",
+      "titel": "Prüfplan",
+      "frage": "Bringe deinen Prüfplan in eine sinnvolle Reihenfolge.",
+      "elemente": [
+        "Beanstandung nachvollziehen",
+        "Schaltplan und Sollwerte besorgen",
+        "Spannung an der Leuchte unter Last messen",
+        "Spannungsfall Plus- und Masseseite messen",
+        "Fehlerstelle instand setzen",
+        "Funktionsprüfung und Dokumentation"
+      ],
+      "punkte": 3,
+      "erklaerung": "Nachvollziehen → Unterlagen → messen → eingrenzen → reparieren → prüfen und dokumentieren."
+    },
+    {
+      "typ": "simulation",
+      "titel": "Messen am Fahrzeug",
+      "text": "Miss im Simulator: Spannung an der Leuchte (M4 → M5) und die Spannungsfälle M3 → M4 und M5 → M6. Notiere dir die Werte.",
+      "modul": "stromkreis",
+      "einstellungen": {
+        "modus": "frei"
+      },
+      "hinweis": "Im Simulator kannst du unter „Fehler einbauen“ den korrodierten Massepunkt wählen, um den Fall nachzustellen."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Messprotokoll bewerten",
+      "text": "So sahen die Messwerte am Kundenfahrzeug aus (Bremspedal betätigt, Batterie 12,6 V). Bewerte jede Zeile.",
+      "zeilen": [
+        {
+          "pruefpunkt": "Batteriespannung",
+          "sollwert": "≥ 12,4 V",
+          "istwert": "12,59 V",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Spannungsfall Plusseite (Batterie+ → Leuchte+)",
+          "sollwert": "≤ 0,3 V",
+          "istwert": "0,08 V",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Spannung an der Leuchte",
+          "sollwert": "≥ 12,0 V",
+          "istwert": "8,66 V",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Spannungsfall Masseseite (Leuchte− → Batterie−)",
+          "sollwert": "≤ 0,3 V",
+          "istwert": "3,85 V",
+          "richtig": "nio"
+        }
+      ],
+      "punkte": 4,
+      "erklaerung": "Plusseite und Batterie sind in Ordnung. Auf der Masseseite fallen 3,85 V ab – dort sitzt der Übergangswiderstand. Deshalb fehlt die Spannung an der Leuchte."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Diagnose",
+      "frage": "Was ist die Ursache?",
+      "optionen": [
+        "Übergangswiderstand im Massekreis (z. B. korrodierter Massepunkt)",
+        "Defekte Glühlampe",
+        "Zu schwache Batterie",
+        "Defekter Bremslichtschalter"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Nur der Spannungsfall auf der Masseseite ist zu hoch."
+    },
+    {
+      "typ": "fachgespraech",
+      "titel": "Fachgespräch",
+      "frage": "Der Prüfer fragt: „Warum haben Sie den Spannungsfall gemessen und nicht einfach den Widerstand der Masseleitung?“",
+      "musterantwort": "Ein Übergangswiderstand zeigt sich nur, wenn Strom fließt. Der Spannungsfall unter Last zeigt die reale Situation. Eine Widerstandsmessung mit dem Multimeter arbeitet mit sehr kleinem Messstrom und erkennt Übergangswiderstände an Kontakten oft nicht zuverlässig; außerdem muss dafür der Stromkreis stromlos und aufgetrennt sein.",
+      "stichworte": [
+        "Messung unter Last / Strom muss fließen",
+        "Zeigt reale Verhältnisse",
+        "Widerstandsmessung unzuverlässig bei Übergangswiderständen",
+        "Widerstand nur stromlos messbar"
+      ],
+      "punkte": 4
+    },
+    {
+      "typ": "abschluss",
+      "titel": "Dokumentation",
+      "frage": "Welcher Eintrag gehört auf den Arbeitsauftrag?",
+      "optionen": [
+        "Bremsleuchte li. zu schwach: Spannungsfall Masse 3,85 V (Soll ≤ 0,3 V). Massepunkt gereinigt, neu verschraubt, Korrosionsschutz. Nachmessung 0,04 V, Funktion i. O.",
+        "Bremslicht repariert.",
+        "Lampe getauscht, Kunde informiert.",
+        "Fehler nicht gefunden, Rückleuchte bestellt."
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Eine gute Dokumentation nennt Befund mit Messwert und Sollwert, die Maßnahme und die Nachmessung."
+    }
+  ]
+}

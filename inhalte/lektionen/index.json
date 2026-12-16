@@ -1,0 +1,360 @@
+{
+  "version": "0.1",
+  "lektionen": [
+    {
+      "id": "BB01-01",
+      "lernfeld": "BB01",
+      "reihenfolge": 1,
+      "titel": "Ausbildungsvertrag, Rechte und Pflichten",
+      "dauerMin": 15,
+      "teil1": false
+    },
+    {
+      "id": "BB01-02",
+      "lernfeld": "BB01",
+      "reihenfolge": 2,
+      "titel": "Prüfung Teil 1: Arbeitsaufgabe und Fachgespräch",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "BB02-01",
+      "lernfeld": "BB02",
+      "reihenfolge": 1,
+      "titel": "Arbeitsschutz: Gefahren erkennen, sicher arbeiten",
+      "dauerMin": 18,
+      "teil1": false
+    },
+    {
+      "id": "BB03-01",
+      "lernfeld": "BB03",
+      "reihenfolge": 1,
+      "titel": "Umweltschutz in der Werkstatt",
+      "dauerMin": 12,
+      "teil1": false
+    },
+    {
+      "id": "BB04-01",
+      "lernfeld": "BB04",
+      "reihenfolge": 1,
+      "titel": "Vom Kundengespräch bis zur Rechnung",
+      "dauerMin": 15,
+      "teil1": false
+    },
+    {
+      "id": "BB05-01",
+      "lernfeld": "BB05",
+      "reihenfolge": 1,
+      "titel": "Arbeitsvertrag, Mitbestimmung und Sozialversicherung",
+      "dauerMin": 15,
+      "teil1": false
+    },
+    {
+      "id": "LF01-01",
+      "lernfeld": "LF01",
+      "reihenfolge": 1,
+      "titel": "Beleuchtung prüfen und Scheinwerfer einstellen",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF01-02",
+      "lernfeld": "LF01",
+      "reihenfolge": 2,
+      "titel": "Räder und Reifen",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF02-01",
+      "lernfeld": "LF02",
+      "reihenfolge": 1,
+      "titel": "Messschieber richtig ablesen",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF02-02",
+      "lernfeld": "LF02",
+      "reihenfolge": 2,
+      "titel": "Bremsmechanik und Bremshydraulik",
+      "dauerMin": 20,
+      "teil1": true
+    },
+    {
+      "id": "LF02-03",
+      "lernfeld": "LF02",
+      "reihenfolge": 3,
+      "titel": "Das Multimeter richtig bedienen",
+      "dauerMin": 18,
+      "teil1": true
+    },
+    {
+      "id": "LF02-04",
+      "lernfeld": "LF02",
+      "reihenfolge": 4,
+      "titel": "Bügelmessschraube und Messuhr",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF02-05",
+      "lernfeld": "LF02",
+      "reihenfolge": 5,
+      "titel": "Schraubverbindungen richtig herstellen",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF02-06",
+      "lernfeld": "LF02",
+      "reihenfolge": 6,
+      "titel": "Bremse warten: Bremsflüssigkeit, Trommelbremse, Handbremse",
+      "dauerMin": 20,
+      "teil1": true
+    },
+    {
+      "id": "LF03-01",
+      "lernfeld": "LF03",
+      "reihenfolge": 1,
+      "titel": "Der Stromkreis: Spannung, Strom und Widerstand",
+      "dauerMin": 20,
+      "teil1": true
+    },
+    {
+      "id": "LF03-02",
+      "lernfeld": "LF03",
+      "reihenfolge": 2,
+      "titel": "Spannungsfall und Übergangswiderstand",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF03-03",
+      "lernfeld": "LF03",
+      "reihenfolge": 3,
+      "titel": "Sicherungen und Relais",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF03-04",
+      "lernfeld": "LF03",
+      "reihenfolge": 4,
+      "titel": "Schaltpläne lesen: Klemmen und Strompfade",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF04-01",
+      "lernfeld": "LF04",
+      "reihenfolge": 1,
+      "titel": "Umrüsten und Nachrüsten: Was ist erlaubt?",
+      "dauerMin": 18,
+      "teil1": true
+    },
+    {
+      "id": "LF05-01",
+      "lernfeld": "LF05",
+      "reihenfolge": 1,
+      "titel": "Inspektion nach Herstellervorgabe",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF05-02",
+      "lernfeld": "LF05",
+      "reihenfolge": 2,
+      "titel": "Motoröl und Ölwechsel",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF06-01",
+      "lernfeld": "LF06",
+      "reihenfolge": 1,
+      "titel": "Die Starterbatterie prüfen",
+      "dauerMin": 20,
+      "teil1": true
+    },
+    {
+      "id": "LF06-02",
+      "lernfeld": "LF06",
+      "reihenfolge": 2,
+      "titel": "Generator und Ladestromkreis",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF06-03",
+      "lernfeld": "LF06",
+      "reihenfolge": 3,
+      "titel": "Starter und Startsystem",
+      "dauerMin": 15,
+      "teil1": true
+    },
+    {
+      "id": "LF07-01",
+      "lernfeld": "LF07",
+      "reihenfolge": 1,
+      "titel": "Die Kupplung: Aufbau, Funktion, Fehler",
+      "dauerMin": 18,
+      "teil1": false
+    },
+    {
+      "id": "LF07-02",
+      "lernfeld": "LF07",
+      "reihenfolge": 2,
+      "titel": "Zahnriemen und Keilrippenriemen",
+      "dauerMin": 15,
+      "teil1": false
+    },
+    {
+      "id": "LF08-01",
+      "lernfeld": "LF08",
+      "reihenfolge": 1,
+      "titel": "Viertaktmotor und Motorsteuerung",
+      "dauerMin": 18,
+      "teil1": false
+    },
+    {
+      "id": "LF08-02",
+      "lernfeld": "LF08",
+      "reihenfolge": 2,
+      "titel": "Sensoren prüfen",
+      "dauerMin": 18,
+      "teil1": false
+    },
+    {
+      "id": "LF09-01",
+      "lernfeld": "LF09",
+      "reihenfolge": 1,
+      "titel": "Klimaanlage: Aufbau und Service",
+      "dauerMin": 15,
+      "teil1": false
+    },
+    {
+      "id": "LF09-02",
+      "lernfeld": "LF09",
+      "reihenfolge": 2,
+      "titel": "Airbag und Gurtstraffer sicher behandeln",
+      "dauerMin": 15,
+      "teil1": false
+    },
+    {
+      "id": "LF10-01",
+      "lernfeld": "LF10",
+      "reihenfolge": 1,
+      "titel": "Fahrwerksvermessung: Spur, Sturz, Nachlauf",
+      "dauerMin": 18,
+      "teil1": false
+    },
+    {
+      "id": "LF10-02",
+      "lernfeld": "LF10",
+      "reihenfolge": 2,
+      "titel": "ABS, ASR und ESP",
+      "dauerMin": 18,
+      "teil1": false
+    },
+    {
+      "id": "LF11-01",
+      "lernfeld": "LF11",
+      "reihenfolge": 1,
+      "titel": "Bussysteme: CAN, LIN und Co.",
+      "dauerMin": 15,
+      "teil1": false
+    },
+    {
+      "id": "LF11-02",
+      "lernfeld": "LF11",
+      "reihenfolge": 2,
+      "titel": "Fahrerassistenzsysteme und Kalibrierung",
+      "dauerMin": 15,
+      "teil1": false
+    },
+    {
+      "id": "LF12-01",
+      "lernfeld": "LF12",
+      "reihenfolge": 1,
+      "titel": "Fahrzeuge für die Hauptuntersuchung vorbereiten",
+      "dauerMin": 16,
+      "teil1": false
+    },
+    {
+      "id": "LF12-02",
+      "lernfeld": "LF12",
+      "reihenfolge": 2,
+      "titel": "Die Abgasuntersuchung (AU)",
+      "dauerMin": 16,
+      "teil1": false
+    },
+    {
+      "id": "LF13-01",
+      "lernfeld": "LF13",
+      "reihenfolge": 1,
+      "titel": "Motormechanik prüfen: Kompression, Druckverlust, Rauch",
+      "dauerMin": 18,
+      "teil1": false
+    },
+    {
+      "id": "LF13-02",
+      "lernfeld": "LF13",
+      "reihenfolge": 2,
+      "titel": "Getriebe, Achsantrieb und Antriebswellen",
+      "dauerMin": 15,
+      "teil1": false
+    },
+    {
+      "id": "LF14-01",
+      "lernfeld": "LF14",
+      "reihenfolge": 1,
+      "titel": "Zubehör fachgerecht nachrüsten",
+      "dauerMin": 15,
+      "teil1": false
+    },
+    {
+      "id": "LF14-02",
+      "lernfeld": "LF14",
+      "reihenfolge": 2,
+      "titel": "Steuergeräte codieren und Software aktualisieren",
+      "dauerMin": 15,
+      "teil1": false
+    }
+  ],
+  "grafiken": [
+    "abs-regelkreis.svg",
+    "batterie-ruhespannung.svg",
+    "bremse-hydraulik.svg",
+    "can-bus.svg",
+    "differenzial.svg",
+    "eva-motorsteuerung.svg",
+    "fahrwerk-winkel.svg",
+    "faustsattel.svg",
+    "generator-ladekreis.svg",
+    "klimakreislauf.svg",
+    "kupplung-1.svg",
+    "kupplung-2.svg",
+    "messschraube.svg",
+    "multimeter-spannung.svg",
+    "multimeter-strom.svg",
+    "oelmessstab.svg",
+    "reifen-bezeichnung.svg",
+    "relais-aus.svg",
+    "relais-ein.svg",
+    "schaltplan-klemmen.svg",
+    "scheinwerfer-hdg.svg",
+    "schraube-festigkeit.svg",
+    "sensorsignale.svg",
+    "sicherungen-farben.svg",
+    "starter-1.svg",
+    "starter-2.svg",
+    "starter-3.svg",
+    "stromkreis-bremsleuchte.svg",
+    "trommelbremse.svg",
+    "viertakt-1.svg",
+    "viertakt-2.svg",
+    "viertakt-3.svg",
+    "viertakt-4.svg"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "W-T1-ABBLENDLICHT",
+  "titel": "Abblendlicht rechts ohne Funktion",
+  "teil": 1,
+  "lernfeld": "LF03",
+  "system": "Beleuchtung",
+  "dauerMin": 15,
+  "kunde": "Mein rechtes Abblendlicht geht nicht mehr. Die Lampe habe ich schon getauscht, das hat nichts gebracht.",
+  "fahrzeug": "Pkw, Baujahr 2013, Halogenscheinwerfer H7, Lichtsteuerung über Bordnetzsteuergerät",
+  "schritte": [
+    {
+      "typ": "info",
+      "titel": "Auftrag annehmen",
+      "text": "Lampe neu, trotzdem dunkel: Der Fehler liegt im **Stromkreis** – auf der Plusseite (Sicherung, Leitung, Ansteuerung) oder auf der Masseseite.",
+      "grafik": "scheinwerfer-hdg.svg"
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Vorgehen",
+      "frage": "Wie gehst du am sinnvollsten vor?",
+      "optionen": [
+        "Fehlerspeicher des Bordnetzsteuergeräts lesen, dann am Scheinwerferstecker messen",
+        "Den kompletten Scheinwerfer bestellen",
+        "Den linken Scheinwerfer prüfen",
+        "Die Batterie laden"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Steuergeräte überwachen oft die Lampen. Ein Eintrag gibt einen ersten Hinweis. Danach misst du am Stecker, ob Spannung ankommt."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Messprotokoll bewerten",
+      "text": "Licht eingeschaltet, Stecker vom Scheinwerfer abgezogen.",
+      "punkte": 3,
+      "zeilen": [
+        {
+          "pruefpunkt": "Neue Lampe: Widerstand Glühfaden Abblendlicht",
+          "sollwert": "ca. 0,2–0,5 Ω (durchgängig)",
+          "istwert": "0,3 Ω",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Spannung Stecker Plus-Pin gegen Karosserie",
+          "sollwert": "≈ Batteriespannung",
+          "istwert": "12,4 V",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Spannung Stecker Plus-Pin gegen Masse-Pin",
+          "sollwert": "≈ Batteriespannung",
+          "istwert": "0,0 V",
+          "richtig": "nio"
+        }
+      ],
+      "erklaerung": "Plus kommt an (12,4 V gegen Karosserie). Misst du aber gegen den Masse-Pin des Steckers, ist keine Spannung da – die Masseleitung zum Stecker ist unterbrochen."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Diagnose",
+      "frage": "Was ist die Ursache?",
+      "optionen": [
+        "Unterbrechung der Masseleitung zum rechten Scheinwerfer (z. B. Massepunkt lose)",
+        "Defekte Lampe",
+        "Sicherung defekt",
+        "Bordnetzsteuergerät schaltet nicht"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Eine fehlende Plusversorgung hätte 0 V gegen Karosserie ergeben. Hier fehlt nur die Masse."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Messprinzip",
+      "frage": "Warum war die zweite Messung (Plus-Pin gegen Masse-Pin) so wichtig?",
+      "optionen": [
+        "Sie prüft Plus- und Masseleitung gemeinsam – wie die Lampe sie „sieht“",
+        "Weil gegen Karosserie nie gemessen werden darf",
+        "Weil das Multimeter sonst kaputtgeht",
+        "Sie ist nicht wichtig"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Gegen Karosserie prüfst du nur die Plusseite. Erst die Messung zwischen beiden Pins zeigt, ob der Verbraucher wirklich eine Spannung bekommen würde."
+    },
+    {
+      "typ": "fachgespraech",
+      "titel": "Fachgespräch",
+      "frage": "Der Prüfer fragt: „Wie hätten Sie den Fehler gefunden, wenn statt einer Unterbrechung nur ein Übergangswiderstand im Massepunkt gewesen wäre?“",
+      "musterantwort": "Dann leuchtet die Lampe schwach. Ohne Last sieht man fast keinen Spannungsfall, deshalb wird mit eingesteckter und eingeschalteter Lampe gemessen: Spannungsfall auf der Masseseite vom Lampenstecker bis Batterie-Minus. Ist er deutlich über ca. 0,3 V, sitzt der Übergangswiderstand dort. Massepunkt reinigen, richtig verschrauben, Korrosionsschutz, nachmessen.",
+      "stichworte": [
+        "Lampe leuchtet schwach",
+        "Unter Last messen",
+        "Spannungsfall Masseseite",
+        "Massepunkt instand setzen und nachmessen"
+      ],
+      "punkte": 4
+    },
+    {
+      "typ": "abschluss",
+      "titel": "Dokumentation",
+      "frage": "Welcher Eintrag gehört auf den Arbeitsauftrag?",
+      "optionen": [
+        "Abblendlicht re. ohne Funktion: Lampe i. O. (0,3 Ω), Plus am Stecker 12,4 V, Spannung Plus- gegen Masse-Pin 0 V. Massepunkt Scheinwerfer re. lose/korrodiert, gereinigt und neu verschraubt. Funktion i. O., Scheinwerfereinstellung geprüft.",
+        "Licht geht wieder.",
+        "Lampe getauscht.",
+        "Kabel repariert."
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Nur der erste Eintrag beschreibt Befund, Ursache und Maßnahme nachvollziehbar."
+    }
+  ]
+}

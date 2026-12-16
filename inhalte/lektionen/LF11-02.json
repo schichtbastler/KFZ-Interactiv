@@ -1,0 +1,311 @@
+{
+  "id": "LF11-02",
+  "lernfeld": "LF11",
+  "titel": "Fahrerassistenzsysteme und Kalibrierung",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kennst du die wichtigsten Sensoren und Fahrerassistenzsysteme, weißt genau, wann und wie kalibriert werden muss, und erkennst typische Fehlerquellen in der Werkstatt.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Moderne Fahrzeuge beobachten den Verkehr rundherum mit. **Fahrerassistenzsysteme** (kurz **FAS**) halten den Abstand, warnen vor Autos im toten Winkel, bleiben in der Spur oder bremsen im Notfall selbstständig ab."
+        },
+        {
+          "typ": "text",
+          "text": "Für die Werkstatt wird dieses Thema immer wichtiger – und es kann auch in der **Prüfung Teil 2** drankommen. Selbst alltägliche Arbeiten wie ein Windschutzscheibentausch, eine Achsvermessung oder das Abbauen eines Stoßfängers wirken sich direkt auf die Sensoren aus."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein Fahrerassistenzsystem kann nur so genau arbeiten wie seine **Sensoren**. Schon eine winzige Verdrehung am Sensor reicht aus, damit das System die Umgebung falsch einschätzt."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Wichtig für dich und den Kunden: **Fahrerassistenzsysteme ersetzen niemals die Aufmerksamkeit und Verantwortung des Fahrers.** Sie sind nur eine Unterstützung und haben bei schlechtem Wetter oder unklaren Markierungen klare Grenzen."
+        }
+      ]
+    },
+    {
+      "titel": "Sensoren und Assistenzsysteme",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Damit ein Fahrzeug seine Umgebung „sehen“ kann, nutzt es verschiedene **Umfeldsensoren**. Jeder Sensortyp hat eigene Stärken – deshalb kombinieren Hersteller oft mehrere davon."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Frontkamera",
+              "erklaerung": "Sitzt meist oben hinter der Windschutzscheibe. Sie erkennt **Fahrbahnmarkierungen**, **Verkehrszeichen**, Fußgänger und andere Fahrzeuge."
+            },
+            {
+              "begriff": "Radarsensor",
+              "erklaerung": "Sitzt oft vorn im Kühlergrill oder hinter dem Stoßfänger (sowie hinten seitlich). Er misst **Abstand und Geschwindigkeit** von Objekten mit Funkwellen – auch bei Regen oder Nebel sehr zuverlässig."
+            },
+            {
+              "begriff": "Ultraschallsensoren",
+              "erklaerung": "Kleine runde Sensoren in den Stoßfängern. Sie messen kurze Abstände im **Nahbereich** über Schallwellen, vor allem beim Rangieren."
+            },
+            {
+              "begriff": "Lidar",
+              "erklaerung": "Tastet die Umgebung bei manchen modernen Fahrzeugen mit unsichtbaren **Laserstrahlen** sehr genau dreidimensional ab."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Aus diesen Sensordaten entstehen im Fahrzeug die einzelnen Assistenzfunktionen:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Abstandsregeltempomat (ACC)",
+              "erklaerung": "Hält die eingestellte Geschwindigkeit und passt sie automatisch an das vorausfahrende Fahrzeug an (meist per Radar, oft zusammen mit Kamera)."
+            },
+            {
+              "begriff": "Notbremsassistent",
+              "erklaerung": "Warnt bei drohender Kollision und leitet im Ernstfall selbstständig eine Bremsung ein."
+            },
+            {
+              "begriff": "Spurhalteassistent",
+              "erklaerung": "Erkennt über die Frontkamera die Fahrbahnmarkierungen, warnt beim Verlassen der Spur und lenkt je nach System sanft gegen."
+            },
+            {
+              "begriff": "Totwinkelwarner",
+              "erklaerung": "Überwacht über hintere Radarsensoren den Bereich seitlich neben und hinter dem Fahrzeug und warnt im Außenspiegel."
+            },
+            {
+              "begriff": "Einparkhilfe",
+              "erklaerung": "Warnt mit Tönen oder Anzeige beim Einparken über Ultraschallsensoren (oft ergänzt durch Rückfahr- oder Rundumkamera)."
+            },
+            {
+              "begriff": "Verkehrszeichenerkennung",
+              "erklaerung": "Liest über die Frontkamera Tempolimits oder Überholverbote und blendet sie im Kombiinstrument ein."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum nutzen manche Systeme Kamera und Radar gleichzeitig?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Das nennt man **Sensorfusion**. Ein Radar misst Abstände und Geschwindigkeiten extrem genau, erkennt aber keine Farben oder Schilder. Eine Kamera erkennt Linien, Schilder und Fußgänger sehr gut, schätzt aber bei starkem Regen oder Blendung Entfernungen schlechter ein. Zusammen liefern beide ein viel sichereres Bild."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Wann muss kalibriert werden?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "**Kalibrieren** bedeutet: Du bringst dem Steuergerät exakt bei, in welche Richtung der Sensor bezogen auf die **Fahrachse** des Autos schaut. Stimmt diese Ausrichtung nicht, „schielt“ der Sensor."
+        },
+        {
+          "typ": "text",
+          "text": "Typischer Azubi-Fehler: „Ich habe den Radarsensor doch nur abgeschraubt und wieder an denselben Schrauben befestigt – der sitzt doch genau wie vorher.“ Das täuscht! Schon ein kaum sichtbarer Winkelversatz führt auf größere Entfernung dazu, dass der Sensor auf die **Nachbarspur** statt auf das eigene vorausfahrende Auto schaut."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Scheibentausch mit Frontkamera",
+              "erklaerung": "Wird die Windschutzscheibe erneuert, sitzt die Kamera danach auf einer neuen Halterung – die Ausrichtung muss **nach Herstellervorgabe** neu kalibriert werden."
+            },
+            {
+              "begriff": "Fahrwerksvermessung / Spureinstellung",
+              "erklaerung": "Verändert sich die geometrische Fahrachse (z. B. nach Spureinstellung an Hinter- oder Vorderachse) oder das Fahrzeugniveau, schauen Kamera und Radar nicht mehr geradeaus."
+            },
+            {
+              "begriff": "Arbeiten an Stoßfänger oder Radarsensor",
+              "erklaerung": "Nach dem Aus- und Einbau von Stoßfänger, Kühlergrill, Sensorhalter oder Radarsensor ist eine Prüfung bzw. Kalibrierung **nach Herstellervorgabe** fällig."
+            },
+            {
+              "begriff": "Nach Unfall oder Bauteiltausch",
+              "erklaerung": "Auch nach kleinen Parkremplern, neuen Steuergeräten oder Fahrwerksreparaturen müssen betroffene Sensoren **nach Herstellervorgabe** geprüft und kalibriert werden."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Ein nicht oder falsch kalibriertes Assistenzsystem ist gefährlich: Der Notbremsassistent kann **zu spät reagieren** oder plötzlich ohne Hindernis eine **Fehlbremsung** auslösen. Prüfe deshalb bei jedem Auftrag die Herstellervorgaben zur Kalibrierung!"
+        }
+      ]
+    },
+    {
+      "titel": "Statische und dynamische Kalibrierung",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Je nach Hersteller und Sensor gibt es zwei Verfahren: die **statische** und die **dynamische Kalibrierung** – manche Fahrzeuge verlangen auch beide hintereinander. Entscheidend ist immer die **Herstellervorgabe**."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Statische Kalibrierung",
+              "erklaerung": "Das Fahrzeug steht auf einem **ebenen Werkstattboden** vor speziellen **Kalibriertafeln** (für Kameras) oder einem **Reflektor/Spiegel** (für Radar). Fahrzeug und Tafel werden millimetergenau zueinander ausgerichtet, bei gleichmäßigem Licht ohne störende Spiegelungen."
+            },
+            {
+              "begriff": "Dynamische Kalibrierung",
+              "erklaerung": "Die Kalibrierung wird mit dem **Diagnosetester** gestartet und während einer **Messfahrt nach Herstellervorgabe** (z. B. auf einer Straße mit gut sichtbaren Fahrbahnmarkierungen und passendem Tempo) durchgeführt."
+            },
+            {
+              "begriff": "Wichtige Voraussetzungen",
+              "erklaerung": "Vor jeder Kalibrierung prüfen: **Fahrwerk vermessen** und spielfrei, **Reifenluftdruck**, **Beladung**, **Tankfüllung** und Fahrzeughöhe exakt **nach Herstellervorgabe**, Scheibe sauber und Fehlerspeicher abgefragt."
+            }
+          ]
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Ablauf einer statischen Kalibrierung in der Werkstatt",
+          "schritte": [
+            "**Voraussetzungen herstellen:** Fehlerspeicher prüfen, Reifendruck, Beladung, Tankfüllung und Fahrwerksstand nach Herstellervorgabe kontrollieren; Scheibe und Sensorflächen gründlich reinigen.",
+            "**Arbeitsplatz prüfen:** Fahrzeug auf einem ebenen, geprüften Platz abstellen. Darauf achten, dass die Beleuchtung gleichmäßig ist und keine grelle Sonne oder Gegenstände vor der Kalibriertafel stören.",
+            "**Fahrzeug und Tafel ausrichten:** Kalibrierrahmen und passende Tafel exakt nach Herstellervorgabe zur Fahrzeugachse und im richtigen Abstand positionieren.",
+            "**Kalibrierung per Diagnosetester starten:** Anweisungen im Tester Schritt für Schritt folgen und warten, bis die Meldung „Kalibrierung erfolgreich“ erscheint.",
+            "**Abschluss:** Fehlerspeicher prüfen, Kalibrierprotokoll speichern/ausdrucken und Funktionsprüfung durchführen."
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler bei der Vorbereitung",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Steht im Kofferraum noch schweres Gepäck oder stimmt der Luftdruck auf einer Seite nicht, steht das Auto minimal schief. Die Frontkamera wird dann auf eine falsche Höhe kalibriert – und später erkennt der Spurhalteassistent Linien schlecht oder der Fernlichtassistent blendet zu spät ab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Typische Fehler, Dokumentation und Kundenhinweis",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Kommt ein Kunde mit der Meldung „Assistenzsystem nicht verfügbar“ in die Werkstatt, muss der Sensor gar nicht defekt sein. Oft stecken ganz einfache Ursachen dahinter, die du bei der **Sichtprüfung** sofort findest."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Verschmutzte Sensoren",
+              "erklaerung": "Dicker Schmutz, Matsch, Schnee, Eis oder Insekten auf der Scheibe vor der Kamera oder auf dem Radaremblem blockieren die Sicht – das System schaltet sich ab."
+            },
+            {
+              "begriff": "Aufkleber vor der Kamera",
+              "erklaerung": "Vignetten, Parkplaketten, Handyhalterungen oder Duftbäume im Sichtfeld der Frontkamera stören die Bildauswertung."
+            },
+            {
+              "begriff": "Lack auf dem Radarsensor",
+              "erklaerung": "Nach einer Unfallreparatur im Bereich von Radarsensoren (z. B. Stoßfängerecken beim Totwinkelwarner) können **zu dicke Lackschichten**, Spachtelmasse oder nicht freigegebene Lackarten die Radarwellen stark dämpfen. Immer Herstellervorgabe für Lackreparaturen beachten!"
+            },
+            {
+              "begriff": "Falscher Scheibentyp",
+              "erklaerung": "Eine Windschutzscheibe aus dem Zubehör mit falscher Tönung, ungenauer Kamerahalterung oder störenden Heizdrähten im Sichtfeld kann eine Kalibrierung unmöglich machen."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "**Saubere Dokumentation** ist Pflicht: Drucke nach jeder Kalibrierung das **Kalibrierprotokoll** aus oder speichere es digital zum Werkstattauftrag. So kann die Werkstatt jederzeit nachweisen, dass die Sicherheitssysteme nach Herstellervorgabe eingestellt wurden."
+        },
+        {
+          "typ": "text",
+          "text": "Gib dem Kunden bei der Fahrzeugübergabe immer einen kurzen **Kundenhinweis** mit: Sensoren sauber halten, keine Aufkleber ins Kamerasichtfeld kleben und daran denken, dass Assistenzsysteme nur helfen – verantwortlich bleibt immer der Fahrer."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Fahrerassistenzsysteme (z. B. ACC, Notbrems-, Spurhalteassistent, Totwinkelwarner) nutzen **Frontkamera**, **Radar**, **Ultraschall** und teils **Lidar** – sie unterstützen den Fahrer, ersetzen aber niemals seine Aufmerksamkeit."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Nach **Scheibentausch**, **Fahrwerksvermessung**, Arbeiten an **Stoßfänger/Sensoren** oder einem **Unfall** muss **nach Herstellervorgabe** statisch und/oder dynamisch kalibriert werden – erst nach korrekter Vorbereitung (Fahrwerk, Reifendruck, Beladung, Tank)."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Prüfe bei Störungen zuerst auf **Schmutz**, **Aufkleber**, unzulässigen **Lack** über Radarsensoren oder einen **falschen Scheibentyp** und **dokumentiere** jede Kalibrierung sauber mit Protokoll."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Welcher Sensortyp wird typischerweise für die Einparkhilfe im nahen Umfeld rund um den Stoßfänger eingesetzt?",
+      "optionen": [
+        "Lidar-Sensoren im Kofferraum",
+        "Ultraschallsensoren in den Stoßfängern",
+        "Die Frontkamera hinter der Windschutzscheibe",
+        "Die Raddrehzahlsensoren an der Hinterachse"
+      ],
+      "richtig": 1,
+      "erklaerung": "Ultraschallsensoren in den Stoßfängern messen kurze Abstände im Nahbereich sehr zuverlässig und sind deshalb Standard bei Einparkhilfen.",
+      "seite": 1,
+      "id": "LF11-02-F1"
+    },
+    {
+      "frage": "Nach welcher Werkstattarbeit ist in der Regel eine Kalibrierung von Fahrerassistenzsystemen nach Herstellervorgabe erforderlich?",
+      "optionen": [
+        "Nach dem Nachfüllen von Scheibenwaschwasser",
+        "Nach dem Erneuern des Innenraumfilters",
+        "Nach dem Erneuern einer Kennzeichenleuchte",
+        "Nach dem Tausch einer Windschutzscheibe mit Frontkamera oder nach einer Fahrwerksvermessung mit Spureinstellung"
+      ],
+      "richtig": 3,
+      "erklaerung": "Beim Scheibentausch ändert sich die Lage der Kamera und bei einer Spureinstellung die Fahrachse. Deshalb muss danach nach Herstellervorgabe kalibriert werden.",
+      "seite": 2,
+      "id": "LF11-02-F2"
+    },
+    {
+      "frage": "Worin unterscheiden sich statische und dynamische Kalibrierung?",
+      "optionen": [
+        "Die statische Kalibrierung erfolgt stehend in der Werkstatt vor exakt ausgerichteten Kalibriertafeln, die dynamische während einer festgelegten Fahrt nach Herstellervorgabe.",
+        "Die statische Kalibrierung gilt nur für Sommerreifen, die dynamische nur für Winterreifen.",
+        "Bei der statischen Kalibrierung wird die Batterie abgeklemmt, bei der dynamischen die Frontkamera ausgebaut.",
+        "Die dynamische Kalibrierung ersetzt immer eine vorherige Fahrwerksvermessung."
+      ],
+      "richtig": 0,
+      "erklaerung": "Statisch bedeutet im Stand in der Werkstatt mit Kalibriertafel oder Reflektor, dynamisch bedeutet während einer vorgeschriebenen Messfahrt mit dem Diagnosetester.",
+      "seite": 3,
+      "id": "LF11-02-F3"
+    },
+    {
+      "frage": "Welche Voraussetzungen müssen vor einer statischen Kamerakalibrierung unbedingt nach Herstellervorgabe geprüft werden?",
+      "optionen": [
+        "Es genügt, nur den Fehlerspeicher zu löschen – alles andere gleicht die Kamera aus.",
+        "Die Klimaanlage muss auf volle Leistung laufen und die Motorhaube offen stehen.",
+        "Fahrwerk vermessen und in Ordnung, korrekter Reifendruck, vorgeschriebene Beladung und Tankfüllung sowie ebener Boden und gleichmäßiges Licht.",
+        "Vor der Kamera muss eine Schutzfolie auf die Windschutzscheibe geklebt werden."
+      ],
+      "richtig": 2,
+      "erklaerung": "Nur wenn Fahrwerk, Luftdruck, Beladung, Tankfüllung, Boden und Lichtverhältnisse stimmen, steht das Fahrzeug exakt in der vorgegebenen Lage zur Kalibriertafel.",
+      "seite": 3,
+      "id": "LF11-02-F4"
+    },
+    {
+      "frage": "Nach einer Stoßfänger-Lackierung fällt der dahinter verbaute Totwinkelwarner (Radarsensor) immer wieder aus. Was ist eine typische Ursache?",
+      "optionen": [
+        "Der neue Lack liefert dem Sensor eine zu hohe Spannung von der Starterbatterie.",
+        "Zu dicke Lackschichten, Spachtelmasse oder ein nicht freigegebener Lack im Sensorbereich dämpfen die Radarwellen.",
+        "Die Ultraschallsensoren wurden beim Lackieren automatisch in die Windschutzscheibe umgeleitet.",
+        "Der Totwinkelwarner aktiviert sich grundsätzlich erst nach 5000 km Einfahrzeit."
+      ],
+      "richtig": 1,
+      "erklaerung": "Radarwellen müssen den Stoßfänger durchdringen. Zu dicker Lack, Spachtelmasse oder unzulässige Lacke (z. B. mit starkem Metallanteil) schwächen das Signal, sodass der Sensor Fehler meldet oder ausfällt.",
+      "seite": 4,
+      "id": "LF11-02-F5"
+    }
+  ]
+}

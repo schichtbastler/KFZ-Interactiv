@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 282" font-family="-apple-system, system-ui, sans-serif" font-size="13"><rect width="390" height="282" rx="12" fill="#ffffff"/>
+  <text x="195" y="24" text-anchor="middle" font-size="12" font-weight="700" fill="#263238">Schaltplan lesen: Klemmenbezeichnungen (DIN 72552)</text>
+  <line x1="20" y1="50" x2="370" y2="50" stroke="#c0392b" stroke-width="3"/><text x="25" y="44" text-anchor="start" font-size="11" font-weight="700" fill="#c0392b">30 = Dauerplus</text>
+  <line x1="20" y1="80" x2="370" y2="80" stroke="#212121" stroke-width="3"/><text x="25" y="74" text-anchor="start" font-size="11" font-weight="700" fill="#263238">15 = Plus bei Zündung ein</text>
+  <line x1="20" y1="235" x2="370" y2="235" stroke="#6d4c41" stroke-width="3"/><text x="25" y="253" text-anchor="start" font-size="11" font-weight="700" fill="#6d4c41">31 = Masse</text>
+  <!-- Strompfad 1: Warnblinker/Dauerplus-Verbraucher -->
+  <path d="M80 50 V120" stroke="#c0392b" stroke-width="2"/><rect x="70" y="120" width="20" height="30" fill="#fff8e1" stroke="#263238"/><text x="100" y="140" text-anchor="start" font-size="10" font-weight="400" fill="#263238">F1</text>
+  <path d="M80 150 V185" stroke="#c0392b" stroke-width="2"/><circle cx="80" cy="200" r="14" fill="#fff" stroke="#263238" stroke-width="1.5"/><path d="M70 190 l20 20 M90 190 l-20 20" stroke="#263238"/>
+  <path d="M80 214 V235" stroke="#6d4c41" stroke-width="2"/><text x="80" y="228" text-anchor="middle" font-size="9" font-weight="400" fill="#263238"></text>
+  <!-- Strompfad 2: Relais -->
+  <path d="M200 80 V110" stroke="#212121" stroke-width="2"/><rect x="190" y="110" width="20" height="40" fill="#eceff1" stroke="#263238"/><text x="182" y="122" text-anchor="end" font-size="10" font-weight="400" fill="#1565c0">86</text><text x="182" y="150" text-anchor="end" font-size="10" font-weight="400" fill="#1565c0">85</text>
+  <path d="M200 150 V235" stroke="#6d4c41" stroke-width="2"/>
+  <path d="M290 50 V110" stroke="#c0392b" stroke-width="2"/><text x="298" y="105" text-anchor="start" font-size="10" font-weight="400" fill="#1565c0">30</text>
+  <line x1="290" y1="110" x2="280" y2="140" stroke="#263238" stroke-width="2"/><path d="M290 145 V185" stroke="#c0392b" stroke-width="2"/><text x="298" y="150" text-anchor="start" font-size="10" font-weight="400" fill="#1565c0">87</text>
+  <path d="M210 130 H284" stroke="#90a4ae" stroke-dasharray="4 3"/>
+  <circle cx="290" cy="200" r="14" fill="#fff" stroke="#263238" stroke-width="1.5"/><text x="290" y="205" text-anchor="middle" font-size="12" font-weight="700" fill="#263238">M</text><path d="M290 214 V235" stroke="#6d4c41" stroke-width="2"/>
+  <rect x="20" y="258" width="350" height="1" fill="none"/>
+  <text x="80" y="272" text-anchor="middle" font-size="10" font-weight="400" fill="#607d8b">Strompfad 1</text><text x="245" y="272" text-anchor="middle" font-size="10" font-weight="400" fill="#607d8b">Strompfad 2 + 3 (Relais steuert Motor)</text></svg>

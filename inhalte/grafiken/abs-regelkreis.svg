@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 352" font-family="-apple-system, system-ui, sans-serif" font-size="13"><rect width="420" height="352" rx="12" fill="#ffffff"/><defs><marker id="sp1565c0" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1565c0"/></marker><marker id="spc0392b" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker></defs>
+  <text x="210" y="22" text-anchor="middle" font-size="12.5" font-weight="700" fill="#263238">ABS-Regelkreis an einem Rad</text>
+  <circle cx="70" cy="110" r="44" fill="none" stroke="#263238" stroke-width="3" stroke-dasharray="6 5"/>
+  <circle cx="70" cy="110" r="30" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <text x="70" y="114" text-anchor="middle" font-size="10.5" font-weight="700" fill="#263238">Rad</text>
+  <rect x="112" y="98" width="22" height="24" rx="4" fill="#ffe0b2" stroke="#263238" stroke-width="2"/>
+  <text x="70" y="48" text-anchor="middle" font-size="10" font-weight="400" fill="#263238">Impulsrad und</text><text x="70" y="61" text-anchor="middle" font-size="10" font-weight="400" fill="#263238">Drehzahlsensor</text>
+  <rect x="156" y="80" width="134" height="60" rx="8" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/><text x="223.0" y="107.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#263238">Steuergerät</text><text x="223.0" y="123.0" text-anchor="middle" font-size="9.5" font-weight="400" fill="#455a64">vergleicht Drehzahlen</text>
+  <rect x="306" y="80" width="100" height="60" rx="8" fill="#ffebee" stroke="#c0392b" stroke-width="2"/><text x="356.0" y="107.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#263238">Hydraulik</text><text x="356.0" y="123.0" text-anchor="middle" font-size="9.5" font-weight="400" fill="#455a64">Ventile, Pumpe</text>
+  <path d="M134 110 H148" stroke="#1565c0" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#sp1565c0)"/>
+  <path d="M290 110 H298" stroke="#1565c0" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#sp1565c0)"/>
+  <path d="M356 140 V190 H70 V164" stroke="#c0392b" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#spc0392b)"/>
+  <text x="236" y="206" text-anchor="middle" font-size="10" font-weight="400" fill="#c0392b">Bremsdruck zur Radbremse</text>
+  <rect x="20" y="222" width="380" height="96" rx="8" fill="#f5f7f8"/>
+  <text x="30" y="242" text-anchor="start" font-size="10.5" font-weight="700" fill="#263238">Will ein Rad blockieren, regelt das Steuergerät in Stufen:</text>
+  <text x="30" y="262" text-anchor="start" font-size="10.5" font-weight="400" fill="#263238">1. Druck halten – Einlassventil zu</text>
+  <text x="30" y="280" text-anchor="start" font-size="10.5" font-weight="400" fill="#263238">2. Druck abbauen – Auslassventil auf, Pumpe fördert zurück</text>
+  <text x="30" y="298" text-anchor="start" font-size="10.5" font-weight="400" fill="#263238">3. Druck wieder aufbauen – Rad dreht wieder mit</text>
+  <text x="210" y="338" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1565c0">Das passiert mehrmals pro Sekunde: Fahrzeug bleibt lenkbar.</text></svg>

@@ -1,0 +1,233 @@
+{
+  "id": "BB02-01",
+  "lernfeld": "BB02",
+  "titel": "Arbeitsschutz: Gefahren erkennen, sicher arbeiten",
+  "dauerMin": 18,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kennst du die typischen Gefahren in der Kfz-Werkstatt, die passende Schutzausrüstung, Sicherheitszeichen und Gefahrstoffkennzeichnung und weißt, was bei einem Unfall zu tun ist.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "In der Werkstatt gibt es viele Gefahren: schwebende Lasten, heiße Teile, Säuren und Laugen, Abgase, Lärm, elektrische Spannung bis hin zum Hochvolt-System."
+        },
+        {
+          "typ": "text",
+          "text": "Der Arbeitgeber muss die Gefahren in einer **Gefährdungsbeurteilung** ermitteln und Schutzmaßnahmen festlegen. Du musst dich an die Maßnahmen halten und Mängel melden."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Sicherheit geht vor Geschwindigkeit. Kein Auftrag ist so eilig, dass man dafür eine Verletzung riskiert."
+        }
+      ]
+    },
+    {
+      "titel": "Unterweisung und Betriebsanweisung",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Unterweisung",
+              "erklaerung": "Vor Beginn der Arbeit und danach regelmäßig (mindestens einmal im Jahr) erklärt dir der Betrieb Gefahren und Schutzmaßnahmen. Für Jugendliche mindestens **halbjährlich**. Die Teilnahme wird mit Unterschrift bestätigt."
+            },
+            {
+              "begriff": "Betriebsanweisung",
+              "erklaerung": "Hängt an Maschinen und Arbeitsplätzen (z. B. Hebebühne, Reifenmontiermaschine) und für Gefahrstoffe. Sie beschreibt Gefahren, Schutzmaßnahmen, Verhalten bei Störungen und Erste Hilfe."
+            },
+            {
+              "begriff": "Sicherheitsdatenblatt",
+              "erklaerung": "Ausführliche Herstellerinformation zu einem Gefahrstoff, z. B. Bremsenreiniger."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Eine Maschine, in die du nicht unterwiesen bist, bedienst du nicht."
+        }
+      ]
+    },
+    {
+      "titel": "Persönliche Schutzausrüstung (PSA)",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Sicherheitsschuhe",
+              "erklaerung": "Mit Zehenschutzkappe und durchtrittsicherer Sohle – in der Werkstatt immer."
+            },
+            {
+              "begriff": "Schutzbrille",
+              "erklaerung": "Beim Schleifen, Bohren, Arbeiten unter dem Fahrzeug, mit Druckluft, Bremsenreiniger und an der Batterie."
+            },
+            {
+              "begriff": "Handschuhe",
+              "erklaerung": "Passend zur Gefahr: Chemikalienschutzhandschuhe bei Ölen und Reinigern, säurefeste bei Batteriesäure, Schnittschutz bei Blech. Nicht an drehenden Teilen (Bohrmaschine, Drehbank) – Gefahr des Einziehens."
+            },
+            {
+              "begriff": "Gehörschutz",
+              "erklaerung": "Bei lauten Arbeiten, z. B. mit dem Schlagschrauber oder beim Richten."
+            },
+            {
+              "begriff": "Hochvolt-PSA",
+              "erklaerung": "Isolierende Handschuhe, Gesichtsschutz – nur für entsprechend qualifizierte Personen."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Druckluft nie zum Abblasen von Kleidung oder Haut verwenden: Sie kann Schmutzpartikel in die Haut und Luft in die Blutbahn drücken."
+        }
+      ]
+    },
+    {
+      "titel": "Sicherheitszeichen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Rot, rund, durchgestrichen",
+              "erklaerung": "**Verbot**, z. B. „Rauchen verboten“."
+            },
+            {
+              "begriff": "Gelb, dreieckig",
+              "erklaerung": "**Warnung**, z. B. „Warnung vor elektrischer Spannung“."
+            },
+            {
+              "begriff": "Blau, rund",
+              "erklaerung": "**Gebot**, z. B. „Schutzbrille benutzen“."
+            },
+            {
+              "begriff": "Grün, rechteckig",
+              "erklaerung": "**Rettung**, z. B. Notausgang, Erste Hilfe, Sammelstelle."
+            },
+            {
+              "begriff": "Rot, rechteckig",
+              "erklaerung": "**Brandschutz**, z. B. Feuerlöscher."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Gefahrstoffe tragen **GHS-Piktogramme**: weiße Raute mit rotem Rand, z. B. Flamme (entzündbar), Ätzwirkung (Batteriesäure), Gesundheitsgefahr, Umwelt (toter Baum und Fisch)."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Bremsenreiniger ist leicht entzündlich: Nicht in der Nähe von Funken, Schweißarbeiten oder heißen Teilen verwenden."
+        }
+      ]
+    },
+    {
+      "titel": "Typische Gefahren in der Kfz-Werkstatt",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Hebebühne",
+              "erklaerung": "Aufnahmepunkte nach Hersteller, kurz anheben und Sitz prüfen. Beim Ausbau schwerer Teile verschiebt sich der Schwerpunkt – Fahrzeug ggf. sichern."
+            },
+            {
+              "begriff": "Abgase",
+              "erklaerung": "Kohlenmonoxid (CO) ist farb- und geruchlos und tödlich. Motor in der Halle nur mit Abgasabsaugung laufen lassen."
+            },
+            {
+              "begriff": "Heiße Teile",
+              "erklaerung": "Abgasanlage und Kühlsystem: Kühlerdeckel nie bei heißem Motor öffnen."
+            },
+            {
+              "begriff": "Elektrische Lüfter",
+              "erklaerung": "Können auch bei ausgeschalteter Zündung anlaufen."
+            },
+            {
+              "begriff": "Airbag und Gurtstraffer",
+              "erklaerung": "Vor Arbeiten Herstellervorgaben beachten, Batterie abklemmen und Wartezeit einhalten."
+            },
+            {
+              "begriff": "Hochvolt",
+              "erklaerung": "Orange Leitungen und Bauteile nicht berühren, wenn du nicht qualifiziert bist und das System nicht spannungsfrei geschaltet ist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Wenn doch etwas passiert",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "Verhalten bei einem Arbeitsunfall",
+          "schritte": [
+            "Ruhe bewahren, Unfallstelle absichern, sich selbst nicht gefährden.",
+            "Erste Hilfe leisten, Ersthelfer im Betrieb holen.",
+            "Notruf **112**: Wo ist es passiert? Was ist passiert? Wie viele Verletzte? Welche Verletzungen? Auf Rückfragen warten.",
+            "Jeden Unfall melden, auch kleine Verletzungen **ins Verbandbuch eintragen**. So bist du später gegenüber der Berufsgenossenschaft abgesichert.",
+            "Bei Verletzungen mit Arbeitsunfähigkeit über drei Tage meldet der Betrieb den Unfall an die Berufsgenossenschaft."
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Augen nach Kontakt mit Batteriesäure sofort mindestens 10 Minuten mit viel Wasser spülen (Augendusche) und zum Arzt."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Welche Farbe und Form hat ein Gebotszeichen?",
+      "optionen": [
+        "Blau und rund",
+        "Gelb und dreieckig",
+        "Rot und rund, durchgestrichen",
+        "Grün und rechteckig"
+      ],
+      "richtig": 0,
+      "erklaerung": "Blau und rund = Gebot, z. B. „Gehörschutz benutzen“.",
+      "seite": 3,
+      "id": "BB02-01-F1"
+    },
+    {
+      "frage": "Warum darf der Motor in der Halle nur mit Abgasabsaugung laufen?",
+      "optionen": [
+        "Abgase enthalten giftiges, geruchloses Kohlenmonoxid",
+        "Weil es sonst zu laut ist",
+        "Damit der Motor nicht überhitzt",
+        "Weil der Katalysator sonst kaputtgeht"
+      ],
+      "richtig": 0,
+      "erklaerung": "CO ist farb- und geruchlos und kann tödlich sein.",
+      "seite": 4,
+      "id": "BB02-01-F2"
+    },
+    {
+      "frage": "Du hast dir beim Arbeiten leicht in die Hand geschnitten. Was tust du außer der Erstversorgung?",
+      "optionen": [
+        "Die Verletzung ins Verbandbuch eintragen",
+        "Nichts, weil sie klein ist",
+        "Sofort nach Hause gehen",
+        "Die Krankenkasse anrufen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Eintrag ins Verbandbuch sichert dich ab, falls später Folgen auftreten.",
+      "seite": 5,
+      "id": "BB02-01-F3"
+    },
+    {
+      "frage": "Wann trägst du keine Handschuhe?",
+      "optionen": [
+        "Beim Arbeiten an drehenden Maschinen wie der Ständerbohrmaschine",
+        "Beim Umgang mit Batteriesäure",
+        "Beim Ölwechsel",
+        "Beim Arbeiten mit Bremsenreiniger"
+      ],
+      "richtig": 0,
+      "erklaerung": "Handschuhe können von drehenden Teilen erfasst werden und die Hand hineinziehen.",
+      "seite": 2,
+      "id": "BB02-01-F4"
+    }
+  ]
+}

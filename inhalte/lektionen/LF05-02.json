@@ -1,0 +1,178 @@
+{
+  "id": "LF05-02",
+  "lernfeld": "LF05",
+  "titel": "Motoröl und Ölwechsel",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kannst du den Ölstand richtig messen, das passende Öl auswählen und einen Ölwechsel sauber und umweltgerecht durchführen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Motoröl **schmiert**, **kühlt**, **dichtet**, **reinigt** und **schützt vor Korrosion**. Mit der Zeit altert es: Additive werden verbraucht, Ruß und Kraftstoff gelangen hinein."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Das falsche Öl kann einen modernen Motor oder den Partikelfilter schädigen. Entscheidend ist die **Herstellerfreigabe**, nicht nur die Viskosität."
+        }
+      ]
+    },
+    {
+      "titel": "Ölstand messen",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "oelmessstab.svg",
+          "alt": "Ölmessstab: Der Ölfilm endet zwischen der MAX- und der MIN-Markierung. Zwischen den Marken liegt oft etwa 1 Liter."
+        },
+        {
+          "typ": "text",
+          "text": "Viele Fahrzeuge haben statt Messstab einen **elektronischen Ölstandssensor** – dann wird über das Kombiinstrument oder das Diagnosegerät gemessen."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Nie über MAX füllen: Zu viel Öl kann aufschäumen, Dichtungen belasten und den Katalysator schädigen."
+        }
+      ]
+    },
+    {
+      "titel": "Die Ölbezeichnung",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "SAE-Viskosität, z. B. 5W-30",
+              "erklaerung": "Die Zahl vor dem **W** (Winter) beschreibt das Kaltstartverhalten – je kleiner, desto dünnflüssiger bei Kälte. Die zweite Zahl beschreibt die Viskosität bei Betriebstemperatur."
+            },
+            {
+              "begriff": "Herstellerfreigabe",
+              "erklaerung": "z. B. eine bestimmte Norm des Fahrzeugherstellers. Steht in der Betriebsanleitung bzw. im Herstellersystem und auf dem Gebinde."
+            },
+            {
+              "begriff": "ACEA / API",
+              "erklaerung": "Allgemeine Leistungsklassen. Für Fahrzeuge mit Partikelfilter gibt es aschearme Öle."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Gewählt wird nach Freigabe: Ein 5W-30 ohne passende Freigabe ist für das Fahrzeug das falsche Öl."
+        }
+      ]
+    },
+    {
+      "titel": "Ölwechsel",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "So wechselst du das Motoröl",
+          "schritte": [
+            "Motor betriebswarm (Öl fließt besser), Fahrzeug sicher anheben, Auffangbehälter unterstellen.",
+            "Ablassschraube lösen und Öl vollständig ablaufen lassen. Vorsicht: Öl ist heiß.",
+            "Ölfilter erneuern: Dichtring des neuen Filters leicht einölen, nach Vorgabe anziehen. Bei Filtereinsätzen Dichtringe am Gehäusedeckel erneuern.",
+            "Ablassschraube mit **neuem Dichtring** und dem vorgeschriebenen **Drehmoment** anziehen.",
+            "Öl nach Füllmenge und Freigabe einfüllen, Motor kurz laufen lassen, Dichtheit prüfen, nach kurzer Wartezeit Ölstand kontrollieren.",
+            "Serviceintervall zurückstellen und Ölwechsel dokumentieren."
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum ein neuer Dichtring?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Kupfer- oder Aluminiumdichtringe verformen sich beim Anziehen und dichten so ab. Ein zweites Mal dichten sie nicht mehr zuverlässig."
+            },
+            {
+              "typ": "text",
+              "text": "Wird die Ablassschraube deshalb fester angezogen, kann das Gewinde in der Ölwanne beschädigt werden – eine teure Reparatur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Umwelt",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Altöl",
+              "erklaerung": "In den Altölbehälter, **nicht mit anderen Flüssigkeiten mischen**."
+            },
+            {
+              "begriff": "Ölfilter und Lappen",
+              "erklaerung": "Als gefährlicher Abfall getrennt sammeln."
+            },
+            {
+              "begriff": "Verschüttetes Öl",
+              "erklaerung": "Sofort mit Ölbindemittel aufnehmen."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein Liter Altöl kann rund eine Million Liter Trinkwasser verunreinigen."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Unter welchen Bedingungen misst du den Ölstand mit dem Messstab?",
+      "optionen": [
+        "Fahrzeug eben, Motor warm, einige Minuten nach dem Abstellen",
+        "Direkt bei laufendem Motor",
+        "Bei kaltem Motor auf der angehobenen Hebebühne",
+        "Sofort nach dem Einfüllen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Öl muss sich in der Ölwanne sammeln, und das Fahrzeug muss waagerecht stehen.",
+      "seite": 1,
+      "id": "LF05-02-F1"
+    },
+    {
+      "frage": "Was bedeutet das „W“ in 5W-30?",
+      "optionen": [
+        "Winter – die Zahl davor beschreibt das Kaltstartverhalten",
+        "Wasserfest",
+        "Weight (Gewicht)",
+        "Wechselintervall"
+      ],
+      "richtig": 0,
+      "erklaerung": "Je kleiner die Zahl vor dem W, desto besser fließt das Öl bei Kälte.",
+      "seite": 2,
+      "id": "LF05-02-F2"
+    },
+    {
+      "frage": "Wonach wählst du das Motoröl für ein Fahrzeug aus?",
+      "optionen": [
+        "Nach der Herstellerfreigabe aus den Fahrzeugunterlagen",
+        "Nur nach der Viskosität",
+        "Nach dem Preis",
+        "Nach der Farbe des Öls"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Freigabe stellt sicher, dass das Öl zu Motor und Abgasnachbehandlung passt.",
+      "seite": 2,
+      "id": "LF05-02-F3"
+    },
+    {
+      "frage": "Warum bekommt die Ablassschraube einen neuen Dichtring?",
+      "optionen": [
+        "Der alte ist verformt und dichtet nicht mehr zuverlässig",
+        "Aus optischen Gründen",
+        "Damit sie leichter aufgeht",
+        "Das ist nicht nötig"
+      ],
+      "richtig": 0,
+      "erklaerung": "Dichtringe verformen sich beim Anziehen. Ein alter Ring verleitet zum Überdrehen und gefährdet das Gewinde.",
+      "seite": 3,
+      "id": "LF05-02-F4"
+    }
+  ]
+}

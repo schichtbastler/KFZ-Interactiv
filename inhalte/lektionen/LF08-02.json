@@ -1,0 +1,176 @@
+{
+  "id": "LF08-02",
+  "lernfeld": "LF08",
+  "titel": "Sensoren prüfen",
+  "dauerMin": 18,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kennst du die wichtigsten Sensorarten, ihre typischen Signale und weißt, wie du einen Sensor systematisch prüfst.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Der Fehlerspeicher meldet „Signal unplausibel“ oder „Signal zu niedrig“. Ist der Sensor defekt – oder die Leitung, der Stecker, die Versorgung?"
+        },
+        {
+          "typ": "text",
+          "text": "Um das zu klären, musst du wissen, **welches Signal** ein Sensor liefert und **wie er versorgt** wird."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein Sensor wird erst getauscht, wenn Versorgung, Masse und Leitungen in Ordnung sind."
+        }
+      ]
+    },
+    {
+      "titel": "Sensorarten",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Temperatursensor (NTC)",
+              "erklaerung": "Widerstand **sinkt**, wenn die Temperatur steigt. Das Steuergerät misst die Spannung an einem Spannungsteiler (Referenz meist 5 V)."
+            },
+            {
+              "begriff": "Induktivgeber",
+              "erklaerung": "Erzeugt selbst eine **Wechselspannung**, wenn sich ein Zahnrad davor dreht. Spannung und Frequenz steigen mit der Drehzahl. Kein Signal im Stillstand."
+            },
+            {
+              "begriff": "Hallgeber",
+              "erklaerung": "Braucht eine **Versorgung** und liefert ein **Rechtecksignal**. Erkennt auch sehr langsame Bewegungen."
+            },
+            {
+              "begriff": "Lambdasonde",
+              "erklaerung": "Misst den Restsauerstoff im Abgas. Sprungsonde: ca. 0,1 V bei magerem, ca. 0,9 V bei fettem Gemisch."
+            },
+            {
+              "begriff": "Potentiometer",
+              "erklaerung": "z. B. Gaspedal oder Drosselklappe: Spannung ändert sich mit der Stellung, oft doppelt ausgeführt zur Sicherheit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Typische Signale",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "sensorsignale.svg",
+          "alt": "Induktivgeber: Wechselspannung, deren Höhe und Frequenz mit der Drehzahl steigt. Hallgeber: Rechtecksignal. Sprung-Lambdasonde: springt zwischen ca. 0,1 V und 0,9 V."
+        },
+        {
+          "typ": "text",
+          "text": "Mit dem **Oszilloskop** siehst du die Signalform über die Zeit. Ein Multimeter zeigt nur einen Mittelwert – kurze Aussetzer oder ein fehlender Zahn bleiben unsichtbar."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Signalform beurteilen: Ist sie gleichmäßig? Fehlen Impulse? Stimmt die Höhe?"
+        }
+      ]
+    },
+    {
+      "titel": "Systematisch prüfen",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "Prüfablauf am Beispiel Kühlmitteltemperatursensor (NTC)",
+          "schritte": [
+            "Fehlerspeicher und **Istwert** ansehen: Passt die angezeigte Temperatur zum Motor (kalt ≈ Umgebungstemperatur)?",
+            "Stecker abziehen, **Versorgung** am Kabelbaum messen: Referenzspannung vom Steuergerät (meist ca. 5 V) gegen Sensormasse.",
+            "**Widerstand** des Sensors bei bekannter Temperatur messen und mit der Herstellerkennlinie vergleichen.",
+            "**Leitungen** vom Stecker zum Steuergerät auf Durchgang und Kurzschluss gegen Masse/Plus prüfen.",
+            "Erst dann Sensor oder Leitung instand setzen, Fehlerspeicher löschen, Probefahrt, erneut auslesen."
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Signal zu hoch oder zu niedrig – was heißt das beim NTC?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Das Steuergerät liest die Spannung zwischen Vorwiderstand und Sensor. **Unterbrechung** (Stecker ab, Leitung gebrochen): Es fließt kein Strom, am Eingang liegen die vollen ca. 5 V → „Signal zu hoch“, das Steuergerät sieht „eiskalt“."
+            },
+            {
+              "typ": "text",
+              "text": "**Kurzschluss gegen Masse:** Die Spannung fällt auf ca. 0 V → „Signal zu niedrig“, das Steuergerät sieht „extrem heiß“ und schaltet z. B. den Lüfter dauerhaft ein."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "NTC: wärmer → kleinerer Widerstand."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Induktivgeber erzeugt selbst Spannung, Hallgeber braucht Versorgung und liefert ein Rechteck."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Erst Versorgung, Masse und Leitungen prüfen – dann den Sensor."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Wie verändert sich der Widerstand eines NTC-Temperatursensors, wenn der Motor warm wird?",
+      "optionen": [
+        "Er wird kleiner",
+        "Er wird größer",
+        "Er bleibt gleich",
+        "Er springt auf unendlich"
+      ],
+      "richtig": 0,
+      "erklaerung": "NTC = Heißleiter: mit steigender Temperatur sinkt der Widerstand.",
+      "seite": 1,
+      "id": "LF08-02-F1"
+    },
+    {
+      "frage": "Welcher Sensor liefert ohne eigene Spannungsversorgung ein Signal?",
+      "optionen": [
+        "Induktivgeber",
+        "Hallgeber",
+        "Luftmassenmesser",
+        "Gaspedalpotentiometer"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Induktivgeber erzeugt seine Spannung selbst durch Induktion.",
+      "seite": 1,
+      "id": "LF08-02-F2"
+    },
+    {
+      "frage": "Warum ist für die Prüfung eines Kurbelwellensensors ein Oszilloskop besser als ein Multimeter?",
+      "optionen": [
+        "Es zeigt den zeitlichen Verlauf, also auch Aussetzer und die Signalform",
+        "Es misst genauer in Ohm",
+        "Es ist billiger",
+        "Es kann Fehlerspeicher löschen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Multimeter mittelt. Fehlende Impulse sieht man nur im Signalverlauf.",
+      "seite": 2,
+      "id": "LF08-02-F3"
+    },
+    {
+      "frage": "Der Fehlerspeicher meldet beim Kühlmitteltemperatursensor „Signal zu hoch“. Was ist eine typische Ursache?",
+      "optionen": [
+        "Unterbrechung in der Leitung oder am Stecker",
+        "Kurzschluss gegen Masse",
+        "Motor zu warm",
+        "Zu viel Kühlmittel"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei Unterbrechung liegt am Steuergerät die volle Referenzspannung an.",
+      "seite": 3,
+      "id": "LF08-02-F4"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "id": "LF04-01",
+  "lernfeld": "LF04",
+  "titel": "Umrüsten und Nachrüsten: Was ist erlaubt?",
+  "dauerMin": 18,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion weißt du, wann die Betriebserlaubnis erlischt, welche Papiere ein Anbauteil braucht und worauf du beim Nachrüsten von Rädern, Anhängerkupplung und Zusatzverbrauchern achtest.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Kunden wünschen sich größere Felgen, eine Anhängerkupplung, LED-Zusatzscheinwerfer oder eine Rückfahrkamera. Technisch ist vieles schnell eingebaut – aber das Fahrzeug muss danach **verkehrssicher und zulassungsfähig** bleiben."
+        },
+        {
+          "typ": "text",
+          "text": "Als Werkstatt bist du mitverantwortlich: Baust du ein Teil ein, das die Betriebserlaubnis erlöschen lässt, fährt der Kunde ohne gültige Zulassung – mit Folgen für Versicherung und Haftung."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Vor jedem Umbau klären: Ist das Teil für dieses Fahrzeug zugelassen, und welche Papiere gehören dazu?"
+        }
+      ]
+    },
+    {
+      "titel": "Wann erlischt die Betriebserlaubnis?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Nach **§ 19 StVZO** erlischt die Betriebserlaubnis eines Fahrzeugs, wenn Teile verändert werden und dadurch"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "die Fahrzeugart sich ändert",
+              "erklaerung": "z. B. aus einem Pkw wird ein Lkw."
+            },
+            {
+              "begriff": "eine Gefährdung zu erwarten ist",
+              "erklaerung": "z. B. nicht freigegebene Räder, falsche Tieferlegung, ungeprüfte Beleuchtung."
+            },
+            {
+              "begriff": "Abgas- oder Geräuschverhalten schlechter wird",
+              "erklaerung": "z. B. ein nicht zugelassener Auspuff."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Bei sicherheitsrelevanten Teilen (Bremse, Lenkung, Fahrwerk, Räder, Beleuchtung) nur Teile mit gültiger Genehmigung verbauen und die Auflagen genau einhalten."
+        }
+      ]
+    },
+    {
+      "titel": "Die richtigen Papiere",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "EG-/ECE-Typgenehmigung",
+              "erklaerung": "Erkennbar am **E-Zeichen** (z. B. E1) auf dem Teil. Gilt europaweit; meist ist keine Abnahme nötig, wenn das Teil für das Fahrzeug passt."
+            },
+            {
+              "begriff": "ABE (Allgemeine Betriebserlaubnis für Teile)",
+              "erklaerung": "Das Teil ist für bestimmte Fahrzeuge freigegeben. Auflagen beachten; die ABE muss oft mitgeführt werden."
+            },
+            {
+              "begriff": "Teilegutachten",
+              "erklaerung": "Nach dem Einbau muss ein **Prüfingenieur** (z. B. TÜV, DEKRA) eine **Änderungsabnahme** machen. Je nach Teil werden danach die Fahrzeugpapiere berichtigt."
+            },
+            {
+              "begriff": "Einzelabnahme",
+              "erklaerung": "Für Teile ohne Gutachten – aufwendig und teuer."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Steht im Gutachten eine Auflage (z. B. bestimmte Reifengröße oder Radlauf bördeln), gehört sie zum Einbau dazu."
+        }
+      ]
+    },
+    {
+      "titel": "Räder und Reifen umrüsten",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Größere Felgen sind der häufigste Umrüstwunsch. Damit der **Außendurchmesser** fast gleich bleibt, muss die Reifenflanke niedriger werden: z. B. von 205/55 R16 auf 225/45 R17."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Abrollumfang",
+              "erklaerung": "Ändert er sich, zeigt der Tacho falsch an. Der Tacho darf **nie weniger** anzeigen, als tatsächlich gefahren wird."
+            },
+            {
+              "begriff": "Freigängigkeit",
+              "erklaerung": "Bei vollem Lenkeinschlag und eingefederter Achse darf der Reifen nirgends schleifen."
+            },
+            {
+              "begriff": "Last- und Geschwindigkeitsindex",
+              "erklaerung": "Müssen mindestens den Werten aus den Fahrzeugpapieren entsprechen."
+            },
+            {
+              "begriff": "Reifendruck-Kontrollsystem",
+              "erklaerung": "Sensoren umbauen oder neu anlernen."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Rechenbeispiel Abrollumfang",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "205/55 R16: Flanke 205 mm · 0,55 ≈ 113 mm. Außendurchmesser = 16 · 25,4 mm + 2 · 113 mm ≈ 632 mm."
+            },
+            {
+              "typ": "text",
+              "text": "225/45 R17: Flanke 225 mm · 0,45 ≈ 101 mm. Außendurchmesser = 17 · 25,4 mm + 2 · 101 mm ≈ 634 mm. Der Unterschied ist sehr klein – die Kombination passt."
+            },
+            {
+              "typ": "text",
+              "text": "Im **Rechentrainer** findest du unter „Reifenmaße & Abrollumfang“ beliebig viele solcher Aufgaben."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Anhängerkupplung und Zusatzverbraucher",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Anhängerkupplung",
+              "erklaerung": "Nur mit Typgenehmigung bzw. Gutachten für genau dieses Fahrzeug. Anzugsmomente aus der Einbauanleitung. Ob eine Eintragung nötig ist, hängt von Fahrzeug und Kupplung ab – Unterlagen beachten."
+            },
+            {
+              "begriff": "Elektrosatz",
+              "erklaerung": "Fahrzeugspezifische Sätze werden in das Bordnetz eingebunden; oft muss das Steuergerät **codiert** werden (z. B. für ESP-Anhängerstabilisierung und Lampenüberwachung)."
+            },
+            {
+              "begriff": "13-polige Steckdose",
+              "erklaerung": "Kontakte 1, 2 und 4 bis 8 sind die Beleuchtung (u. a. 6 = Bremslicht), 3 ist die Masse dazu, 9 Dauerplus, 10 Ladeleitung, 13 Masse für den Dauerplus."
+            },
+            {
+              "begriff": "Zusatzverbraucher",
+              "erklaerung": "Eigene **Absicherung** nahe an der Stromquelle, ausreichender **Leitungsquerschnitt**, bei hohem Strom über ein **Relais** schalten."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Leitungen nie ohne Sicherung direkt an Klemme 30 anschließen: Ein Kurzschluss kann einen Kabelbrand auslösen."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Änderungen, die eine Gefährdung erwarten lassen, lassen die Betriebserlaubnis erlöschen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "E-Zeichen oder ABE: meist ohne Abnahme. Teilegutachten: Änderungsabnahme durch den Prüfingenieur."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Zusatzverbraucher immer absichern, richtigen Querschnitt wählen und bei hohem Strom ein Relais verwenden."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Ein Kunde lässt Räder mit Teilegutachten montieren. Was ist danach nötig?",
+      "optionen": [
+        "Eine Änderungsabnahme durch einen Prüfingenieur",
+        "Nichts, das Gutachten reicht",
+        "Nur eine Probefahrt",
+        "Eine neue Zulassung beim Hersteller"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beim Teilegutachten muss der Anbau abgenommen werden. Danach werden – je nach Teil – die Papiere berichtigt.",
+      "seite": 2,
+      "id": "LF04-01-F1"
+    },
+    {
+      "frage": "Woran erkennst du ein Teil mit europäischer Typgenehmigung?",
+      "optionen": [
+        "Am E-Zeichen, z. B. „E1“",
+        "Am TÜV-Aufkleber",
+        "An der Farbe",
+        "Am CE-Zeichen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das E-Zeichen im Kreis mit Länderkennziffer zeigt die ECE-/EG-Genehmigung.",
+      "seite": 2,
+      "id": "LF04-01-F2"
+    },
+    {
+      "frage": "Nach einer Felgenumrüstung ist der Abrollumfang größer. Was zeigt der Tacho an?",
+      "optionen": [
+        "Weniger, als tatsächlich gefahren wird – das ist unzulässig",
+        "Mehr, als tatsächlich gefahren wird",
+        "Genau das Gleiche",
+        "Gar nichts mehr"
+      ],
+      "richtig": 0,
+      "erklaerung": "Pro Radumdrehung legt das Fahrzeug mehr Weg zurück, der Tacho zählt aber nur Umdrehungen. Er zeigt zu wenig an – das ist nicht erlaubt.",
+      "seite": 3,
+      "id": "LF04-01-F3"
+    },
+    {
+      "frage": "Ein Kunde möchte eine Zusatzleuchte mit 10 A direkt am Lichtschalter anschließen. Was empfiehlst du?",
+      "optionen": [
+        "Über ein Relais schalten, eigene Sicherung, passender Querschnitt",
+        "Direkt an den Lichtschalter, das hält er aus",
+        "Ohne Sicherung an Klemme 30",
+        "Eine dünnere Leitung, die schmilzt im Notfall"
+      ],
+      "richtig": 0,
+      "erklaerung": "Schalter sind für kleine Ströme ausgelegt. Hohe Ströme schaltet ein Relais; die Leitung wird abgesichert.",
+      "seite": 4,
+      "id": "LF04-01-F4"
+    }
+  ]
+}

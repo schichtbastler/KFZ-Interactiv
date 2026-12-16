@@ -1,0 +1,280 @@
+{
+  "id": "LF06-01",
+  "lernfeld": "LF06",
+  "titel": "Die Starterbatterie prüfen",
+  "dauerMin": 20,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kannst du den Ladezustand einer Batterie bestimmen, einen Batterietest auswerten, Ruhestrom messen und sicher an der Batterie arbeiten.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Montagmorgen, der Wagen springt nicht an. **Batterie leer** – aber warum? Ist sie alt? Wird sie nicht geladen? Zieht etwas über Nacht Strom?"
+        },
+        {
+          "typ": "text",
+          "text": "Diese drei Fragen klärst du mit drei Prüfungen: **Ladezustand**, **Startfähigkeit** und **Ruhestrom**."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Eine neue Batterie einzubauen, ohne die Ursache zu kennen, ist keine Reparatur."
+        }
+      ]
+    },
+    {
+      "titel": "Sicher an der Batterie arbeiten",
+      "bloecke": [
+        {
+          "typ": "sicherheit",
+          "text": "Batterien enthalten **Schwefelsäure** und können beim Laden **Knallgas** (Wasserstoff + Sauerstoff) bilden. Schutzbrille und Handschuhe tragen, kein Feuer, keine Funken, gut lüften."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Abklemmen",
+              "erklaerung": "Erst **Minus**, dann Plus. Rutscht der Schlüssel am Pluspol ab und berührt die Karosserie, gibt es so keinen Kurzschluss."
+            },
+            {
+              "begriff": "Anklemmen",
+              "erklaerung": "Erst **Plus**, dann Minus."
+            },
+            {
+              "begriff": "Vor dem Abklemmen",
+              "erklaerung": "Herstellervorgaben beachten: Radiocode, Fensterheber-Anlernen, Batteriesensor. Oft ist ein Erhaltungsgerät sinnvoll."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Abklemmen: Minus zuerst. Anklemmen: Minus zuletzt."
+        }
+      ]
+    },
+    {
+      "titel": "Ladezustand über die Ruhespannung",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "batterie-ruhespannung.svg",
+          "alt": "Ruhespannung und Ladezustand: 12,7 V entsprechen etwa 100 %, 12,5 V 75 %, 12,3 V 50 %, 12,1 V 25 %, 11,9 V und weniger bedeuten leer."
+        },
+        {
+          "typ": "text",
+          "text": "Die **Ruhespannung** misst du mit dem Multimeter direkt an den Polen – aber erst, wenn die Batterie einige Stunden nicht geladen oder belastet wurde. Direkt nach der Fahrt ist der Wert durch die Oberflächenladung zu hoch."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Unter ca. 12,4 V sollte die Batterie geladen werden, bevor du weiter prüfst."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum sagt die Spannung so wenig über den Zustand aus?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Eine alte Batterie kann im Ruhezustand 12,6 V zeigen – und trotzdem beim Starten zusammenbrechen, weil ihr Innenwiderstand gestiegen ist."
+            },
+            {
+              "typ": "text",
+              "text": "Deshalb prüft man die **Startfähigkeit** zusätzlich mit einem Batterietester, der die Batterie belastet bzw. ihren Innenwiderstand misst."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Batterietest und Batterietypen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kälteprüfstrom (CCA / EN)",
+              "erklaerung": "Steht auf der Batterie, z. B. 680 A (EN). Der Tester vergleicht den gemessenen Wert damit."
+            },
+            {
+              "begriff": "Testergebnis",
+              "erklaerung": "Typisch: „gut“, „gut – laden“, „laden und erneut prüfen“, „ersetzen“."
+            },
+            {
+              "begriff": "Startspannung",
+              "erklaerung": "Beim Starten sollte die Spannung nicht unter ca. 9,6 V einbrechen (Richtwert bei Raumtemperatur)."
+            },
+            {
+              "begriff": "EFB / AGM",
+              "erklaerung": "Batterien für Start-Stopp-Fahrzeuge. Nur gleichwertig ersetzen, sonst Funktionsstörungen."
+            },
+            {
+              "begriff": "Batteriesensor",
+              "erklaerung": "Sitzt am Minuspol. Nach dem Tausch muss die neue Batterie oft per Diagnosegerät **angemeldet** werden."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Start-Stopp-Fahrzeug: AGM nur durch AGM ersetzen und die Batterie im Steuergerät anlernen."
+        }
+      ]
+    },
+    {
+      "titel": "Ruhestrom messen",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ist die Batterie gut, wird aber immer wieder leer, zieht etwas bei abgestelltem Fahrzeug zu viel Strom: ein **erhöhter Ruhestrom**."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "So misst du den Ruhestrom",
+          "schritte": [
+            "Fahrzeug abschließen bzw. Ruhezustand herstellen, Motorhaube/Türen nach Vorgabe schließen (Kontakte überbrücken).",
+            "Warten, bis alle Steuergeräte „eingeschlafen“ sind – je nach Fahrzeug **mehrere Minuten bis über eine halbe Stunde**.",
+            "Am einfachsten: Strommesszange um die Minusleitung. Alternativ Amperemeter in Reihe in die Minusleitung (ohne Unterbrechung des Stromkreises anklemmen!).",
+            "Wert ablesen: typisch sind wenige bis einige zehn Milliampere – den genauen Grenzwert gibt der Hersteller an.",
+            "Ist der Wert zu hoch: Stromkreis eingrenzen. Am schonendsten misst du den **Spannungsfall über jede Sicherung**, ohne sie zu ziehen – wo Strom fließt, ist ein kleiner Spannungsfall messbar. Alternativ Sicherungen einzeln ziehen und beobachten, wann der Strom fällt; dabei können aber Steuergeräte aufwachen."
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum das Warten so wichtig ist",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Moderne Fahrzeuge haben dutzende Steuergeräte, die nach dem Abstellen noch nachlaufen (Kommunikation, Lüfter, Komfortfunktionen). In dieser Zeit fließen oft mehrere hundert Milliampere."
+            },
+            {
+              "typ": "text",
+              "text": "Misst du zu früh, hältst du ein normales Fahrzeug für fehlerhaft. Wird der Stromkreis während der Messung unterbrochen, wachen Steuergeräte auf – und das Warten beginnt von vorn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Laden und Fremdstarten",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Laden",
+              "erklaerung": "Ladegerät passend zum Batterietyp (AGM/EFB/Nass) wählen. Erst Klemmen anschließen, dann Ladegerät einschalten."
+            },
+            {
+              "begriff": "Fremdstarten: Reihenfolge",
+              "erklaerung": "1. Rotes Kabel an Plus der leeren Batterie, 2. an Plus der Spenderbatterie, 3. schwarzes Kabel an Minus der Spenderbatterie, 4. an einen Massepunkt des Pannenfahrzeugs **entfernt von der Batterie**."
+            },
+            {
+              "begriff": "Abklemmen nach dem Start",
+              "erklaerung": "In umgekehrter Reihenfolge."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Den letzten Anschluss nie direkt am Minuspol der leeren Batterie machen: Dort kann sich Knallgas sammeln, und beim Anklemmen entsteht ein Funke."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Ruhespannung zeigt den Ladezustand, der Batterietester die Startfähigkeit."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Batterie immer wieder leer trotz guter Batterie: Ruhestrom messen – nach dem Einschlafen der Steuergeräte."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Abklemmen Minus zuerst, anklemmen Minus zuletzt."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "In welcher Reihenfolge klemmst du die Batterie ab?",
+      "optionen": [
+        "Erst Minus, dann Plus",
+        "Erst Plus, dann Minus",
+        "Beide gleichzeitig",
+        "Egal"
+      ],
+      "richtig": 0,
+      "erklaerung": "Erst Minus: Rutscht das Werkzeug danach am Pluspol gegen die Karosserie, entsteht kein Kurzschluss mehr.",
+      "seite": 1,
+      "id": "LF06-01-F1"
+    },
+    {
+      "frage": "Eine ausgeruhte Batterie zeigt 12,3 V. Wie ist ihr Ladezustand ungefähr?",
+      "optionen": [
+        "Etwa 50 %",
+        "Etwa 100 %",
+        "Etwa 90 %",
+        "Völlig leer"
+      ],
+      "richtig": 0,
+      "erklaerung": "Nach der Richtwerttabelle entsprechen 12,3 V etwa 50 % Ladung. Die Batterie sollte vor weiteren Prüfungen geladen werden.",
+      "seite": 2,
+      "id": "LF06-01-F2"
+    },
+    {
+      "frage": "Warum misst du die Ruhespannung nicht direkt nach einer Fahrt?",
+      "optionen": [
+        "Die Oberflächenladung verfälscht den Wert nach oben",
+        "Weil die Batterie dann zu heiß zum Anfassen ist",
+        "Weil das Multimeter dann ungenau misst",
+        "Weil die Spannung dann immer 0 V ist"
+      ],
+      "richtig": 0,
+      "erklaerung": "Nach dem Laden durch den Generator ist die Spannung kurzzeitig erhöht. Erst nach einigen Stunden Ruhe zeigt sie den echten Ladezustand.",
+      "seite": 2,
+      "id": "LF06-01-F3"
+    },
+    {
+      "frage": "Ein Fahrzeug hat ständig eine leere Batterie, der Batterietest ist aber „gut“. Was prüfst du als Nächstes?",
+      "optionen": [
+        "Den Ruhestrom bei abgestelltem Fahrzeug",
+        "Den Reifendruck",
+        "Die Bremsflüssigkeit",
+        "Die Kälteprüfstrom-Angabe auf dem Etikett"
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine gute Batterie, die trotzdem leer wird, deutet auf einen Verbraucher hin, der im Ruhezustand Strom zieht.",
+      "seite": 4,
+      "id": "LF06-01-F4"
+    },
+    {
+      "frage": "Wann darfst du den Ruhestrom ablesen?",
+      "optionen": [
+        "Wenn alle Steuergeräte eingeschlafen sind",
+        "Sofort nach dem Abschließen",
+        "Bei laufendem Motor",
+        "Bei eingeschalteter Zündung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Steuergeräte laufen nach dem Abstellen noch nach. Erst im Schlafmodus zeigt die Messung den echten Ruhestrom.",
+      "seite": 4,
+      "id": "LF06-01-F5"
+    },
+    {
+      "frage": "Wo schließt du beim Fremdstarten das letzte (schwarze) Kabel an?",
+      "optionen": [
+        "An einem Massepunkt des Pannenfahrzeugs, entfernt von der Batterie",
+        "Direkt am Minuspol der leeren Batterie",
+        "Am Pluspol der Spenderbatterie",
+        "An der Klemme 15"
+      ],
+      "richtig": 0,
+      "erklaerung": "An der Batterie kann sich Knallgas sammeln. Der Funke beim letzten Anklemmen soll weit entfernt entstehen.",
+      "seite": 5,
+      "id": "LF06-01-F6"
+    }
+  ]
+}

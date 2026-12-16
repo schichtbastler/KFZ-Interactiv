@@ -1,0 +1,260 @@
+{
+  "id": "BB01-01",
+  "lernfeld": "BB01",
+  "titel": "Ausbildungsvertrag, Rechte und Pflichten",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kennst du die wichtigsten Regeln deiner Ausbildung: was im Vertrag steht, was du darfst und musst und was dein Betrieb dir schuldet.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Deine Ausbildung ist **dual**: Du lernst im **Betrieb** und in der **Berufsschule**. Dazu kommen überbetriebliche Lehrgänge (ÜLU) im Bildungszentrum der Handwerkskammer."
+        },
+        {
+          "typ": "text",
+          "text": "Die Spielregeln stehen im **Berufsbildungsgesetz (BBiG)**, in der **Ausbildungsverordnung** für Kfz-Mechatroniker und in deinem **Ausbildungsvertrag**. Für Handwerksberufe gilt außerdem die **Handwerksordnung (HwO)**."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Zuständige Stelle",
+              "erklaerung": "Für dich die **Handwerkskammer Halle (Saale)**. Sie trägt deinen Vertrag ein, berät bei Problemen (Ausbildungsberater) und organisiert die Gesellenprüfung."
+            },
+            {
+              "begriff": "Ausbildungsrahmenplan",
+              "erklaerung": "Legt fest, was der Betrieb dir in welcher Zeit beibringen muss."
+            },
+            {
+              "begriff": "Rahmenlehrplan",
+              "erklaerung": "Legt die Lernfelder der Berufsschule fest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Der Ausbildungsvertrag",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Der Vertrag wird **vor Beginn** der Ausbildung schriftlich abgeschlossen. Bei Minderjährigen unterschreiben auch die Eltern."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Inhalt",
+              "erklaerung": "Beruf, Beginn und Dauer, Probezeit, Ausbildungsort und überbetriebliche Maßnahmen, tägliche Arbeitszeit, Vergütung, Urlaub, Kündigungsvoraussetzungen."
+            },
+            {
+              "begriff": "Probezeit",
+              "erklaerung": "Mindestens 1, höchstens **4 Monate** (§ 20 BBiG). In dieser Zeit können beide Seiten **jederzeit ohne Frist** schriftlich kündigen."
+            },
+            {
+              "begriff": "Nach der Probezeit",
+              "erklaerung": "Der Betrieb kann nur noch aus **wichtigem Grund** fristlos kündigen. Du kannst mit **4 Wochen Frist** kündigen, wenn du die Ausbildung aufgibst oder einen anderen Beruf lernen willst – schriftlich und mit Grund (§ 22 BBiG)."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Kündigung in der Ausbildung immer schriftlich – eine Nachricht per Messenger reicht nicht."
+        }
+      ]
+    },
+    {
+      "titel": "Pflichten des Betriebs",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Ausbilden",
+              "erklaerung": "Dir alles vermitteln, was du für den Beruf brauchst – planmäßig und durch geeignete Ausbilder."
+            },
+            {
+              "begriff": "Ausbildungsmittel",
+              "erklaerung": "Werkzeug, Material und Fachliteratur, die für Ausbildung und Prüfung nötig sind, **kostenlos** stellen (§ 14 BBiG)."
+            },
+            {
+              "begriff": "Freistellen",
+              "erklaerung": "Für Berufsschule, überbetriebliche Lehrgänge und Prüfungen (§ 15 BBiG)."
+            },
+            {
+              "begriff": "Nur ausbildungsbezogene Aufgaben",
+              "erklaerung": "Du darfst nur Arbeiten bekommen, die dem Ausbildungszweck dienen. Dauerhaft nur Autos waschen oder Reifen einlagern ist nicht erlaubt."
+            },
+            {
+              "begriff": "Vergütung",
+              "erklaerung": "Angemessen, steigt mit jedem Ausbildungsjahr, spätestens am letzten Arbeitstag des Monats gezahlt (§§ 17, 18 BBiG)."
+            },
+            {
+              "begriff": "Zeugnis",
+              "erklaerung": "Am Ende ein schriftliches Ausbildungszeugnis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deine Pflichten",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Lernpflicht",
+              "erklaerung": "Dich bemühen, die Fertigkeiten und Kenntnisse zu erwerben."
+            },
+            {
+              "begriff": "Berufsschule",
+              "erklaerung": "Am Unterricht und an Prüfungen teilnehmen."
+            },
+            {
+              "begriff": "Weisungen",
+              "erklaerung": "Anweisungen im Rahmen der Ausbildung befolgen."
+            },
+            {
+              "begriff": "Ordnung",
+              "erklaerung": "Betriebsordnung beachten, Werkzeug und Einrichtungen pfleglich behandeln."
+            },
+            {
+              "begriff": "Schweigepflicht",
+              "erklaerung": "Über Betriebs- und Geschäftsgeheimnisse schweigen – z. B. Kundendaten oder Preise."
+            },
+            {
+              "begriff": "Ausbildungsnachweis",
+              "erklaerung": "Das **Berichtsheft** regelmäßig führen. Ohne geführten Nachweis keine Zulassung zur Gesellenprüfung."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Das Berichtsheft darfst du während der Arbeitszeit schreiben. Der Ausbilder muss es regelmäßig ansehen und abzeichnen."
+        }
+      ]
+    },
+    {
+      "titel": "Jugendarbeitsschutz",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bist du **unter 18**, gilt zusätzlich das **Jugendarbeitsschutzgesetz (JArbSchG)**."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Arbeitszeit",
+              "erklaerung": "Höchstens 8 Stunden am Tag und 40 Stunden in der Woche."
+            },
+            {
+              "begriff": "Berufsschule",
+              "erklaerung": "An einem Berufsschultag mit mehr als 5 Unterrichtsstunden (einmal pro Woche) darfst du danach nicht mehr im Betrieb beschäftigt werden."
+            },
+            {
+              "begriff": "Urlaub",
+              "erklaerung": "Mindestens 30 Werktage (noch nicht 16 zu Beginn des Kalenderjahres), 27 (noch nicht 17), 25 (noch nicht 18)."
+            },
+            {
+              "begriff": "Pausen",
+              "erklaerung": "Bei mehr als 4,5 bis 6 Stunden Arbeit 30 Minuten, bei mehr als 6 Stunden 60 Minuten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Die Gesellenprüfung",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Deine Prüfung ist **gestreckt**: Teil 1 vor Ende des 2. Ausbildungsjahres, Teil 2 am Ende der Ausbildung. Beide Teile zählen für das Endergebnis."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Teil 1 – Serviceauftrag",
+              "erklaerung": "35 % der Gesamtnote. Praktische Arbeitsaufgabe mit Fachgespräch und eine schriftliche Prüfung."
+            },
+            {
+              "begriff": "Teil 2",
+              "erklaerung": "Kundenauftrag (35 %) sowie schriftlich Kfz- und Instandhaltungstechnik, Diagnosetechnik und Wirtschafts- und Sozialkunde (je 10 %)."
+            },
+            {
+              "begriff": "Nicht bestanden?",
+              "erklaerung": "Die Prüfung kann **zweimal wiederholt** werden. Auf deinen Wunsch verlängert sich die Ausbildung bis zur nächsten Wiederholungsprüfung, höchstens um ein Jahr."
+            },
+            {
+              "begriff": "Vorzeitig bestanden",
+              "erklaerung": "Die Ausbildung endet mit der Bekanntgabe des Ergebnisses."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Probleme in der Ausbildung? Erster Ansprechpartner ist dein Ausbilder. Hilft das nicht: der Ausbildungsberater der Handwerkskammer."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Wie lang darf die Probezeit in der Ausbildung höchstens sein?",
+      "optionen": [
+        "4 Monate",
+        "6 Monate",
+        "3 Wochen",
+        "12 Monate"
+      ],
+      "richtig": 0,
+      "erklaerung": "§ 20 BBiG: mindestens 1, höchstens 4 Monate.",
+      "seite": 1,
+      "id": "BB01-01-F1"
+    },
+    {
+      "frage": "Wer bezahlt Werkzeug und Fachbücher, die du für die Ausbildung brauchst?",
+      "optionen": [
+        "Der Ausbildungsbetrieb",
+        "Du selbst",
+        "Die Berufsschule",
+        "Deine Eltern"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ausbildungsmittel stellt der Betrieb kostenlos (§ 14 BBiG).",
+      "seite": 2,
+      "id": "BB01-01-F2"
+    },
+    {
+      "frage": "Warum ist das Berichtsheft so wichtig?",
+      "optionen": [
+        "Ohne geführten Ausbildungsnachweis gibt es keine Zulassung zur Gesellenprüfung",
+        "Es ersetzt die Berufsschule",
+        "Es ist nur ein Tagebuch für dich",
+        "Es wird nur bei Streit gebraucht"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Ausbildungsnachweis ist Zulassungsvoraussetzung.",
+      "seite": 3,
+      "id": "BB01-01-F3"
+    },
+    {
+      "frage": "Du bist 17 und hast heute 6 Stunden Berufsschule. Musst du danach noch in den Betrieb?",
+      "optionen": [
+        "Nein – einmal pro Woche ist nach mehr als 5 Unterrichtsstunden Schluss",
+        "Ja, für den Rest der Arbeitszeit",
+        "Nur wenn der Chef es sagt",
+        "Ja, aber nur 2 Stunden"
+      ],
+      "richtig": 0,
+      "erklaerung": "So regelt es das Jugendarbeitsschutzgesetz für Minderjährige.",
+      "seite": 4,
+      "id": "BB01-01-F4"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "LF12-02",
+  "lernfeld": "LF12",
+  "titel": "Die Abgasuntersuchung (AU)",
+  "dauerMin": 16,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kennst du den Ablauf der Abgasuntersuchung bei Otto- und Dieselmotoren, weißt, was gemessen wird, und kannst typische Ursachen für eine nicht bestandene AU nennen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die **Abgasuntersuchung** ist Teil der Hauptuntersuchung. Sie prüft, ob die Abgasreinigung des Fahrzeugs noch richtig arbeitet."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Wer darf sie machen?",
+              "erklaerung": "Die Prüforganisation selbst oder eine dafür **anerkannte Werkstatt** mit geschultem Personal und geprüften Messgeräten."
+            },
+            {
+              "begriff": "Zeitlicher Abstand",
+              "erklaerung": "Macht die Werkstatt die AU vorab, darf sie bei der HU höchstens einen Monat zurückliegen."
+            },
+            {
+              "begriff": "Zwei Prüfwege",
+              "erklaerung": "**OBD**: Fehlerspeicher und Bereitschaft der Abgassysteme auslesen. **Endrohrmessung**: Abgas mit der Sonde messen. Heute gehört bei allen Fahrzeugen die Endrohrmessung dazu."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Abgase enthalten giftiges Kohlenmonoxid (CO). Motor in der Halle nur mit angeschlossener **Abgasabsaugung** laufen lassen."
+        }
+      ]
+    },
+    {
+      "titel": "Ablauf beim Ottomotor",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "AU Otto mit Katalysator",
+          "schritte": [
+            "Fahrzeugdaten aufrufen (Sollwerte aus der Datenbank des AU-Geräts).",
+            "**Sichtprüfung**: Abgasanlage vollständig und dicht, Katalysator vorhanden, Motorkontrollleuchte funktioniert.",
+            "Motor auf **Betriebstemperatur** bringen (Öltemperatur nach Vorgabe), Drehzahl- und Temperaturfühler anschließen.",
+            "**OBD**: Fehlerspeicher lesen, Bereitschaftscodes (Readiness) prüfen.",
+            "**Endrohrmessung**: CO und **Lambda** bei erhöhter Leerlaufdrehzahl, CO auch im Leerlauf.",
+            "Messwerte mit Sollwerten vergleichen, Nachweis ausdrucken."
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Lambda λ",
+              "erklaerung": "Verhältnis tatsächliche Luftmenge zu theoretisch nötiger Luftmenge. Beim geregelten Kat muss λ sehr nah bei **1** liegen."
+            },
+            {
+              "begriff": "CO",
+              "erklaerung": "Kohlenmonoxid – entsteht bei Luftmangel (fettes Gemisch)."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Falschluft vor der Lambdasonde verfälscht die Regelung und die Messung. Undichte Abgasanlage zuerst beheben."
+        }
+      ]
+    },
+    {
+      "titel": "Ablauf beim Dieselmotor",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Trübungsmessung",
+              "erklaerung": "Bei älteren Dieseln: Motor wird im Leerlauf schnell voll beschleunigt (**freie Beschleunigung**), das Gerät misst die Abgastrübung."
+            },
+            {
+              "begriff": "Partikelanzahl (PN)",
+              "erklaerung": "Seit Juli 2023 bei Dieseln ab **Euro 6**: Gezählt wird die Anzahl feinster Rußpartikel im Leerlauf. Grenzwert **250 000 Partikel pro cm³**."
+            },
+            {
+              "begriff": "Warum PN?",
+              "erklaerung": "Moderne Partikelfilter halten fast alles zurück. Ein Riss im Filter fällt bei der Trübungsmessung kaum auf, bei der Partikelzählung schon."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Vor der freien Beschleunigung Motorzustand prüfen: Ölstand, Zahnriemen laut Wartungsplan, keine auffälligen Geräusche. Vollgas ohne Last belastet den Motor stark – im Zweifel mit dem Meister abstimmen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Diesel ab Euro 6: Partikel werden gezählt. Ein defekter Partikelfilter fällt durch."
+        }
+      ]
+    },
+    {
+      "titel": "Durchgefallen – woran liegt's?",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Lambdasonde",
+              "erklaerung": "Alt, verschmutzt oder träge: Gemisch wird schlecht geregelt."
+            },
+            {
+              "begriff": "Katalysator",
+              "erklaerung": "Beschädigt oder gealtert: CO zu hoch, Diagnose meldet Kat-Wirkungsgrad."
+            },
+            {
+              "begriff": "Zündaussetzer",
+              "erklaerung": "Unverbranntes Gemisch belastet und schädigt den Kat."
+            },
+            {
+              "begriff": "Undichte Abgasanlage",
+              "erklaerung": "Falschluft vor der Sonde, verfälschte Werte."
+            },
+            {
+              "begriff": "Partikelfilter",
+              "erklaerung": "Riss oder Ausbrennen: PN-Wert viel zu hoch."
+            },
+            {
+              "begriff": "Fehlerspeicher",
+              "erklaerung": "Abgasrelevante Fehler oder fehlende Readiness – oft nach Batterieabklemmen oder Fehlerlöschen."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum ist die Readiness nach dem Fehlerlöschen weg?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Das Steuergerät überwacht Kat, Lambdasonden und andere Systeme nur unter bestimmten Fahrbedingungen. Nach dem Löschen müssen diese Tests erst wieder durchlaufen – meist durch eine Fahrt nach Vorgabe. Fehler kurz vor der AU zu löschen, hilft also nicht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "AU = Sichtprüfung, OBD und Endrohrmessung – nur mit Abgasabsaugung."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Otto: CO und Lambda nahe 1. Diesel ab Euro 6: Partikelanzahl, Grenzwert 250 000 pro cm³."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Erst Ursachen beheben, dann messen. Fehler löschen ersetzt keine Reparatur."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Welcher Wert muss beim Ottomotor mit geregeltem Katalysator sehr nah bei 1 liegen?",
+      "optionen": [
+        "Lambda",
+        "Der CO-Gehalt in Prozent",
+        "Die Abgastemperatur in °C",
+        "Die Trübung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der geregelte Katalysator arbeitet nur bei λ ≈ 1 optimal.",
+      "seite": 1,
+      "id": "LF12-02-F1"
+    },
+    {
+      "frage": "Was wird seit Juli 2023 bei Dieselfahrzeugen ab Euro 6 bei der AU gemessen?",
+      "optionen": [
+        "Die Partikelanzahl im Abgas",
+        "Nur der Fehlerspeicher",
+        "Der Lambdawert bei Volllast",
+        "Der Kraftstoffverbrauch"
+      ],
+      "richtig": 0,
+      "erklaerung": "Für Euro-6-Diesel wird die Partikelanzahl gezählt, Grenzwert 250 000 Partikel pro cm³.",
+      "seite": 2,
+      "id": "LF12-02-F2"
+    },
+    {
+      "frage": "Ein Kollege löscht kurz vor der AU den Fehlerspeicher. Warum ist das keine gute Idee?",
+      "optionen": [
+        "Die Bereitschaftscodes (Readiness) sind danach nicht gesetzt, die OBD-Prüfung scheitert trotzdem",
+        "Weil dann der Motor nicht mehr anspringt",
+        "Weil das AU-Gerät dann keine Sollwerte findet",
+        "Das ist eine gute Idee, so besteht das Auto sicher"
+      ],
+      "richtig": 0,
+      "erklaerung": "Nach dem Löschen müssen die Überwachungstests erst wieder durchlaufen. Und der Fehler selbst ist ja nicht behoben.",
+      "seite": 3,
+      "id": "LF12-02-F3"
+    },
+    {
+      "frage": "Warum muss bei der AU in der Halle die Abgasabsaugung angeschlossen sein?",
+      "optionen": [
+        "Abgase enthalten giftiges Kohlenmonoxid",
+        "Damit der Motor schneller warm wird",
+        "Weil das Messgerät sonst nicht misst",
+        "Damit der Partikelfilter regeneriert"
+      ],
+      "richtig": 0,
+      "erklaerung": "CO ist farb- und geruchlos und schon in geringer Menge gefährlich.",
+      "seite": 0,
+      "id": "LF12-02-F4"
+    }
+  ]
+}

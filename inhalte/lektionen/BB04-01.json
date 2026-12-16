@@ -1,0 +1,184 @@
+{
+  "id": "BB04-01",
+  "lernfeld": "BB04",
+  "titel": "Vom Kundengespräch bis zur Rechnung",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kennst du den Weg eines Auftrags durch die Werkstatt, die rechtlichen Grundlagen und weißt, wie du mit Kunden sprichst und Qualität sicherst.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Kunden bringen nicht einfach ein Auto, sie bringen ein **Problem** und **Vertrauen**. Fachlich gute Arbeit allein reicht nicht – der Kunde muss verstehen, was gemacht wurde und warum."
+        },
+        {
+          "typ": "text",
+          "text": "Auch in der Prüfung zählt das: Im **Fachgespräch** und beim **Kundenauftrag** in Teil 2 musst du dein Vorgehen erklären und dokumentieren."
+        }
+      ]
+    },
+    {
+      "titel": "Der Weg eines Auftrags",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "Von der Annahme bis zur Übergabe",
+          "schritte": [
+            "**Annahme:** Beanstandung genau aufnehmen, am besten mit dem Kunden am Fahrzeug. Vorschäden notieren.",
+            "**Auftrag:** Schriftlicher Werkstattauftrag mit Kundendaten, Fahrzeugdaten, Kilometerstand, Arbeiten und Unterschrift.",
+            "**Arbeit:** Nach Herstellervorgaben, mit Messwerten. Zusätzliche Mängel? **Vor** weiteren Arbeiten den Kunden anrufen.",
+            "**Endkontrolle:** Funktionsprüfung, Probefahrt, Sauberkeit (Schutzbezüge entfernen).",
+            "**Dokumentation und Rechnung:** Was wurde festgestellt, was gemacht, welche Teile.",
+            "**Übergabe:** Arbeiten erklären, Altteile anbieten, Fragen beantworten."
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Zusatzarbeiten nur nach Rücksprache mit dem Kunden – sonst muss er sie unter Umständen nicht bezahlen."
+        }
+      ]
+    },
+    {
+      "titel": "Rechtliche Grundlagen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Werkvertrag",
+              "erklaerung": "Eine Reparatur ist in der Regel ein **Werkvertrag** (§ 631 BGB): Die Werkstatt schuldet den **Erfolg**, also die funktionierende Reparatur."
+            },
+            {
+              "begriff": "Kostenvoranschlag",
+              "erklaerung": "Eine Schätzung der Kosten. Wird absehbar, dass er wesentlich überschritten wird, muss die Werkstatt den Kunden **sofort informieren**."
+            },
+            {
+              "begriff": "Gewährleistung",
+              "erklaerung": "Bei Mängeln an der Reparatur hat der Kunde Ansprüche, in der Regel **2 Jahre** ab Abnahme. Zuerst darf die Werkstatt nachbessern."
+            },
+            {
+              "begriff": "Werkunternehmerpfandrecht",
+              "erklaerung": "Bis die Rechnung bezahlt ist, darf die Werkstatt das Fahrzeug zurückbehalten (§ 647 BGB)."
+            },
+            {
+              "begriff": "Datenschutz",
+              "erklaerung": "Kundendaten, Fahrzeugdaten und Fahrzeugspeicher sind vertraulich. Nur für den Auftrag verwenden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mit Kunden sprechen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Zuhören",
+              "erklaerung": "Den Kunden ausreden lassen und nachfragen: Wann tritt es auf? Warm oder kalt? Seit wann?"
+            },
+            {
+              "begriff": "Verständlich erklären",
+              "erklaerung": "Fachbegriffe übersetzen: nicht „Übergangswiderstand am Massepunkt“, sondern „eine verrostete Verbindung, durch die zu wenig Strom fließt“."
+            },
+            {
+              "begriff": "Ehrlich bleiben",
+              "erklaerung": "Nichts versprechen, was nicht sicher ist. Lieber „Ich prüfe das und rufe Sie bis 14 Uhr an“."
+            },
+            {
+              "begriff": "Freundlich bei Beschwerden",
+              "erklaerung": "Ruhig bleiben, nicht rechtfertigen, Problem aufnehmen und an den Verantwortlichen weitergeben."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Der Kunde bewertet die Werkstatt auch daran, ob sein Auto sauber zurückkommt."
+        }
+      ]
+    },
+    {
+      "titel": "Qualität sichern",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Herstellervorgaben",
+              "erklaerung": "Anzugsmomente, Füllmengen, Spezifikationen – immer nachschlagen, nicht schätzen."
+            },
+            {
+              "begriff": "Messwerte dokumentieren",
+              "erklaerung": "Mit Soll- und Istwert. So ist die Arbeit nachvollziehbar und du bist abgesichert."
+            },
+            {
+              "begriff": "Vier-Augen-Prinzip",
+              "erklaerung": "Sicherheitsrelevante Arbeiten (Bremse, Lenkung, Räder) von einer zweiten Person kontrollieren lassen."
+            },
+            {
+              "begriff": "Prüfmittel",
+              "erklaerung": "Drehmomentschlüssel und Messgeräte regelmäßig prüfen bzw. kalibrieren lassen."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Welcher Vertrag entsteht meist bei einem Reparaturauftrag?",
+      "optionen": [
+        "Werkvertrag",
+        "Kaufvertrag",
+        "Mietvertrag",
+        "Arbeitsvertrag"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beim Werkvertrag schuldet die Werkstatt den Erfolg der Arbeit.",
+      "seite": 2,
+      "id": "BB04-01-F1"
+    },
+    {
+      "frage": "Bei der Inspektion findest du verschlissene Bremsbeläge, die nicht im Auftrag stehen. Was tust du?",
+      "optionen": [
+        "Kunden informieren und erst nach seiner Zustimmung erneuern",
+        "Sofort erneuern, ist ja sicherheitsrelevant",
+        "Nichts sagen",
+        "Auf die Rechnung schreiben, ohne zu tauschen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Zusatzarbeiten immer erst nach Rücksprache. Den Mangel trotzdem dokumentieren und auf die Gefahr hinweisen.",
+      "seite": 1,
+      "id": "BB04-01-F2"
+    },
+    {
+      "frage": "Wie erklärst du einem Kunden am besten einen Massefehler?",
+      "optionen": [
+        "Mit einfachen Worten, z. B. „eine verrostete Verbindung, durch die zu wenig Strom fließt“",
+        "Mit möglichst vielen Fachbegriffen",
+        "Gar nicht, das versteht er sowieso nicht",
+        "Indem du auf den Schaltplan zeigst"
+      ],
+      "richtig": 0,
+      "erklaerung": "Fachlich richtig und verständlich – das schafft Vertrauen.",
+      "seite": 3,
+      "id": "BB04-01-F3"
+    },
+    {
+      "frage": "Warum werden Messwerte auf dem Auftrag dokumentiert?",
+      "optionen": [
+        "Die Arbeit wird nachvollziehbar und die Werkstatt ist abgesichert",
+        "Weil der Platz sonst leer wäre",
+        "Nur für die Statistik",
+        "Damit der Kunde mehr bezahlt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Dokumentation ist Teil der Qualitätssicherung – auch in der Prüfung.",
+      "seite": 4,
+      "id": "BB04-01-F4"
+    }
+  ]
+}

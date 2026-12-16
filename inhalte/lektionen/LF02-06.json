@@ -1,0 +1,237 @@
+{
+  "id": "LF02-06",
+  "lernfeld": "LF02",
+  "titel": "Bremse warten: Bremsflüssigkeit, Trommelbremse, Handbremse",
+  "dauerMin": 20,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kannst du Bremsflüssigkeit wechseln und die Bremse entlüften, kennst Aufbau und Wartung der Trommelbremse und weißt, worauf es bei der Feststellbremse ankommt.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Zur Bremsmechanik in der Prüfung Teil 1 gehört mehr als Beläge und Scheiben: Bremsflüssigkeit wechseln, Bremse entlüften, Trommelbremse prüfen und die Feststellbremse einstellen."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "An der Bremse gibt es keine „kleinen“ Fehler. Nach jeder Arbeit: Druckpunkt prüfen, Dichtheit prüfen, Probefahrt."
+        }
+      ]
+    },
+    {
+      "titel": "Bremsflüssigkeit wechseln",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bremsflüssigkeit nimmt Wasser auf, ihr Siedepunkt sinkt. Deshalb wird sie nach Herstellervorgabe gewechselt – meist nach Zeit."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Bremsflüssigkeit wechseln mit Befüll- und Entlüftungsgerät",
+          "schritte": [
+            "Nur die **vorgeschriebene** Bremsflüssigkeit aus einem **verschlossenen** Gebinde verwenden.",
+            "Gerät am Ausgleichsbehälter anschließen, Druck nach Gerätevorgabe einstellen.",
+            "Entlüftungsventile in der **vom Hersteller vorgeschriebenen Reihenfolge** öffnen – häufig beginnt man am Rad, das am weitesten vom Hauptbremszylinder entfernt ist.",
+            "Am Ventil einen Schlauch in eine Auffangflasche führen. Ablassen, bis **klare, blasenfreie** neue Flüssigkeit austritt, dann Ventil schließen.",
+            "Gerät abbauen, Flüssigkeitsstand einstellen, Ventile mit Drehmoment anziehen, Staubkappen aufsetzen.",
+            "Pedal prüfen: fester Druckpunkt, Pedal darf nicht langsam durchsinken. Dichtheitsprüfung und Probefahrt."
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Fahrzeuge mit ABS/ESP",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Bei manchen Fahrzeugen muss die Hydraulikeinheit beim Entlüften mit dem **Diagnosegerät** angesteuert werden, z. B. nach dem Öffnen des Bremssystems oder wenn Luft in die Einheit gelangt ist. Die Herstellervorgabe entscheidet."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Bremsflüssigkeit ist gesundheitsschädlich und greift Lack an. Spritzer sofort mit Wasser abwaschen, Schutzbrille und Handschuhe tragen. Altflüssigkeit getrennt sammeln."
+        }
+      ]
+    },
+    {
+      "titel": "Die Trommelbremse",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "trommelbremse.svg",
+          "alt": "Simplex-Trommelbremse: zwei Bremsbacken innen an der Bremstrommel, oben der Radbremszylinder, unten die Abstützung, dazu Rückholfedern und Nachsteller."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Funktion",
+              "erklaerung": "Der **Radbremszylinder** drückt die beiden **Bremsbacken** von innen gegen die **Bremstrommel**."
+            },
+            {
+              "begriff": "Rückholfedern",
+              "erklaerung": "Ziehen die Backen nach dem Bremsen zurück."
+            },
+            {
+              "begriff": "Nachsteller",
+              "erklaerung": "Gleicht den Belagverschleiß automatisch aus, damit der Pedalweg gleich bleibt."
+            },
+            {
+              "begriff": "Einsatz",
+              "erklaerung": "Oft an der Hinterachse kleinerer Fahrzeuge, häufig mit integrierter Feststellbremse."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Bei der Trommelbremse wird der Verschleiß nicht von außen sichtbar – Trommel abnehmen und Belag sowie Trommelinnendurchmesser prüfen."
+        }
+      ]
+    },
+    {
+      "titel": "Trommelbremse prüfen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Beläge",
+              "erklaerung": "Stärke nach Herstellervorgabe, keine Verölung (undichter Radbremszylinder oder Radlager-Dichtung)."
+            },
+            {
+              "begriff": "Trommel",
+              "erklaerung": "Innendurchmesser mit dem Grenzmaß vergleichen (meist in die Trommel eingegossen), Riefen, Risse, Unrundheit."
+            },
+            {
+              "begriff": "Radbremszylinder",
+              "erklaerung": "Manschetten vorsichtig anheben: Feuchtigkeit oder Flüssigkeit = undicht."
+            },
+            {
+              "begriff": "Federn und Nachsteller",
+              "erklaerung": "Vollständig, nicht ausgeleiert, Nachsteller gängig."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Bremsstaub nicht mit Druckluft ausblasen – mit Bremsenreiniger nass reinigen und auffangen."
+        }
+      ]
+    },
+    {
+      "titel": "Die Feststellbremse",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Mechanisch",
+              "erklaerung": "Handbremshebel zieht über Seilzüge die Bremse an der Hinterachse an."
+            },
+            {
+              "begriff": "Einstellen",
+              "erklaerung": "Erst die Bremse selbst richtig nachgestellt, dann den **Seilzug** nach Herstellervorgabe einstellen. Ein zu straffes Seil lässt die Bremse schleifen."
+            },
+            {
+              "begriff": "Prüfen",
+              "erklaerung": "Anzahl der Rasten nach Herstellervorgabe, Wirkung auf dem **Bremsenprüfstand**, beide Seiten gleichmäßig, Räder lösen wieder vollständig."
+            },
+            {
+              "begriff": "Elektrische Feststellbremse",
+              "erklaerung": "Vor Arbeiten an der Hinterachsbremse per Diagnosegerät oder Bedienfolge in den **Wartungsmodus** versetzen. Nie den Kolben mit Gewalt zurückdrücken."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Nach Arbeiten an der elektrischen Feststellbremse muss sie meist angelernt bzw. der Wartungsmodus beendet werden."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Bremsflüssigkeit: vorgeschriebene Sorte, Reihenfolge nach Hersteller, ablassen bis klar und blasenfrei."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Trommelbremse: Trommel ab, Beläge, Trommeldurchmesser, Radbremszylinder und Federn prüfen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Feststellbremse: erst Bremse, dann Seilzug einstellen. Elektrische Feststellbremse nur im Wartungsmodus."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Wann schließt du beim Entlüften das Entlüftungsventil?",
+      "optionen": [
+        "Wenn klare, blasenfreie Bremsflüssigkeit austritt",
+        "Nach genau 10 Sekunden",
+        "Sobald die erste Flüssigkeit kommt",
+        "Wenn der Behälter leer ist"
+      ],
+      "richtig": 0,
+      "erklaerung": "Erst wenn keine Luftblasen mehr kommen und die neue Flüssigkeit klar austritt, ist der Strang entlüftet.",
+      "seite": 1,
+      "id": "LF02-06-F1"
+    },
+    {
+      "frage": "Woher weißt du, in welcher Reihenfolge die Räder entlüftet werden?",
+      "optionen": [
+        "Aus der Herstellervorgabe für das Fahrzeug",
+        "Immer vorne links beginnend",
+        "Das ist egal",
+        "Immer im Uhrzeigersinn"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Reihenfolge hängt von der Bremskreisaufteilung und dem ABS ab. Häufig beginnt man am entferntesten Rad.",
+      "seite": 1,
+      "id": "LF02-06-F2"
+    },
+    {
+      "frage": "Welches Bauteil gleicht bei der Trommelbremse den Belagverschleiß aus?",
+      "optionen": [
+        "Der Nachsteller",
+        "Die Rückholfeder",
+        "Der Radbremszylinder",
+        "Die Abstützung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der automatische Nachsteller hält den Abstand zwischen Belag und Trommel klein.",
+      "seite": 2,
+      "id": "LF02-06-F3"
+    },
+    {
+      "frage": "Du findest Feuchtigkeit unter der Manschette des Radbremszylinders. Was bedeutet das?",
+      "optionen": [
+        "Der Radbremszylinder ist undicht und muss instand gesetzt werden",
+        "Das ist normales Kondenswasser",
+        "Die Beläge sind neu",
+        "Die Handbremse ist zu straff"
+      ],
+      "richtig": 0,
+      "erklaerung": "Austretende Bremsflüssigkeit verölt die Beläge und senkt die Bremswirkung. Sofort beheben.",
+      "seite": 3,
+      "id": "LF02-06-F4"
+    },
+    {
+      "frage": "Was musst du vor dem Belagwechsel an einer Hinterachse mit elektrischer Feststellbremse tun?",
+      "optionen": [
+        "Die Feststellbremse in den Wartungsmodus versetzen",
+        "Die Batterie ausbauen",
+        "Den Kolben mit dem Hammer zurückschlagen",
+        "Nichts Besonderes"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Kolben wird von einem Stellmotor bewegt. Ohne Wartungsmodus kann er beschädigt werden.",
+      "seite": 4,
+      "id": "LF02-06-F5"
+    }
+  ]
+}

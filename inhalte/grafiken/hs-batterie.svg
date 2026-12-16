@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" font-family="-apple-system, system-ui, sans-serif" font-size="13"><rect width="420" height="260" rx="12" fill="#ffffff"/>
+  <rect x="110" y="90" width="200" height="130" rx="8" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+  <rect x="135" y="70" width="34" height="22" rx="3" fill="#b0bec5" stroke="#263238"/><rect x="251" y="70" width="34" height="22" rx="3" fill="#b0bec5" stroke="#263238"/>
+  <text x="152" y="125" text-anchor="middle" font-size="26" font-weight="700" fill="#c0392b">+</text><text x="268" y="125" text-anchor="middle" font-size="26" font-weight="700" fill="#263238">−</text>
+  <path d="M152 70 C152 40 100 40 60 40" stroke="#c0392b" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M268 70 C268 40 320 40 370 40" stroke="#263238" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <rect x="290" y="56" width="26" height="18" rx="3" fill="#455a64"/>
+  <path d="M180 200 H240" stroke="#b0bec5" stroke-width="3"/><circle cx="210" cy="160" r="9" fill="#81c784" stroke="#263238"/>
+  <text x="210" y="245" text-anchor="middle" font-size="11" font-weight="400" fill="#546e7a">Starterbatterie im Fahrzeug</text></svg>

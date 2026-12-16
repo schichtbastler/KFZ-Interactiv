@@ -1,0 +1,276 @@
+{
+  "id": "LF09-01",
+  "lernfeld": "LF09",
+  "titel": "Klimaanlage: Aufbau und Service",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du den Kältemittelkreislauf erklären, Kältemittel sicher unterscheiden, einen Klimaservice Schritt für Schritt durchführen und Undichtigkeiten sowie Geruchsprobleme fachgerecht beurteilen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die Klimaanlage macht im Sommer nicht nur kühle Luft. Sie **entfeuchtet** auch die Innenraumluft – dadurch werden beschlagene Scheiben im Herbst und Winter viel schneller wieder frei."
+        },
+        {
+          "typ": "text",
+          "text": "Eine Klimaanlage erzeugt keine Kälte aus dem Nichts. Sie **entzieht der Innenraumluft Wärme** und gibt diese Wärme vorn am Fahrzeug wieder an die Außenluft ab. Dafür fließt ein spezielles **Kältemittel** in einem geschlossenen Kreislauf."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Arbeiten am offenen Kältemittelkreislauf darfst du nur mit gültigem **Sachkundenachweis** durchführen. Kältemittel darf **niemals** in die Umwelt abgelassen werden."
+        },
+        {
+          "typ": "text",
+          "text": "In der Werkstatt gehören Klimaservice, Filterwechsel und Lecksuche zum Alltag – und in der **Prüfung Teil 2** kommen Fragen zum Kältemittelkreislauf sehr häufig vor."
+        }
+      ]
+    },
+    {
+      "titel": "Der Kältemittelkreislauf",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Im Kältemittelkreislauf wechseln sich ständig **Druck** und **Aggregatzustand** (gasförmig oder flüssig) ab. Auf der **Hochdruckseite** (rot) gibt das Kältemittel Wärme ab. Auf der **Niederdruckseite** (blau) nimmt es Wärme aus dem Innenraum auf."
+        },
+        {
+          "typ": "grafik",
+          "datei": "klimakreislauf.svg",
+          "alt": "Schematische Darstellung eines Pkw-Kältemittelkreislaufs mit roter Hochdruckseite und blauer Niederdruckseite: Vom Kompressor fließt heißes Gas zum Kondensator, wird dort unter Wärmeabgabe flüssig, strömt über den Trockner zum Expansionsventil und verdampft im Verdampfer unter Wärmeaufnahme aus der Innenraumluft wieder zu Gas zurück zum Kompressor. An Hoch- und Niederdruckseite sind Serviceanschlüsse HD und ND eingezeichnet."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kompressor",
+              "erklaerung": "Saugt kaltes, gasförmiges Kältemittel an und **verdichtet** es stark. Dadurch steigen Druck und Temperatur – hier beginnt die Hochdruckseite."
+            },
+            {
+              "begriff": "Kondensator (Verflüssiger)",
+              "erklaerung": "Sitzt ganz vorn im Fahrtwind vor dem Motorkühler. Das heiße Gas gibt Wärme an die Außenluft ab und wird **flüssig** (es kondensiert)."
+            },
+            {
+              "begriff": "Trockner / Sammler",
+              "erklaerung": "Filtert Schmutz heraus, bindet **Feuchtigkeit** (Wasser würde das Expansionsventil vereisen) und puffert Kältemittel."
+            },
+            {
+              "begriff": "Expansionsventil (oder Drossel)",
+              "erklaerung": "Bildet die Grenze zur Niederdruckseite. Es spritzt das flüssige Kältemittel gezielt ein, sodass der **Druck schlagartig fällt**."
+            },
+            {
+              "begriff": "Verdampfer",
+              "erklaerung": "Sitzt im Heizungs- und Klimakasten im Innenraum. Das flüssige Kältemittel **verdampft** bei niedrigem Druck und entzieht der vorbeiströmenden Innenraumluft dabei die Wärme."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Unterschied zwischen Expansionsventil und Drossel",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Bei Anlagen mit **Expansionsventil** sitzt der **Trockner** auf der Hochdruckseite hinter dem Kondensator. Bei älteren Anlagen mit fester **Drossel** sitzt stattdessen ein **Sammler (Akkumulator)** auf der Niederdruckseite hinter dem Verdampfer. Er stellt sicher, dass der Kompressor niemals flüssiges Kältemittel ansaugt – Flüssigkeiten lassen sich nicht verdichten und würden den Kompressor sofort zerstören."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Kältemittel und Sicherheit",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "In aktuellen Pkw wird das Kältemittel **R1234yf** verwendet, in älteren Fahrzeugen noch **R134a**. Beide Kältemittel haben unterschiedliche Eigenschaften, brauchen eigene **Servicegeräte** und haben deshalb bewusst unterschiedliche Serviceanschlüsse."
+        },
+        {
+          "typ": "text",
+          "text": "Du darfst Kältemittel **niemals mischen**! Schon kleine Verunreinigungen machen den gesamten Tank im Servicegerät unbrauchbar und können die Fahrzeuganlage beschädigen. Prüfe vor jedem Service das **Typschild im Motorraum** oder die Herstellerunterlagen – dort stehen Kältemitteltyp, **Füllmenge** in Gramm und das vorgeschriebene **Kältemittelöl**."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Trage bei jeder Arbeit am Kältemittelkreislauf eine **Schutzbrille** und geeignete **Schutzhandschuhe**. Austretendes flüssiges Kältemittel verdampft extrem schnell und verursacht schwere **Kälteverbrennungen** an Haut und Augen. Kältemittel ist schwerer als Luft und verdrängt Sauerstoff – niemals in **Arbeitsgruben, Kellern** oder schlecht belüfteten Räumen freisetzen! Außerdem ist R1234yf **schwer entflammbar, aber brennbar**: keine offenen Flammen, nicht rauchen, Funken vermeiden."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Achtung beim Kältemittelöl (besonders bei Hybrid- und E-Autos)",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Im Kältemittel zirkuliert immer etwas Öl zur Schmierung des Kompressors. Bei Fahrzeugen mit **elektrischem Klimakompressor** (Hybrid- und Elektrofahrzeuge) darfst du nur das vom Hersteller vorgeschriebene, **elektrisch isolierende Kältemittelöl** verwenden. Falsches Öl kann die Isolation des Kompressors verschlechtern und **Isolationsfehler im Hochvoltsystem** auslösen. Darum haben solche Fahrzeuge oft auch eigene Servicegeräte bzw. Spülprogramme."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Klimaservice Schritt für Schritt",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Über die Jahre verliert jede Klimaanlage durch Schläuche und Dichtungen kleine Mengen Kältemittel. Fehlt zu viel Kältemittel, kühlt die Anlage schlecht und der Kompressor wird schlechter geschmiert. Beim **Klimaservice** übernimmt das passende **Klimaservicegerät** den Ablauf weitgehend automatisch."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Ablauf eines Klimaservice",
+          "schritte": [
+            "**Daten prüfen und Gerät anschließen:** Kältemitteltyp, Füllmenge und Ölsorte vom Typschild bzw. nach Herstellervorgabe ablesen. Passendes Servicegerät an die Serviceanschlüsse **HD** und **ND** anschließen.",
+            "**Absaugen und Recyceln:** Das Gerät saugt das alte Kältemittel komplett ab, reinigt es im Gerät (**Recyceln**) und fängt das mitgerissene Altöl in einem Messbehälter auf.",
+            "**Vakuum ziehen und Dichtheit beobachten:** Das Gerät erzeugt ein starkes Vakuum (Dauer nach Herstellervorgabe). Dabei verdampft Feuchtigkeit aus der Anlage. In der anschließenden Haltephase prüft das Gerät, ob der Druck konstant bleibt.",
+            "**Kältemittelöl ergänzen:** Die abgesaugte Ölmenge (bzw. Zusatzmenge nach Bauteiltausch) wird exakt **nach Herstellervorgabe** wieder zugeführt.",
+            "**Befüllen nach Gewicht:** Das gereinigte Kältemittel wird grammgenau **nach Gewicht** eingefüllt. Danach Schläuche abnehmen, Ventile auf Dichtheit prüfen, Schutzkappen aufschrauben und Anlage im Probelauf testen."
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Typischer Azubi-Fehler: Manche schrauben nach dem Service die **Schutzkappen** auf den HD- und ND-Anschlüssen nicht wieder fest. Diese Kappen haben innen eine kleine Dichtung und sind die zweite Abdichtung, falls ein Serviceventil leicht schwitzt!"
+        }
+      ]
+    },
+    {
+      "titel": "Dichtheitsprüfung in der Werkstatt",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Kommt ein Fahrzeug mit **leerer** oder fast leerer Klimaanlage in die Werkstatt, darfst du sie **nicht einfach wieder mit Kältemittel befüllen**. Zuerst musst du die undichte Stelle finden und reparieren."
+        },
+        {
+          "typ": "text",
+          "text": "Wichtig für die Praxis: Der **Vakuumtest** im Servicegerät allein reicht für eine sichere Lecksuche oft nicht aus. Manche Gummidichtungen ziehen sich bei Unterdruck kurz zu und werden erst bei **Überdruck** im Betrieb wieder undicht."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Formiergas-Prüfung",
+              "erklaerung": "Die leere Anlage wird nach Herstellervorgabe mit **Formiergas** (Mischung aus Stickstoff und etwas Wasserstoff) unter Überdruck gesetzt. Ein elektronischer Gasspürer erkennt selbst winzige Lecks zuverlässig."
+            },
+            {
+              "begriff": "UV-Lecksuchmittel (Kontrastmittel)",
+              "erklaerung": "Ein spezieller Farbstoff, der mit dem Kältemittelöl zirkuliert. Tritt Öl an einem Leck aus, leuchtet die Stelle unter einer **UV-Lampe** (mit passender Schutzbrille) deutlich auf. Verwendung nur nach Herstellervorgabe."
+            },
+            {
+              "begriff": "Sichtkontrolle auf Ölspuren",
+              "erklaerung": "Oft verrät sich ein Leck schon durch einen dunklen, staubigen **Ölfilm** an Kondensator (Steinschlag!), Schlauchpressungen oder Dichtringen."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Verwende für Druckprüfungen an der Klimaanlage **niemals Druckluft** aus der Werkstatt! Druckluft enthält Feuchtigkeit und Sauerstoff – sie schädigt Trockner und Kältemittelöl, und unter Druck kann sich ein Gemisch aus Luft und Öl gefährlich verhalten. Nutze nur freigegebene Prüfgase wie Formiergas nach Vorgabe."
+        }
+      ]
+    },
+    {
+      "titel": "Innenraumfilter, Geruch und Hygiene",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Klagt ein Kunde über **muffigen Geruch** aus den Lüftungsdüsen oder schwachen Luftstrom, liegt das Problem meist nicht am Kältemittel, sondern am **Innenraumfilter** und am **Verdampfer**."
+        },
+        {
+          "typ": "text",
+          "text": "Weil sich am kalten Verdampfer ständig **Kondenswasser** bildet, bleibt es im Klimakasten nach dem Abstellen des Autos feucht und dunkel. Zusammen mit Staub und Pollen entstehen dort **Bakterien und Schimmelpilze**, die unangenehm riechen."
+        },
+        {
+          "typ": "text",
+          "text": "Abhilfe in der Werkstatt: Zuerst den **Innenraumfilter (Pollenfilter)** nach Herstellervorgabe erneuern und den Filterkasten aussaugen. Bei starkem Geruch wird der **Verdampfer gereinigt und desinfiziert** (z. B. mit geeignetem Reinigungsmittel direkt an den Lamellen nach Herstellervorgabe). Prüfe dabei auch, ob der **Kondenswasserablauf** unter dem Fahrzeug frei ist."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Guter Kundentipp gegen Gerüche",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Empfiehl dem Kunden, die Klimaanlage (AC-Taste) schon **einige Minuten vor Fahrtende** auszuschalten, das Gebläse aber laufen zu lassen. So trocknet der Fahrtwind den Verdampfer ab, und Bakterien finden kaum noch einen Nährboden."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Im Kältemittelkreislauf gibt der **Kondensator** (Hochdruck) Wärme nach außen ab, und der **Verdampfer** (Niederdruck) nimmt Wärme aus dem Innenraum auf."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**R1234yf** und **R134a** niemals mischen, Füllmenge und Öl immer **nach Typschild/Herstellervorgabe** wählen und niemals Kältemittel in die Umwelt ablassen (Sachkundenachweis Pflicht)."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Bei jedem Klimaservice **Schutzbrille und Handschuhe** tragen, undichte Anlagen zuerst per **Dichtheitsprüfung** instand setzen und bei Geruch **Innenraumfilter** sowie **Verdampfer** prüfen."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "In welchem Bauteil der Klimaanlage verdampft das flüssige Kältemittel auf der Niederdruckseite und entzieht der Innenraumluft die Wärme?",
+      "optionen": [
+        "Im Kondensator vor dem Motorkühler",
+        "Im Kompressor am Riementrieb",
+        "Im Verdampfer im Heizungs- und Klimakasten",
+        "Im Trockner auf der Hochdruckseite"
+      ],
+      "richtig": 2,
+      "erklaerung": "Hinter dem Expansionsventil fällt der Druck stark ab. Im Verdampfer wechselt das Kältemittel von flüssig zu gasförmig und nimmt dabei die Wärme aus der Innenraumluft auf.",
+      "seite": 1,
+      "id": "LF09-01-F1"
+    },
+    {
+      "frage": "Welche Sicherheits- und Arbeitsregel gilt beim Umgang mit den Kältemitteln R1234yf und R134a?",
+      "optionen": [
+        "Beide Kältemittel dürfen niemals gemischt werden; es müssen getrennte Servicegeräte sowie Schutzbrille und Handschuhe genutzt werden.",
+        "R1234yf und R134a können im Notfall im Verhältnis 1 : 1 gemischt werden.",
+        "Kältemittel darf in einer gut ausgeleuchteten Arbeitsgrube einfach abgeblasen werden.",
+        "Die Füllmenge richtet sich nach Gefühl, bis die Luft an den Düsen kalt genug ist."
+      ],
+      "richtig": 0,
+      "erklaerung": "Kältemittel dürfen weder gemischt noch in die Umwelt (und schon gar nicht in Gruben) freigesetzt werden. Schutzbrille und Handschuhe schützen vor Kälteverbrennungen, die Füllmenge richtet sich immer nach Typschild und Herstellervorgabe.",
+      "seite": 2,
+      "id": "LF09-01-F2"
+    },
+    {
+      "frage": "Warum zieht das Klimaservicegerät vor dem Befüllen ein Vakuum im Kältemittelkreislauf?",
+      "optionen": [
+        "Damit sich das Kältemittelöl im Kondensator verfestigt",
+        "Damit der Kompressor während des Stillstands schneller dreht",
+        "Damit kein neuer Innenraumfilter eingebaut werden muss",
+        "Um Luft und Feuchtigkeit aus der Anlage zu entfernen und eine erste Dichtheitsprüfung durchzuführen"
+      ],
+      "richtig": 3,
+      "erklaerung": "Im Vakuum verdampft vorhandene Feuchtigkeit und wird abgesaugt. Gleichzeitig zeigt die anschließende Haltephase, ob der Unterdruck gehalten wird.",
+      "seite": 3,
+      "id": "LF09-01-F3"
+    },
+    {
+      "frage": "Ein Kundenfahrzeug kommt mit komplett leerer Klimaanlage in die Werkstatt. Wie gehst du fachgerecht vor?",
+      "optionen": [
+        "Sofort mit frischem Kältemittel befüllen und den Kunden erst bei erneutem Ausfall wiederkommen lassen.",
+        "Zuerst eine Dichtheitsprüfung (z. B. mit Formiergas nach Vorgabe) durchführen, das Leck finden und reparieren, bevor neu befüllt wird.",
+        "Die Anlage mit Werkstatt-Druckluft auf 10 bar aufpumpen und mit Seifenwasser absprühen.",
+        "Nur den Innenraumfilter tauschen, weil dann kein Kältemittel mehr entweichen kann."
+      ],
+      "richtig": 1,
+      "erklaerung": "Eine undichte Anlage darf nicht einfach wieder mit Kältemittel befüllt werden, und Werkstatt-Druckluft ist wegen Feuchtigkeit und Sauerstoff tabu. Zuerst wird mit freigegebenem Verfahren (z. B. Formiergas) die Leckstelle gesucht und behoben.",
+      "seite": 4,
+      "id": "LF09-01-F4"
+    },
+    {
+      "frage": "Ein Kunde beschwert sich über muffigen Geruch aus der Lüftung, die Kühlleistung ist aber in Ordnung. Was ist die wahrscheinlichste Ursache?",
+      "optionen": [
+        "Zu viel Kältemittel auf der Hochdruckseite",
+        "Ein defekter Drucksensor am Kondensator",
+        "Feuchtigkeit, Staub und Mikroorganismen am Verdampfer sowie ein verschmutzter Innenraumfilter",
+        "Fehlende Schutzkappen auf den Serviceanschlüssen HD und ND"
+      ],
+      "richtig": 2,
+      "erklaerung": "Am feuchten Verdampfer bilden sich leicht Bakterien und Pilze, die muffig riechen. Der Wechsel des Innenraumfilters und eine Verdampfer-Desinfektion beheben das Problem.",
+      "seite": 5,
+      "id": "LF09-01-F5"
+    }
+  ]
+}

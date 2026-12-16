@@ -1,0 +1,176 @@
+{
+  "id": "W-T2-KLIMA",
+  "titel": "Klimaanlage kühlt kaum noch",
+  "teil": 2,
+  "lernfeld": "LF09",
+  "system": "Klimaanlage",
+  "dauerMin": 20,
+  "kunde": "Die Klimaanlage bläst nur noch lauwarm. Letzten Sommer ging sie noch gut.",
+  "fahrzeug": "Pkw, Baujahr 2019, Klimaanlage mit R1234yf, Sollfüllmenge laut Schild 480 g",
+  "schritte": [
+    {
+      "typ": "info",
+      "titel": "Auftrag annehmen",
+      "text": "Häufige Ursachen für schwache Kühlung: zu wenig Kältemittel (Undichtigkeit), ein verschmutzter Kondensator, ein defekter Kondensatorlüfter oder ein Fehler an der Verdichterregelung."
+    },
+    {
+      "typ": "lueckentext",
+      "titel": "Kältemittelkreislauf",
+      "frage": "Ergänze den Kreislauf.",
+      "text": "Der {0} verdichtet das gasförmige Kältemittel. Im {1} gibt es Wärme ab und wird flüssig. Am {2} sinkt der Druck, im {3} verdampft es und kühlt die Luft.",
+      "luecken": [
+        {
+          "optionen": [
+            "Verdichter",
+            "Verdampfer",
+            "Trockner"
+          ],
+          "richtig": 0
+        },
+        {
+          "optionen": [
+            "Kondensator",
+            "Verdampfer",
+            "Wärmetauscher der Heizung"
+          ],
+          "richtig": 0
+        },
+        {
+          "optionen": [
+            "Expansionsventil",
+            "Verdichter",
+            "Lüfter"
+          ],
+          "richtig": 0
+        },
+        {
+          "optionen": [
+            "Verdampfer",
+            "Kondensator",
+            "Trockner"
+          ],
+          "richtig": 0
+        }
+      ],
+      "punkte": 4,
+      "erklaerung": "Ohne genug Kältemittel kann im Verdampfer nicht genug verdampfen – die Kühlleistung sinkt."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Prüfwerte bewerten",
+      "text": "Ergebnis der Prüfung mit Klimaservicegerät und Thermometer:",
+      "punkte": 4,
+      "zeilen": [
+        {
+          "pruefpunkt": "Ausströmtemperatur Mitte",
+          "sollwert": "≤ 8 °C",
+          "istwert": "19 °C",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Kondensatorlüfter läuft bei eingeschalteter Klima",
+          "sollwert": "ja",
+          "istwert": "ja",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Abgesaugte Kältemittelmenge",
+          "sollwert": "480 g ± 10 g",
+          "istwert": "290 g",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Kondensator Sichtprüfung",
+          "sollwert": "Lamellen frei",
+          "istwert": "frei",
+          "richtig": "io"
+        }
+      ],
+      "erklaerung": "Es fehlen fast 200 g Kältemittel. Kältemittel verbraucht sich nicht – es muss eine Undichtigkeit geben."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Vorgehen",
+      "frage": "Was machst du, bevor du neu befüllst?",
+      "optionen": [
+        "Undichtigkeit suchen (z. B. Lecksuchgerät, UV-Kontrastmittel, Formiergas) und beheben",
+        "Einfach die Sollmenge einfüllen",
+        "Doppelte Menge einfüllen, damit es länger hält",
+        "Kältemittel ablassen in die Luft"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Nachfüllen ohne Reparatur ist nicht zulässig und verschwendet Kältemittel. Kältemittel darf nie in die Atmosphäre gelangen."
+    },
+    {
+      "typ": "zahl",
+      "titel": "Füllmenge",
+      "frage": "Wie viel Kältemittel fehlte im Vergleich zur Sollfüllmenge (480 g)?",
+      "loesung": 190,
+      "toleranz": 1,
+      "einheit": "g",
+      "punkte": 2,
+      "erklaerung": "480 g − 290 g = 190 g. Das sind rund 40 % – zu viel für normale Diffusion."
+    },
+    {
+      "typ": "kategorien",
+      "titel": "Sachkunde und Umwelt",
+      "frage": "Was ist beim Umgang mit Kältemittel erlaubt?",
+      "kategorien": [
+        "Erlaubt",
+        "Nicht erlaubt"
+      ],
+      "elemente": [
+        {
+          "text": "Absaugen mit Klimaservicegerät",
+          "kategorie": 0
+        },
+        {
+          "text": "Arbeiten mit Sachkundenachweis",
+          "kategorie": 0
+        },
+        {
+          "text": "Kältemittel in die Luft ablassen",
+          "kategorie": 1
+        },
+        {
+          "text": "Anderes Kältemittel als auf dem Schild einfüllen",
+          "kategorie": 1
+        },
+        {
+          "text": "Füllen ohne Dichtheitsprüfung nach Reparatur",
+          "kategorie": 1
+        }
+      ],
+      "punkte": 3,
+      "erklaerung": "Kältemittel ist klimaschädlich. Wer an Klimaanlagen arbeitet, braucht einen Sachkundenachweis. Es darf nur das vorgeschriebene Kältemittel verwendet werden."
+    },
+    {
+      "typ": "fachgespraech",
+      "titel": "Fachgespräch",
+      "frage": "Der Prüfer fragt: „Wie gehen Sie bei der Lecksuche vor, und was machen Sie nach der Reparatur?“",
+      "musterantwort": "Mit elektronischem Lecksuchgerät oder UV-Kontrastmittel die Leitungen, Anschlüsse, Kondensator und Verdichter absuchen. Nach der Reparatur wird die Anlage evakuiert, also leergesaugt und auf Dichtheit geprüft (Vakuum muss halten). Dann wird die Sollmenge eingefüllt, die Funktion mit Ausströmtemperatur geprüft und alles dokumentiert.",
+      "stichworte": [
+        "Lecksuche mit Gerät/UV-Mittel",
+        "Evakuieren und Vakuum halten",
+        "Sollmenge befüllen",
+        "Ausströmtemperatur prüfen und dokumentieren"
+      ],
+      "punkte": 4
+    },
+    {
+      "typ": "abschluss",
+      "titel": "Dokumentation",
+      "frage": "Welcher Eintrag gehört auf den Arbeitsauftrag?",
+      "optionen": [
+        "Klima kühlt schwach: Ausströmtemp. 19 °C (Soll ≤ 8 °C), Kältemittel abgesaugt 290 g (Soll 480 g). Lecksuche: O-Ring Anschluss Kondensator undicht, erneuert. Evakuiert, Vakuum hält, 480 g R1234yf befüllt. Ausströmtemp. jetzt 6 °C.",
+        "Klima nachgefüllt.",
+        "Klimaanlage geprüft, Kältemittel fehlt.",
+        "Kondensator gereinigt."
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Mit Messwerten, Ursache, Reparatur und Kontrolle ist die Arbeit nachvollziehbar."
+    }
+  ]
+}

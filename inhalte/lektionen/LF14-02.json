@@ -1,0 +1,210 @@
+{
+  "id": "LF14-02",
+  "lernfeld": "LF14",
+  "titel": "Steuergeräte codieren und Software aktualisieren",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kennst du den Unterschied zwischen Codieren, Anlernen und Programmieren, weißt, welche Voraussetzungen ein Software-Update braucht, und kennst die rechtlichen Grenzen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Nach dem Nachrüsten einer Anhängevorrichtung funktioniert die Steckdose nicht. Nach dem Tausch eines Steuergeräts springt der Motor nicht an. Der Hersteller schickt eine Rückrufaktion mit neuer Software. In allen Fällen hilft kein Schraubenschlüssel – sondern der **Diagnosetester**."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Moderne Fahrzeuge funktionieren nur, wenn Hardware **und** Software zusammenpassen."
+        }
+      ]
+    },
+    {
+      "titel": "Codieren, Anlernen, Programmieren",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Codieren",
+              "erklaerung": "Im Steuergerät wird eingestellt, **welche Ausstattung** verbaut ist und welche Funktionen aktiv sind – z. B. Anhängerbetrieb, Ländervariante, Einparkhilfe."
+            },
+            {
+              "begriff": "Anpassen / Anlernen",
+              "erklaerung": "Das Steuergerät lernt **Werte oder Bauteile** kennen: Drosselklappe, Fensterheber-Endlagen, Lenkwinkelsensor, neue Schlüssel."
+            },
+            {
+              "begriff": "Programmieren (Flashen)",
+              "erklaerung": "Eine **neue Software** wird auf das Steuergerät geschrieben, z. B. bei Rückrufen, Fehlerbehebung oder neuen Steuergeräten."
+            },
+            {
+              "begriff": "Online-Codierung",
+              "erklaerung": "Viele Hersteller verlangen eine Verbindung zum **Herstellerserver** und eine Anmeldung im Herstellerportal. Ohne Freischaltung geht es nicht."
+            },
+            {
+              "begriff": "Komponentenschutz / Wegfahrsperre",
+              "erklaerung": "Steuergeräte sind oft an das Fahrzeug gebunden. Ein **gebrauchtes Steuergerät** aus einem anderen Auto funktioniert dann nicht ohne Freischaltung."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Neues Steuergerät eingebaut = fast immer codieren, anlernen oder programmieren nach Herstellervorgabe."
+        }
+      ]
+    },
+    {
+      "titel": "Voraussetzungen für ein Software-Update",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Stabile Bordspannung",
+              "erklaerung": "Ein leistungsfähiges **Batterieladegerät mit Stützfunktion** anschließen. Ein kleines Erhaltungsladegerät reicht nicht."
+            },
+            {
+              "begriff": "Verbraucher aus",
+              "erklaerung": "Licht, Gebläse, Sitzheizung, Radio aus – Zündung und Türen nach Anweisung des Testers."
+            },
+            {
+              "begriff": "Stabile Verbindung",
+              "erklaerung": "Tester am Netzteil, Diagnosekabel sicher eingesteckt, Netzwerk stabil. Nichts bewegen oder abziehen."
+            },
+            {
+              "begriff": "Zeit einplanen",
+              "erklaerung": "Updates können lange dauern. Nicht unterbrechen, auch wenn der Fortschritt scheinbar stehen bleibt."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Bricht ein Programmiervorgang ab (Spannungseinbruch, Kabel gelöst), kann das Steuergerät **unbrauchbar** werden. Darum immer Stützgerät, nie während des Vorgangs abklemmen."
+        }
+      ]
+    },
+    {
+      "titel": "Ablauf in der Werkstatt",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "Software-Update bzw. Codierung",
+          "schritte": [
+            "Auftrag prüfen und Kunden informieren: Ein Update kann Funktionen oder Anzeigen verändern.",
+            "**Fehlerspeicher aller Steuergeräte lesen** und Protokoll speichern (Zustand vorher).",
+            "Ladegerät mit Stützfunktion anschließen, Verbraucher aus.",
+            "Update bzw. Codierung nach Testerführung durchführen.",
+            "Fehlerspeicher erneut lesen, durch den Vorgang entstandene Einträge nach Vorgabe löschen.",
+            "Nötige **Grundeinstellungen und Anlernvorgänge** durchführen (z. B. Fensterheber, Lenkwinkel).",
+            "Funktionsprüfung bzw. Probefahrt, Protokoll zum Auftrag legen."
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Vorher und nachher Fehlerspeicher lesen – so kannst du beweisen, was du verändert hast."
+        }
+      ]
+    },
+    {
+      "titel": "Was nicht erlaubt ist",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Leistungssteigerung ohne Abnahme",
+              "erklaerung": "Software-Tuning verändert Leistung und Abgasverhalten. Ohne passendes Gutachten und Eintragung **erlischt die Betriebserlaubnis**."
+            },
+            {
+              "begriff": "Abgasreinigung abschalten",
+              "erklaerung": "AGR, Partikelfilter, SCR-System oder Lambdasonden per Software „wegcodieren“ ist **unzulässig** – auch wenn der Kunde es verlangt."
+            },
+            {
+              "begriff": "Sicherheitsfunktionen abschalten",
+              "erklaerung": "Gurtwarnung, Airbag oder Assistenzsysteme dürfen nicht außer Funktion gesetzt werden, wenn dies nicht vom Hersteller vorgesehen ist."
+            },
+            {
+              "begriff": "Kundendaten",
+              "erklaerung": "Navi-Ziele, Telefonbuch, Konten im Infotainment gehören dem Kunden. Nicht ansehen, nicht weitergeben; beim Steuergerätetausch an Datenübernahme bzw. Löschung nach Vorgabe denken."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Unzulässige Änderungen lehnt die Werkstatt ab – auch wenn der Kunde zahlt."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Codieren = Ausstattung einstellen, Anlernen = Werte lernen, Programmieren = neue Software."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Beim Programmieren immer Stützgerät anschließen und den Vorgang nie unterbrechen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Kein Abschalten von Abgasreinigung oder Sicherheitsfunktionen, kein Tuning ohne Abnahme."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Nach dem Nachrüsten einer Anhängevorrichtung soll das Steuergerät wissen, dass jetzt Anhängerbetrieb möglich ist. Wie nennt man das?",
+      "optionen": [
+        "Codieren",
+        "Flashen einer neuen Motorsoftware",
+        "Druckverlusttest",
+        "Grundeinstellung der Drosselklappe"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beim Codieren wird im Steuergerät eingestellt, welche Ausstattung verbaut und welche Funktion aktiv ist.",
+      "seite": 1,
+      "id": "LF14-02-F1"
+    },
+    {
+      "frage": "Warum muss beim Programmieren ein Ladegerät mit Stützfunktion angeschlossen sein?",
+      "optionen": [
+        "Ein Spannungseinbruch kann den Vorgang abbrechen und das Steuergerät unbrauchbar machen",
+        "Damit die Software schneller herunterlädt",
+        "Weil das Steuergerät sonst den Fehlerspeicher nicht löscht",
+        "Damit die Zündkerzen nicht verrußen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Programmieren braucht eine stabile Spannung über die ganze Dauer. Bricht sie ein, kann das Steuergerät unbrauchbar werden.",
+      "seite": 2,
+      "id": "LF14-02-F2"
+    },
+    {
+      "frage": "Ein Kunde möchte den Partikelfilter per Software abschalten lassen. Wie reagiert die Werkstatt?",
+      "optionen": [
+        "Sie lehnt ab, weil das Abschalten der Abgasreinigung unzulässig ist",
+        "Sie macht es, wenn der Kunde schriftlich zustimmt",
+        "Sie macht es nur bei älteren Fahrzeugen",
+        "Sie macht es und löscht danach den Fehlerspeicher"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Abschalten von Abgasreinigungssystemen ist unzulässig – unabhängig vom Kundenwunsch.",
+      "seite": 4,
+      "id": "LF14-02-F3"
+    },
+    {
+      "frage": "Warum liest du vor einem Software-Update den Fehlerspeicher aller Steuergeräte aus und speicherst das Protokoll?",
+      "optionen": [
+        "Um den Zustand vorher zu dokumentieren und neue Einträge danach richtig einordnen zu können",
+        "Weil das Update sonst nicht startet",
+        "Damit der Kunde weniger bezahlen muss",
+        "Weil dabei die Batterie geladen wird"
+      ],
+      "richtig": 0,
+      "erklaerung": "Mit dem Vorher-Protokoll kannst du nachweisen, welche Fehler schon da waren und was durch den Vorgang entstanden ist.",
+      "seite": 3,
+      "id": "LF14-02-F4"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "W-T2-FAHRWERK",
+  "titel": "Fahrzeug zieht nach rechts",
+  "teil": 2,
+  "lernfeld": "LF10",
+  "system": "Fahrwerk / Lenkung",
+  "dauerMin": 25,
+  "kunde": "Mein Auto zieht auf gerader Strecke nach rechts, und die Vorderreifen sind außen schon ziemlich abgefahren.",
+  "fahrzeug": "Pkw, Baujahr 2016, 120 000 km, McPherson-Vorderachse",
+  "schritte": [
+    {
+      "typ": "info",
+      "titel": "Auftrag annehmen",
+      "text": "Ziehen und einseitiger Reifenverschleiß können viele Ursachen haben: falscher Reifendruck, verschlissene Fahrwerksteile, falsche Achsgeometrie, schleifende Bremse. Prüfe von einfach nach aufwendig."
+    },
+    {
+      "typ": "reihenfolge",
+      "titel": "Vorprüfung",
+      "frage": "In welcher Reihenfolge gehst du vor?",
+      "elemente": [
+        "Reifendruck und Reifenzustand prüfen",
+        "Fahrwerk auf Spiel prüfen (Spurstangen, Traggelenke, Lager)",
+        "Schadhafte Teile erneuern",
+        "Achsvermessung durchführen",
+        "Spur einstellen",
+        "Probefahrt"
+      ],
+      "punkte": 4,
+      "erklaerung": "Eine Vermessung mit ausgeschlagenen Teilen ist sinnlos. Erst reparieren, dann vermessen und einstellen."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Vorprüfung bewerten",
+      "text": "Ergebnisse der Vorprüfung:",
+      "punkte": 4,
+      "zeilen": [
+        {
+          "pruefpunkt": "Reifendruck vorne links / rechts",
+          "sollwert": "2,3 bar (Herstellerwert)",
+          "istwert": "2,3 / 2,3 bar",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Spiel Spurstangenkopf links",
+          "sollwert": "kein Spiel",
+          "istwert": "deutliches Spiel",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Spiel Traggelenk links / rechts",
+          "sollwert": "kein Spiel",
+          "istwert": "kein Spiel",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Bremse schleift (Räder von Hand drehen)",
+          "sollwert": "frei drehbar",
+          "istwert": "frei drehbar",
+          "richtig": "io"
+        }
+      ],
+      "erklaerung": "Der Spurstangenkopf links ist ausgeschlagen und muss vor der Vermessung erneuert werden."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Achsvermessung bewerten",
+      "text": "Messwerte der Vorderachse nach dem Tausch des Spurstangenkopfs:",
+      "punkte": 4,
+      "zeilen": [
+        {
+          "pruefpunkt": "Sturz links",
+          "sollwert": "−0°50′ ± 0°30′",
+          "istwert": "−0°40′",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Sturz rechts",
+          "sollwert": "−0°50′ ± 0°30′",
+          "istwert": "−0°45′",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Gesamtvorspur",
+          "sollwert": "+0°10′ ± 0°10′",
+          "istwert": "+0°42′",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Lenkrad-Mittelstellung",
+          "sollwert": "gerade",
+          "istwert": "schief",
+          "richtig": "nio"
+        }
+      ],
+      "erklaerung": "Der Sturz ist in Ordnung, die Vorspur aber viel zu groß. Zu viel Vorspur radiert die Reifen ab. Spur einstellen und Lenkrad gerade stellen."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Begriff",
+      "frage": "Was bedeutet Vorspur?",
+      "optionen": [
+        "Die Räder stehen vorne enger zusammen als hinten",
+        "Die Räder sind oben nach innen geneigt",
+        "Das linke Rad steht weiter vorne als das rechte",
+        "Die Lenkachse ist nach hinten geneigt"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Vorspur: vorne enger als hinten (von oben gesehen). Die Neigung oben nach innen heißt negativer Sturz, die Neigung der Lenkachse Nachlauf bzw. Spreizung."
+    },
+    {
+      "typ": "fachgespraech",
+      "titel": "Fachgespräch",
+      "frage": "Der Prüfer fragt: „Warum haben Sie den Spurstangenkopf vor der Vermessung getauscht und nicht danach?“",
+      "musterantwort": "Mit Spiel im Spurstangenkopf sind die Messwerte nicht reproduzierbar, die Spur verändert sich beim Fahren. Außerdem verändert der Tausch des Spurstangenkopfs die Spureinstellung. Deshalb erst alle verschlissenen Teile erneuern, dann vermessen und einstellen. Sonst müsste man zweimal vermessen.",
+      "stichworte": [
+        "Spiel verfälscht Messwerte",
+        "Tausch verändert die Spur",
+        "Erst reparieren, dann vermessen",
+        "Doppelte Arbeit vermeiden"
+      ],
+      "punkte": 4
+    },
+    {
+      "typ": "abschluss",
+      "titel": "Dokumentation",
+      "frage": "Welcher Eintrag gehört auf den Arbeitsauftrag?",
+      "optionen": [
+        "Fzg. zieht rechts: Reifendruck i. O., Spurstangenkopf li. mit Spiel (Ursache für das Ziehen), erneuert. Achsvermessung: Sturz i. O., Gesamtvorspur +0°42′ (Soll +0°10′ ± 0°10′), eingestellt auf +0°10′, Lenkrad gerade. Probefahrt i. O. Empfehlung: Vorderreifen erneuern (außen abgefahren durch zu viel Vorspur).",
+        "Achsvermessung gemacht.",
+        "Spurstange getauscht.",
+        "Reifen außen abgefahren, Kunde soll beobachten."
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Mit Befund, Messwerten, Maßnahme und Empfehlung weiß der Kunde genau, was gemacht wurde und was noch ansteht."
+    }
+  ]
+}

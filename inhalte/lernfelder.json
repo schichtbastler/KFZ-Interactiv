@@ -1,0 +1,561 @@
+{
+  "version": "0.1",
+  "stand": "2026-12-15",
+  "grundlage": {
+    "verordnung": "KfzMechaAusbV vom 14.06.2013, geändert 27.01.2014",
+    "rahmenlehrplan": "KMK-Rahmenlehrplan vom 25.04.2013",
+    "uelu": "HPI-Unterweisungspläne /15"
+  },
+  "schwerpunkte": [
+    {
+      "id": "P",
+      "titel": "Personenkraftwagentechnik"
+    },
+    {
+      "id": "N",
+      "titel": "Nutzfahrzeugtechnik"
+    },
+    {
+      "id": "M",
+      "titel": "Motorradtechnik"
+    },
+    {
+      "id": "S",
+      "titel": "System- und Hochvolttechnik"
+    },
+    {
+      "id": "K",
+      "titel": "Karosserietechnik"
+    }
+  ],
+  "pruefung": {
+    "teil1": {
+      "name": "Serviceauftrag",
+      "gewicht": 35,
+      "zeitpunkt": "vor Ende des 2. Ausbildungsjahres",
+      "praxis": "Arbeitsaufgabe + Fachgespräch (max. 10 Min.), zusammen 3 Std.",
+      "schriftlich": "120 Min., bezogen auf die Arbeitsaufgabe",
+      "systeme": [
+        "Bordnetz",
+        "Beleuchtung",
+        "Ladestrom",
+        "Start",
+        "Bremsmechanik"
+      ]
+    },
+    "teil2": [
+      {
+        "name": "Kundenauftrag",
+        "gewicht": 35,
+        "art": "praktisch",
+        "dauer": "5 Std. inkl. Fachgespräch max. 20 Min., 3 gleichwertige Aufgaben",
+        "sperrfach": true
+      },
+      {
+        "name": "Kraftfahrzeug- und Instandhaltungstechnik",
+        "gewicht": 10,
+        "art": "schriftlich",
+        "dauer": "120 Min."
+      },
+      {
+        "name": "Diagnosetechnik",
+        "gewicht": 10,
+        "art": "schriftlich",
+        "dauer": "120 Min."
+      },
+      {
+        "name": "Wirtschafts- und Sozialkunde",
+        "gewicht": 10,
+        "art": "schriftlich",
+        "dauer": "60 Min."
+      }
+    ],
+    "systemeKundenauftrag": [
+      "Bremse",
+      "Fahrwerk",
+      "Kraftübertragung",
+      "Antrieb",
+      "Komfort",
+      "Sicherheit",
+      "Hochvolt",
+      "vernetzte Systeme"
+    ]
+  },
+  "lernfelder": [
+    {
+      "id": "LF01",
+      "nr": 1,
+      "jahr": 1,
+      "stunden": 80,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Fahrzeuge und Systeme nach Vorgaben warten und inspizieren",
+      "rahmenplan": [
+        "A1",
+        "A4",
+        "B2"
+      ],
+      "uelu": [
+        "G-K3/15"
+      ],
+      "teil1": true
+    },
+    {
+      "id": "LF02",
+      "nr": 2,
+      "jahr": 1,
+      "stunden": 100,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Einfache Baugruppen und Systeme prüfen, demontieren, austauschen und montieren",
+      "rahmenplan": [
+        "A3",
+        "A6",
+        "B4"
+      ],
+      "uelu": [
+        "G-K2/15",
+        "G-K4/15"
+      ],
+      "teil1": true
+    },
+    {
+      "id": "LF03",
+      "nr": 3,
+      "jahr": 1,
+      "stunden": 100,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Funktionsstörungen identifizieren und beseitigen",
+      "rahmenplan": [
+        "A2",
+        "A3"
+      ],
+      "uelu": [
+        "G-K1/15"
+      ],
+      "teil1": true
+    },
+    {
+      "id": "LF04",
+      "nr": 4,
+      "jahr": 1,
+      "stunden": 40,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Umrüstarbeiten nach Kundenwünschen durchführen",
+      "rahmenplan": [
+        "A1",
+        "A8"
+      ],
+      "uelu": [],
+      "teil1": true
+    },
+    {
+      "id": "LF05",
+      "nr": 5,
+      "jahr": 2,
+      "stunden": 60,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Inspektionen und Zusatzarbeiten durchführen",
+      "rahmenplan": [
+        "A4",
+        "B5"
+      ],
+      "uelu": [
+        "G-K3/15"
+      ],
+      "teil1": true
+    },
+    {
+      "id": "LF06",
+      "nr": 6,
+      "jahr": 2,
+      "stunden": 80,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Funktionsstörungen an Bordnetz-, Ladestrom- und Startsystemen diagnostizieren und beheben",
+      "rahmenplan": [
+        "A3",
+        "A5"
+      ],
+      "uelu": [
+        "K1/15"
+      ],
+      "teil1": true
+    },
+    {
+      "id": "LF07",
+      "nr": 7,
+      "jahr": 2,
+      "stunden": 60,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Verschleißbehaftete Baugruppen und Systeme instand setzen",
+      "rahmenplan": [
+        "A2",
+        "A6"
+      ],
+      "uelu": [
+        "K3/15"
+      ],
+      "teil1": false
+    },
+    {
+      "id": "LF08",
+      "nr": 8,
+      "jahr": 2,
+      "stunden": 80,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Mechatronische Systeme des Antriebsmanagements diagnostizieren",
+      "rahmenplan": [
+        "A3",
+        "A5"
+      ],
+      "uelu": [
+        "K2/15"
+      ],
+      "teil1": false
+    },
+    {
+      "id": "LF09",
+      "nr": 9,
+      "jahr": 3,
+      "stunden": 80,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Serviceaufgaben an Komfort- und Sicherheitssystemen durchführen",
+      "rahmenplan": [
+        "A2",
+        "A5",
+        "B3"
+      ],
+      "uelu": [
+        "K6/15"
+      ],
+      "teil1": false
+    },
+    {
+      "id": "LF10",
+      "nr": 10,
+      "jahr": 3,
+      "stunden": 80,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Schäden an Fahrwerks- und Bremssystemen instand setzen",
+      "rahmenplan": [
+        "A5",
+        "A6",
+        "A7"
+      ],
+      "uelu": [
+        "K3/15"
+      ],
+      "teil1": false
+    },
+    {
+      "id": "LF11",
+      "nr": 11,
+      "jahr": 3,
+      "stunden": 80,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S"
+      ],
+      "titel": "Vernetzte Antriebs-, Komfort- und Sicherheitssysteme diagnostizieren und instand setzen",
+      "rahmenplan": [
+        "A5"
+      ],
+      "uelu": [
+        "K5/15",
+        "K6/15"
+      ],
+      "teil1": false
+    },
+    {
+      "id": "LF11K",
+      "nr": 11,
+      "jahr": 3,
+      "stunden": 40,
+      "schwerpunkte": [
+        "K"
+      ],
+      "titel": "Fahrzeug- und Karosserieschäden analysieren",
+      "rahmenplan": [
+        "A3",
+        "A5"
+      ],
+      "uelu": [
+        "K8/15"
+      ],
+      "teil1": false
+    },
+    {
+      "id": "LF12",
+      "nr": 12,
+      "jahr": 3,
+      "stunden": 40,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S"
+      ],
+      "titel": "Fahrzeuge für Sicherheitsprüfungen und Abnahmen vorbereiten",
+      "rahmenplan": [
+        "A7"
+      ],
+      "uelu": [
+        "K3/15"
+      ],
+      "teil1": false
+    },
+    {
+      "id": "LF12K",
+      "nr": 12,
+      "jahr": 3,
+      "stunden": 80,
+      "schwerpunkte": [
+        "K"
+      ],
+      "titel": "Beschädigte Fahrzeugkarosserien reparieren",
+      "rahmenplan": [
+        "A6"
+      ],
+      "uelu": [
+        "K7/15",
+        "K8/15"
+      ],
+      "teil1": false
+    },
+    {
+      "id": "LF13",
+      "nr": 13,
+      "jahr": 4,
+      "stunden": 80,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M"
+      ],
+      "titel": "Antriebskomponenten reparieren",
+      "rahmenplan": [
+        "A6"
+      ],
+      "uelu": [],
+      "teil1": false
+    },
+    {
+      "id": "LF13S",
+      "nr": 13,
+      "jahr": 4,
+      "stunden": 80,
+      "schwerpunkte": [
+        "S"
+      ],
+      "titel": "Komponenten an Hybrid- und Elektrofahrzeugen prüfen und instand setzen",
+      "rahmenplan": [
+        "A2",
+        "A6"
+      ],
+      "uelu": [
+        "K4/15"
+      ],
+      "teil1": false
+    },
+    {
+      "id": "LF13K",
+      "nr": 13,
+      "jahr": 4,
+      "stunden": 100,
+      "schwerpunkte": [
+        "K"
+      ],
+      "titel": "Karosserieoberflächen und Ausstattungsteile bearbeiten",
+      "rahmenplan": [
+        "A6"
+      ],
+      "uelu": [
+        "K9/15"
+      ],
+      "teil1": false
+    },
+    {
+      "id": "LF14",
+      "nr": 14,
+      "jahr": 4,
+      "stunden": 60,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S"
+      ],
+      "titel": "Systeme und Komponenten aus-, um- und nachrüsten",
+      "rahmenplan": [
+        "A8"
+      ],
+      "uelu": [],
+      "teil1": false
+    },
+    {
+      "id": "LF14K",
+      "nr": 14,
+      "jahr": 4,
+      "stunden": 40,
+      "schwerpunkte": [
+        "K"
+      ],
+      "titel": "Systeme und Komponenten aus-, um- und nachrüsten",
+      "rahmenplan": [
+        "A8"
+      ],
+      "uelu": [],
+      "teil1": false
+    },
+    {
+      "id": "BB01",
+      "nr": 1,
+      "jahr": 1,
+      "stunden": null,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Deine Ausbildung: Rechte und Pflichten",
+      "bereich": "bb",
+      "rahmenplan": [],
+      "uelu": [],
+      "teil1": false
+    },
+    {
+      "id": "BB02",
+      "nr": 2,
+      "jahr": 1,
+      "stunden": null,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Sicher arbeiten in der Werkstatt",
+      "bereich": "bb",
+      "rahmenplan": [],
+      "uelu": [],
+      "teil1": false
+    },
+    {
+      "id": "BB03",
+      "nr": 3,
+      "jahr": 1,
+      "stunden": null,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Umweltschutz und Entsorgung",
+      "bereich": "bb",
+      "rahmenplan": [],
+      "uelu": [],
+      "teil1": false
+    },
+    {
+      "id": "BB04",
+      "nr": 4,
+      "jahr": 1,
+      "stunden": null,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Kunde, Auftrag und Qualität",
+      "bereich": "bb",
+      "rahmenplan": [],
+      "uelu": [],
+      "teil1": false
+    },
+    {
+      "id": "BB05",
+      "nr": 5,
+      "jahr": 1,
+      "stunden": null,
+      "schwerpunkte": [
+        "P",
+        "N",
+        "M",
+        "S",
+        "K"
+      ],
+      "titel": "Arbeitswelt und Sozialversicherung",
+      "bereich": "bb",
+      "rahmenplan": [],
+      "uelu": [],
+      "teil1": false
+    }
+  ]
+}

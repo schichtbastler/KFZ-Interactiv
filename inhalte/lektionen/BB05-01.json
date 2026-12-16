@@ -1,0 +1,193 @@
+{
+  "id": "BB05-01",
+  "lernfeld": "BB05",
+  "titel": "Arbeitsvertrag, Mitbestimmung und Sozialversicherung",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kennst du die fünf Säulen der Sozialversicherung, weißt, wie aus Brutto Netto wird, und kennst die wichtigsten Regeln zu Tarifvertrag, Betriebsrat, Urlaub und Arbeitszeit.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Spätestens nach der Gesellenprüfung bekommst du einen **Arbeitsvertrag**. Auf deiner Lohnabrechnung tauchen dann viele Abzüge auf – und schon jetzt in der Ausbildung bist du sozialversichert."
+        },
+        {
+          "typ": "text",
+          "text": "Diese Themen sind fester Bestandteil der Prüfung **Wirtschafts- und Sozialkunde** in Teil 2."
+        }
+      ]
+    },
+    {
+      "titel": "Die fünf Säulen der Sozialversicherung",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Krankenversicherung",
+              "erklaerung": "Träger: Krankenkasse. Arzt, Krankenhaus, Medikamente, Krankengeld."
+            },
+            {
+              "begriff": "Pflegeversicherung",
+              "erklaerung": "Träger: Pflegekasse (bei der Krankenkasse). Leistungen bei Pflegebedürftigkeit."
+            },
+            {
+              "begriff": "Rentenversicherung",
+              "erklaerung": "Träger: Deutsche Rentenversicherung. Rente im Alter, bei Erwerbsminderung, Reha."
+            },
+            {
+              "begriff": "Arbeitslosenversicherung",
+              "erklaerung": "Träger: Bundesagentur für Arbeit. Arbeitslosengeld, Vermittlung, Weiterbildung."
+            },
+            {
+              "begriff": "Unfallversicherung",
+              "erklaerung": "Träger: **Berufsgenossenschaft**. Arbeits- und Wegeunfälle, Berufskrankheiten, Unfallverhütung."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Die Beiträge zu Kranken-, Pflege-, Renten- und Arbeitslosenversicherung teilen sich Arbeitgeber und Arbeitnehmer im Wesentlichen. Die Unfallversicherung zahlt der Arbeitgeber allein."
+        }
+      ]
+    },
+    {
+      "titel": "Von Brutto zu Netto",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Vom **Bruttolohn** werden abgezogen:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Lohnsteuer",
+              "erklaerung": "Hängt von Einkommen und Steuerklasse ab; bei niedrigen Ausbildungsvergütungen fällt oft keine an."
+            },
+            {
+              "begriff": "Solidaritätszuschlag und Kirchensteuer",
+              "erklaerung": "Nur in bestimmten Fällen."
+            },
+            {
+              "begriff": "Sozialversicherungsbeiträge",
+              "erklaerung": "Arbeitnehmeranteile zu Kranken-, Pflege-, Renten- und Arbeitslosenversicherung."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Übrig bleibt der **Nettolohn**, der ausgezahlt wird. Die genauen Beitragssätze ändern sich immer wieder – schau dafür auf deine aktuelle Abrechnung."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Wegeunfall: Auch der direkte Weg zur Arbeit und zur Berufsschule ist über die Berufsgenossenschaft versichert."
+        }
+      ]
+    },
+    {
+      "titel": "Tarifvertrag und Mitbestimmung",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Tarifvertrag",
+              "erklaerung": "Vereinbarung zwischen **Gewerkschaft** und **Arbeitgeberverband** (oder einem einzelnen Arbeitgeber) über Lohn, Arbeitszeit, Urlaub und mehr. Während der Laufzeit gilt Friedenspflicht."
+            },
+            {
+              "begriff": "Betriebsrat",
+              "erklaerung": "Kann in Betrieben mit mindestens **fünf** ständigen wahlberechtigten Arbeitnehmern gewählt werden. Er bestimmt z. B. bei der Arbeitszeit mit; vor jeder Kündigung muss er angehört werden (Mitwirkung)."
+            },
+            {
+              "begriff": "JAV",
+              "erklaerung": "Die **Jugend- und Auszubildendenvertretung** vertritt Jugendliche und Azubis unter 25, wenn es einen Betriebsrat und mindestens fünf solche Beschäftigte gibt."
+            },
+            {
+              "begriff": "Arbeitsgericht",
+              "erklaerung": "Zuständig bei Streit aus dem Arbeits- oder Ausbildungsverhältnis. Bei Ausbildungsstreit ist oft zuerst der Schlichtungsausschuss der Kammer zuständig."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Arbeitszeit und Urlaub",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Arbeitszeitgesetz",
+              "erklaerung": "Werktäglich in der Regel höchstens 8 Stunden, bis 10 Stunden, wenn im Durchschnitt 8 Stunden nicht überschritten werden. Mindestens 11 Stunden Ruhe zwischen zwei Arbeitstagen."
+            },
+            {
+              "begriff": "Bundesurlaubsgesetz",
+              "erklaerung": "Mindestens **24 Werktage** Urlaub im Jahr (bei Fünf-Tage-Woche 20 Arbeitstage). Tarif- und Arbeitsverträge geben oft mehr."
+            },
+            {
+              "begriff": "Krank?",
+              "erklaerung": "Den Betrieb sofort informieren. Ab wann eine ärztliche Bescheinigung nötig ist, regeln Gesetz und Vertrag – spätestens ab dem vierten Kalendertag."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Wer ist Träger der gesetzlichen Unfallversicherung?",
+      "optionen": [
+        "Die Berufsgenossenschaft",
+        "Die Krankenkasse",
+        "Die Bundesagentur für Arbeit",
+        "Die Handwerkskammer"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Berufsgenossenschaft ist für Arbeits- und Wegeunfälle zuständig.",
+      "seite": 1,
+      "id": "BB05-01-F1"
+    },
+    {
+      "frage": "Wer zahlt die Beiträge zur Unfallversicherung?",
+      "optionen": [
+        "Allein der Arbeitgeber",
+        "Arbeitgeber und Arbeitnehmer je zur Hälfte",
+        "Allein der Arbeitnehmer",
+        "Der Staat"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Unfallversicherung ist die einzige Säule, die der Arbeitgeber allein trägt.",
+      "seite": 1,
+      "id": "BB05-01-F2"
+    },
+    {
+      "frage": "Wer schließt einen Tarifvertrag?",
+      "optionen": [
+        "Gewerkschaft und Arbeitgeberverband",
+        "Betriebsrat und Chef",
+        "Kammer und Berufsschule",
+        "Azubi und Ausbilder"
+      ],
+      "richtig": 0,
+      "erklaerung": "Tarifparteien sind Gewerkschaften und Arbeitgeber bzw. ihre Verbände.",
+      "seite": 3,
+      "id": "BB05-01-F3"
+    },
+    {
+      "frage": "Wie viele Werktage Urlaub hat ein Erwachsener mindestens nach dem Bundesurlaubsgesetz?",
+      "optionen": [
+        "24",
+        "20",
+        "30",
+        "18"
+      ],
+      "richtig": 0,
+      "erklaerung": "24 Werktage (Mo–Sa) entsprechen bei einer Fünf-Tage-Woche 20 Arbeitstagen.",
+      "seite": 4,
+      "id": "BB05-01-F4"
+    }
+  ]
+}

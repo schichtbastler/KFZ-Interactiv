@@ -1,0 +1,136 @@
+{
+  "id": "W-T1-BREMSE-VA",
+  "titel": "Lenkrad flattert beim Bremsen",
+  "teil": 1,
+  "lernfeld": "LF02",
+  "system": "Bremsmechanik",
+  "dauerMin": 20,
+  "kunde": "Wenn ich auf der Autobahn bremse, zittert das Lenkrad. Außerdem quietscht es vorne beim Bremsen.",
+  "fahrzeug": "Pkw, Baujahr 2017, 95 000 km, Scheibenbremse vorne mit Faustsattel",
+  "schritte": [
+    {
+      "typ": "info",
+      "titel": "Auftrag annehmen",
+      "text": "Flattern beim Bremsen deutet meist auf einen **Seitenschlag** oder **Dickenunterschied** der vorderen Bremsscheiben hin. Quietschen kann von verschlissenen Belägen kommen. Prüfe die ganze Vorderachse.",
+      "grafik": "faustsattel.svg"
+    },
+    {
+      "typ": "reihenfolge",
+      "titel": "Sicher arbeiten",
+      "frage": "Bringe die Vorbereitung in die richtige Reihenfolge.",
+      "elemente": [
+        "Fahrzeug auf der Hebebühne an den Aufnahmepunkten ansetzen",
+        "Kurz anheben und sicheren Sitz prüfen",
+        "Auf Arbeitshöhe fahren und sichern",
+        "Radschrauben lösen und Räder abnehmen",
+        "Bremse auf Sicht prüfen, dann messen"
+      ],
+      "punkte": 3,
+      "erklaerung": "Erst sicher anheben, dann arbeiten. Räder lassen sich auch schon am Boden leicht anlösen – das ist ebenfalls richtig."
+    },
+    {
+      "typ": "simulation",
+      "titel": "Messschieber üben",
+      "text": "Die Belagstärke und – wenn keine Bügelmessschraube zur Hand ist – auch die Scheibendicke misst du mit dem Messschieber. Übe hier das sichere Ablesen.",
+      "modul": "messschieber",
+      "einstellungen": {
+        "modus": "ueben"
+      },
+      "hinweis": "Für die Scheibendicke ist die Bügelmessschraube genauer, weil die Messflächen den Verschleißrand der Scheibe nicht berühren."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Messprotokoll bewerten",
+      "text": "Gemessen an der Vorderachse links (rechts ähnliche Werte).",
+      "punkte": 5,
+      "zeilen": [
+        {
+          "pruefpunkt": "Bremsscheibe: Dicke (kleinster Wert)",
+          "sollwert": "≥ 22,0 mm (MIN TH)",
+          "istwert": "21,6 mm",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Bremsscheibe: Seitenschlag",
+          "sollwert": "≤ 0,05 mm (Herstellerwert)",
+          "istwert": "0,11 mm",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Bremsbelag innen",
+          "sollwert": "≥ 3,0 mm (Herstellerwert)",
+          "istwert": "1,8 mm",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Bremsflüssigkeit: Wassergehalt",
+          "sollwert": "< 3 %",
+          "istwert": "1,5 %",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Führungen des Bremssattels",
+          "sollwert": "leichtgängig",
+          "istwert": "leichtgängig",
+          "richtig": "io"
+        }
+      ],
+      "erklaerung": "Scheibe unter Mindestdicke und mit zu großem Seitenschlag, Beläge verschlissen. Bremsflüssigkeit und Sattelführungen sind in Ordnung."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Maßnahme",
+      "frage": "Was empfiehlst du dem Kunden?",
+      "optionen": [
+        "Bremsscheiben und Beläge an der Vorderachse beidseitig erneuern",
+        "Nur den linken Belag erneuern",
+        "Scheiben abdrehen und alte Beläge wieder einbauen",
+        "Nur Bremsflüssigkeit wechseln"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Scheiben und Beläge werden immer achsweise erneuert, damit beide Seiten gleich bremsen. Eine Scheibe unter Mindestdicke darf nicht weiterverwendet werden."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Nach der Montage",
+      "frage": "Was machst du vor der Probefahrt?",
+      "optionen": [
+        "Pedal mehrmals betätigen, Flüssigkeitsstand prüfen, Radschrauben mit Drehmoment anziehen",
+        "Sofort losfahren, die Bremse stellt sich selbst ein",
+        "Bremsflüssigkeit ablassen",
+        "Fehlerspeicher löschen"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Ohne Pumpen fehlt beim ersten Tritt der Druckpunkt. Radschrauben über Kreuz mit Drehmomentschlüssel anziehen."
+    },
+    {
+      "typ": "fachgespraech",
+      "titel": "Fachgespräch",
+      "frage": "Der Prüfer fragt: „Wie entsteht das Flattern im Lenkrad, und warum erneuern Sie beide Seiten?“",
+      "musterantwort": "Durch Seitenschlag schleifen die Beläge im Fahrbetrieb einseitig an der Scheibe. Mit der Zeit entstehen Dickenunterschiede. Beim Bremsen schwankt dann die Bremskraft bei jeder Umdrehung, das spürt man im Lenkrad und im Pedal. Beide Seiten werden erneuert, damit die Bremswirkung links und rechts gleich ist und das Fahrzeug nicht schief zieht.",
+      "stichworte": [
+        "Seitenschlag führt zu Dickenunterschied",
+        "Bremskraft schwankt je Umdrehung",
+        "Spürbar in Lenkrad/Pedal",
+        "Achsweise wegen gleicher Bremswirkung"
+      ],
+      "punkte": 4
+    },
+    {
+      "typ": "abschluss",
+      "titel": "Dokumentation",
+      "frage": "Welcher Eintrag gehört auf den Arbeitsauftrag?",
+      "optionen": [
+        "VA: Scheiben 21,6 mm (MIN TH 22,0 mm), Seitenschlag 0,11 mm (Soll ≤ 0,05 mm), Beläge 1,8 mm. Scheiben und Beläge VA erneuert, Führungen gereinigt, Druckpunkt hergestellt, Probefahrt i. O.",
+        "Bremse vorne gemacht.",
+        "Beläge vorne links getauscht.",
+        "Bremse quietscht, Kunde informiert."
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Mit Messwerten und Sollwerten ist die Reparatur begründet und nachvollziehbar."
+    }
+  ]
+}

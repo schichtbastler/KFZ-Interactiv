@@ -1,0 +1,135 @@
+{
+  "id": "W-T1-BATTERIE",
+  "titel": "Batterie ständig leer",
+  "teil": 1,
+  "lernfeld": "LF06",
+  "system": "Bordnetz / Batterie",
+  "dauerMin": 15,
+  "kunde": "Mein Auto springt morgens oft nicht an. Ich musste schon zweimal Starthilfe holen. Wenn er läuft, ist alles normal.",
+  "fahrzeug": "Pkw, Baujahr 2018, Start-Stopp-Automatik, AGM-Batterie 70 Ah / 760 A (EN)",
+  "schritte": [
+    {
+      "typ": "info",
+      "titel": "Auftrag annehmen",
+      "text": "Eine Batterie wird leer, wenn sie **zu schwach** ist, **nicht geladen** wird oder **im Stand zu viel Strom abgibt**. Deine Aufgabe: herausfinden, welcher der drei Fälle vorliegt.",
+      "grafik": "batterie-ruhespannung.svg"
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Erster Schritt",
+      "frage": "Die Batterie hat beim Eintreffen 11,9 V. Was machst du zuerst?",
+      "optionen": [
+        "Batterie laden und danach mit dem Batterietester prüfen",
+        "Sofort eine neue Batterie einbauen",
+        "Den Ruhestrom mit der leeren Batterie messen",
+        "Den Fehlerspeicher löschen"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Mit einer leeren Batterie sind alle weiteren Messungen ungenau. Erst laden, dann testen – so weißt du, ob die Batterie selbst in Ordnung ist."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Messprotokoll bewerten",
+      "text": "Die Batterie wurde geladen. Danach hast du gemessen. Bewerte jede Zeile.",
+      "punkte": 4,
+      "zeilen": [
+        {
+          "pruefpunkt": "Ruhespannung nach dem Laden (ausgeruht)",
+          "sollwert": "≥ 12,5 V",
+          "istwert": "12,68 V",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Batterietest (Startfähigkeit)",
+          "sollwert": "„gut“",
+          "istwert": "gut",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Ladespannung, Motor 2000 1/min",
+          "sollwert": "13,8–14,8 V",
+          "istwert": "14,31 V",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Ruhestrom nach 45 Min. (Steuergeräte schlafen)",
+          "sollwert": "≤ 50 mA (Herstellerangabe)",
+          "istwert": "380 mA",
+          "richtig": "nio"
+        }
+      ],
+      "erklaerung": "Batterie und Laden sind in Ordnung. Der Ruhestrom ist aber fast achtmal so hoch wie erlaubt. 380 mA leeren eine 70-Ah-Batterie in wenigen Tagen so weit, dass der Motor nicht mehr startet."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Diagnose",
+      "frage": "Was ist die Ursache der leeren Batterie?",
+      "optionen": [
+        "Ein Verbraucher zieht im Stand zu viel Strom (erhöhter Ruhestrom)",
+        "Die Batterie ist verschlissen",
+        "Der Generator lädt nicht",
+        "Der Starter ist defekt"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Nur der Ruhestrom ist außerhalb des Sollwerts."
+    },
+    {
+      "typ": "reihenfolge",
+      "titel": "Ruhestrom eingrenzen",
+      "frage": "Bringe die Suche nach dem Verursacher in eine sinnvolle Reihenfolge.",
+      "elemente": [
+        "Strommesszange an der Minusleitung lassen, Fahrzeug im Ruhezustand",
+        "Spannungsfall über die Sicherungen messen (oder Sicherungen einzeln ziehen) und den Strom beobachten",
+        "Sicherung finden, bei der der Strom deutlich fällt",
+        "Im Schaltplan nachsehen, welche Verbraucher an dieser Sicherung hängen",
+        "Verbraucher einzeln prüfen und Fehler beheben",
+        "Ruhestrom erneut messen"
+      ],
+      "punkte": 3,
+      "erklaerung": "Über den Spannungsfall an den Sicherungen (oder durch Ziehen) findest du den Stromkreis, mit dem Schaltplan den Verbraucher. Die Spannungsfallmessung ist schonender, weil das Ziehen Steuergeräte aufwecken kann. Türen dabei nicht öffnen."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Befund",
+      "frage": "Nach dem Ziehen der Sicherung für die Innenbeleuchtung fällt der Strom auf 22 mA. Was prüfst du jetzt?",
+      "optionen": [
+        "Leuchten und Schalter dieses Stromkreises, z. B. ob die Handschuhfachleuchte dauernd leuchtet",
+        "Den Generator",
+        "Die Bremsleuchten",
+        "Die Batteriepole"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Typisch: Der Schalter der Handschuhfach- oder Kofferraumleuchte ist defekt, die Lampe leuchtet bei geschlossener Klappe weiter."
+    },
+    {
+      "typ": "fachgespraech",
+      "titel": "Fachgespräch",
+      "frage": "Der Prüfer fragt: „Warum haben Sie mit der Ruhestrommessung so lange gewartet?“",
+      "musterantwort": "Nach dem Abstellen laufen viele Steuergeräte noch nach und kommunizieren über den Bus. In dieser Zeit fließen oft mehrere hundert Milliampere. Erst wenn alle eingeschlafen sind, sieht man den echten Ruhestrom. Wie lange das dauert, steht in den Herstellerunterlagen. Wird während der Messung eine Tür geöffnet oder der Stromkreis unterbrochen, wachen die Steuergeräte auf und man muss wieder warten.",
+      "stichworte": [
+        "Steuergeräte laufen nach",
+        "Vorher hoher Strom ist normal",
+        "Wartezeit nach Herstellerangabe",
+        "Nicht unterbrechen / keine Tür öffnen"
+      ],
+      "punkte": 4
+    },
+    {
+      "typ": "abschluss",
+      "titel": "Dokumentation",
+      "frage": "Welcher Eintrag gehört auf den Arbeitsauftrag?",
+      "optionen": [
+        "Batterie ständig leer: Batterie geladen, Test „gut“, Ladespannung 14,3 V i. O. Ruhestrom 380 mA (Soll ≤ 50 mA). Ursache: Schalter Handschuhfachleuchte defekt, Leuchte dauernd an. Schalter erneuert, Ruhestrom jetzt 22 mA.",
+        "Batterie geladen.",
+        "Neue Batterie eingebaut, Kunde informiert.",
+        "Ruhestrom zu hoch, Ursache unbekannt."
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Befund mit Messwert und Sollwert, Ursache, Maßnahme und Nachmessung – so kann jeder nachvollziehen, was gemacht wurde."
+    }
+  ]
+}

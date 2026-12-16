@@ -1,0 +1,281 @@
+{
+  "id": "LF13-01",
+  "lernfeld": "LF13",
+  "titel": "Motormechanik prüfen: Kompression, Druckverlust, Rauch",
+  "dauerMin": 18,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du eine Kompressionsprüfung und einen Druckverlusttest durchführen und auswerten und erkennst an Rauchfarbe und Kühlmittel typische mechanische Motorschäden.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Der Motor läuft unrund, die Motorkontrollleuchte meldet Zündaussetzer an Zylinder 3 – aber Zündkerze, Zündspule und Einspritzventil sind in Ordnung. Dann liegt der Fehler oft in der **Mechanik**: Der Zylinder hält den Druck nicht."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kompressionsprüfung",
+              "erklaerung": "Wie viel Druck baut jeder Zylinder beim Durchdrehen auf? Vergleich der Zylinder untereinander."
+            },
+            {
+              "begriff": "Druckverlusttest",
+              "erklaerung": "Wie viel eingeleitete Druckluft geht verloren – und **wo** entweicht sie?"
+            },
+            {
+              "begriff": "Sichtzeichen",
+              "erklaerung": "Rauchfarbe, Kühlmittelverlust, Öl im Kühlmittel."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Erst Elektrik und Einspritzung ausschließen, dann die Mechanik prüfen – und immer alle Zylinder vergleichen."
+        }
+      ]
+    },
+    {
+      "titel": "Kompressionsprüfung",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "So gehst du vor (Ottomotor)",
+          "schritte": [
+            "Motor auf **Betriebstemperatur**, Batterie gut geladen.",
+            "Zündung und Einspritzung nach Herstellervorgabe **deaktivieren** (z. B. Stecker abziehen), damit kein Kraftstoff eingespritzt wird.",
+            "**Alle Zündkerzen** ausbauen, damit der Motor gleichmäßig dreht.",
+            "Kompressionsdruckschreiber bzw. -prüfer dicht einsetzen, **Gaspedal voll durchtreten** (Drosselklappe offen).",
+            "Motor mit dem Starter durchdrehen, bis der Druck nicht mehr steigt. Wert notieren, nächster Zylinder.",
+            "Danach Kerzen mit Drehmoment einbauen, Stecker aufstecken, **Fehlerspeicher löschen**."
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Beim **Diesel** werden je nach Motor Glühkerzen oder Injektoren ausgebaut und ein Prüfgerät für deutlich höhere Drücke verwendet – Vorgehen nach Herstellervorgabe."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Ohne deaktivierte Einspritzung spritzt Kraftstoff in die Zylinder und tritt an den Kerzenbohrungen aus: Brandgefahr und Ölverdünnung."
+        }
+      ]
+    },
+    {
+      "titel": "Messwerte auswerten",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Entscheidend ist nicht nur der absolute Druck, sondern vor allem der **Unterschied zwischen den Zylindern**. Wie groß er sein darf, steht in den Herstellerdaten."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Alle Zylinder gleich und im Sollbereich",
+              "erklaerung": "Mechanik in Ordnung."
+            },
+            {
+              "begriff": "Ein Zylinder deutlich zu niedrig",
+              "erklaerung": "Ventil undicht, Kolbenringe verschlissen oder Zylinderkopfdichtung defekt – weiter mit Ölprobe oder Druckverlusttest."
+            },
+            {
+              "begriff": "Zwei benachbarte Zylinder zu niedrig",
+              "erklaerung": "Typisch für eine **durchgebrannte Zylinderkopfdichtung** zwischen diesen Zylindern."
+            },
+            {
+              "begriff": "Ölprobe",
+              "erklaerung": "Etwas Motoröl in den schwachen Zylinder geben und erneut messen. **Steigt** der Druck deutlich, dichtet das Öl die Kolbenringe ab → Ringe/Zylinderwand. **Bleibt** er niedrig → eher Ventil oder Dichtung."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Elektronische Kompressionsprüfung",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Viele Tester werten den **Starterstrom** beim Durchdrehen aus: Ein Zylinder mit wenig Kompression braucht weniger Strom. Das zeigt schnell, **welcher** Zylinder auffällt – genaue Druckwerte liefert aber nur die mechanische Messung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Druckverlusttest",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "So gehst du vor",
+          "schritte": [
+            "Motor warm, Zündkerze des Zylinders ausbauen.",
+            "Kolben auf **Zünd-OT** stellen – dort sind beide Ventile geschlossen.",
+            "Kurbelwelle **gegen Verdrehen sichern** (nach Vorgabe, z. B. Gang eingelegt und Handbremse angezogen bzw. gegenhalten).",
+            "Prüfgerät anschließen, Druckluft einleiten, Druckverlust in **Prozent** ablesen.",
+            "**Hören**, wo die Luft entweicht."
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Zischen im Ansaugtrakt",
+              "erklaerung": "Einlassventil undicht."
+            },
+            {
+              "begriff": "Zischen am Auspuff",
+              "erklaerung": "Auslassventil undicht."
+            },
+            {
+              "begriff": "Zischen am Öleinfüllstutzen",
+              "erklaerung": "Kolbenringe oder Zylinderwand verschlissen."
+            },
+            {
+              "begriff": "Blasen im Kühlmittelbehälter",
+              "erklaerung": "Zylinderkopfdichtung oder Zylinderkopf undicht zum Kühlkreislauf."
+            },
+            {
+              "begriff": "Zischen an der Nachbarkerze",
+              "erklaerung": "Zylinderkopfdichtung zwischen den Zylindern durch."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Steht der Kolben nicht genau im OT, kann die Druckluft die Kurbelwelle **schlagartig verdrehen**. Hände weg von Riemen und Lüfter, Kurbelwelle sichern, Druck langsam aufbauen."
+        }
+      ]
+    },
+    {
+      "titel": "Rauch, Kühlmittel und Steuerzeiten",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Blauer Rauch",
+              "erklaerung": "**Öl** verbrennt: Ventilschaftabdichtungen, Kolbenringe oder Turbolader."
+            },
+            {
+              "begriff": "Weißer, süßlich riechender Rauch (auch warm)",
+              "erklaerung": "**Kühlmittel** verbrennt: Zylinderkopfdichtung, Riss im Kopf, defekter AGR-Kühler."
+            },
+            {
+              "begriff": "Schwarzer Rauch",
+              "erklaerung": "Zu viel Kraftstoff bzw. Ruß, z. B. Einspritzung, Luftmangel, Turbolader."
+            },
+            {
+              "begriff": "Weißer Dampf kurz nach Kaltstart",
+              "erklaerung": "Meist nur **Kondenswasser** – normal, verschwindet bei warmem Motor."
+            }
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Zeichen für defekte Zylinderkopfdichtung",
+              "erklaerung": "Kühlmittelverlust ohne sichtbare Leckage, Überhitzung, Blasen im Ausgleichsbehälter, Abgas im Kühlmittel (nachweisbar mit **CO₂-Tester** am Ausgleichsbehälter)."
+            },
+            {
+              "begriff": "Vorsicht bei „Mayonnaise“",
+              "erklaerung": "Heller Schlamm am Öldeckel kann auf Kühlmittel im Öl hindeuten – entsteht aber auch durch Kondenswasser bei viel **Kurzstrecke**. Nicht vorschnell urteilen."
+            },
+            {
+              "begriff": "Steuerzeiten",
+              "erklaerung": "Gelängte Steuerkette oder übergesprungener Zahnriemen: Fehlerspeicher meldet oft eine unplausible Zuordnung von Nockenwelle und Kurbelwelle. Prüfen mit Absteckwerkzeug nach Herstellervorgabe."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Kühlsystem bei heißem Motor **nie öffnen**: Verbrühungsgefahr durch Überdruck."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Kompression: alle Zylinder messen und vergleichen, Ölprobe trennt Ringe von Ventilen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Druckverlusttest: Kolben im Zünd-OT, Kurbelwelle sichern – wo es zischt, sitzt der Fehler."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Blau = Öl, weiß-süßlich = Kühlmittel, schwarz = zu viel Kraftstoff."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Bei der Kompressionsprüfung haben zwei benachbarte Zylinder deutlich zu wenig Druck. Was ist wahrscheinlich?",
+      "optionen": [
+        "Die Zylinderkopfdichtung ist zwischen diesen Zylindern durchgebrannt",
+        "Beide Zündkerzen sind verrußt",
+        "Der Luftfilter ist verstopft",
+        "Die Batterie ist zu schwach"
+      ],
+      "richtig": 0,
+      "erklaerung": "Eine durchgebrannte Dichtung zwischen zwei Zylindern lässt in beiden den Druck entweichen.",
+      "seite": 2,
+      "id": "LF13-01-F1"
+    },
+    {
+      "frage": "Nach Zugabe von etwas Öl in den schwachen Zylinder steigt der Kompressionsdruck deutlich. Was ist die Ursache?",
+      "optionen": [
+        "Kolbenringe oder Zylinderwand verschlissen",
+        "Einlassventil undicht",
+        "Zylinderkopfdichtung zum Kühlkanal undicht",
+        "Zündspule defekt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Öl dichtet vorübergehend den Spalt zwischen Kolben und Zylinder ab. Steigt der Druck, lag der Verlust an den Ringen.",
+      "seite": 2,
+      "id": "LF13-01-F2"
+    },
+    {
+      "frage": "Beim Druckverlusttest zischt es hörbar am Auspuff. Welches Bauteil ist undicht?",
+      "optionen": [
+        "Das Auslassventil",
+        "Das Einlassventil",
+        "Die Kolbenringe",
+        "Die Ölwannendichtung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Entweicht die Luft in den Auspuff, ist das Auslassventil nicht dicht.",
+      "seite": 3,
+      "id": "LF13-01-F3"
+    },
+    {
+      "frage": "Warum muss die Kurbelwelle beim Druckverlusttest gegen Verdrehen gesichert sein?",
+      "optionen": [
+        "Die Druckluft kann den Kolben wegdrücken und die Kurbelwelle schlagartig verdrehen",
+        "Damit das Öl nicht abläuft",
+        "Weil sonst die Zündkerze verrußt",
+        "Damit der Fehlerspeicher nicht gelöscht wird"
+      ],
+      "richtig": 0,
+      "erklaerung": "Steht der Kolben nicht genau im OT, wird er von der Druckluft weggedrückt. Riemen und Lüfter drehen dann unerwartet mit.",
+      "seite": 3,
+      "id": "LF13-01-F4"
+    },
+    {
+      "frage": "Ein warmer Motor stößt dauerhaft weißen, süßlich riechenden Rauch aus. Worauf deutet das hin?",
+      "optionen": [
+        "Kühlmittel gelangt in den Brennraum",
+        "Kondenswasser nach dem Kaltstart",
+        "Zu viel Kraftstoff im Gemisch",
+        "Verschlissene Bremsbeläge"
+      ],
+      "richtig": 0,
+      "erklaerung": "Dauerhafter weißer, süßlicher Rauch bei warmem Motor ist ein typisches Zeichen für verbrennendes Kühlmittel.",
+      "seite": 4,
+      "id": "LF13-01-F5"
+    }
+  ]
+}

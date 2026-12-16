@@ -1,0 +1,256 @@
+{
+  "id": "LF03-04",
+  "lernfeld": "LF03",
+  "titel": "Schaltpläne lesen: Klemmen und Strompfade",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kennst du die wichtigsten Klemmenbezeichnungen und kannst einen Stromlaufplan Strompfad für Strompfad lesen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "In der Prüfung Teil 1 bekommst du einen Schaltplan und sollst damit messen und Fehler eingrenzen. Wer den Plan nicht lesen kann, misst nur zufällig herum."
+        },
+        {
+          "typ": "text",
+          "text": "Die gute Nachricht: Alle Schaltpläne folgen denselben Regeln. Die wichtigsten lernst du hier."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein Schaltplan zeigt, **wie** etwas verbunden ist – nicht, **wo** es im Auto liegt."
+        }
+      ]
+    },
+    {
+      "titel": "Die wichtigsten Klemmen",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die Anschlüsse im Auto haben genormte Nummern (DIN 72552). Diese solltest du auswendig kennen:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Klemme 30",
+              "erklaerung": "Dauerplus direkt von der Batterie – liegt immer an, auch bei Zündung aus."
+            },
+            {
+              "begriff": "Klemme 15",
+              "erklaerung": "Plus bei Zündung ein (geschaltet über das Zündschloss oder ein Steuergerät)."
+            },
+            {
+              "begriff": "Klemme 31",
+              "erklaerung": "Masse / Rückleitung zum Batterie-Minus."
+            },
+            {
+              "begriff": "Klemme 50",
+              "erklaerung": "Ansteuerung des Starters (Zündschlüssel auf Start)."
+            },
+            {
+              "begriff": "Klemme 56 / 56a / 56b",
+              "erklaerung": "Scheinwerfer: 56a Fernlicht, 56b Abblendlicht."
+            },
+            {
+              "begriff": "Klemme 58",
+              "erklaerung": "Standlicht, Schlusslicht, Kennzeichenleuchte."
+            },
+            {
+              "begriff": "Klemme 54",
+              "erklaerung": "Bremslicht (z. B. an der Anhängersteckdose)."
+            },
+            {
+              "begriff": "Klemme 61 / D+",
+              "erklaerung": "Ladekontrolle bzw. Generatorausgang zur Ladekontrolle."
+            },
+            {
+              "begriff": "Klemme 85, 86, 87, 87a",
+              "erklaerung": "Relaisanschlüsse (siehe Lektion Sicherungen und Relais)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Aufbau eines Stromlaufplans",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "schaltplan-klemmen.svg",
+          "alt": "Stromlaufplan: oben die Leitungen 30 und 15, unten Masse 31, dazwischen senkrechte Strompfade mit Sicherung, Lampe, Relais und Motor."
+        },
+        {
+          "typ": "text",
+          "text": "**Oben** laufen die Plusleitungen (30, 15), **unten** die Masse (31). Dazwischen stehen die Bauteile in **senkrechten Strompfaden**, die unten durchnummeriert sind."
+        },
+        {
+          "typ": "text",
+          "text": "So kannst du jeden Strompfad von oben (Plus) nach unten (Masse) verfolgen – genau so, wie der Strom fließt."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Lies einen Strompfad immer von Plus nach Masse und frage bei jedem Bauteil: Kommt hier Spannung an? Geht sie weiter?"
+        }
+      ]
+    },
+    {
+      "titel": "Zusatzangaben im Plan",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Leitungsfarben",
+              "erklaerung": "Abkürzungen wie rt (rot), sw (schwarz), br (braun), gn (grün), ws (weiß), z. B. rt/ws = rot mit weißem Streifen."
+            },
+            {
+              "begriff": "Querschnitt",
+              "erklaerung": "Zahl an der Leitung, z. B. 1,5 = 1,5 mm². Dicke Leitungen tragen große Ströme."
+            },
+            {
+              "begriff": "Steckerbezeichnung",
+              "erklaerung": "z. B. T4/2 = Stecker mit 4 Kontakten, Kontakt Nr. 2. Damit findest du die richtige Messstelle."
+            },
+            {
+              "begriff": "Massepunkte",
+              "erklaerung": "Nummeriert, mit Lageangabe in der Legende (z. B. „Massepunkt links im Kofferraum“)."
+            },
+            {
+              "begriff": "Verweise",
+              "erklaerung": "Eine Zahl in einem Kästchen am Leitungsende verweist auf den Strompfad, in dem die Leitung weitergeht."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Hersteller-Unterschiede",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Die Grundregeln sind gleich, aber jeder Hersteller hat eigene Symbole und Abkürzungen. In der Prüfung bekommst du immer die passende Legende – lies sie **vor** der Fehlersuche."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Mit dem Plan messen",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "Beispiel: Fernlicht links geht nicht",
+          "schritte": [
+            "Im Plan die Fernlicht-Lampe links suchen und ihren Strompfad nach oben verfolgen: Lampe ← Stecker ← Sicherung ← Relais 87 ← Relais 30 ← Klemme 30.",
+            "Prüfen, welche Teile **nur** für die linke Lampe zuständig sind (eigene Sicherung? eigener Stecker? eigener Massepunkt?). Rechts geht ja – gemeinsame Teile sind also in Ordnung.",
+            "Fernlicht einschalten und am Lampenstecker zwischen Plus-Kontakt und Masse messen.",
+            "12 V vorhanden → Lampe oder ihre Masse prüfen. 0 V → zurück Richtung Sicherung messen.",
+            "Fehlerstelle eingrenzen, Ergebnis mit Messwerten dokumentieren."
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Vergleich links/rechts spart Zeit: Was auf der funktionierenden Seite gemeinsam genutzt wird, ist in Ordnung."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "30 = Dauerplus, 15 = Zündungsplus, 31 = Masse, 50 = Starter."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Strompfade von oben (Plus) nach unten (Masse) lesen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Leitungsfarbe, Querschnitt und Steckerbezeichnung im Plan führen dich zur richtigen Messstelle."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Welche Klemme führt Dauerplus, auch bei ausgeschalteter Zündung?",
+      "optionen": [
+        "Klemme 30",
+        "Klemme 15",
+        "Klemme 31",
+        "Klemme 50"
+      ],
+      "richtig": 0,
+      "erklaerung": "Klemme 30 kommt direkt von der Batterie. 15 ist nur bei Zündung ein aktiv, 31 ist Masse, 50 steuert den Starter.",
+      "seite": 1,
+      "id": "LF03-04-F1"
+    },
+    {
+      "frage": "Wofür steht Klemme 31?",
+      "optionen": [
+        "Masse",
+        "Zündungsplus",
+        "Starteransteuerung",
+        "Fernlicht"
+      ],
+      "richtig": 0,
+      "erklaerung": "Klemme 31 ist die Masse bzw. Rückleitung zum Batterie-Minus.",
+      "seite": 1,
+      "id": "LF03-04-F2"
+    },
+    {
+      "frage": "Ein Verbraucher soll nur bei eingeschalteter Zündung Strom bekommen. An welcher Klemme hängt er?",
+      "optionen": [
+        "Klemme 15",
+        "Klemme 30",
+        "Klemme 31",
+        "Klemme 58"
+      ],
+      "richtig": 0,
+      "erklaerung": "Klemme 15 ist das über die Zündung geschaltete Plus.",
+      "seite": 1,
+      "id": "LF03-04-F3"
+    },
+    {
+      "frage": "In welcher Richtung liest du einen Strompfad im Stromlaufplan sinnvoll?",
+      "optionen": [
+        "Von oben (Plus) nach unten (Masse)",
+        "Von links nach rechts",
+        "Von unten nach oben",
+        "Egal, die Richtung spielt keine Rolle"
+      ],
+      "richtig": 0,
+      "erklaerung": "Plus liegt oben, Masse unten. So verfolgst du den Weg des Stroms Bauteil für Bauteil.",
+      "seite": 2,
+      "id": "LF03-04-F4"
+    },
+    {
+      "frage": "Was bedeutet die Angabe „1,5 rt/ws“ an einer Leitung?",
+      "optionen": [
+        "1,5 mm² Querschnitt, Farbe rot mit weißem Streifen",
+        "1,5 A Sicherung, rot-weiß",
+        "Strompfad 1,5, roter Stecker",
+        "1,5 V Spannung, Warnfarbe"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Zahl ist der Querschnitt in mm², danach folgen Grund- und Kennfarbe der Leitung.",
+      "seite": 3,
+      "id": "LF03-04-F5"
+    },
+    {
+      "frage": "Das Fernlicht rechts funktioniert, links nicht. Was kannst du daraus schließen?",
+      "optionen": [
+        "Bauteile, die beide Seiten gemeinsam nutzen, sind in Ordnung",
+        "Das Fernlichtrelais ist sicher defekt",
+        "Die Batterie ist zu schwach",
+        "Der Lichtschalter ist defekt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Funktioniert eine Seite, arbeiten Schalter, gemeinsame Relais und gemeinsame Sicherungen. Der Fehler liegt in einem Teil, das nur die linke Seite versorgt.",
+      "seite": 4,
+      "id": "LF03-04-F6"
+    }
+  ]
+}

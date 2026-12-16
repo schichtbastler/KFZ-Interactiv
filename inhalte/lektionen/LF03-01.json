@@ -1,0 +1,342 @@
+{
+  "id": "LF03-01",
+  "lernfeld": "LF03",
+  "titel": "Der Stromkreis: Spannung, Strom und Widerstand",
+  "dauerMin": 20,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kannst du einen einfachen Stromkreis im Auto erklären, das Ohmsche Gesetz anwenden, Spannung richtig messen und einen Fehler im Bremslicht-Stromkreis durch Messen finden.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Kunde kommt in die Werkstatt: **Die linke Bremsleuchte geht nicht mehr.** Die Lampe zu tauschen ist schnell gemacht – aber was, wenn die neue Lampe auch nicht leuchtet?"
+        },
+        {
+          "typ": "text",
+          "text": "Dann musst du den Fehler suchen. Dafür musst du verstehen, **wie der Strom durch das Auto fließt**. Genau das lernst du hier."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Wer den Stromkreis versteht, findet jeden Fehler in der Kfz-Elektrik schneller."
+        }
+      ]
+    },
+    {
+      "titel": "Der Stromkreis",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "stromkreis-bremsleuchte.svg",
+          "alt": "Stromkreis: Batterie, Sicherung, Bremslichtschalter, Bremsleuchte und Rückleitung über die Karosserie als Masse."
+        },
+        {
+          "typ": "text",
+          "text": "Jeder Stromkreis hat dieselben Teile: eine **Spannungsquelle** (Batterie), eine **Hinleitung** mit Sicherung und Schalter, einen **Verbraucher** (Lampe) und eine **Rückleitung**."
+        },
+        {
+          "typ": "text",
+          "text": "Im Auto spart man sich die Rückleitung aus Kabel: Der Minuspol der Batterie ist mit der **Karosserie** verbunden. Die Karosserie leitet den Strom zurück. Das nennt man **Masse** (Klemme 31)."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Strom fließt nur in einem **geschlossenen** Stromkreis. Ist er irgendwo unterbrochen – Kabel, Stecker, Lampe oder Masse –, fließt kein Strom."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum die Karosserie als Rückleiter?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Ein Auto hat hunderte Verbraucher. Bekäme jeder eine eigene Rückleitung, wären das viele Kilo Kupfer mehr. Die Stahlkarosserie leitet gut und ist überall – deshalb nutzt man sie als gemeinsame Rückleitung."
+            },
+            {
+              "typ": "text",
+              "text": "Der Nachteil: Jede Verbindung zur Karosserie ist eine **Schraub- oder Klemmstelle**. Rost, Lack oder Feuchtigkeit an diesen Massepunkten sind eine der häufigsten Ursachen für Elektrikfehler. Massebänder zwischen Motor, Getriebe und Karosserie gehören deshalb zu jeder gründlichen Fehlersuche."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Spannung, Strom, Widerstand",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Spannung U",
+              "erklaerung": "Der „Druck“, der den Strom antreibt. Einheit: Volt (V). Bordnetz Pkw: 12 V."
+            },
+            {
+              "begriff": "Strom I",
+              "erklaerung": "Die Menge an Elektronen, die pro Sekunde fließt. Einheit: Ampere (A)."
+            },
+            {
+              "begriff": "Widerstand R",
+              "erklaerung": "Wie stark ein Bauteil den Strom bremst. Einheit: Ohm (Ω)."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "**Vergleich mit Wasser:** Die Spannung ist der Wasserdruck, der Strom ist die Wassermenge, die durch den Schlauch fließt, und der Widerstand ist eine Engstelle im Schlauch."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Mehr Spannung → mehr Strom. Mehr Widerstand → weniger Strom."
+        }
+      ]
+    },
+    {
+      "titel": "Das Ohmsche Gesetz",
+      "bloecke": [
+        {
+          "typ": "formel",
+          "formel": "U = R × I",
+          "legende": [
+            "U = Spannung in Volt (V)",
+            "R = Widerstand in Ohm (Ω)",
+            "I = Strom in Ampere (A)"
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Umgestellt bekommst du jede Größe: **I = U : R** und **R = U : I**."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Beispiel: Wie viel Strom fließt durch die Bremsleuchte?",
+          "schritte": [
+            "Gegeben: Bordnetzspannung U = 12 V. Die leuchtende Lampe hat einen Widerstand von etwa R = 6,9 Ω.",
+            "Gesucht: der Strom I.",
+            "Formel: I = U : R",
+            "Einsetzen: I = 12 V : 6,9 Ω",
+            "Ergebnis: I ≈ 1,74 A"
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Probe mit der Leistung auf der Lampe (21 W): P = U × I = 12 V × 1,74 A ≈ 21 W. Passt!"
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Die kalte Glühlampe",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Der Glühfaden aus Wolfram ändert seinen Widerstand stark mit der Temperatur. Kalt hat er nur etwa **ein Zehntel** seines Widerstands im leuchtenden Zustand."
+            },
+            {
+              "typ": "text",
+              "text": "Deshalb fließt im Moment des Einschaltens kurz ein viel höherer Strom (Einschaltstrom). Das ist der Grund, warum Glühlampen meistens genau beim Einschalten durchbrennen – und warum Sicherungen etwas Reserve brauchen."
+            },
+            {
+              "typ": "merksatz",
+              "text": "Misst du den Widerstand einer kalten Lampe mit dem Multimeter, bekommst du einen viel kleineren Wert als mit U : I im Betrieb. Das ist kein Messfehler!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Richtig messen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Spannung messen",
+              "erklaerung": "Multimeter **parallel** zum Bauteil anklemmen (rot an Plus-Seite, schwarz an Masse). Der Stromkreis bleibt geschlossen."
+            },
+            {
+              "begriff": "Strom messen",
+              "erklaerung": "Stromkreis auftrennen und das Multimeter **in Reihe** dazwischen schalten. Messleitung in die A-Buchse stecken."
+            },
+            {
+              "begriff": "Widerstand messen",
+              "erklaerung": "Nur am **stromlosen** Bauteil messen – Bauteil abklemmen oder Sicherung ziehen."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "12 V sind für deinen Körper ungefährlich, aber ein **Kurzschluss** kann sehr hohe Ströme erzeugen: Kabel glühen, es kann brennen. Ringe und Uhren ablegen, bei Arbeiten an der Elektrik die Batterie abklemmen (erst Minus, dann Plus). Bei der Strommessung den Messbereich beachten – die A-Buchse ist meist nur bis 10 A abgesichert. **Orangefarbene Hochvoltleitungen niemals anfassen!**"
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Spannungsfall-Messung",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Profis messen nicht nur „Kommt Spannung an?“, sondern **wo Spannung verloren geht**. Dazu misst man bei eingeschaltetem Verbraucher direkt über einem Leitungsstück oder einer Steckverbindung."
+            },
+            {
+              "typ": "text",
+              "text": "Über einer intakten Leitung fallen nur wenige Hundertstel bis Zehntel Volt ab. Misst du dort mehrere Volt, sitzt genau in diesem Stück ein Übergangswiderstand – zum Beispiel ein korrodierter Stecker."
+            },
+            {
+              "typ": "merksatz",
+              "text": "Spannungsfall immer **unter Last** messen (Verbraucher eingeschaltet). Ohne Stromfluss gibt es keinen Spannungsfall – die Messung würde den Fehler verstecken."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Selbst messen: der Stromkreis-Simulator",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Jetzt bist du dran. Probier diese drei Messungen aus:"
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Messauftrag",
+          "schritte": [
+            "Tippe auf **Bremspedal treten**. Die Lampe leuchtet, der Strom fließt.",
+            "Rote Spitze auf **M4**, schwarze Spitze auf **M5**: So viel Spannung liegt an der Lampe.",
+            "Rote Spitze auf **M5**, schwarze auf **M6**: Das ist der Spannungsfall über der Masseleitung – fast 0 V.",
+            "Baue unter **Fehler einbauen** den korrodierten Massepunkt ein und miss M5 → M6 noch einmal. Was passiert mit der Lampe?"
+          ]
+        },
+        {
+          "typ": "simulation",
+          "modul": "stromkreis",
+          "einstellungen": {
+            "modus": "frei"
+          }
+        }
+      ]
+    },
+    {
+      "titel": "Fehlersuche wie in der Prüfung",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Im Simulator ist jetzt ein **versteckter Fehler** eingebaut. Geh vor wie in der Werkstatt: erst schauen, dann gezielt messen – von Plus Richtung Masse."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Im echten Auto gilt: Messspitzen nie abrutschen lassen und keine Steckerkontakte aufbiegen. Bei Airbag-Steckern (meist gelb) niemals messen!"
+        },
+        {
+          "typ": "simulation",
+          "modul": "stromkreis",
+          "einstellungen": {
+            "modus": "fehlersuche",
+            "fehler": [
+              "unterbrechung_plus",
+              "lampe_defekt",
+              "schalter_defekt",
+              "uebergang_masse",
+              "uebergang_stecker"
+            ]
+          }
+        },
+        {
+          "typ": "merksatz",
+          "text": "Wenige gezielte Messungen sind besser als viele zufällige. Im Fachgespräch der Prüfung musst du erklären können, **warum** du wo gemessen hast."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Ein Stromkreis braucht Quelle, Leitung, Verbraucher und Rückleitung. Im Auto ist die Rückleitung die Karosserie (Masse, Klemme 31)."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**U = R × I** – Spannung in Volt, Widerstand in Ohm, Strom in Ampere."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Spannung parallel messen, Strom in Reihe messen, Widerstand nur stromlos messen."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "LF03-01-F1",
+      "frage": "Die neue Bremsleuchte leuchtet nicht. Sicherung und Bremslichtschalter sind in Ordnung. Wo kann der Stromkreis noch unterbrochen sein?",
+      "optionen": [
+        "Am Stecker der Leuchte oder an der Masseverbindung zur Karosserie",
+        "Die Batterie ist zu voll geladen",
+        "Der Strom fließt in die falsche Richtung",
+        "Der Schalter ist zu fest geschlossen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Strom fließt nur im geschlossenen Kreis. Ein korrodierter Stecker oder eine lose Masseverbindung unterbricht ihn genauso wie ein gerissenes Kabel.",
+      "seite": 1
+    },
+    {
+      "id": "LF03-01-F2",
+      "frage": "In welcher Einheit wird die Stromstärke angegeben?",
+      "optionen": [
+        "Ampere (A)",
+        "Volt (V)",
+        "Ohm (Ω)",
+        "Watt (W)"
+      ],
+      "richtig": 0,
+      "erklaerung": "Strom I wird in Ampere gemessen. Volt ist die Einheit der Spannung, Ohm die des Widerstands und Watt die der Leistung.",
+      "seite": 2
+    },
+    {
+      "id": "LF03-01-F3",
+      "frage": "Ein Verbraucher mit 4 Ω hängt am 12-V-Bordnetz. Wie groß ist der Strom?",
+      "optionen": [
+        "3 A",
+        "48 A",
+        "0,33 A",
+        "16 A"
+      ],
+      "richtig": 0,
+      "erklaerung": "I = U : R = 12 V : 4 Ω = 3 A. Wer 48 A rechnet, hat multipliziert statt geteilt.",
+      "seite": 3
+    },
+    {
+      "id": "LF03-01-F4",
+      "frage": "Du willst prüfen, ob an der Bremsleuchte Spannung ankommt. Wie schließt du das Multimeter an?",
+      "optionen": [
+        "Parallel zur Leuchte: rot an die Plus-Seite, schwarz an Masse",
+        "In Reihe: Kabel auftrennen und das Multimeter dazwischen schalten",
+        "Im Widerstandsbereich bei eingeschaltetem Bremslicht",
+        "An den beiden Kontakten der gezogenen Sicherung im Ohm-Bereich"
+      ],
+      "richtig": 0,
+      "erklaerung": "Spannung misst man immer parallel zum Bauteil. In Reihe misst man Strom, und Widerstände misst man nur stromlos.",
+      "seite": 4
+    },
+    {
+      "id": "LF03-01-F5",
+      "frage": "Die Bremsleuchte leuchtet nur schwach. Bei getretenem Pedal misst du zwischen Lampe-Minus und Karosserie 3,85 V. Was ist die Ursache?",
+      "optionen": [
+        "Ein Übergangswiderstand in der Masseverbindung (z. B. korrodierter Massepunkt)",
+        "Die Lampe hat zu viel Leistung",
+        "Die Sicherung ist durchgebrannt",
+        "Der Bremslichtschalter schließt nicht"
+      ],
+      "richtig": 0,
+      "erklaerung": "Über einer intakten Masseleitung fallen nur Hundertstel Volt ab. 3,85 V bedeuten: Dort sitzt ein Widerstand, der der Lampe Spannung „wegnimmt“. Bei durchgebrannter Sicherung oder offenem Schalter würde gar kein Strom fließen.",
+      "seite": 6
+    },
+    {
+      "id": "LF03-01-F6",
+      "frage": "Das Bremspedal ist **nicht** getreten. Welche Spannung misst du hinter dem Bremslichtschalter (M3) gegen Masse?",
+      "optionen": [
+        "0 V",
+        "12,6 V",
+        "6,3 V",
+        "Das kann man ohne Strom nicht messen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der offene Schalter trennt M3 von Plus. Über die Lampe ist M3 aber mit Masse verbunden – deshalb misst du 0 V. Vor dem Schalter (M2) liegen die vollen 12,6 V an.",
+      "seite": 5
+    }
+  ]
+}

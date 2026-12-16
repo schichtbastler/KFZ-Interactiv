@@ -1,0 +1,159 @@
+{
+  "id": "W-T2-MKL",
+  "titel": "Motorkontrollleuchte an, Leerlauf unruhig",
+  "teil": 2,
+  "lernfeld": "LF08",
+  "system": "Motormanagement",
+  "dauerMin": 25,
+  "kunde": "Die gelbe Motorleuchte ist an, und im Stand läuft der Motor manchmal unrund. Beim Fahren merke ich nichts.",
+  "fahrzeug": "Pkw, Baujahr 2015, Benziner mit Saugrohreinspritzung, Luftmassenmesser, Sprung-Lambdasonde",
+  "schritte": [
+    {
+      "typ": "info",
+      "titel": "Auftrag annehmen",
+      "text": "Die Motorkontrollleuchte zeigt abgasrelevante Fehler an. Der Fehlerspeicher ist ein **Hinweis**, keine Diagnose. Dein Ziel: die Ursache mit Istwerten und Messungen belegen."
+    },
+    {
+      "typ": "reihenfolge",
+      "titel": "Vorgehen",
+      "frage": "Bringe die Diagnose in eine sinnvolle Reihenfolge.",
+      "elemente": [
+        "Beanstandung nachvollziehen (Probefahrt / Leerlauf)",
+        "Fehlerspeicher und Umgebungsbedingungen auslesen",
+        "Istwerte (Gemischadaption, Luftmasse) bewerten",
+        "Gezielt prüfen (z. B. Rauchtest Ansaugtrakt)",
+        "Fehler beheben",
+        "Fehlerspeicher löschen, Probefahrt, erneut auslesen"
+      ],
+      "punkte": 4,
+      "erklaerung": "Erst Informationen sammeln, dann gezielt messen. Nach der Reparatur prüfen, ob der Fehler wiederkommt."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Istwerte bewerten",
+      "text": "Fehlerspeicher: „System zu mager (Bank 1)“, aufgetreten im Leerlauf bei warmem Motor. Istwerte bei warmem Motor:",
+      "punkte": 4,
+      "zeilen": [
+        {
+          "pruefpunkt": "Langzeit-Gemischadaption Leerlauf",
+          "sollwert": "−10 % … +10 %",
+          "istwert": "+21 %",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Langzeit-Gemischadaption 3000 1/min",
+          "sollwert": "−10 % … +10 %",
+          "istwert": "+4 %",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Luftmasse Leerlauf",
+          "sollwert": "2,0–3,5 g/s (Herstellerwert)",
+          "istwert": "2,1 g/s",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Kühlmitteltemperatur",
+          "sollwert": "80–105 °C",
+          "istwert": "92 °C",
+          "richtig": "io"
+        }
+      ],
+      "erklaerung": "Das Steuergerät muss im Leerlauf 21 % mehr Kraftstoff zugeben, bei höherer Drehzahl kaum. Typisch für Luft, die am Luftmassenmesser vorbei angesaugt wird."
+    },
+    {
+      "typ": "mehrfach",
+      "titel": "Mögliche Ursachen",
+      "frage": "Welche Ursachen passen zu diesem Bild? (Mehrere Antworten richtig)",
+      "optionen": [
+        "Undichter Ansaugschlauch nach dem Luftmassenmesser",
+        "Undichte Saugrohrdichtung",
+        "Defekter Unterdruckschlauch (z. B. Bremskraftverstärker)",
+        "Verstopfter Luftfilter",
+        "Undichtes, tropfendes Einspritzventil"
+      ],
+      "richtig": [
+        0,
+        1,
+        2
+      ],
+      "punkte": 3,
+      "erklaerung": "Alle Undichtigkeiten hinter dem Luftmassenmesser lassen ungemessene Luft in den Motor. Ein verstopfter Filter macht das Gemisch nicht mager, ein tropfendes Ventil macht es fett."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Prüfmethode",
+      "frage": "Wie findest du die Undichtigkeit am besten?",
+      "optionen": [
+        "Rauchtest (Ansaugtrakt mit Prüfrauch füllen und Austrittsstelle suchen)",
+        "Lambdasonde sofort tauschen",
+        "Luftmassenmesser tauschen",
+        "Kraftstoffdruck erhöhen"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Beim Rauchtest wird der Ansaugtrakt mit ungefährlichem Rauch unter leichten Überdruck gesetzt. Wo Rauch austritt, ist das Leck."
+    },
+    {
+      "typ": "lueckentext",
+      "titel": "Befund",
+      "frage": "Ergänze den Befund.",
+      "text": "Beim Rauchtest tritt Rauch am {0} aus. Ursache ist ein {1} Schlauch. Nach dem Tausch liegt die Gemischadaption im Leerlauf wieder bei {2}.",
+      "luecken": [
+        {
+          "optionen": [
+            "Unterdruckschlauch zum Bremskraftverstärker",
+            "Kühlerschlauch",
+            "Kraftstoffschlauch"
+          ],
+          "richtig": 0
+        },
+        {
+          "optionen": [
+            "rissiger",
+            "zu langer",
+            "neuer"
+          ],
+          "richtig": 0
+        },
+        {
+          "optionen": [
+            "+2 %",
+            "+21 %",
+            "−25 %"
+          ],
+          "richtig": 0
+        }
+      ],
+      "punkte": 3,
+      "erklaerung": "Ein rissiger Unterdruckschlauch ist eine häufige Ursache. Nach der Reparatur müssen sich die Adaptionswerte wieder normalisieren – das ist dein Beweis."
+    },
+    {
+      "typ": "fachgespraech",
+      "titel": "Fachgespräch",
+      "frage": "Der Prüfer fragt: „Warum haben Sie nicht einfach die Lambdasonde getauscht? Die hat doch den Fehler gemeldet.“",
+      "musterantwort": "Die Lambdasonde misst nur den Sauerstoff im Abgas und meldet korrekt, dass das Gemisch mager ist. Sie ist der Bote, nicht die Ursache. Die Adaptionswerte zeigten, dass im Leerlauf zusätzliche Luft angesaugt wird. Ein Sondentausch hätte den Fehler nicht behoben und den Kunden unnötig Geld gekostet.",
+      "stichworte": [
+        "Sonde meldet nur den Zustand",
+        "Adaption zeigt Falschluft",
+        "Tausch hätte Fehler nicht behoben",
+        "Kosten für Kunden vermeiden"
+      ],
+      "punkte": 4
+    },
+    {
+      "typ": "abschluss",
+      "titel": "Dokumentation",
+      "frage": "Welcher Eintrag gehört auf den Arbeitsauftrag?",
+      "optionen": [
+        "MKL an, FS „System zu mager B1“. Adaption Leerlauf +21 % (Soll ±10 %), bei 3000 1/min +4 %. Rauchtest: Unterdruckschlauch BKV rissig, erneuert. Adaption jetzt +2 %, FS gelöscht, Probefahrt i. O., kein neuer Eintrag.",
+        "Fehler gelöscht.",
+        "Lambdasonde erneuert.",
+        "Motor läuft unrund, Kunde informiert."
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Befund mit Messwerten, Ursache, Maßnahme und Erfolgskontrolle."
+    }
+  ]
+}

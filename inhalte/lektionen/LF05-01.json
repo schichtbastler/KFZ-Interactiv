@@ -1,0 +1,177 @@
+{
+  "id": "LF05-01",
+  "lernfeld": "LF05",
+  "titel": "Inspektion nach Herstellervorgabe",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kannst du eine Inspektion planvoll durchführen, kennst die typischen Prüfpunkte und weißt, wie du Befunde dokumentierst und mit dem Kunden absprichst.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Eine Inspektion ist keine „Durchsicht nach Gefühl“. Der **Hersteller** legt fest, was in welchem Intervall geprüft, gewechselt und eingestellt wird – nach Zeit oder Kilometern, oft auch variabel nach Fahrprofil."
+        },
+        {
+          "typ": "text",
+          "text": "Die Grundlage ist der **Inspektions- bzw. Wartungsplan** aus dem Herstellersystem. Er wird Punkt für Punkt abgearbeitet und abgehakt."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Eine vollständig nach Plan durchgeführte und dokumentierte Inspektion ist wichtig für Garantie- und Kulanzansprüche beim Hersteller."
+        }
+      ]
+    },
+    {
+      "titel": "Typische Prüfpunkte",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Flüssigkeiten",
+              "erklaerung": "Motoröl, Kühlmittel (Stand und Frostschutz), Bremsflüssigkeit (Stand, Wassergehalt), Scheibenwaschwasser."
+            },
+            {
+              "begriff": "Sichtprüfungen",
+              "erklaerung": "Undichtigkeiten, Leitungen und Schläuche, Manschetten an Antriebswellen und Lenkung, Abgasanlage, Unterboden."
+            },
+            {
+              "begriff": "Bremse",
+              "erklaerung": "Beläge und Scheiben auf Verschleiß, Leitungen, Handbremse."
+            },
+            {
+              "begriff": "Reifen",
+              "erklaerung": "Profiltiefe, Schäden, Reifendruck, Alter (DOT)."
+            },
+            {
+              "begriff": "Elektrik",
+              "erklaerung": "Beleuchtung, Hupe, Scheibenwischer, Batterie (Test), Fehlerspeicher."
+            },
+            {
+              "begriff": "Filter",
+              "erklaerung": "Luft-, Innenraum- und Kraftstofffilter nach Intervall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Systematisch arbeiten",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "So läuft eine Inspektion ab",
+          "schritte": [
+            "**Annahme:** Kilometerstand, Kundenwünsche und Beanstandungen aufnehmen. Fehlerspeicher auslesen – das Fahrzeug meldet oft selbst, was fällig ist.",
+            "**Arbeiten nach Plan:** Prüfpunkte in sinnvoller Reihenfolge – oben im Motorraum, dann auf der Hebebühne unten, dann Räder und Bremse. Messwerte notieren.",
+            "**Befunde bewerten:** Was ist in Ordnung, was muss bald, was muss sofort gemacht werden?",
+            "**Abschluss:** Endkontrolle, Serviceintervall zurückstellen, dokumentieren."
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Arbeitsreihenfolge so planen, dass das Fahrzeug möglichst selten auf- und abgebockt wird."
+        }
+      ]
+    },
+    {
+      "titel": "Zusatzarbeiten und Kunde",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Findest du einen Mangel, der nicht im Auftrag steht – z. B. verschlissene Bremsbeläge –, wird er **nicht einfach** repariert."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Dokumentieren",
+              "erklaerung": "Befund mit Messwert notieren, z. B. „Belag VA 2,5 mm, Grenzwert 3 mm“."
+            },
+            {
+              "begriff": "Kunde informieren",
+              "erklaerung": "Anrufen, Kosten nennen, Zustimmung einholen. Bei Sicherheitsmängeln deutlich auf die Gefahr hinweisen."
+            },
+            {
+              "begriff": "Ablehnung",
+              "erklaerung": "Lehnt der Kunde ab, auf dem Auftrag vermerken."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Bei Mängeln, die die Verkehrssicherheit gefährden, den Kunden ausdrücklich warnen und das schriftlich festhalten."
+        }
+      ]
+    },
+    {
+      "titel": "Abschluss",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Serviceintervall zurückstellen",
+              "erklaerung": "Nach Herstellervorgabe, meist per Diagnosegerät oder Menü im Kombiinstrument."
+            },
+            {
+              "begriff": "Servicenachweis",
+              "erklaerung": "Digitales Serviceheft bzw. Stempel im Serviceheft."
+            },
+            {
+              "begriff": "Endkontrolle",
+              "erklaerung": "Ölstand nach dem Ölwechsel prüfen, Radschrauben mit Drehmoment, Schutzbezüge entfernen, Probefahrt falls nötig."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Was nicht dokumentiert ist, gilt als nicht gemacht."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Woher weißt du, was bei einer Inspektion zu tun ist?",
+      "optionen": [
+        "Aus dem Wartungsplan des Herstellers für dieses Fahrzeug",
+        "Aus Erfahrung",
+        "Vom Kunden",
+        "Aus einer allgemeinen Checkliste für alle Autos"
+      ],
+      "richtig": 0,
+      "erklaerung": "Umfang und Intervalle legt der Hersteller fest – abhängig von Fahrzeug, Motor und oft vom Fahrprofil.",
+      "seite": 0,
+      "id": "LF05-01-F1"
+    },
+    {
+      "frage": "Bei der Inspektion entdeckst du eine gerissene Antriebswellenmanschette. Was tust du?",
+      "optionen": [
+        "Befund dokumentieren, Kunden informieren und erst nach Zustimmung reparieren",
+        "Sofort reparieren und berechnen",
+        "Nichts sagen, gehört nicht zur Inspektion",
+        "Die Manschette mit Klebeband abdichten"
+      ],
+      "richtig": 0,
+      "erklaerung": "Zusatzarbeiten nur nach Rücksprache. Der Befund wird in jedem Fall dokumentiert.",
+      "seite": 3,
+      "id": "LF05-01-F2"
+    },
+    {
+      "frage": "Warum wird die Inspektion genau nach Herstellervorgabe durchgeführt und dokumentiert?",
+      "optionen": [
+        "Damit Garantie- und Kulanzansprüche erhalten bleiben und die Arbeit nachweisbar ist",
+        "Weil es schneller geht",
+        "Damit der Kunde mehr bezahlt",
+        "Nur wegen der Statistik"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Nachweis ist für den Kunden wichtig, z. B. bei Garantiefällen oder beim Verkauf.",
+      "seite": 0,
+      "id": "LF05-01-F3"
+    }
+  ]
+}

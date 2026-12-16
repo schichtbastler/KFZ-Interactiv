@@ -1,0 +1,163 @@
+{
+  "id": "LF07-02",
+  "lernfeld": "LF07",
+  "titel": "Zahnriemen und Keilrippenriemen",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion weißt du, warum der Zahnriemen nach Vorgabe gewechselt werden muss, wie du dabei die Steuerzeiten sicherst und wie du einen Keilrippenriemen prüfst.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Riemen übertragen Drehbewegungen ohne Öl und leise. Im Motor gibt es zwei wichtige Arten:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Zahnriemen",
+              "erklaerung": "Treibt die **Nockenwelle(n)** synchron zur Kurbelwelle an – oft auch die Wasserpumpe. Er bestimmt die **Steuerzeiten**."
+            },
+            {
+              "begriff": "Keilrippenriemen",
+              "erklaerung": "Treibt die **Nebenaggregate** an: Generator, Klimakompressor, oft Wasserpumpe und Servopumpe."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Statt Zahnriemen gibt es auch Steuerketten. Sie halten meist länger, können aber ebenfalls längen und müssen dann erneuert werden."
+        }
+      ]
+    },
+    {
+      "titel": "Warum der Zahnriemenwechsel so wichtig ist",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bei vielen Motoren reichen die geöffneten Ventile in den Bereich, in dem sich der Kolben bewegt. Solange der Riemen intakt ist, kommen sie sich nie in die Quere – die Steuerzeiten sorgen dafür."
+        },
+        {
+          "typ": "grafik",
+          "datei": "viertakt-1.svg",
+          "alt": "Viertaktmotor im Ansaugtakt: Das Einlassventil ist geöffnet und ragt in den Brennraum."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Reißt oder überspringt der Zahnriemen, stoßen Kolben und Ventile zusammen. Die Folge ist oft ein kapitaler Motorschaden."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Wechselintervall nach Herstellervorgabe – nach Kilometern **oder** Zeit, je nachdem, was zuerst eintritt."
+        }
+      ]
+    },
+    {
+      "titel": "Zahnriemenwechsel – die wichtigsten Punkte",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "Grundablauf (Details immer nach Herstellervorgabe)",
+          "schritte": [
+            "Motor in die vorgeschriebene Stellung drehen (meist OT Zylinder 1) – **nur in Motordrehrichtung** drehen.",
+            "Nockenwelle(n) und Kurbelwelle mit dem vorgeschriebenen **Arretierwerkzeug** fixieren.",
+            "Riemen, **Spannrolle** und **Umlenkrollen** erneuern – oft auch die **Wasserpumpe**, wenn sie vom Zahnriemen angetrieben wird.",
+            "Neuen Riemen in Laufrichtung auflegen, Spannung nach Vorgabe einstellen.",
+            "Arretierungen entfernen, Motor **zwei Umdrehungen von Hand** durchdrehen und die Steuerzeiten erneut prüfen.",
+            "Wechsel dokumentieren, z. B. mit Aufkleber im Motorraum."
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Lässt sich der Motor beim Durchdrehen nicht frei drehen: sofort aufhören und Steuerzeiten prüfen!"
+        }
+      ]
+    },
+    {
+      "titel": "Keilrippenriemen prüfen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Sichtprüfung",
+              "erklaerung": "Risse in den Rippen, ausgefranste Kanten, fehlende Rippenstücke, Verglasung."
+            },
+            {
+              "begriff": "Geräusche",
+              "erklaerung": "Quietschen beim Kaltstart oder bei Last deutet auf Rutschen hin (Spannung, Spanner, Verschleiß)."
+            },
+            {
+              "begriff": "Spanner und Rollen",
+              "erklaerung": "Leichtgängig, ohne Spiel und Geräusche. Automatische Spanner auf Funktion prüfen."
+            },
+            {
+              "begriff": "Generator-Freilauf",
+              "erklaerung": "Viele Generatoren haben eine Freilaufriemenscheibe. Ist sie defekt, kann der Riemen flattern oder quietschen."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Einen gerissenen Keilrippenriemen erkennst du oft an der Ladekontrollleuchte – und bei vom Riemen angetriebener Wasserpumpe an steigender Kühlmitteltemperatur."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Was passiert bei vielen Motoren, wenn der Zahnriemen reißt?",
+      "optionen": [
+        "Kolben und Ventile stoßen zusammen, der Motor wird schwer beschädigt",
+        "Der Motor läuft mit weniger Leistung weiter",
+        "Nur die Klimaanlage fällt aus",
+        "Gar nichts"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Nockenwelle bleibt stehen, Ventile bleiben offen, der Kolben läuft dagegen.",
+      "seite": 1,
+      "id": "LF07-02-F1"
+    },
+    {
+      "frage": "In welche Richtung drehst du den Motor beim Zahnriemenwechsel?",
+      "optionen": [
+        "Nur in Motordrehrichtung",
+        "Immer rückwärts",
+        "Egal",
+        "Gar nicht, nur über die Nockenwelle"
+      ],
+      "richtig": 0,
+      "erklaerung": "Rückwärtsdrehen kann den Riemen an der Spannrolle entlasten und Steuerzeiten verfälschen.",
+      "seite": 2,
+      "id": "LF07-02-F2"
+    },
+    {
+      "frage": "Was prüfst du nach dem Auflegen des neuen Zahnriemens und dem Entfernen der Arretierungen?",
+      "optionen": [
+        "Motor zwei Umdrehungen von Hand durchdrehen und Steuerzeiten erneut prüfen",
+        "Sofort starten und hören",
+        "Nur die Riemenspannung",
+        "Den Ölstand"
+      ],
+      "richtig": 0,
+      "erklaerung": "So stellst du sicher, dass die Steuerzeiten stimmen, bevor der Motor anspringt.",
+      "seite": 2,
+      "id": "LF07-02-F3"
+    },
+    {
+      "frage": "Welche Bauteile werden beim Zahnriemenwechsel üblicherweise mit erneuert?",
+      "optionen": [
+        "Spannrolle, Umlenkrollen und oft die Wasserpumpe",
+        "Nur der Riemen",
+        "Die Zündkerzen",
+        "Der Keilrippenriemen und die Batterie"
+      ],
+      "richtig": 0,
+      "erklaerung": "Rollen und Pumpe haben ähnliche Lebensdauern. Fällt eines davon aus, ist der neue Riemen ebenfalls gefährdet.",
+      "seite": 2,
+      "id": "LF07-02-F4"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "version": "0.6",
+  "faelle": [
+    {
+      "id": "W-T1-BREMSLICHT",
+      "titel": "Bremsleuchte links zu schwach",
+      "teil": 1,
+      "lernfeld": "LF03",
+      "system": "Beleuchtung / Bordnetz",
+      "dauerMin": 15
+    },
+    {
+      "id": "W-T1-BATTERIE",
+      "titel": "Batterie ständig leer",
+      "teil": 1,
+      "lernfeld": "LF06",
+      "system": "Bordnetz / Batterie",
+      "dauerMin": 15
+    },
+    {
+      "id": "W-T1-LADEKONTROLLE",
+      "titel": "Batterieleuchte leuchtet während der Fahrt",
+      "teil": 1,
+      "lernfeld": "LF06",
+      "system": "Ladestromsystem",
+      "dauerMin": 15
+    },
+    {
+      "id": "W-T1-STARTER",
+      "titel": "Motor dreht nicht – es klickt nur",
+      "teil": 1,
+      "lernfeld": "LF06",
+      "system": "Startsystem",
+      "dauerMin": 15
+    },
+    {
+      "id": "W-T1-BREMSE-VA",
+      "titel": "Lenkrad flattert beim Bremsen",
+      "teil": 1,
+      "lernfeld": "LF02",
+      "system": "Bremsmechanik",
+      "dauerMin": 20
+    },
+    {
+      "id": "W-T1-ABBLENDLICHT",
+      "titel": "Abblendlicht rechts ohne Funktion",
+      "teil": 1,
+      "lernfeld": "LF03",
+      "system": "Beleuchtung",
+      "dauerMin": 15
+    },
+    {
+      "id": "W-T2-MKL",
+      "titel": "Motorkontrollleuchte an, Leerlauf unruhig",
+      "teil": 2,
+      "lernfeld": "LF08",
+      "system": "Motormanagement",
+      "dauerMin": 25
+    },
+    {
+      "id": "W-T2-KLIMA",
+      "titel": "Klimaanlage kühlt kaum noch",
+      "teil": 2,
+      "lernfeld": "LF09",
+      "system": "Klimaanlage",
+      "dauerMin": 20
+    },
+    {
+      "id": "W-T2-FAHRWERK",
+      "titel": "Fahrzeug zieht nach rechts",
+      "teil": 2,
+      "lernfeld": "LF10",
+      "system": "Fahrwerk / Lenkung",
+      "dauerMin": 25
+    },
+    {
+      "id": "W-T2-CAN",
+      "titel": "Viele Warnleuchten nach Unfallreparatur",
+      "teil": 2,
+      "lernfeld": "LF11",
+      "system": "Vernetzte Systeme (CAN)",
+      "dauerMin": 25
+    },
+    {
+      "id": "W-T2-HYBRID",
+      "titel": "Bremsenservice am Hybridfahrzeug",
+      "teil": 2,
+      "lernfeld": "LF13S",
+      "system": "Hochvolt-Sicherheit / Bremse",
+      "dauerMin": 15
+    }
+  ]
+}

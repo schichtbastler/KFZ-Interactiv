@@ -1,0 +1,183 @@
+{
+  "id": "LF02-01",
+  "lernfeld": "LF02",
+  "titel": "Messschieber richtig ablesen",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kennst du die Teile eines Messschiebers und kannst Maße mit dem 1/10-mm-Nonius sicher ablesen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bremsscheibe zu dünn? Ventilspiel richtig? Lagersitz ausgeschlagen? In der Werkstatt entscheidet oft ein **Zehntelmillimeter**, ob ein Teil weiterverwendet werden darf."
+        },
+        {
+          "typ": "text",
+          "text": "Mit dem Messschieber misst du Außen-, Innen- und Tiefenmaße auf 0,1 mm genau – wenn du ihn richtig abliest."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein falsch abgelesenes Maß ist schlimmer als keins: Du verlässt dich darauf."
+        }
+      ]
+    },
+    {
+      "titel": "Die Teile des Messschiebers",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Messschnäbel (außen)",
+              "erklaerung": "Fester und beweglicher Schnabel für Außenmaße, z. B. Bolzendurchmesser."
+            },
+            {
+              "begriff": "Kreuzschnäbel (innen)",
+              "erklaerung": "Die kleinen Spitzen oben für Innenmaße, z. B. Bohrungen."
+            },
+            {
+              "begriff": "Tiefenmaßstange",
+              "erklaerung": "Fährt hinten heraus – für Tiefen von Nuten und Bohrungen."
+            },
+            {
+              "begriff": "Hauptskala",
+              "erklaerung": "Die Millimeter-Teilung auf der Schiene."
+            },
+            {
+              "begriff": "Nonius",
+              "erklaerung": "Die kleine Skala auf dem Schieber. Sie liefert die **Zehntelmillimeter**."
+            },
+            {
+              "begriff": "Feststellschraube",
+              "erklaerung": "Klemmt den Schieber fest, damit sich das Maß beim Ablesen nicht verstellt."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Messschnäbel sind scharf. Nie an drehenden Teilen messen und den Messschieber nicht als Anreißwerkzeug oder Hebel missbrauchen – sonst misst er falsch."
+        }
+      ]
+    },
+    {
+      "titel": "So liest du ab",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "In zwei Schritten zum Maß",
+          "schritte": [
+            "**Ganze Millimeter:** Schau, wo der **0-Strich des Nonius** auf der Hauptskala steht. Lies den Millimeterstrich **links** davon ab – z. B. 23 mm.",
+            "**Zehntel:** Suche den Nonius-Strich, der sich **genau mit einem Strich der Hauptskala deckt** – z. B. Strich 7.",
+            "**Zusammensetzen:** 23 mm + 0,7 mm = **23,7 mm**."
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Probier es im Simulator aus: Zieh den Schieber mit dem Finger. In der **Lupe** ist der deckungsgleiche Strich grün markiert."
+        },
+        {
+          "typ": "simulation",
+          "modul": "messschieber",
+          "einstellungen": {
+            "modus": "lernen",
+            "startWert": 23.7
+          }
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum funktioniert der Nonius?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Auf dem Nonius sind 10 Teilstriche auf **9 mm** verteilt. Jeder Abstand ist also 0,9 mm – genau 0,1 mm kürzer als ein Millimeter der Hauptskala."
+            },
+            {
+              "typ": "text",
+              "text": "Schiebst du um 0,1 mm weiter, deckt sich Strich 1. Bei 0,2 mm Strich 2 – und so weiter. Der deckungsgleiche Strich zeigt also direkt die Zehntel an."
+            },
+            {
+              "typ": "text",
+              "text": "Es gibt auch Messschieber mit 1/20-mm-Nonius (0,05 mm) und 1/50-mm-Nonius (0,02 mm). Das Prinzip ist dasselbe, nur feiner."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Üben: 5 Ablesungen",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Jetzt ohne Hilfe. Lies jedes Maß in der Lupe ab und tippe es ein (Komma oder Punkt geht beides)."
+        },
+        {
+          "typ": "simulation",
+          "modul": "messschieber",
+          "einstellungen": {
+            "modus": "ueben"
+          }
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Ganze Millimeter links vom Nonius-Nullstrich ablesen, Zehntel am deckungsgleichen Nonius-Strich."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Vor dem Messen: Schnäbel sauber, Nullstellung prüfen (Schnäbel zu = 0,0 mm). Beim Ablesen gerade draufschauen, nicht schräg."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Messwert immer mit **Einheit** und mit dem **Sollwert** aus den Herstellerdaten vergleichen und dokumentieren."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "LF02-01-F1",
+      "frage": "Der Nonius-Nullstrich steht zwischen 41 und 42 mm, deckungsgleich ist Nonius-Strich 3. Welches Maß liest du ab?",
+      "optionen": [
+        "41,3 mm",
+        "42,3 mm",
+        "41,03 mm",
+        "44,0 mm"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ganze Millimeter links vom Nullstrich: 41. Zehntel vom deckungsgleichen Strich: 3. Zusammen 41,3 mm.",
+      "seite": 2
+    },
+    {
+      "id": "LF02-01-F2",
+      "frage": "Womit misst du den Innendurchmesser einer Bohrung?",
+      "optionen": [
+        "Mit den Kreuzschnäbeln (Innenmessschnäbeln)",
+        "Mit der Tiefenmaßstange",
+        "Mit den Außenmessschnäbeln",
+        "Mit der Feststellschraube"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die kleinen Kreuzschnäbel oben sind für Innenmaße gemacht. Die Tiefenmaßstange misst Tiefen, die großen Schnäbel Außenmaße.",
+      "seite": 1
+    },
+    {
+      "id": "LF02-01-F3",
+      "frage": "Was prüfst du, bevor du mit dem Messschieber misst?",
+      "optionen": [
+        "Ob bei geschlossenen Schnäbeln 0,0 mm angezeigt wird und die Schnäbel sauber sind",
+        "Ob die Feststellschraube ganz fest angezogen ist",
+        "Ob der Nonius auf 5 steht",
+        "Nichts – ein Messschieber ist immer genau"
+      ],
+      "richtig": 0,
+      "erklaerung": "Schmutz oder ein verbogener Schnabel verfälschen jede Messung. Deshalb vorher Nullstellung und Sauberkeit prüfen.",
+      "seite": 4
+    }
+  ]
+}

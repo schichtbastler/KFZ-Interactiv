@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 265" font-family="-apple-system, system-ui, sans-serif" font-size="13"><rect width="390" height="265" rx="12" fill="#ffffff"/>
+  <rect x="20" y="40" width="350" height="190" fill="#263238" rx="6"/>
+  <path d="M20 135 H195 L245 95 H370 V230 H20 Z" fill="#fff9c4" opacity="0.85"/>
+  <path d="M20 135 H195 L245 95 H370" stroke="#f57f17" stroke-width="3" fill="none"/>
+  <line x1="195" y1="40" x2="195" y2="230" stroke="#90caf9" stroke-dasharray="5 4"/>
+  <line x1="20" y1="120" x2="370" y2="120" stroke="#90caf9" stroke-dasharray="5 4"/>
+  <text x="200" y="62" text-anchor="start" font-size="11" font-weight="400" fill="#bbdefb">Mitte Scheinwerfer</text>
+  <text x="30" y="114" text-anchor="start" font-size="11" font-weight="400" fill="#bbdefb">Höhe Mitte minus Neigung</text>
+  <text x="100" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#263238">waagerechter Teil</text><text x="300" y="150" text-anchor="middle" font-size="12" font-weight="700" fill="#263238">ansteigend</text><text x="300" y="166" text-anchor="middle" font-size="11" font-weight="400" fill="#263238">(15°)</text>
+  <text x="195" y="26" text-anchor="middle" font-size="12" font-weight="700" fill="#263238">Prüfschirm: Hell-Dunkel-Grenze Abblendlicht (Rechtsverkehr)</text>
+  <text x="195" y="252" text-anchor="middle" font-size="11" font-weight="400" fill="#455a64">Neigung steht am Scheinwerfer, z. B. 1,0 % = 10 cm auf 10 m</text></svg>

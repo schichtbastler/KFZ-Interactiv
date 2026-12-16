@@ -1,0 +1,188 @@
+{
+  "id": "BB03-01",
+  "lernfeld": "BB03",
+  "titel": "Umweltschutz in der Werkstatt",
+  "dauerMin": 12,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion weißt du, welche Abfälle in der Werkstatt anfallen, wie sie getrennt und entsorgt werden und wie du Boden, Wasser und Luft schützt.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein einziger Liter Altöl kann rund eine Million Liter Trinkwasser verunreinigen. In einer Werkstatt fallen jeden Tag Stoffe an, die nicht in die Umwelt gelangen dürfen."
+        },
+        {
+          "typ": "text",
+          "text": "Dafür gibt es Regeln, z. B. das **Kreislaufwirtschaftsgesetz**, die **Altölverordnung** und das **Wasserhaushaltsgesetz**. Wer dagegen verstößt, riskiert hohe Bußgelder – auch persönlich."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Vermeiden vor Verwerten vor Beseitigen."
+        }
+      ]
+    },
+    {
+      "titel": "Abfälle richtig trennen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Altöl",
+              "erklaerung": "In eigenen Behältern sammeln, **nie mit anderen Stoffen mischen** (z. B. Bremsflüssigkeit, Kraftstoff, Kühlmittel). Sonst kann es nicht aufbereitet werden."
+            },
+            {
+              "begriff": "Ölfilter, ölverschmierte Lappen, Ölbindemittel",
+              "erklaerung": "Gefährlicher Abfall, eigene Behälter."
+            },
+            {
+              "begriff": "Bremsflüssigkeit und Kühlmittel",
+              "erklaerung": "Jeweils getrennt sammeln."
+            },
+            {
+              "begriff": "Starterbatterien",
+              "erklaerung": "Enthalten Blei und Säure. Rücknahme über Händler und Hersteller; aufrecht und säurefest lagern."
+            },
+            {
+              "begriff": "Altreifen",
+              "erklaerung": "Über zertifizierte Entsorger bzw. Runderneuerer."
+            },
+            {
+              "begriff": "Altteile",
+              "erklaerung": "Metallschrott, Kunststoffe, Altkatalysatoren getrennt – Katalysatoren enthalten wertvolle Edelmetalle."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Gefährliche Abfälle gehen nur an zugelassene Entsorgungsfachbetriebe. Die Werkstatt muss die Entsorgung nachweisen können."
+        }
+      ]
+    },
+    {
+      "titel": "Boden und Wasser schützen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Auffangwannen",
+              "erklaerung": "Unter Fahrzeugen mit Flüssigkeitsverlust und beim Ablassen von Betriebsstoffen."
+            },
+            {
+              "begriff": "Ölbindemittel",
+              "erklaerung": "Ausgelaufene Flüssigkeiten sofort binden, nie wegspülen."
+            },
+            {
+              "begriff": "Leichtflüssigkeitsabscheider",
+              "erklaerung": "Waschplätze und Werkstattabläufe sind an einen Abscheider angeschlossen. Er hält Öl und Kraftstoff zurück und muss regelmäßig gewartet werden."
+            },
+            {
+              "begriff": "Gully",
+              "erklaerung": "Nichts außer Regenwasser – keine Reste von Reinigern, Kühlmittel oder Öl."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Kraftstoffe und ihre Dämpfe sind hochentzündlich. Ausgelaufenen Kraftstoff sofort binden und für Lüftung sorgen."
+        }
+      ]
+    },
+    {
+      "titel": "Luft und Klima",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kältemittel der Klimaanlage",
+              "erklaerung": "Darf nicht in die Luft entweichen. Absaugen und Befüllen nur mit Klimaservicegerät und mit Sachkundenachweis."
+            },
+            {
+              "begriff": "Abgasuntersuchung",
+              "erklaerung": "Sorgt dafür, dass Fahrzeuge die Grenzwerte einhalten."
+            },
+            {
+              "begriff": "Energie sparen",
+              "erklaerung": "Druckluftleckagen beseitigen, Licht und Heizung bewusst nutzen, Hallentore schließen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Altöl nie mischen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Jede Flüssigkeit hat ihren eigenen Sammelbehälter."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Nichts in den Gully – ausgelaufene Stoffe sofort binden."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Warum darf Altöl nicht mit Bremsflüssigkeit gemischt werden?",
+      "optionen": [
+        "Das Gemisch lässt sich nicht mehr aufbereiten und muss aufwendig beseitigt werden",
+        "Weil es sonst explodiert",
+        "Weil Bremsflüssigkeit teuer ist",
+        "Das ist erlaubt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Reines Altöl kann aufbereitet werden. Fremdstoffe machen das unmöglich.",
+      "seite": 1,
+      "id": "BB03-01-F1"
+    },
+    {
+      "frage": "Wohin gehören ölverschmierte Putzlappen?",
+      "optionen": [
+        "In den Behälter für ölhaltige Betriebsmittel (gefährlicher Abfall)",
+        "In den Hausmüll",
+        "In die Papiertonne",
+        "In den Altölbehälter"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ölverschmierte Lappen sind gefährlicher Abfall und werden getrennt gesammelt.",
+      "seite": 1,
+      "id": "BB03-01-F2"
+    },
+    {
+      "frage": "Wozu dient der Leichtflüssigkeitsabscheider?",
+      "optionen": [
+        "Er hält Öl und Kraftstoff aus dem Abwasser zurück",
+        "Er reinigt die Hallenluft",
+        "Er trennt Kältemittel",
+        "Er sammelt Regenwasser"
+      ],
+      "richtig": 0,
+      "erklaerung": "Er sitzt zwischen Werkstatt- bzw. Waschplatzablauf und Kanal.",
+      "seite": 2,
+      "id": "BB03-01-F3"
+    },
+    {
+      "frage": "Wer darf das Kältemittel einer Fahrzeugklimaanlage absaugen?",
+      "optionen": [
+        "Nur Personen mit Sachkundenachweis und Klimaservicegerät",
+        "Jeder Azubi",
+        "Niemand, es wird abgelassen",
+        "Nur der Kunde"
+      ],
+      "richtig": 0,
+      "erklaerung": "Kältemittel darf nicht in die Atmosphäre gelangen. Dafür ist ein Sachkundenachweis vorgeschrieben.",
+      "seite": 3,
+      "id": "BB03-01-F4"
+    }
+  ]
+}

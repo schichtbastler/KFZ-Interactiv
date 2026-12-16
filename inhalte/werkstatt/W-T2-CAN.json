@@ -1,0 +1,139 @@
+{
+  "id": "W-T2-CAN",
+  "titel": "Viele Warnleuchten nach Unfallreparatur",
+  "teil": 2,
+  "lernfeld": "LF11",
+  "system": "Vernetzte Systeme (CAN)",
+  "dauerMin": 25,
+  "kunde": "Seit der Reparatur nach meinem Parkrempler leuchten ABS, ESP und Airbag. Der Tacho zeigt manchmal 0 km/h an.",
+  "fahrzeug": "Pkw, Baujahr 2017, Antriebs-CAN mit Motor-, Getriebe-, ABS-, Airbag-Steuergerät und Kombiinstrument",
+  "schritte": [
+    {
+      "typ": "info",
+      "titel": "Auftrag annehmen",
+      "text": "Wenn viele Systeme gleichzeitig ausfallen, liegt die Ursache oft nicht in einem einzelnen Steuergerät, sondern in der **gemeinsamen Verbindung**: dem Datenbus. Die Vorgeschichte (Unfallreparatur im Bereich vorne) ist ein wichtiger Hinweis."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Fehlerspeicher",
+      "frage": "Im Fehlerspeicher mehrerer Steuergeräte steht „Keine Kommunikation mit ABS-Steuergerät“. Was schließt du daraus?",
+      "optionen": [
+        "Die Verbindung zum ABS-Steuergerät oder das Gerät selbst ist gestört",
+        "Alle Steuergeräte sind defekt",
+        "Die Batterie ist zu alt",
+        "Nur das Kombiinstrument ist defekt"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Wenn alle dasselbe Gerät vermissen, liegt der Fehler bei diesem Gerät oder seiner Anbindung. Die Tachoanzeige 0 km/h passt dazu: Das Geschwindigkeitssignal kommt vom ABS."
+    },
+    {
+      "typ": "lueckentext",
+      "titel": "Grundlagen",
+      "frage": "Ergänze die Grundlagen zum CAN-Bus.",
+      "text": "CAN-High und CAN-Low sind {0}. Die beiden Abschlusswiderstände haben je {1}. Gemessen zwischen High und Low ergibt sich bei intaktem Bus etwa {2}.",
+      "luecken": [
+        {
+          "optionen": [
+            "verdrillt",
+            "abgeschirmt mit Masse verbunden",
+            "parallel ohne Verdrillung"
+          ],
+          "richtig": 0
+        },
+        {
+          "optionen": [
+            "120 Ω",
+            "60 Ω",
+            "1 kΩ"
+          ],
+          "richtig": 0
+        },
+        {
+          "optionen": [
+            "60 Ω",
+            "120 Ω",
+            "0 Ω"
+          ],
+          "richtig": 0
+        }
+      ],
+      "punkte": 3,
+      "erklaerung": "Die Verdrillung schützt vor Störungen. Zwei 120-Ω-Widerstände parallel ergeben 60 Ω."
+    },
+    {
+      "typ": "protokoll",
+      "titel": "Messungen bewerten",
+      "text": "Messungen bei abgeklemmter Batterie am Diagnosestecker bzw. am ABS-Stecker:",
+      "punkte": 4,
+      "zeilen": [
+        {
+          "pruefpunkt": "Widerstand CAN-H – CAN-L am Diagnosestecker",
+          "sollwert": "ca. 60 Ω",
+          "istwert": "60 Ω",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Spannungsversorgung ABS-Steuergerät (Kl. 30, angeklemmt)",
+          "sollwert": "Batteriespannung",
+          "istwert": "12,5 V",
+          "richtig": "io"
+        },
+        {
+          "pruefpunkt": "Durchgang CAN-H Diagnosestecker → ABS-Stecker",
+          "sollwert": "< 1 Ω",
+          "istwert": "unendlich (offen)",
+          "richtig": "nio"
+        },
+        {
+          "pruefpunkt": "Durchgang CAN-L Diagnosestecker → ABS-Stecker",
+          "sollwert": "< 1 Ω",
+          "istwert": "0,4 Ω",
+          "richtig": "io"
+        }
+      ],
+      "erklaerung": "Die CAN-High-Leitung zum ABS-Steuergerät ist unterbrochen. Die 60 Ω am Diagnosestecker stimmen trotzdem, weil die Abschlusswiderstände in anderen Geräten sitzen."
+    },
+    {
+      "typ": "auswahl",
+      "titel": "Ursache",
+      "frage": "Wo suchst du die Unterbrechung zuerst?",
+      "optionen": [
+        "Im Leitungsstrang im Bereich der Unfallreparatur (z. B. eingeklemmte oder beschädigte Leitung, Steckverbindung)",
+        "Im Kofferraum",
+        "Im Kombiinstrument",
+        "In der Batterie"
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Die Vorgeschichte gibt den Hinweis: Bei der Reparatur vorne kann der Kabelstrang beschädigt oder eine Steckverbindung nicht richtig eingerastet worden sein."
+    },
+    {
+      "typ": "fachgespraech",
+      "titel": "Fachgespräch",
+      "frage": "Der Prüfer fragt: „Wie reparieren Sie eine beschädigte CAN-Leitung richtig?“",
+      "musterantwort": "Nach Herstellervorgabe mit dem vorgeschriebenen Reparatursatz: Leitung mit Quetschverbinder und Schrumpfschlauch verbinden, Reparaturstellen versetzt anordnen. Die Verdrillung muss möglichst bis an die Reparaturstelle erhalten bleiben, der unverdrillte Abschnitt so kurz wie möglich. Nicht einfach verlöten oder mit Isolierband flicken. Danach Funktion prüfen und Fehlerspeicher löschen.",
+      "stichworte": [
+        "Herstellervorgabe / Reparatursatz",
+        "Verdrillung erhalten, unverdrillte Länge kurz",
+        "Versetzte Verbindungsstellen, Schrumpfschlauch",
+        "Funktionsprüfung und Fehlerspeicher"
+      ],
+      "punkte": 4
+    },
+    {
+      "typ": "abschluss",
+      "titel": "Dokumentation",
+      "frage": "Welcher Eintrag gehört auf den Arbeitsauftrag?",
+      "optionen": [
+        "Warnleuchten ABS/ESP/Airbag: FS mehrerer SG „Keine Kommunikation ABS“. Widerstand CAN 60 Ω i. O., CAN-H zum ABS-SG unterbrochen. Kabelstrang li. vorne bei Unfallreparatur eingeklemmt, nach Herstellervorgabe instand gesetzt. FS gelöscht, Probefahrt i. O., kein neuer Eintrag.",
+        "Fehler gelöscht.",
+        "ABS-Steuergerät getauscht.",
+        "Warnleuchten an, Ursache unklar."
+      ],
+      "richtig": 0,
+      "punkte": 2,
+      "erklaerung": "Gute Dokumentation: Befund, Messwerte, Ursache, Maßnahme und Kontrolle."
+    }
+  ]
+}

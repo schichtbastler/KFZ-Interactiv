@@ -1,0 +1,246 @@
+{
+  "id": "LF12-01",
+  "lernfeld": "LF12",
+  "titel": "Fahrzeuge für die Hauptuntersuchung vorbereiten",
+  "dauerMin": 16,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion weißt du, was bei der Hauptuntersuchung geprüft wird, kannst ein Fahrzeug mit einer Checkliste vorbereiten und kennst die Mängelklassen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die **Hauptuntersuchung (HU)** prüft, ob ein Fahrzeug verkehrssicher und umweltverträglich ist. Durchführen dürfen sie nur amtlich anerkannte Prüforganisationen wie **TÜV, DEKRA, GTÜ oder KÜS**."
+        },
+        {
+          "typ": "text",
+          "text": "Die Werkstatt bereitet das Fahrzeug vor, behebt Mängel nach Rücksprache mit dem Kunden und stellt es oft direkt in der Werkstatt dem Prüfer vor."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Frist Pkw",
+              "erklaerung": "Erste HU **36 Monate** nach Erstzulassung, danach alle **24 Monate**."
+            },
+            {
+              "begriff": "Prüfplakette",
+              "erklaerung": "Am hinteren Kennzeichen. Die Zahl oben zeigt den **Monat**, die Mitte das **Jahr** der nächsten HU."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Gut vorbereitet heißt: Der Prüfer findet nichts, was die Werkstatt vorher hätte sehen können."
+        }
+      ]
+    },
+    {
+      "titel": "Was der Prüfer ansieht",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Bremsanlage",
+              "erklaerung": "Wirkung und Gleichmäßigkeit auf dem Prüfstand, Leitungen und Schläuche, Bremsflüssigkeit, Feststellbremse."
+            },
+            {
+              "begriff": "Lenkung und Achsen",
+              "erklaerung": "Spiel in Lenkung und Gelenken, Manschetten, Stoßdämpfer, Federn."
+            },
+            {
+              "begriff": "Räder und Reifen",
+              "erklaerung": "Profiltiefe mindestens **1,6 mm**, Schäden, passende Größe laut Papieren."
+            },
+            {
+              "begriff": "Beleuchtung und Elektrik",
+              "erklaerung": "Alle Leuchten, **Scheinwerfereinstellung**, Warnleuchten im Kombiinstrument."
+            },
+            {
+              "begriff": "Karosserie und Rahmen",
+              "erklaerung": "**Korrosion an tragenden Teilen**, scharfe Kanten."
+            },
+            {
+              "begriff": "Sicht und Umwelt",
+              "erklaerung": "Steinschläge im Sichtfeld, Wischer, Spiegel, Ölverlust, Abgasanlage dicht und vollständig."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Außerdem liest der Prüfer über die Diagnosebuchse sicherheitsrelevante elektronische Systeme aus. **Leuchtet eine Warnleuchte** (z. B. Airbag, ABS), gibt es keine Plakette."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Warnleuchte an = Mangel. Vor der HU immer Fehlerspeicher lesen."
+        }
+      ]
+    },
+    {
+      "titel": "Checkliste für die Vorbereitung",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "HU-Vorabcheck",
+          "schritte": [
+            "Fahrzeugpapiere prüfen: Reifengröße, Anbauteile, Umbauten eingetragen oder mit Gutachten/ABE dabei?",
+            "**Beleuchtung** rundum: Abblend-, Fern-, Brems-, Blink-, Nebelschluss-, Rückfahr- und Kennzeichenleuchte. Scheinwerfer einstellen.",
+            "**Fehlerspeicher** aller Systeme lesen, Warnleuchten beim Start und bei laufendem Motor prüfen.",
+            "**Bremsen**: Beläge, Scheiben, Leitungen, Schläuche, Flüssigkeitsstand und Wassergehalt, Feststellbremse.",
+            "Auf der Bühne: **Lenkung und Gelenke** auf Spiel, Manschetten, Stoßdämpfer, Federn, Unterboden auf Korrosion, Abgasanlage, Öl- und Kraftstoffverlust.",
+            "**Reifen**: Profil, Schäden, Alter, Druck.",
+            "**Sicht**: Frontscheibe, Wischerblätter, Waschanlage, Spiegel, Hupe, Gurte.",
+            "Gefundene Mängel notieren, **Kunden informieren** und nur nach Freigabe reparieren."
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Bei der Sichtprüfung unter dem Fahrzeug: Hebebühne korrekt angesetzt und gesichert. Heiße Abgasanlage nicht anfassen."
+        }
+      ]
+    },
+    {
+      "titel": "Die Mängelklassen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Ohne Mängel (OM)",
+              "erklaerung": "Plakette wird erteilt."
+            },
+            {
+              "begriff": "Geringe Mängel (GM)",
+              "erklaerung": "Keine Gefährdung zu erwarten. Plakette wird erteilt, Mängel sind trotzdem zu beheben."
+            },
+            {
+              "begriff": "Erhebliche Mängel (EM)",
+              "erklaerung": "Keine Plakette. Mängel beheben und das Fahrzeug **innerhalb eines Monats** zur Nachprüfung vorführen."
+            },
+            {
+              "begriff": "Gefährliche Mängel",
+              "erklaerung": "Direkte, unmittelbare Gefahr. Keine Plakette, Mängel **sofort** beheben, Nachprüfung nötig."
+            },
+            {
+              "begriff": "Verkehrsunsicher (VU)",
+              "erklaerung": "Fahrzeug darf nicht mehr gefahren werden. Der Prüfer entfernt die Plakette, die Zulassungsstelle wird informiert."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typische erhebliche Mängel",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Abgefahrene Reifen, verschlissene oder ungleich wirkende Bremsen, Spiel in der Lenkung, Durchrostung an tragenden Teilen, defekte Scheinwerfer oder falsche Einstellung, leuchtende Warnleuchten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Kunde und Auftrag",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Beim HU-Vorabcheck findest du oft mehr als erwartet. **Du entscheidest nicht allein**, was repariert wird."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Dokumentieren",
+              "erklaerung": "Mangel, Ort und Messwert notieren, z. B. „Bremsscheibe VA links 21,4 mm, Mindestmaß 22,0 mm“."
+            },
+            {
+              "begriff": "Informieren",
+              "erklaerung": "Serviceberater oder Meister informieren, der Kunde bekommt Kostenvoranschlag bzw. Auftragserweiterung."
+            },
+            {
+              "begriff": "Freigabe abwarten",
+              "erklaerung": "Erst reparieren, wenn der Kunde zugestimmt hat. Die Zustimmung wird dokumentiert."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Mängel melden, nicht verschweigen – und nicht ohne Auftrag reparieren."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "HU beim Pkw: erstmals nach 36 Monaten, dann alle 24 Monate."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Vorbereiten mit Checkliste: Licht, Bremsen, Lenkung, Reifen, Korrosion, Fehlerspeicher."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Erhebliche und gefährliche Mängel: keine Plakette, beheben und zur Nachprüfung."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Ein Neuwagen wurde im März 2025 erstmals zugelassen. Wann ist die erste HU fällig?",
+      "optionen": [
+        "März 2028",
+        "März 2027",
+        "März 2026",
+        "September 2027"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beim Pkw ist die erste HU 36 Monate nach Erstzulassung fällig.",
+      "seite": 0,
+      "id": "LF12-01-F1"
+    },
+    {
+      "frage": "Bei der HU leuchtet die Airbag-Warnleuchte dauerhaft. Was folgt daraus?",
+      "optionen": [
+        "Das ist ein Mangel, die Plakette wird nicht erteilt",
+        "Das spielt bei der HU keine Rolle",
+        "Der Prüfer löscht den Fehler und erteilt die Plakette",
+        "Nur ein Hinweis ohne Folgen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Leuchtende Warnleuchten sicherheitsrelevanter Systeme sind Mängel.",
+      "seite": 1,
+      "id": "LF12-01-F2"
+    },
+    {
+      "frage": "Was bedeutet „erhebliche Mängel“?",
+      "optionen": [
+        "Keine Plakette, beheben und innerhalb eines Monats zur Nachprüfung",
+        "Plakette wird erteilt, Mängel bis zur nächsten HU beheben",
+        "Das Fahrzeug wird sofort stillgelegt",
+        "Es muss eine komplett neue HU in zwei Jahren gemacht werden"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei erheblichen Mängeln gibt es keine Plakette. Das Fahrzeug muss innerhalb eines Monats zur Nachprüfung.",
+      "seite": 3,
+      "id": "LF12-01-F3"
+    },
+    {
+      "frage": "Beim HU-Vorabcheck findest du abgefahrene Bremsbeläge. Was tust du?",
+      "optionen": [
+        "Mangel dokumentieren, Meister/Serviceberater informieren und Kundenfreigabe abwarten",
+        "Sofort neue Beläge einbauen, der Kunde zahlt ja sowieso",
+        "Nichts sagen, der Prüfer findet es ohnehin",
+        "Die Beläge reinigen und wieder einbauen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Zusätzliche Arbeiten nur mit Zustimmung des Kunden. Der Mangel wird dokumentiert und gemeldet.",
+      "seite": 4,
+      "id": "LF12-01-F4"
+    }
+  ]
+}

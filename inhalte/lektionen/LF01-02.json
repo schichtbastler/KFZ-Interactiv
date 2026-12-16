@@ -1,0 +1,305 @@
+{
+  "id": "LF01-02",
+  "lernfeld": "LF01",
+  "titel": "Räder und Reifen",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kannst du Reifenbezeichnungen und das Reifenalter sicher ablesen, Schäden und Profiltiefe beurteilen, den Luftdruck samt RDKS richtig prüfen und einen Radwechsel fachgerecht durchführen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Reifen sind das Einzige, was ein Auto mit der Straße verbindet. Ob das Fahrzeug sicher bremst, in der Kurve bleibt oder bei Regen die Spur hält, hängt direkt von Rädern und Reifen ab."
+        },
+        {
+          "typ": "text",
+          "text": "In der Werkstatt gehören **Radwechsel**, **Reifenkontrolle** und **Luftdruckprüfung** zum täglichen Geschäft. Auch beim Serviceauftrag in der **Prüfung Teil 1** schauen Prüfer hier ganz genau hin."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein Fahrzeug steht nur auf vier etwa postkartengroßen **Reifenaufstandsflächen**. Schon kleine Fehler bei Luftdruck, Zustand oder Montage sind sicherheitskritisch."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Lass niemals ein Fahrzeug mit sichtbaren Reifenschäden, zu wenig Profil oder unsicher befestigten Rädern aus der Werkstatt fahren. Melde jeden Mangel sofort dem Meister und dokumentiere ihn auf dem Auftrag."
+        }
+      ]
+    },
+    {
+      "titel": "Reifenbezeichnung und Alter (DOT)",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Auf der Seitenwand jedes Reifens stehen alle wichtigen Daten. Wenn du neue Reifen bestellst oder beim Service prüfst, ob die richtige Größe montiert ist, musst du diese Angaben sicher lesen können."
+        },
+        {
+          "typ": "grafik",
+          "datei": "reifen-bezeichnung.svg",
+          "alt": "Schematische Darstellung einer Reifenflanke mit der Bezeichnung 205/55 R16 91V und der Altersangabe DOT 2319 sowie Erklärungen zu den einzelnen Zahlen und Buchstaben."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "205",
+              "erklaerung": "**Reifenbreite** in Millimetern (hier 205 mm)."
+            },
+            {
+              "begriff": "55",
+              "erklaerung": "**Querschnittsverhältnis** in Prozent: Die Flankenhöhe beträgt hier 55 % der Reifenbreite – nicht 55 mm!"
+            },
+            {
+              "begriff": "R",
+              "erklaerung": "**Bauart**: R steht für **Radialreifen** (Karkassfäden laufen radial von Wulst zu Wulst; heute Standard beim Pkw)."
+            },
+            {
+              "begriff": "16",
+              "erklaerung": "**Felgendurchmesser** in Zoll (1 Zoll = 25,4 mm)."
+            },
+            {
+              "begriff": "91V",
+              "erklaerung": "**Lastindex** (91 = maximale Tragfähigkeit pro Reifen laut Tabelle) und **Geschwindigkeitsindex** (V = höchste erlaubte Geschwindigkeit laut Tabelle)."
+            },
+            {
+              "begriff": "DOT 2319",
+              "erklaerung": "**Herstellungsdatum**: Die ersten beiden Ziffern sind die Kalenderwoche (23), die letzten beiden das Jahr (2019)."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Typischer Azubi-Fehler: Manche lesen „55“ als Millimeter oder vertauschen bei der **DOT-Nummer** Woche und Jahr. Bei Winterreifen darf der Geschwindigkeitsindex unter der Höchstgeschwindigkeit des Fahrzeugs liegen – dann ist aber ein **Hinweis im Blickfeld des Fahrers** nötig, z. B. ein Aufkleber mit der zulässigen Höchstgeschwindigkeit."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Wann ist ein Reifen zu alt?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Auch wenn ein Reifen noch genug Profil hat, verliert das Gummi mit den Jahren Weichmacher und wird hart. Dadurch verlängert sich vor allem bei Nässe der Bremsweg. Ab etwa **6 bis 8 Jahren** solltest du Reifen besonders genau auf Risse prüfen. Spätestens ab etwa **10 Jahren** empfehlen Fachleute in der Regel den Austausch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Profiltiefe, Winterreifen und Schäden",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Das Profil verdrängt bei Regen das Wasser unter dem Reifen. Die gesetzliche **Mindestprofiltiefe** in Deutschland beträgt **1,6 mm** im Hauptprofilbereich rund um den Reifen."
+        },
+        {
+          "typ": "text",
+          "text": "In der Werkstatt empfiehlst du dem Kunden den Wechsel deutlich früher: bei Sommerreifen ab **3 mm**, bei Winterreifen ab **4 mm**. Darunter steigt die Gefahr von **Aquaplaning** (der Reifen schwimmt auf dem Wasserfilm auf und verliert Lenk- und Bremswirkung)."
+        },
+        {
+          "typ": "text",
+          "text": "Für winterliche Straßenverhältnisse sind in Deutschland Reifen mit dem **Alpine-Symbol** (Bergpiktogramm mit Schneeflocke) Pflicht. Eine reine **„M+S“**-Kennzeichnung reicht nicht mehr aus."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Beule oder Blase an der Flanke",
+              "erklaerung": "Meist ein **Karkassenbruch** (inneres Gewebe gerissen), oft nach hartem Bordsteinkontakt. Der Reifen kann platzen – sofort erneuern."
+            },
+            {
+              "begriff": "Einseitiger Profilverschleiß",
+              "erklaerung": "Zeigt oft eine verstellte **Achsgeometrie** (z. B. Spur oder Sturz) oder defekte Fahrwerksteile an."
+            },
+            {
+              "begriff": "Einfahrverletzung (Nagel/Schraube)",
+              "erklaerung": "Reparatur nur in der Lauffläche und streng nach Vorgabe zulässig. Schäden an der Seitenwand dürfen **niemals** repariert werden."
+            },
+            {
+              "begriff": "Altersrisse (Porosität)",
+              "erklaerung": "Feine Risse in den Profilrillen oder der Flanke deuten auf verhärtetes Gummi hin."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Prüfe bei der Sichtkontrolle immer die **Innen- und Außenseite** der Reifen. Typischer Fehler in der Werkstatt: Nur von außen schauen und einen abgefahrenen Innenrand oder eine Beule an der Innenseite übersehen."
+        }
+      ]
+    },
+    {
+      "titel": "Reifendruck und RDKS",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Den Reifendruck prüfst du immer am **kalten Reifen**. Durch das Fahren erwärmt sich die Luft im Reifen und der Druck steigt an – ein heiß gemessener Wert täuscht also."
+        },
+        {
+          "typ": "text",
+          "text": "Die richtigen Sollwerte stehen direkt am Fahrzeug, meistens in der **Tankklappe**, an der **B-Säule** oder in der **Betriebsanleitung**. Achte auf Reifengröße und Beladungszustand. **Zu niedriger Druck** erhöht Kraftstoffverbrauch, Reifentemperatur und Verschleiß an den Schultern. **Zu hoher Druck** verkleinert die Aufstandsfläche und fährt die Mitte schneller ab."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Indirektes RDKS",
+              "erklaerung": "Arbeitet ohne eigene Drucksensoren im Rad. Es nutzt die **ABS-Raddrehzahlsensoren**: Verliert ein Reifen Luft, wird sein Abrollumfang kleiner und das Rad dreht schneller."
+            },
+            {
+              "begriff": "Direktes RDKS",
+              "erklaerung": "In jedem Rad sitzt ein **Drucksensor am Ventil**, der den genauen Luftdruck per Funk an das Steuergerät meldet."
+            },
+            {
+              "begriff": "Initialisieren / Anlernen",
+              "erklaerung": "Nach Druckkorrektur oder Radwechsel muss das System **nach Herstellervorgabe** zurückgesetzt (indirekt) oder neu angelernt werden (direkt)."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler beim RDKS",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Viele drücken beim Service einfach auf „Reifendruck speichern“, ohne vorher an allen Rädern den Luftdruck einzustellen. Dann lernt das indirekte RDKS den falschen Druck als Sollwert ein und warnt den Kunden nicht rechtzeitig."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Radwechsel sauber durchführen",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Viele Reifen sind **laufrichtungsgebunden**. Du erkennst sie am Pfeil und der Aufschrift **„Rotation“** auf der Flanke. Der Pfeil muss bei Vorwärtsfahrt nach vorn in Drehrichtung zeigen. Verwechselst du links und rechts, drückt das Profil das Wasser unter den Reifen statt nach außen."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Radwechsel Schritt für Schritt",
+          "schritte": [
+            "**Anlageflächen reinigen:** Radnabe und Auflagefläche der Felge von Rost und Schmutz befreien (z. B. mit Drahtbürste oder Schleifvlies). Schmutz zwischen Nabe und Felge sorgt für Schlag und sich lösende Schrauben.",
+            "**Rad aufsetzen und Laufrichtung prüfen:** Rad plan anlegen, auf „Rotation“-Pfeil oder „Outside“-Kennzeichnung achten und die Radschrauben von Hand mehrere Gewindegänge eindrehen.",
+            "**Über Kreuz voranziehen:** Radschrauben vorsichtig **über Kreuz** anlegen, bis das Rad sauber sitzt. Niemals mit dem Schlagschrauber auf voller Stufe festknallen!",
+            "**Mit Drehmoment festziehen:** Fahrzeug so weit ablassen, bis die Räder Bodenkontakt haben. Alle Radschrauben **über Kreuz** mit dem Drehmomentschlüssel **nach Herstellervorgabe** anziehen.",
+            "**Abschlusskontrolle:** Luftdruck kalt prüfen, RDKS nach Herstellervorgabe initialisieren oder anlernen und den Kunden an das Nachziehen der Radschrauben erinnern, falls vorgeschrieben."
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Trage **kein Fett und keine Kupferpaste** auf die Radanlagefläche oder das Gewinde der Radschrauben auf, sofern der Hersteller es nicht ausdrücklich vorschreibt. Schmiermittel verringern die Reibung – beim gleichen Drehmoment wird die Schraube dann stark überdehnt."
+        }
+      ]
+    },
+    {
+      "titel": "Auswuchten und Unwucht",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Kein Reifen und keine Felge sind rundherum exakt gleich schwer. Beim **Auswuchten** misst die Wuchtmaschine diese ungleiche Massenverteilung und zeigt genau an, wo kleine Ausgleichsgewichte angebracht werden müssen."
+        },
+        {
+          "typ": "text",
+          "text": "Eine **Unwucht** entsteht zum Beispiel nach einer Reifenmontage, durch verlorene Gewichte oder durch starkes Bremsen ohne ABS. Typische Folgen sind **Lenkradflattern** bei bestimmten Geschwindigkeiten, unruhiges Fahrverhalten und deutlich höherer Verschleiß an **Radlagern**, **Stoßdämpfern**, **Spurstangenköpfen** und Reifen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Nach jeder Reifenmontage muss das Rad ausgewuchtet werden. Entferne vorher alle alten Gewichte und Klebereste und entferne Steine aus dem Profil."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Statische und dynamische Unwucht",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Bei einer **statischen Unwucht** ist eine Stelle am Umfang schwerer – das Rad beginnt auf und ab zu hüpfen. Bei einer **dynamischen Unwucht** liegen die schweren Stellen links und rechts versetzt – das Rad taumelt seitlich. Moderne Wuchtmaschinen erfassen beides und zeigen getrennte Gewichte für die Innen- und Außenseite der Felge an."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Die gesetzliche Mindestprofiltiefe beträgt **1,6 mm** (Empfehlung: Sommer ab 3 mm, Winter ab 4 mm). Bei winterlichen Straßenverhältnissen ist das **Alpine-Symbol** Pflicht."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Prüfe den Reifendruck immer **kalt** nach Angabe am Fahrzeug und setze anschließend das **RDKS** nach Herstellervorgabe zurück bzw. lerne es an."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Beim Radwechsel Anlageflächen reinigen, Laufrichtung beachten, Radschrauben **über Kreuz** mit dem Drehmoment **nach Herstellervorgabe** anziehen und Räder nach jeder Reifenmontage auswuchten."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Auf einer Reifenflanke steht „DOT 2319“. Was bedeutet diese Angabe?",
+      "optionen": [
+        "Der Reifen ist für höchstens 230 km/h und 19 bar zugelassen.",
+        "Der Reifen wurde in der 19. Kalenderwoche 2023 hergestellt.",
+        "Der Reifen wurde in der 23. Kalenderwoche 2019 hergestellt.",
+        "Der Reifen hat eine Profiltiefe von 23 mm und passt auf 19-Zoll-Felgen."
+      ],
+      "richtig": 2,
+      "erklaerung": "Bei der vierstelligen DOT-Angabe stehen die ersten beiden Ziffern für die Produktionswoche (23) und die letzten beiden Ziffern für das Produktionsjahr (2019).",
+      "seite": 1,
+      "id": "LF01-02-F1"
+    },
+    {
+      "frage": "Welche Profiltiefe ist in Deutschland für Pkw-Reifen gesetzlich mindestens vorgeschrieben?",
+      "optionen": [
+        "4,0 mm für Sommer- und Winterreifen",
+        "1,6 mm im Hauptprofilbereich",
+        "3,0 mm im Sommer und 2,0 mm im Winter",
+        "1,0 mm, solange keine Schäden sichtbar sind"
+      ],
+      "richtig": 1,
+      "erklaerung": "Gesetzlich vorgeschrieben sind mindestens 1,6 mm. Die Werte 3 mm (Sommer) und 4 mm (Winter) sind sinnvolle Werkstatt-Empfehlungen für gute Nasshaftung.",
+      "seite": 2,
+      "id": "LF01-02-F2"
+    },
+    {
+      "frage": "Wie erkennt ein indirektes Reifendruck-Kontrollsystem (RDKS) einen Druckverlust?",
+      "optionen": [
+        "Über einen Funksensor direkt am Reifenventil",
+        "Über einen Druckschalter im Hauptbremszylinder",
+        "Über einen Temperatursensor am Bremsbelag",
+        "Über die ABS-Raddrehzahlsensoren, weil sich der Abrollumfang und damit die Drehzahl ändert"
+      ],
+      "richtig": 3,
+      "erklaerung": "Ein indirektes RDKS hat keine Sensoren im Rad. Verliert ein Reifen Luft, wird sein Abrollumfang kleiner und das Rad dreht im Vergleich zu den anderen schneller – das erkennen die ABS-Sensoren.",
+      "seite": 3,
+      "id": "LF01-02-F3"
+    },
+    {
+      "frage": "Wie ziehst du die Radschrauben beim Radwechsel fachgerecht fest?",
+      "optionen": [
+        "Über Kreuz mit dem Drehmomentschlüssel nach Herstellervorgabe",
+        "Im Uhrzeigersinn mit dem Schlagschrauber auf höchster Stufe",
+        "Gewinde leicht einfetten und mit einer Rohrverlängerung anziehen",
+        "Zuerst eine Schraube mit vollem Drehmoment festziehen, dann die übrigen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Nur durch das Anziehen über Kreuz mit dem kalibrierten Drehmomentschlüssel nach Herstellervorgabe liegt das Rad plan an und die Schrauben werden gleichmäßig vorgespannt.",
+      "seite": 4,
+      "id": "LF01-02-F4"
+    },
+    {
+      "frage": "Welche Folge hat eine starke Unwucht an einem Vorderrad am ehesten?",
+      "optionen": [
+        "Die Starterbatterie wird nicht mehr richtig geladen.",
+        "Die Bremsflüssigkeit zieht schneller Wasser an.",
+        "Lenkradflattern und erhöhter Verschleiß an Fahrwerksteilen und Radlagern",
+        "Die Laufrichtung des Reifens kehrt sich um."
+      ],
+      "richtig": 2,
+      "erklaerung": "Durch die ungleiche Massenverteilung entstehen bei der Drehung Schwingungen. Sie führen zu spürbarem Lenkradflattern und belasten Radlager, Stoßdämpfer, Gelenke und Reifen.",
+      "seite": 5,
+      "id": "LF01-02-F5"
+    }
+  ]
+}

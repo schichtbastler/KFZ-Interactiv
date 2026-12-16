@@ -1,0 +1,205 @@
+{
+  "id": "LF08-01",
+  "lernfeld": "LF08",
+  "titel": "Viertaktmotor und Motorsteuerung",
+  "dauerMin": 18,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du die vier Takte erklären, kennst den Unterschied zwischen Otto- und Dieselmotor und verstehst, wie Sensoren, Steuergerät und Aktoren zusammenarbeiten.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Wer einen Motor diagnostizieren will, muss wissen, was in ihm passiert: Wann wird angesaugt, wann gezündet? Und woher weiß das Steuergerät, wie viel Kraftstoff es einspritzen soll?"
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein Arbeitsspiel des Viertaktmotors dauert **zwei Kurbelwellenumdrehungen**. Die Nockenwelle dreht dabei nur **einmal**."
+        }
+      ]
+    },
+    {
+      "titel": "Die vier Takte",
+      "bloecke": [
+        {
+          "typ": "schrittfolge",
+          "titel": "Ein Arbeitsspiel (die Animation zeigt die Kolbenbewegung)",
+          "schritte": [
+            {
+              "datei": "viertakt-1.svg",
+              "text": "**1. Ansaugen:** Einlassventil offen, der Kolben bewegt sich nach unten und saugt Luft (Diesel, Benzin-Direkteinspritzer) bzw. Gemisch an."
+            },
+            {
+              "datei": "viertakt-2.svg",
+              "text": "**2. Verdichten:** Beide Ventile sind geschlossen, der Kolben bewegt sich nach oben. Die Füllung wird verdichtet und erwärmt sich."
+            },
+            {
+              "datei": "viertakt-3.svg",
+              "text": "**3. Arbeiten:** Kurz vor dem oberen Totpunkt wird gezündet. Der Verbrennungsdruck treibt den Kolben nach unten – nur in diesem Takt wird Arbeit abgegeben."
+            },
+            {
+              "datei": "viertakt-4.svg",
+              "text": "**4. Ausstoßen:** Auslassventil offen, der Kolben bewegt sich nach oben und schiebt das Abgas hinaus."
+            }
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Oberer Totpunkt (OT)",
+              "erklaerung": "Höchste Stellung des Kolbens."
+            },
+            {
+              "begriff": "Unterer Totpunkt (UT)",
+              "erklaerung": "Tiefste Stellung des Kolbens."
+            },
+            {
+              "begriff": "Hub",
+              "erklaerung": "Weg des Kolbens von OT nach UT."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Otto- und Dieselmotor",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Ottomotor",
+              "erklaerung": "Fremdzündung durch die **Zündkerze**. Gemisch meist um λ = 1, damit der Dreiwegekatalysator arbeiten kann. Verdichtung ca. 9 : 1 bis 13 : 1."
+            },
+            {
+              "begriff": "Dieselmotor",
+              "erklaerung": "**Selbstzündung**: Luft wird so stark verdichtet (ca. 15 : 1 bis 20 : 1), dass sie heißer wird als die Zündtemperatur des eingespritzten Diesels. Glühkerzen helfen beim Kaltstart."
+            },
+            {
+              "begriff": "Lastregelung",
+              "erklaerung": "Otto: Menge der Füllung (Drosselklappe). Diesel: Menge des eingespritzten Kraftstoffs."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Diesel hat keine Zündkerze – er zündet durch die Verdichtungswärme."
+        }
+      ]
+    },
+    {
+      "titel": "Das EVA-Prinzip",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "eva-motorsteuerung.svg",
+          "alt": "Sensoren melden Zustände an das Steuergerät, das Steuergerät berechnet und steuert die Aktoren an."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Eingabe: Sensoren",
+              "erklaerung": "Kurbelwellendrehzahl, Nockenwellenstellung, Luftmasse bzw. Saugrohrdruck, Kühlmitteltemperatur, Lambda, Gaspedal, Klopfsensor."
+            },
+            {
+              "begriff": "Verarbeitung: Steuergerät",
+              "erklaerung": "Vergleicht die Werte mit **Kennfeldern** und berechnet z. B. Einspritzmenge und Zündzeitpunkt."
+            },
+            {
+              "begriff": "Ausgabe: Aktoren",
+              "erklaerung": "Einspritzventile, Zündspulen, Drosselklappe, Kraftstoffpumpe, Abgasrückführung, Lüfter."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum fällt der Motor bei defektem Kurbelwellensensor aus?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Ohne Drehzahl- und Stellungssignal weiß das Steuergerät nicht, wann es einspritzen und zünden soll. Viele Motoren springen dann gar nicht an oder gehen während der Fahrt aus."
+            },
+            {
+              "typ": "text",
+              "text": "Fällt dagegen z. B. der Temperatursensor aus, rechnet das Steuergerät mit einem **Ersatzwert** weiter (Notlauf) und speichert einen Fehler."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Ansaugen – Verdichten – Arbeiten – Ausstoßen: zwei Umdrehungen der Kurbelwelle."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Otto: Zündkerze. Diesel: Selbstzündung durch Verdichtungswärme."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Sensoren → Steuergerät → Aktoren. Fehlt ein wichtiges Signal, läuft der Motor im Notlauf oder gar nicht."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "In welchem Takt sind beide Ventile geschlossen und der Kolben bewegt sich nach oben?",
+      "optionen": [
+        "Verdichten",
+        "Ansaugen",
+        "Arbeiten",
+        "Ausstoßen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Beim Verdichten sind beide Ventile zu. Beim Arbeiten sind sie auch zu, aber der Kolben geht nach unten.",
+      "seite": 1,
+      "id": "LF08-01-F1"
+    },
+    {
+      "frage": "Wie viele Kurbelwellenumdrehungen braucht ein Arbeitsspiel des Viertaktmotors?",
+      "optionen": [
+        "Zwei",
+        "Eine",
+        "Vier",
+        "Eine halbe"
+      ],
+      "richtig": 0,
+      "erklaerung": "Vier Takte, jeder ein halber Umlauf: zwei Umdrehungen.",
+      "seite": 1,
+      "id": "LF08-01-F2"
+    },
+    {
+      "frage": "Wie zündet der Dieselmotor?",
+      "optionen": [
+        "Durch die Wärme der stark verdichteten Luft (Selbstzündung)",
+        "Mit der Zündkerze",
+        "Mit der Glühkerze bei jedem Takt",
+        "Durch einen Funken an der Einspritzdüse"
+      ],
+      "richtig": 0,
+      "erklaerung": "Glühkerzen unterstützen nur den Kaltstart.",
+      "seite": 2,
+      "id": "LF08-01-F3"
+    },
+    {
+      "frage": "Welches Bauteil ist ein Aktor?",
+      "optionen": [
+        "Einspritzventil",
+        "Luftmassenmesser",
+        "Kühlmitteltemperatursensor",
+        "Lambdasonde"
+      ],
+      "richtig": 0,
+      "erklaerung": "Aktoren setzen Befehle des Steuergeräts um. Die anderen sind Sensoren.",
+      "seite": 3,
+      "id": "LF08-01-F4"
+    }
+  ]
+}

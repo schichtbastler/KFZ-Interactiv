@@ -1,0 +1,258 @@
+{
+  "id": "LF03-02",
+  "lernfeld": "LF03",
+  "titel": "Spannungsfall und Übergangswiderstand",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion weißt du, warum Verbraucher trotz voller Batterie zu schwach arbeiten, und findest Übergangswiderstände mit der Spannungsfall-Messung.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Kunde beschwert sich: **Das Abblendlicht links ist deutlich dunkler als rechts.** Die Lampe ist neu, die Batterie voll. Was ist los?"
+        },
+        {
+          "typ": "text",
+          "text": "Fast immer steckt ein **Übergangswiderstand** dahinter: eine Stelle, an der der Strom „durch muss“, obwohl sie schlecht leitet – Rost, Korrosion, eine lose Klemme."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein Übergangswiderstand „frisst“ Spannung, die dem Verbraucher dann fehlt."
+        }
+      ]
+    },
+    {
+      "titel": "Wo kommen Übergangswiderstände her?",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Korrosion an Steckern",
+              "erklaerung": "Grünspan oder weiße Oxidschicht auf Kontakten, oft durch Feuchtigkeit."
+            },
+            {
+              "begriff": "Lose Verbindungen",
+              "erklaerung": "Schraubklemmen, Kabelschuhe, Massepunkte, die sich gelockert haben."
+            },
+            {
+              "begriff": "Beschädigte Leitungen",
+              "erklaerung": "Angescheuerte oder geknickte Kabel – einzelne Litzen brechen, der Querschnitt wird kleiner."
+            },
+            {
+              "begriff": "Schlechte Massepunkte",
+              "erklaerung": "Lack, Rost oder Unterbodenschutz zwischen Kabelschuh und Karosserie."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Im Schaltplan sieht man diese Stellen nicht. Man findet sie nur durch **Messen unter Last**."
+        }
+      ]
+    },
+    {
+      "titel": "Was passiert elektrisch?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Der Übergangswiderstand liegt **in Reihe** mit dem Verbraucher. Die Batteriespannung teilt sich auf: ein Teil fällt am Übergangswiderstand ab, nur der Rest kommt am Verbraucher an."
+        },
+        {
+          "typ": "formel",
+          "formel": "U(Batterie) = U(Leitungen) + U(Verbraucher)",
+          "legende": [
+            "Die Spannungsfälle in einem Reihenstromkreis ergeben zusammen die Quellenspannung"
+          ]
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Beispiel: korrodierter Massepunkt am Bremslicht",
+          "schritte": [
+            "Ohne Fehler: Strom 1,80 A, an der Lampe liegen 12,37 V, Leistung ca. 22 W.",
+            "Mit gut 3 Ω (genau 3,05 Ω) Übergangswiderstand an der Masse steigt der Gesamtwiderstand von ca. 7 Ω auf ca. 10 Ω.",
+            "Der Strom sinkt auf 12,6 V : 9,985 Ω ≈ 1,26 A.",
+            "Am Übergangswiderstand fallen 1,26 A × 3,05 Ω ≈ 3,85 V ab.",
+            "Für die Lampe bleiben nur 8,66 V – sie leuchtet mit ca. 11 W nur noch halb so hell."
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Weniger Spannung am Verbraucher → weniger Strom → viel weniger Leistung. Die Leistung sinkt quadratisch!"
+        }
+      ]
+    },
+    {
+      "titel": "Die Spannungsfall-Messung",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "So gehst du vor:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "1. Verbraucher einschalten",
+              "erklaerung": "Ohne Strom kein Spannungsfall – die Messung muss **unter Last** laufen."
+            },
+            {
+              "begriff": "2. Plusseite messen",
+              "erklaerung": "Rote Spitze an Batterie-Plus, schwarze Spitze an den Plus-Anschluss des Verbrauchers."
+            },
+            {
+              "begriff": "3. Masseseite messen",
+              "erklaerung": "Rote Spitze an den Masse-Anschluss des Verbrauchers, schwarze Spitze an Batterie-Minus."
+            },
+            {
+              "begriff": "4. Eingrenzen",
+              "erklaerung": "Ist ein Wert zu hoch, misst du die Strecke stückweise nach, bis du das schlechte Teilstück gefunden hast."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Über einer intakten Leitung fallen nur **wenige Hundertstel bis Zehntel Volt** ab. Mehrere Volt bedeuten: Fehler in genau diesem Stück."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum misst die Spannungsprüfung ohne Last nichts?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Ohne Strom fällt an keinem Widerstand Spannung ab (U = R × I mit I = 0). Deshalb zeigt das Multimeter am abgeklemmten Stecker oft volle 12 V – obwohl der Stecker innen völlig korrodiert ist."
+            },
+            {
+              "typ": "text",
+              "text": "Erst wenn der Verbraucher Strom zieht, wird der Übergangswiderstand sichtbar. Darum gilt in der Werkstatt: **immer unter Last messen**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Fehlersuche: Übergangswiderstand finden",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Im Simulator ist ein Übergangswiderstand versteckt – am Stecker oder an der Masse. Miss die Spannungsfälle und finde ihn."
+        },
+        {
+          "typ": "simulation",
+          "modul": "stromkreis",
+          "einstellungen": {
+            "modus": "fehlersuche",
+            "fehler": [
+              "uebergang_masse",
+              "uebergang_stecker"
+            ],
+            "aufgabe": "Die Bremsleuchte leuchtet nur schwach. Finde den Übergangswiderstand durch Spannungsfall-Messungen."
+          }
+        },
+        {
+          "typ": "merksatz",
+          "text": "Tipp: Miss M3 → M4 (Plusleitung mit Stecker) und M5 → M6 (Masseleitung). Wo mehr als ein paar Zehntel Volt abfallen, sitzt der Fehler."
+        }
+      ]
+    },
+    {
+      "titel": "Reparieren und vorbeugen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Stecker",
+              "erklaerung": "Kontakte reinigen oder Stecker/Kontakte ersetzen, Dichtungen prüfen."
+            },
+            {
+              "begriff": "Massepunkt",
+              "erklaerung": "Abschrauben, Kontaktfläche blank machen, neu verschrauben, danach Korrosionsschutz."
+            },
+            {
+              "begriff": "Leitung",
+              "erklaerung": "Beschädigte Leitung nach Herstellervorgabe instand setzen, gleicher Querschnitt."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Vor dem Lösen von Massepunkten und Steckern an sicherheitsrelevanten Systemen (z. B. Airbag) immer die Herstellervorgaben beachten. Batterie abklemmen: erst Minus, dann Plus."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Nach jeder Reparatur: **erneut unter Last messen** und den Wert dokumentieren. So beweist du, dass der Fehler behoben ist."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Wann musst du eine Spannungsfall-Messung durchführen?",
+      "optionen": [
+        "Bei eingeschaltetem Verbraucher (unter Last)",
+        "Bei ausgeschaltetem Verbraucher",
+        "Nur bei abgeklemmter Batterie",
+        "Nur im Widerstandsmessbereich"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ohne Stromfluss gibt es keinen Spannungsfall (U = R × I). Deshalb muss der Verbraucher laufen.",
+      "seite": 3,
+      "id": "LF03-02-F1"
+    },
+    {
+      "frage": "Über der Masseleitung einer Lampe misst du unter Last 2,5 V. Was bedeutet das?",
+      "optionen": [
+        "In der Masseleitung oder am Massepunkt sitzt ein Übergangswiderstand",
+        "Die Masse ist in Ordnung",
+        "Die Lampe hat zu wenig Leistung",
+        "Die Batterie ist zu voll"
+      ],
+      "richtig": 0,
+      "erklaerung": "Über einer intakten Masseleitung fallen nur Hundertstel Volt ab. 2,5 V zeigen einen schlechten Kontakt in diesem Stück.",
+      "seite": 3,
+      "id": "LF03-02-F2"
+    },
+    {
+      "frage": "Warum leuchtet eine Lampe mit Übergangswiderstand im Stromkreis schwächer?",
+      "optionen": [
+        "Am Übergangswiderstand fällt Spannung ab, die an der Lampe fehlt",
+        "Der Übergangswiderstand erhöht die Batteriespannung",
+        "Der Strom wird größer",
+        "Die Lampe bekommt Wechselstrom"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Übergangswiderstand liegt in Reihe. Die Spannung teilt sich auf – für die Lampe bleibt weniger, und die Leistung sinkt stark.",
+      "seite": 2,
+      "id": "LF03-02-F3"
+    },
+    {
+      "frage": "Am abgezogenen Stecker misst du ohne Last 12,6 V. Ist der Stecker damit sicher in Ordnung?",
+      "optionen": [
+        "Nein – ein Übergangswiderstand zeigt sich erst unter Last",
+        "Ja, volle Spannung bedeutet: alles in Ordnung",
+        "Ja, wenn das Multimeter neu ist",
+        "Nein, man muss im Ohm-Bereich messen, während Strom fließt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ohne Strom fällt am Übergangswiderstand nichts ab. Erst unter Last sieht man ihn. Und: Widerstand nie messen, während Strom fließt.",
+      "seite": 3,
+      "id": "LF03-02-F4"
+    },
+    {
+      "frage": "Ein Verbraucher bekommt durch einen Übergangswiderstand nur noch 8,66 V statt 12,37 V. Wie ändert sich ungefähr seine Leistung?",
+      "optionen": [
+        "Sie sinkt auf etwa die Hälfte",
+        "Sie sinkt nur um etwa 30 %",
+        "Sie bleibt gleich",
+        "Sie steigt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei gleichem Widerstand gilt P = U² : R. (8,66 : 12,37)² ≈ 0,49 – also etwa die Hälfte.",
+      "seite": 2,
+      "id": "LF03-02-F5"
+    }
+  ]
+}

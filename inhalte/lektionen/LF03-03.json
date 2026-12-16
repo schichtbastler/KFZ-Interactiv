@@ -1,0 +1,264 @@
+{
+  "id": "LF03-03",
+  "lernfeld": "LF03",
+  "titel": "Sicherungen und Relais",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion weißt du, wie Sicherungen schützen, woran du den Nennstrom erkennst und wie ein Relais mit kleinem Strom einen großen Strom schaltet.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die Hupe geht nicht. Du findest eine durchgebrannte Sicherung, setzt eine neue ein – und sie brennt sofort wieder durch. Was jetzt?"
+        },
+        {
+          "typ": "text",
+          "text": "Sicherungen und Relais sitzen in jedem Stromkreis des Autos. Wer sie versteht, findet viele Fehler in Minuten statt Stunden."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Eine Sicherung ist nie die Ursache, sondern immer der **Hinweis** auf eine Ursache."
+        }
+      ]
+    },
+    {
+      "titel": "Wozu Sicherungen?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Fließt durch einen Kurzschluss plötzlich ein sehr hoher Strom, würden Leitungen glühen und **Brände** auslösen. Die Sicherung schmilzt vorher durch und trennt den Stromkreis."
+        },
+        {
+          "typ": "grafik",
+          "datei": "sicherungen-farben.svg",
+          "alt": "Flachstecksicherungen in Farben: 1 A schwarz, 2 A grau, 3 A violett, 4 A rosa, 5 A hellbraun, 7,5 A braun, 10 A rot, 15 A blau, 20 A gelb, 25 A weiß, 30 A grün, 40 A orange."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Die Sicherung schützt die **Leitung**, nicht den Verbraucher."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Nie eine Sicherung mit **höherem** Nennstrom einsetzen und nie überbrücken! Dann brennt im Fehlerfall nicht die Sicherung durch, sondern die Leitung – Brandgefahr."
+        }
+      ]
+    },
+    {
+      "titel": "Sicherung brennt wieder durch",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "So gehst du vor",
+          "schritte": [
+            "Zündung aus, Verbraucher aus. Sicherungsbelegung im Schaltplan oder auf dem Deckel nachsehen.",
+            "Sichtprüfung: Ist der Schmelzdraht durchgebrannt? Oder bei **eingeschaltetem** Stromkreis mit dem Multimeter beide Prüfkontakte oben auf der Sicherung gegen Masse messen: eine Seite 12 V, andere 0 V = durchgebrannt. Ausgebaut kannst du sie auch auf Durchgang prüfen.",
+            "Neue Sicherung **mit gleichem Nennstrom** einsetzen.",
+            "Brennt sie sofort wieder durch, liegt ein **Kurzschluss** vor: Plusleitung hat irgendwo Kontakt zur Masse.",
+            "Kurzschluss eingrenzen: Verbraucher und Stecker nacheinander abklemmen, Leitungsverlauf auf Scheuerstellen prüfen."
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Kurzschluss oder Überlast?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "**Kurzschluss:** Die Sicherung brennt sofort beim Einschalten. Ursache ist meist eine Scheuerstelle oder ein defektes Bauteil mit Masseschluss."
+            },
+            {
+              "typ": "text",
+              "text": "**Überlast:** Die Sicherung hält eine Weile und brennt dann durch. Ursache kann ein schwergängiger Motor sein (z. B. Lüfter, Fensterheber), der zu viel Strom zieht."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Relais: kleiner Strom schaltet großen Strom",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Fernscheinwerfer oder ein Lüfter braucht viel Strom. Den willst du nicht durch den kleinen Schalter am Lenkrad schicken. Deshalb schaltet der Schalter nur ein **Relais** – und das Relais schaltet den großen Strom."
+        },
+        {
+          "typ": "schrittfolge",
+          "titel": "Relais in Aktion",
+          "schritte": [
+            {
+              "datei": "relais-aus.svg",
+              "text": "**Schalter offen:** Durch die Spule (86 → 85) fließt kein Strom. Der Arbeitskontakt (30 → 87) ist offen, der Verbraucher ist aus."
+            },
+            {
+              "datei": "relais-ein.svg",
+              "text": "**Schalter zu:** Ein kleiner Steuerstrom fließt durch die Spule. Sie wird zum Magneten und zieht den Kontakt an. Jetzt fließt der große Laststrom von 30 nach 87 zum Verbraucher."
+            }
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Klemme 30",
+              "erklaerung": "Eingang Laststrom, meist Dauerplus"
+            },
+            {
+              "begriff": "Klemme 87",
+              "erklaerung": "Ausgang zum Verbraucher (Schließer)"
+            },
+            {
+              "begriff": "Klemme 87a",
+              "erklaerung": "Ausgang Öffner: hat Kontakt, wenn das Relais **nicht** angezogen ist"
+            },
+            {
+              "begriff": "Klemme 85 / 86",
+              "erklaerung": "Anschlüsse der Spule (Steuerstromkreis)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Relais prüfen",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Klickt es?",
+              "erklaerung": "Beim Einschalten hörst/fühlst du ein Klicken – die Spule zieht an. Kein Klicken: Steuerstrom fehlt oder Spule defekt."
+            },
+            {
+              "begriff": "Steuerseite messen",
+              "erklaerung": "Liegt beim Einschalten zwischen 86 und 85 Bordspannung an? Wenn nein: Fehler im Steuerkreis (Schalter, Sicherung, Leitung)."
+            },
+            {
+              "begriff": "Lastseite messen",
+              "erklaerung": "Liegt an 30 Spannung an? Kommt sie bei angezogenem Relais an 87 an? Wenn an 87 nichts ankommt: Kontakt im Relais verbrannt."
+            },
+            {
+              "begriff": "Tauschen",
+              "erklaerung": "Testweise gegen ein baugleiches Relais (gleiche Nummer) tauschen."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum haben viele Relais eine Diode oder einen Widerstand?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Beim Abschalten bricht das Magnetfeld der Spule zusammen und erzeugt eine kurze, hohe **Induktionsspannung**. Die kann Steuergeräte beschädigen."
+            },
+            {
+              "typ": "text",
+              "text": "Eine **Freilaufdiode** oder ein Widerstand parallel zur Spule baut diese Spannung ab. Solche Relais sind gepolt – beim Prüfen Plus und Minus an der Spule nicht vertauschen."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Relais nur bei ausgeschaltetem Verbraucher ziehen und stecken. Beim Überbrücken von 30 und 87 zum Testen muss die Sicherung im Stromkreis bleiben!"
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Sicherung = Leitungsschutz. Immer mit gleichem Nennstrom ersetzen, Ursache suchen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Brennt sie sofort wieder: Kurzschluss. Brennt sie nach einiger Zeit: Überlast."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Relais: Steuerstrom über 86/85, Laststrom über 30/87. 87a ist der Öffner."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Eine 15-A-Sicherung ist durchgebrannt. Welche Sicherung setzt du ein?",
+      "optionen": [
+        "Wieder eine 15-A-Sicherung (blau)",
+        "Eine 20-A-Sicherung, damit sie hält",
+        "Eine 10-A-Sicherung zur Sicherheit",
+        "Ein Stück Draht als Überbrückung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Immer den gleichen Nennstrom verwenden. Höhere Werte schützen die Leitung nicht mehr – Brandgefahr.",
+      "seite": 1,
+      "id": "LF03-03-F1"
+    },
+    {
+      "frage": "Was schützt eine Sicherung in erster Linie?",
+      "optionen": [
+        "Die Leitung vor Überhitzung",
+        "Den Verbraucher vor Verschleiß",
+        "Die Batterie vor Tiefentladung",
+        "Den Fahrer vor Stromschlag"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Sicherung ist auf die Leitung abgestimmt. Sie soll verhindern, dass die Leitung bei zu hohem Strom überhitzt und brennt.",
+      "seite": 1,
+      "id": "LF03-03-F2"
+    },
+    {
+      "frage": "Die neue Sicherung brennt beim Einschalten sofort wieder durch. Was liegt vor?",
+      "optionen": [
+        "Ein Kurzschluss nach Masse im Stromkreis",
+        "Eine zu schwache Batterie",
+        "Ein Übergangswiderstand am Massepunkt",
+        "Ein defektes Relais, das nicht anzieht"
+      ],
+      "richtig": 0,
+      "erklaerung": "Sofortiges Durchbrennen bedeutet: extrem hoher Strom – also ein Kurzschluss, meist eine Scheuerstelle mit Kontakt zur Karosserie.",
+      "seite": 2,
+      "id": "LF03-03-F3"
+    },
+    {
+      "frage": "An welchen Klemmen eines Relais liegt die Spule?",
+      "optionen": [
+        "85 und 86",
+        "30 und 87",
+        "87 und 87a",
+        "30 und 31"
+      ],
+      "richtig": 0,
+      "erklaerung": "85 und 86 sind die Spulenanschlüsse (Steuerkreis). 30 und 87 sind der Arbeitskontakt (Lastkreis).",
+      "seite": 3,
+      "id": "LF03-03-F4"
+    },
+    {
+      "frage": "Das Relais klickt, aber der Lüfter läuft nicht. An Klemme 30 liegen 12,5 V, an 87 bei angezogenem Relais 0 V. Wo ist der Fehler?",
+      "optionen": [
+        "Der Arbeitskontakt im Relais ist defekt (verbrannt)",
+        "Die Spule des Relais ist defekt",
+        "Der Schalter im Steuerkreis ist defekt",
+        "Die Sicherung im Steuerkreis ist durchgebrannt"
+      ],
+      "richtig": 0,
+      "erklaerung": "Das Klicken zeigt: Die Spule arbeitet, der Steuerkreis ist in Ordnung. Spannung kommt an 30 an, aber nicht an 87 – also schließt der Kontakt nicht richtig.",
+      "seite": 4,
+      "id": "LF03-03-F5"
+    },
+    {
+      "frage": "Wozu dient Klemme 87a?",
+      "optionen": [
+        "Sie ist der Öffner: Kontakt besteht, wenn das Relais nicht angezogen ist",
+        "Sie ist die Masse der Spule",
+        "Sie ist ein zweiter Eingang für Dauerplus",
+        "Sie schaltet nur bei Wechselstrom"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei Wechselrelais ist 87a mit 30 verbunden, solange die Spule stromlos ist. Zieht das Relais an, wechselt der Kontakt auf 87.",
+      "seite": 3,
+      "id": "LF03-03-F6"
+    }
+  ]
+}

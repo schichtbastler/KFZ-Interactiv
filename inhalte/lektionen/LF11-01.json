@@ -1,0 +1,270 @@
+{
+  "id": "LF11-01",
+  "lernfeld": "LF11",
+  "titel": "Bussysteme: CAN, LIN und Co.",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du erklären, wie CAN-Bus, LIN-Bus und Gateway zusammenarbeiten, die typischen Messwerte beim High-Speed-CAN deuten und häufige Busfehler in der Werkstatt systematisch finden.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "In einem modernen Pkw arbeiten oft mehrere Dutzend **Steuergeräte** gleichzeitig – für Motor, Getriebe, ABS/ESP, Klimaanlage, Licht und vieles mehr. Alle diese Steuergeräte brauchen ständig Daten voneinander."
+        },
+        {
+          "typ": "text",
+          "text": "Würde man für jedes einzelne Signal ein eigenes Kabel verlegen, wäre der Kabelbaum riesig, extrem schwer und kaum noch bezahlbar. Deshalb nutzen Fahrzeuge **Bussysteme** (Datenleitungen, über die viele Steuergeräte digitale Nachrichten austauschen)."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Bussysteme sparen **Leitungen, Gewicht und Steckkontakte**. Einmal erfasste Sensordaten – zum Beispiel die Raddrehzahl – stehen sofort allen angeschlossenen Steuergeräten gleichzeitig zur Verfügung."
+        },
+        {
+          "typ": "text",
+          "text": "Ein praktisches Beispiel: Der ABS-Raddrehzahlsensor meldet die Geschwindigkeit an das ABS-Steuergerät. Über den Datenbus nutzen dann auch Tacho, Getriebe, Einparkhilfe und Tempomat denselben Wert."
+        }
+      ]
+    },
+    {
+      "titel": "Der CAN-Bus: Aufbau und Signale",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Das wichtigste Bussystem im Auto ist der **CAN-Bus** (Controller Area Network). Er besteht aus **zwei verdrillten Leitungen**: **CAN-High** und **CAN-Low**. Durch das Verdrillen wirken äußere elektrische Störungen auf beide Leitungen gleich stark. Weil die Steuergeräte nur den **Unterschied** zwischen beiden auswerten, fallen die Störungen heraus."
+        },
+        {
+          "typ": "grafik",
+          "datei": "can-bus.svg",
+          "alt": "Schematische Darstellung eines CAN-Bus-Netzwerks mit zwei verdrillten Leitungen CAN-High und CAN-Low, drei angeschlossenen Steuergeräten und je einem Abschlusswiderstand von 120 Ω an beiden Leitungsenden. Darunter ein Spannungsdiagramm: Im rezessiven Zustand liegen beide Leitungen bei etwa 2,5 V, im dominanten Zustand steigt CAN-High auf etwa 3,5 V und CAN-Low fällt auf etwa 1,5 V."
+        },
+        {
+          "typ": "text",
+          "text": "Der CAN-Bus arbeitet mit einem **Differenzsignal** – entscheidend ist also der Spannungsunterschied zwischen CAN-High und CAN-Low. Beim schnellen **High-Speed-CAN** (z. B. Antriebs-CAN) gelten diese typischen Spannungspegel:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Rezessiver Zustand (Ruhepegel)",
+              "erklaerung": "Beide Leitungen liegen bei etwa **2,5 V**. Die Spannungsdifferenz beträgt 0 V."
+            },
+            {
+              "begriff": "Dominanter Zustand (aktives Signal)",
+              "erklaerung": "CAN-High steigt auf etwa **3,5 V** und CAN-Low fällt auf etwa **1,5 V**. Die Spannungsdifferenz beträgt etwa 2 V."
+            },
+            {
+              "begriff": "Abschlusswiderstände (2 × 120 Ω)",
+              "erklaerung": "An beiden Enden der Busleitung sitzt je ein **120 Ω** Widerstand (meist in zwei End-Steuergeräten eingebaut). Sie verhindern, dass Signale am Leitungsende zurückgeworfen werden."
+            },
+            {
+              "begriff": "Gesamtwiderstand ca. 60 Ω",
+              "erklaerung": "Weil die beiden **120 Ω** Abschlusswiderstände parallel geschaltet sind, misst du bei ausgeschaltetem Bus zwischen CAN-High und CAN-Low etwa **60 Ω**."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum heißt es „dominant“ und „rezessiv“?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Wenn zwei Steuergeräte genau gleichzeitig senden wollen, setzt sich die wichtigere Botschaft (höhere Priorität) automatisch durch. Ein **dominantes** Bit überschreibt dabei ein **rezessives** Bit – so gehen sicherheitswichtige Daten wie vom Brems- oder Motorsteuergerät immer vor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "LIN, Gateway und weitere Bussysteme",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Nicht jede Funktion im Auto braucht die hohe Geschwindigkeit eines CAN-Bus. Für einfache Aufgaben reicht ein günstigeres System – und für Kameras oder Assistenzsysteme braucht man noch schnellere Datenleitungen."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "LIN-Bus (Local Interconnect Network)",
+              "erklaerung": "Ein günstiger, langsamer **Eindraht-Bus** (nur eine Datenleitung). Er arbeitet nach dem **Master-Slave-Prinzip**: Ein Master-Steuergerät gibt den Takt vor, die Slaves antworten nur auf Anfrage. Typische Beispiele: **Fensterheber-Schalter**, **Regensensor**, Außenspiegel oder Gebläseregler."
+            },
+            {
+              "begriff": "Gateway",
+              "erklaerung": "Der **Übersetzer und Vermittler** im Fahrzeugnetzwerk. Es verbindet die verschiedenen Bussysteme miteinander (z. B. Antriebs-CAN, Komfort-CAN, Infotainment) und bildet die zentrale Schnittstelle für den **Diagnosetester** an der OBD-Buchse."
+            },
+            {
+              "begriff": "FlexRay",
+              "erklaerung": "Ein sehr schnelles und besonders ausfallsicheres Bussystem mit festem Zeitraster. Es wird vor allem bei anspruchsvollen Fahrwerks- und Fahrdynamiksystemen eingesetzt."
+            },
+            {
+              "begriff": "Automotive Ethernet",
+              "erklaerung": "Ermöglicht extrem hohe Datenraten für datenintensive Systeme wie **Kameras**, **Fahrerassistenzsysteme**, Infotainment und schnelle Software-Updates."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Das **Gateway** verbindet die einzelnen Bussysteme miteinander. Fällt das Gateway aus oder fehlt ihm die Spannungsversorgung, ist oft keine Diagnose mehr über die OBD-Buchse möglich."
+        }
+      ]
+    },
+    {
+      "titel": "Diagnose am CAN-Bus",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bei Busproblemen zeigen oft gleich mehrere Steuergeräte Fehler im **Fehlerspeicher** an – typisch sind Kommunikationsfehler wie **„keine Botschaft von …“** oder **„CAN-Bus defekt“**. Lass dich davon nicht verwirren: Tausche niemals blind das erste Steuergerät, das einen Fehler meldet!"
+        },
+        {
+          "typ": "text",
+          "text": "Mit dem normalen Multimeter siehst du auf einem aktiven CAN-Bus nur einen groben Durchschnittswert. Um die schnellen Signale wirklich zu beurteilen, brauchst du ein **Oszilloskop**. Auf dem Bildschirm laufen **CAN-High und CAN-Low genau spiegelbildlich** zueinander – geht High nach oben, geht Low gleichzeitig im selben Maß nach unten."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Führe eine **Widerstandsmessung** am CAN-Bus **nur bei abgeklemmter Batterie bzw. komplett ruhendem (spannungsfreiem) Bus** durch! Auf einer aktiven Leitung verfälscht die Busspannung den Messwert komplett und kann Messgerät oder Steuergerät schädigen."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Systematische CAN-Bus-Prüfung",
+          "schritte": [
+            "**Fehlerspeicher aller Steuergeräte auslesen:** Prüfen, ob nur ein einzelnes Steuergerät fehlt (Stromversorgung/Masse/Stichleitung prüfen) oder ein ganzer Bus ausgefallen ist.",
+            "**Oszilloskop anschließen (Zündung ein):** Beide Leitungen gleichzeitig messen. Prüfen, ob die Signale sauber **spiegelbildlich** schalten und die Pegel passen.",
+            "**Bus spannungsfrei machen:** Zündung aus, Batterie nach Herstellervorgabe abklemmen und warten, bis der Bus sicher in Ruhe ist.",
+            "**Abschlusswiderstand messen:** Zwischen CAN-High und CAN-Low mit dem Ohmmeter messen. Sollwert beim High-Speed-CAN: etwa **60 Ω** (genauen Wert nach Herstellervorgabe prüfen).",
+            "**Kurzschlussprüfung:** Beide Busleitungen getrennt gegen Fahrzeugmasse und gegen Batterie-Plus auf Kurzschluss prüfen."
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Typische Busfehler und Ruhestrom",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Typischer Azubi-Fehler: Ein Steuergerät antwortet nicht, und sofort wird vermutet, das Steuergerät sei kaputt. In der Praxis stecken viel öfter **feuchte oder korrodierte Stecker**, durchgescheuerte Leitungen (z. B. in Türdurchführungen) oder eine fehlende Masse dahinter."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kurzschluss CAN-High gegen CAN-Low",
+              "erklaerung": "Beide Leitungen liegen auf dem gleichen Pegel (Differenz 0 V). Auf dem Bus läuft keine Kommunikation mehr; bei der Ohm-Messung zeigt das Gerät nahe 0 Ω."
+            },
+            {
+              "begriff": "Kurzschluss gegen Masse oder Plus",
+              "erklaerung": "Eine oder beide Leitungen hängen dauerhaft auf 0 V oder Batteriespannung – im Oszilloskop liegt die betroffene Linie flach am unteren oder oberen Rand."
+            },
+            {
+              "begriff": "Fehlender Abschlusswiderstand / Unterbrechung",
+              "erklaerung": "Misst du zwischen CAN-High und CAN-Low etwa **120 Ω** statt **60 Ω**, ist eine Leitung zum zweiten Abschlusswiderstand unterbrochen oder ein End-Steuergerät abgesteckt."
+            },
+            {
+              "begriff": "Feuchte oder korrodierte Stecker",
+              "erklaerung": "Grünspan und Feuchtigkeit sorgen für Übergangswiderstände oder Kriechströme – oft entstehen sporadische Fehler, die nur bei Regen auftreten."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Ein weiterer Klassiker in der Werkstatt ist ein **Ruhestromproblem**: Nach dem Abschließen des Fahrzeugs müssen die Bussysteme und Steuergeräte einschlafen (Busruhe). Hält ein defektes Steuergerät, ein klemmender Schalter oder ein Busfehler das Netzwerk dauerhaft wach, saugen die aktiven Steuergeräte die Starterbatterie oft schon über Nacht leer."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Praxis-Tipp bei leerer Batterie über Nacht",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Prüfe bei erhöhtem Ruhestrom nach Ablauf der Einschlafzeit (nach Herstellervorgabe) auch mit dem Oszilloskop oder Diagnosetester, ob die **Bussysteme wirklich in Busruhe** sind. Ziehst du bei der Suche Sicherungen heraus, weckst du manche Steuergeräte wieder auf – nutze deshalb besser die Spannungsfallmessung über die Sicherungen nach Herstellervorgabe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Der **High-Speed-CAN** nutzt zwei verdrillte Leitungen (**CAN-High** und **CAN-Low**), arbeitet mit **spiegelbildlichem Differenzsignal** (rezessiv ca. 2,5 V; dominant ca. 3,5 V und 1,5 V) und zwei **120 Ω** Abschlusswiderständen (ergibt ca. **60 Ω** in Ruhe)."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Der **LIN-Bus** ist ein langsamer Eindraht-Bus (Master/Slave) für einfache Komfortfunktionen; das **Gateway** verbindet alle Bussysteme und die Diagnoseschnittstelle miteinander."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Signale immer mit dem **Oszilloskop** prüfen, **Widerstandsmessungen** nur bei abgeklemmter Batterie bzw. Busruhe durchführen und bei **Ruhestromproblemen** immer prüfen, ob der Bus wirklich einschläft."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Welchen Gesamtwiderstand misst du bei einem intakten, spannungsfreien High-Speed-CAN zwischen CAN-High und CAN-Low?",
+      "optionen": [
+        "Etwa 0 Ω, weil beide Leitungen direkt miteinander verbunden sind.",
+        "Etwa 240 Ω, weil zwei 120 Ω Widerstände in Reihe liegen.",
+        "Etwa 60 Ω, weil die beiden 120 Ω Abschlusswiderstände parallel geschaltet sind.",
+        "Unendlich (OL), weil im Bus keine Widerstände verbaut sind."
+      ],
+      "richtig": 2,
+      "erklaerung": "An beiden Enden des High-Speed-CAN sitzt je ein Abschlusswiderstand von 120 Ω zwischen CAN-High und CAN-Low. Durch die Parallelschaltung ergibt sich ein Gesamtwiderstand von ca. 60 Ω.",
+      "seite": 1,
+      "id": "LF11-01-F1"
+    },
+    {
+      "frage": "Wodurch zeichnet sich der LIN-Bus im Fahrzeug aus?",
+      "optionen": [
+        "Er nutzt nur eine Datenleitung, arbeitet nach dem Master-Slave-Prinzip und eignet sich für langsame Komfortfunktionen wie Regensensor oder Fensterheber-Schalter.",
+        "Er benötigt vier abgeschirmte Glasfaserleitungen für Kameradaten.",
+        "Er hat immer zwei 120 Ω Abschlusswiderstände und überträgt Motordaten im Differenzsignal.",
+        "Er ersetzt im Fahrzeug vollständig das Gateway und die Starterbatterie."
+      ],
+      "richtig": 0,
+      "erklaerung": "LIN (Local Interconnect Network) ist ein einfacher, kostengünstiger Eindraht-Bus mit einem Master und mehreren Slaves für langsamere Komfort- und Sensoraufgaben.",
+      "seite": 2,
+      "id": "LF11-01-F2"
+    },
+    {
+      "frage": "Welche Aufgabe übernimmt das Gateway im vernetzten Fahrzeug?",
+      "optionen": [
+        "Es erzeugt die Ladespannung für die Starterbatterie.",
+        "Es dient ausschließlich als Abschleppöse für Diagnosezwecke.",
+        "Es verbindet die verschiedenen Bussysteme miteinander, übersetzt Daten zwischen ihnen und bildet die Schnittstelle zum Diagnosetester.",
+        "Es ersetzt die beiden 120 Ω Abschlusswiderstände in allen Steuergeräten."
+      ],
+      "richtig": 2,
+      "erklaerung": "Das Gateway vermittelt Nachrichten zwischen unterschiedlichen Bussystemen (z. B. Antriebs- und Komfort-CAN) und leitet Diagnoseabfragen über die OBD-Schnittstelle weiter.",
+      "seite": 2,
+      "id": "LF11-01-F3"
+    },
+    {
+      "frage": "Worauf musst du achten, bevor du den Abschlusswiderstand eines CAN-Bus mit dem Ohmmeter misst?",
+      "optionen": [
+        "Der Motor muss im Leerlauf laufen, damit genug Signal anliegt.",
+        "Die Zündung muss eingeschaltet und das Abblendlicht an sein.",
+        "Der Diagnosetester muss gleichzeitig Fehler löschen.",
+        "Die Batterie muss abgeklemmt bzw. der Bus vollständig spannungsfrei in Ruhe sein."
+      ],
+      "richtig": 3,
+      "erklaerung": "Eine Widerstandsmessung darf nur am spannungsfreien Bus erfolgen. Anliegende Busspannung verfälscht die Messung komplett und kann Schäden verursachen.",
+      "seite": 3,
+      "id": "LF11-01-F4"
+    },
+    {
+      "frage": "Bei der Widerstandsmessung am spannungsfreien High-Speed-CAN misst du genau 120 Ω statt 60 Ω. Worauf deutet das am ehesten hin?",
+      "optionen": [
+        "Auf einen Kurzschluss zwischen CAN-High und CAN-Low.",
+        "Auf eine Unterbrechung zu einem Abschlusswiderstand oder ein abgestecktes End-Steuergerät.",
+        "Auf eine komplett leere Starterbatterie.",
+        "Darauf, dass der Bus sich im dominanten Zustand befindet."
+      ],
+      "richtig": 1,
+      "erklaerung": "Sind beide 120 Ω Widerstände angeschlossen, ergeben sie parallel etwa 60 Ω. Misst du 120 Ω, fehlt genau einer der beiden Abschlusswiderstände – meist durch eine Unterbrechung oder einen getrennten Stecker.",
+      "seite": 4,
+      "id": "LF11-01-F5"
+    }
+  ]
+}

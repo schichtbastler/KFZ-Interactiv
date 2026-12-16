@@ -1,0 +1,245 @@
+{
+  "id": "LF10-01",
+  "lernfeld": "LF10",
+  "titel": "Fahrwerksvermessung: Spur, Sturz, Nachlauf",
+  "dauerMin": 18,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kennst du die wichtigsten Fahrwerkswinkel, weißt, wann vermessen werden muss, und kannst eine Achsvermessung vorbereiten und in der richtigen Reihenfolge einstellen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Kunde sagt: **„Das Auto zieht nach rechts und das Lenkrad steht schief.“** Oder du siehst, dass ein Reifen nur an der Innenkante abgefahren ist. Dann stimmt oft die **Achsgeometrie** nicht."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Wann vermessen?",
+              "erklaerung": "Nach Bordsteinkontakt oder Unfall, nach dem Tausch von Spurstange, Querlenker, Federbein oder Lenkgetriebe, bei einseitigem Reifenverschleiß und wenn das Auto zieht."
+            },
+            {
+              "begriff": "Neu dazu",
+              "erklaerung": "Bei Fahrzeugen mit Fahrerassistenz hängt die Kalibrierung von Kamera und Radar an einer korrekten Fahrachse. Vermessen kommt also **vor** dem Kalibrieren."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Achsvermessung heißt: messen, mit Sollwerten vergleichen, einstellen, dokumentieren."
+        }
+      ]
+    },
+    {
+      "titel": "Die Fahrwerkswinkel",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "fahrwerk-winkel.svg",
+          "alt": "Drei Ansichten. Spur von oben: beide Vorderräder sind vorn leicht nach innen gedreht, Vorspur. Sturz von vorn: das Rad ist oben zur Fahrzeugmitte geneigt, negativer Sturz. Nachlauf von der Seite: die schräge Lenkachse trifft die Straße vor dem Radaufstandspunkt."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Spur",
+              "erklaerung": "Stellung der Räder von oben gesehen. **Vorspur**: vorn enger als hinten, **Nachspur**: vorn weiter. **Gesamtspur** = linke + rechte Einzelspur."
+            },
+            {
+              "begriff": "Sturz",
+              "erklaerung": "Neigung des Rades von vorn gesehen. **Negativ**: oben nach innen, **positiv**: oben nach außen."
+            },
+            {
+              "begriff": "Nachlauf",
+              "erklaerung": "Neigung der Lenkachse von der Seite. Sorgt für **Geradeauslauf** und dafür, dass das Lenkrad nach der Kurve zurückläuft."
+            },
+            {
+              "begriff": "Spreizung",
+              "erklaerung": "Neigung der Lenkachse von vorn gesehen. Ist meist **nicht einstellbar** – weicht sie ab, ist etwas verbogen."
+            },
+            {
+              "begriff": "Spurdifferenzwinkel",
+              "erklaerung": "In der Kurve schlägt das kurveninnere Rad stärker ein als das äußere. Abweichung deutet auf eine verbogene Lenkhebel- oder Spurstangengeometrie hin."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Spur ist fast immer einstellbar, Sturz und Nachlauf nur bei manchen Fahrzeugen, Spreizung praktisch nie."
+        }
+      ]
+    },
+    {
+      "titel": "Was falsche Werte anrichten",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Zu viel Vorspur",
+              "erklaerung": "Reifen radieren an der **Außenschulter** ab."
+            },
+            {
+              "begriff": "Zu viel Nachspur",
+              "erklaerung": "Verschleiß an der **Innenschulter**, unruhiger Geradeauslauf."
+            },
+            {
+              "begriff": "Sturz links und rechts verschieden",
+              "erklaerung": "Auto **zieht** zur Seite mit dem positiveren Sturz."
+            },
+            {
+              "begriff": "Zu viel negativer Sturz",
+              "erklaerung": "Verschleiß an der **Innenschulter**."
+            },
+            {
+              "begriff": "Nachlauf links und rechts verschieden",
+              "erklaerung": "Auto zieht zur Seite mit dem **kleineren** Nachlauf."
+            },
+            {
+              "begriff": "Lenkrad schief bei Geradeausfahrt",
+              "erklaerung": "Gesamtspur kann stimmen, aber die **Einzelspuren** sind ungleich verteilt."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Zieht das Auto immer wegen der Achsgeometrie?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Nein. Prüfe auch: unterschiedlicher **Reifendruck**, Reifen mit Konizität (Seitentausch der Räder zeigt es), eine **festgehende Bremse** auf einer Seite, ausgeschlagene Lager. Erst wenn das ausgeschlossen ist, lohnt die Vermessung."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Vorbereiten – sonst misst du Unsinn",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "Vor der Messung",
+          "schritte": [
+            "**Reifen**: gleiche Größe pro Achse, Profil ähnlich, **Reifendruck** nach Vorgabe einstellen.",
+            "**Spiel prüfen**: Spurstangenköpfe, Axialgelenke, Trag- und Führungsgelenke, Radlager, Querlenkerlager. Mit Spiel kann man nicht sinnvoll einstellen.",
+            "**Beladung und Tank** nach Herstellervorgabe, Fahrzeug in **Konstruktionslage** (ggf. Fahrhöhe messen).",
+            "Fahrzeug gerade auf den Messplatz, **Drehteller und Schiebeplatten** entriegeln.",
+            "Messwertaufnehmer bzw. Targets anbringen, **Felgenschlag kompensieren** nach Systemvorgabe.",
+            "Lenkung geradeaus, **Bremspedalfeststeller** einsetzen (für die Nachlaufmessung mit Lenkeinschlag)."
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Drehteller erst entriegeln, wenn das Fahrzeug steht und gesichert ist. Beim Arbeiten unter dem Fahrzeug auf der Hebebühne: Hebebühne gegen Absenken sichern und nie unter eine nur am Wagenheber hängende Last."
+        }
+      ]
+    },
+    {
+      "titel": "Einstellen in der richtigen Reihenfolge",
+      "bloecke": [
+        {
+          "typ": "beispiel",
+          "titel": "So gehst du vor",
+          "schritte": [
+            "**Hinterachse zuerst** messen und – wenn einstellbar – einstellen. Sie bestimmt die **Fahrachse**.",
+            "Vorderachse: zuerst **Sturz und Nachlauf** (falls einstellbar), weil sie die Spur verändern.",
+            "**Spur zuletzt**: Lenkrad mit **Lenkradwaage** gerade stellen, dann linke und rechte Einzelspur über die Spurstangen einstellen.",
+            "Kontermuttern mit vorgeschriebenem **Drehmoment** anziehen, Faltenbälge nicht verdreht.",
+            "Messprotokoll **vorher/nachher** ausdrucken und zum Auftrag legen.",
+            "Je nach Fahrzeug: **Lenkwinkelsensor** neu abgleichen und **Fahrerassistenz-Kamera/Radar** kalibrieren. Danach Probefahrt."
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Erst hinten, dann vorne. Erst Sturz und Nachlauf, dann die Spur."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Spur, Sturz und Nachlauf bestimmen Geradeauslauf, Lenkgefühl und Reifenverschleiß."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ohne Vorbereitung keine richtige Messung: Reifendruck, Spiel, Beladung, Felgenschlag."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Hinterachse vor Vorderachse, Spur zuletzt – und das Protokoll gehört zum Auftrag."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Ein Reifen ist nur an der Außenschulter abgefahren. Welcher Einstellfehler ist eine typische Ursache?",
+      "optionen": [
+        "Zu viel Vorspur",
+        "Zu viel Nachspur",
+        "Zu großer Nachlauf",
+        "Spreizung zu klein"
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei zu viel Vorspur werden die Räder ständig nach innen gezogen und radieren an der Außenschulter.",
+      "seite": 2,
+      "id": "LF10-01-F1"
+    },
+    {
+      "frage": "Das Auto fährt geradeaus, aber das Lenkrad steht schief. Die Gesamtspur stimmt. Was ist wahrscheinlich?",
+      "optionen": [
+        "Die Einzelspuren links und rechts sind ungleich verteilt",
+        "Der Nachlauf ist zu groß",
+        "Der Sturz ist positiv",
+        "Der Reifendruck ist zu hoch"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Gesamtspur sagt nichts über die Verteilung. Sind die Einzelspuren ungleich, steht das Lenkrad schief.",
+      "seite": 2,
+      "id": "LF10-01-F2"
+    },
+    {
+      "frage": "In welcher Reihenfolge wird eingestellt?",
+      "optionen": [
+        "Hinterachse, dann Sturz/Nachlauf vorn, dann Spur vorn",
+        "Spur vorn, dann Sturz vorn, dann Hinterachse",
+        "Nur die Vorderachse, die Hinterachse ist egal",
+        "Spur vorn, dann Hinterachse, dann Nachlauf"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Hinterachse bestimmt die Fahrachse. Sturz und Nachlauf verändern die Spur, darum kommt die Spur zuletzt.",
+      "seite": 4,
+      "id": "LF10-01-F3"
+    },
+    {
+      "frage": "Warum prüfst du vor der Vermessung Gelenke und Lager auf Spiel?",
+      "optionen": [
+        "Mit ausgeschlagenen Teilen ändern sich die Werte ständig, eine Einstellung hält nicht",
+        "Weil das Vermessungsgerät sonst keinen Strom bekommt",
+        "Weil das Spiel den Reifendruck verändert",
+        "Das ist nur bei Lkw vorgeschrieben"
+      ],
+      "richtig": 0,
+      "erklaerung": "Spiel macht die Messwerte unzuverlässig. Erst instand setzen, dann vermessen.",
+      "seite": 3,
+      "id": "LF10-01-F4"
+    },
+    {
+      "frage": "Was bewirkt der Nachlauf?",
+      "optionen": [
+        "Geradeauslauf und Rückstellen der Lenkung nach der Kurve",
+        "Weniger Reifenverschleiß an der Außenschulter",
+        "Mehr Bremskraft an der Vorderachse",
+        "Er gleicht unterschiedlichen Reifendruck aus"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Lenkachse trifft die Straße vor dem Radaufstand. Das Rad wird „nachgezogen“ und stellt sich gerade.",
+      "seite": 1,
+      "id": "LF10-01-F5"
+    }
+  ]
+}
