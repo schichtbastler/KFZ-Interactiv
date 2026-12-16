@@ -1,0 +1,1056 @@
+/* app/pruefung.css */
+/* Stile für Prüfungsmodus (.pruef-...) und Werkstatt (.werk-...) */
+
+/* === Prüfungs-Startseite & Verlauf === */
+
+.pruef-start,
+.pruef-durchgang,
+.pruef-ergebnis,
+.werk-uebersicht,
+.werk-fall-player {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.pruef-fortsetzen-karte {
+  border-left: 5px solid var(--farbe-akzent);
+}
+
+.pruef-bereich-karte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.pruef-bereich-karte h3,
+.pruef-bereich-beschreibung,
+.pruef-bereich-meta,
+.pruef-modus-info {
+  margin-bottom: 0;
+}
+
+/* Modus-Segmentsteuerung (Prüfung / Übung) */
+.pruef-segment {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--abstand-xs);
+  padding: 0.25rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1px solid var(--farbe-rahmen);
+}
+
+.pruef-segment-knopf {
+  min-height: 44px;
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-sm);
+  background-color: transparent;
+  color: var(--farbe-text);
+  font-family: inherit;
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pruef-segment-knopf.aktiv {
+  background-color: var(--farbe-primaer);
+  color: var(--farbe-primaer-text);
+}
+
+.pruef-anzahl-zeile {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Verlauf & Durchschnitte */
+.pruef-schnitt-liste,
+.pruef-verlauf-liste,
+.pruef-schwaechen-liste,
+.werk-fall-liste,
+.werk-rueckblick-liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.pruef-schnitt-liste {
+  margin-bottom: var(--abstand-md);
+}
+
+.pruef-schnitt-zeile,
+.pruef-verlauf-zeile,
+.pruef-schwaeche-zeile,
+.werk-rueckblick-zeile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+  padding: var(--abstand-xs) var(--abstand-sm);
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1px solid var(--farbe-rahmen);
+}
+
+.pruef-verlauf-meta,
+.pruef-schwaeche-verlust {
+  margin-bottom: 0;
+}
+
+.pruef-verlauf-badge {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-voll);
+  font-size: var(--schrift-xs);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pruef-badge-ok {
+  background-color: var(--farbe-erfolg-hintergrund);
+  color: var(--farbe-erfolg);
+  border: 1px solid var(--farbe-erfolg);
+}
+
+.pruef-badge-nicht {
+  background-color: var(--farbe-fehler-hintergrund);
+  color: var(--farbe-fehler);
+  border: 1px solid var(--farbe-fehler);
+}
+
+/* === Prüfungs-Durchgang: Kopf, Timer & Nummern-Kacheln === */
+
+.pruef-kopf {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+}
+
+.pruef-kopf-titel {
+  margin-bottom: 0.15rem;
+  font-size: var(--schrift-lg);
+}
+
+.pruef-kopf-titel:focus {
+  outline: none;
+}
+
+.pruef-kopf-meta {
+  margin-bottom: 0;
+}
+
+.pruef-kopf-rechts {
+  display: flex;
+  align-items: center;
+  gap: var(--abstand-xs);
+}
+
+.pruef-timer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-flaeche);
+  border: 2px solid var(--farbe-primaer);
+  color: var(--farbe-primaer);
+  font-size: var(--schrift-lg);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.pruef-timer-warnung {
+  background-color: var(--farbe-fehler-hintergrund);
+  border-color: var(--farbe-fehler);
+  color: var(--farbe-fehler);
+}
+
+.pruef-abbrechen {
+  font-size: var(--schrift-sm);
+  padding: 0.5rem 0.75rem;
+}
+
+.pruef-zeitwarnung {
+  margin-bottom: 0;
+}
+
+/* Einklappbare Aufgabenübersicht bei vielen Aufgaben (Claude, v0.10) */
+.pruef-kacheln-klappe > summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--abstand-sm);
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pruef-kacheln-klappe[open] > summary {
+  margin-bottom: var(--abstand-sm);
+}
+
+/* Nummern-Kacheln (mind. 44x44 px Tippfläche) */
+.pruef-kacheln {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+.pruef-kachel {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.25rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche);
+  color: var(--farbe-text);
+  font-family: inherit;
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.pruef-kachel.beantwortet {
+  background-color: var(--farbe-erfolg-hintergrund);
+  border-color: var(--farbe-erfolg);
+  color: var(--farbe-erfolg);
+}
+
+.pruef-kachel.markiert {
+  background-color: var(--farbe-akzent-hell);
+  border-color: var(--farbe-akzent);
+  color: var(--farbe-text);
+}
+
+.pruef-kachel.aktuell {
+  border-width: 3px;
+  border-color: var(--farbe-primaer);
+}
+
+.pruef-aufgabe-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-xs);
+  margin-bottom: var(--abstand-sm);
+}
+
+.pruef-markieren {
+  font-size: var(--schrift-xs);
+  padding: 0.4rem 0.75rem;
+}
+
+.pruef-markieren.aktiv {
+  background-color: var(--farbe-akzent-hell);
+  border-color: var(--farbe-akzent);
+}
+
+/* === Aufgabentypen (gemeinsam für Prüfung & Werkstatt) === */
+
+.pruef-aufgabe {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.pruef-grafik-rahmen {
+  margin: 0;
+  padding: var(--abstand-xs);
+  border: 1px solid var(--farbe-rahmen);
+  border-radius: var(--radius-md);
+  background-color: #ffffff;
+}
+
+.pruef-grafik-bild {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+  background-color: #ffffff;
+}
+
+.pruef-frage-text {
+  font-weight: 600;
+  font-size: var(--schrift-md);
+  margin-bottom: 0;
+}
+
+.pruef-typ-hinweis {
+  margin-bottom: 0;
+}
+
+/* Auswahl & Mehrfachauswahl */
+.pruef-optionen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.pruef-option {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--abstand-sm);
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem var(--abstand-md);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche);
+  color: var(--farbe-text);
+  font-family: inherit;
+  font-size: var(--schrift-md);
+  text-align: left;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.pruef-option:disabled {
+  cursor: default;
+}
+
+.pruef-option-zeichen {
+  min-width: 1.35rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.pruef-option-text {
+  flex: 1 1 auto;
+}
+
+.pruef-option-gewaehlt {
+  border-color: var(--farbe-primaer);
+  background-color: var(--farbe-flaeche-sekundaer);
+  font-weight: 700;
+}
+
+.pruef-option-richtig {
+  background-color: var(--farbe-erfolg-hintergrund);
+  border-color: var(--farbe-erfolg);
+  color: var(--farbe-erfolg);
+  font-weight: 700;
+}
+
+.pruef-option-falsch {
+  background-color: var(--farbe-fehler-hintergrund);
+  border-color: var(--farbe-fehler);
+  color: var(--farbe-fehler);
+  font-weight: 700;
+}
+
+.pruef-option-neutral {
+  opacity: 0.65;
+}
+
+/* Zahleneingabe */
+.pruef-zahl-zeile {
+  display: flex;
+  align-items: center;
+  gap: var(--abstand-sm);
+}
+
+.pruef-zahl-zeile .formular-eingabe {
+  flex: 1 1 auto;
+  font-size: 16px;
+}
+
+.pruef-einheit {
+  font-weight: 700;
+  min-width: 2rem;
+}
+
+.pruef-loesung-zeile {
+  margin-bottom: 0;
+  font-weight: 700;
+  color: var(--farbe-primaer);
+}
+
+/* Reihenfolge-Liste mit ▲/▼-Knöpfen */
+.pruef-reihenfolge-liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.pruef-reihenfolge-zeile {
+  display: flex;
+  align-items: center;
+  gap: var(--abstand-sm);
+  padding: var(--abstand-sm);
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche-sekundaer);
+}
+
+.pruef-reihenfolge-nr {
+  font-weight: 800;
+  min-width: 2.25rem;
+  color: var(--farbe-primaer);
+  flex-shrink: 0;
+}
+
+.pruef-reihenfolge-text {
+  flex: 1 1 auto;
+  min-width: 0; /* lange Wörter dürfen umbrechen statt die Pfeile aus dem Bild zu schieben (Claude, v0.10) */
+  overflow-wrap: anywhere;
+}
+
+.pruef-reihenfolge-knoepfe {
+  display: flex;
+  gap: 0.25rem;
+  flex-shrink: 0;
+}
+
+.pruef-pfeil-knopf {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.25rem;
+  font-size: 1rem;
+}
+
+.pruef-pfeil-knopf:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.pruef-zeile-richtig {
+  background-color: var(--farbe-erfolg-hintergrund);
+  border-color: var(--farbe-erfolg);
+}
+
+.pruef-zeile-falsch {
+  background-color: var(--farbe-fehler-hintergrund);
+  border-color: var(--farbe-fehler);
+}
+
+.pruef-loesung-box {
+  padding: var(--abstand-sm) var(--abstand-md);
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1px solid var(--farbe-rahmen);
+}
+
+.pruef-loesung-ol {
+  margin: var(--abstand-xs) 0 0 0;
+  padding-left: 1.25rem;
+}
+
+/* Zuordnung */
+.pruef-zuordnung-liste {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.pruef-zuordnung-zeile {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+  padding: var(--abstand-sm);
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche-sekundaer);
+}
+
+.pruef-zuordnung-links {
+  font-weight: 600;
+}
+
+/* Lange Antworttexte: Auswahlliste nie breiter als die Zeile (Safari/iPhone), Claude v0.10 */
+.pruef-zuordnung-zeile > * {
+  min-width: 0;
+}
+
+.pruef-zuordnung-zeile select {
+  width: 100%;
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+
+.pruef-zuordnung-antworten {
+  list-style: none;
+  margin: 0 0 var(--abstand-sm);
+  padding: var(--abstand-sm) var(--abstand-md);
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1px solid var(--farbe-rahmen);
+}
+
+.pruef-zuordnung-antworten li {
+  margin: 0.25rem 0;
+}
+
+.pruef-zuordnung-status {
+  margin: 0;
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+}
+
+/* Offene Aufgaben & Selbstbewertung */
+.pruef-textarea {
+  font-size: 16px;
+  min-height: 6.5rem;
+  resize: vertical;
+}
+
+.pruef-eigenantwort {
+  padding: var(--abstand-sm);
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1px solid var(--farbe-rahmen);
+  margin-bottom: var(--abstand-sm);
+}
+
+.pruef-eigenantwort p:last-child {
+  margin-bottom: 0;
+  white-space: pre-wrap;
+}
+
+.pruef-muster-kasten {
+  padding: var(--abstand-md);
+  border-radius: var(--radius-md);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1.5px solid var(--farbe-primaer);
+}
+
+.pruef-muster-titel {
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  color: var(--farbe-primaer);
+  margin-bottom: var(--abstand-xs);
+}
+
+.pruef-muster-text {
+  margin-bottom: var(--abstand-sm);
+}
+
+.pruef-stichworte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.pruef-stichwort-zeile {
+  display: flex;
+  align-items: center;
+  gap: var(--abstand-sm);
+  min-height: 44px;
+  padding: 0.45rem var(--abstand-sm);
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-flaeche);
+  border: 1px solid var(--farbe-rahmen);
+  cursor: pointer;
+}
+
+.pruef-checkbox {
+  width: 1.35rem;
+  height: 1.35rem;
+  accent-color: var(--farbe-primaer);
+  flex-shrink: 0;
+}
+
+/* Auswertungs-Feedback */
+.pruef-feedback {
+  padding: var(--abstand-md);
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--farbe-rahmen);
+}
+
+.pruef-feedback-richtig {
+  background-color: var(--farbe-erfolg-hintergrund);
+  border-color: var(--farbe-erfolg);
+}
+
+.pruef-feedback-teilweise {
+  background-color: var(--farbe-akzent-hell);
+  border-color: var(--farbe-akzent);
+}
+
+.pruef-feedback-falsch {
+  background-color: var(--farbe-fehler-hintergrund);
+  border-color: var(--farbe-fehler);
+}
+
+.pruef-feedback-status {
+  font-weight: 700;
+  margin-bottom: var(--abstand-xs);
+}
+
+.pruef-feedback-erklaerung {
+  margin-bottom: 0;
+}
+
+.pruef-pruefen-knopf {
+  margin-top: var(--abstand-md);
+}
+
+.pruef-nav-zeile .knopf:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.pruef-abgeben-sekundaer {
+  margin-top: var(--abstand-xs);
+}
+
+/* === Ergebnisseite === */
+
+.pruef-kennzahlen {
+  margin: 0 0 var(--abstand-md) 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--abstand-xs);
+}
+
+.pruef-kennzahl {
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1px solid var(--farbe-rahmen);
+  border-radius: var(--radius-sm);
+  padding: var(--abstand-sm);
+}
+
+.pruef-kennzahl dt {
+  font-size: var(--schrift-xs);
+  color: var(--farbe-text-gedaempft);
+  margin-bottom: 0.15rem;
+}
+
+.pruef-kennzahl dd {
+  margin: 0;
+  font-weight: 800;
+  font-size: var(--schrift-md);
+}
+
+.pruef-review-liste {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.pruef-review-eintrag {
+  border: 1.5px solid var(--farbe-rahmen);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--farbe-flaeche-sekundaer);
+}
+
+.pruef-review-richtig {
+  border-left: 5px solid var(--farbe-erfolg);
+}
+
+.pruef-review-teilweise {
+  border-left: 5px solid var(--farbe-akzent);
+}
+
+.pruef-review-falsch {
+  border-left: 5px solid var(--farbe-fehler);
+}
+
+.pruef-review-kopf {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: var(--abstand-sm);
+  min-height: 44px;
+  padding: var(--abstand-xs) var(--abstand-sm);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pruef-review-kopf::-webkit-details-marker {
+  display: none;
+}
+
+.pruef-review-symbol {
+  font-weight: 800;
+  min-width: 1.25rem;
+}
+
+.pruef-review-titel {
+  flex: 1 1 auto;
+}
+
+.pruef-review-punkte {
+  font-size: var(--schrift-sm);
+  color: var(--farbe-text-gedaempft);
+  font-variant-numeric: tabular-nums;
+}
+
+.pruef-review-inhalt {
+  padding: var(--abstand-sm) var(--abstand-md);
+  border-top: 1px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche);
+}
+
+.pruef-review-frage {
+  font-weight: 600;
+  margin-bottom: var(--abstand-sm);
+}
+
+.pruef-review-wert {
+  white-space: pre-wrap;
+  margin-bottom: var(--abstand-sm);
+}
+
+.pruef-review-erklaerung {
+  margin-bottom: 0;
+}
+
+/* === Eigener Bestätigungs-Dialog === */
+
+.pruef-dialog-hintergrund {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background-color: rgba(8, 18, 32, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--abstand-md);
+}
+
+.pruef-dialog {
+  width: 100%;
+  max-width: 24rem;
+  margin-bottom: 0;
+}
+
+.pruef-knopf-gefahr {
+  background-color: var(--farbe-fehler-hintergrund);
+  border-color: var(--farbe-fehler);
+  color: var(--farbe-fehler);
+}
+
+/* === Werkstatt-Übersicht & Auftragsblatt === */
+
+.werk-gruppe-titel {
+  font-size: var(--schrift-md);
+  color: var(--farbe-primaer);
+  margin-bottom: var(--abstand-xs);
+}
+
+.werk-fall-karte {
+  display: block;
+  margin-bottom: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.werk-fall-kopf {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-xs);
+}
+
+.werk-fall-titel {
+  font-weight: 700;
+}
+
+.werk-fall-meta {
+  margin-bottom: var(--abstand-xs);
+}
+
+.werk-status {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-voll);
+  font-size: var(--schrift-xs);
+  font-weight: 700;
+}
+
+.werk-status-neu {
+  background-color: var(--farbe-flaeche-sekundaer);
+  color: var(--farbe-text-gedaempft);
+  border: 1px solid var(--farbe-rahmen);
+}
+
+.werk-status-erledigt {
+  background-color: var(--farbe-erfolg-hintergrund);
+  color: var(--farbe-erfolg);
+  border: 1px solid var(--farbe-erfolg);
+}
+
+.werk-zurueck {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--farbe-primaer);
+  font-weight: 700;
+  text-decoration: none;
+  align-self: flex-start;
+}
+
+/* Auftragsblatt im Werkstattformular-Stil */
+.werk-auftragsblatt {
+  border-top: 6px solid var(--farbe-primaer);
+}
+
+.werk-blatt-kopf {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-xs);
+  padding-bottom: var(--abstand-xs);
+  margin-bottom: var(--abstand-sm);
+  border-bottom: 2px dashed var(--farbe-rahmen);
+}
+
+.werk-blatt-stempel {
+  font-size: var(--schrift-xs);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--farbe-primaer);
+}
+
+.werk-blatt-daten {
+  margin: 0 0 var(--abstand-md) 0;
+  border: 1px solid var(--farbe-rahmen);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.werk-blatt-zeile {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: var(--abstand-xs);
+  padding: 0.45rem var(--abstand-sm);
+  border-bottom: 1px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche-sekundaer);
+}
+
+.werk-blatt-zeile:last-child {
+  border-bottom: none;
+}
+
+.werk-blatt-zeile dt {
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  color: var(--farbe-text-gedaempft);
+}
+
+.werk-blatt-zeile dd {
+  margin: 0;
+  font-size: var(--schrift-sm);
+  font-weight: 600;
+}
+
+.werk-beanstandung {
+  margin: 0 0 var(--abstand-md) 0;
+  padding: var(--abstand-md);
+  border-radius: var(--radius-sm);
+  border-left: 5px solid var(--farbe-akzent);
+  background-color: var(--farbe-akzent-hell);
+}
+
+.werk-beanstandung-label {
+  font-size: var(--schrift-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: var(--abstand-xs);
+}
+
+.werk-beanstandung-text {
+  margin-bottom: 0;
+  font-style: italic;
+  font-weight: 600;
+}
+
+/* Schritt-Kopf */
+.werk-schritt-kopf-zeile {
+  display: flex;
+  align-items: center;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-xs);
+}
+
+.werk-schliessen {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche);
+  color: var(--farbe-text);
+  font-size: 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.werk-kopf-name {
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.werk-kopf-stand {
+  margin: 0;
+}
+
+/* === Messprotokoll-Tabelle (mobil als Karten) === */
+
+.werk-protokoll-tabelle {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: var(--abstand-md);
+}
+
+.werk-protokoll-tabelle th,
+.werk-protokoll-tabelle td {
+  padding: var(--abstand-xs) var(--abstand-sm);
+  border: 1px solid var(--farbe-rahmen);
+  text-align: left;
+  vertical-align: top;
+}
+
+.werk-protokoll-tabelle th {
+  background-color: var(--farbe-flaeche-sekundaer);
+  font-size: var(--schrift-xs);
+  text-transform: uppercase;
+}
+
+.werk-io-gruppe {
+  display: flex;
+  gap: var(--abstand-xs);
+}
+
+.werk-io-knopf {
+  flex: 1 1 0;
+  min-height: 44px;
+  padding: 0.45rem 0.5rem;
+  font-size: var(--schrift-sm);
+}
+
+.werk-io-knopf.aktiv-io {
+  background-color: var(--farbe-erfolg-hintergrund);
+  border-color: var(--farbe-erfolg);
+  color: var(--farbe-erfolg);
+}
+
+.werk-io-knopf.aktiv-nio {
+  background-color: var(--farbe-fehler-hintergrund);
+  border-color: var(--farbe-fehler);
+  color: var(--farbe-fehler);
+}
+
+.werk-zeile-richtig {
+  background-color: var(--farbe-erfolg-hintergrund);
+}
+
+.werk-zeile-falsch {
+  background-color: var(--farbe-fehler-hintergrund);
+}
+
+.werk-zeile-status {
+  margin: var(--abstand-xs) 0 0 0;
+  font-size: var(--schrift-xs);
+  font-weight: 700;
+}
+
+/* Mobil-Umbruch: Tabellenzeilen als Karten auf schmalen Displays (iPhone) */
+@media (max-width: 34rem) {
+  .werk-protokoll-tabelle,
+  .werk-protokoll-tabelle tbody,
+  .werk-protokoll-tabelle tr,
+  .werk-protokoll-tabelle td {
+    display: block;
+    width: 100%;
+  }
+
+  .werk-protokoll-tabelle thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+  }
+
+  .werk-protokoll-tabelle tr {
+    border: 1.5px solid var(--farbe-rahmen);
+    border-radius: var(--radius-md);
+    padding: var(--abstand-sm);
+    margin-bottom: var(--abstand-sm);
+    background-color: var(--farbe-flaeche-sekundaer);
+  }
+
+  .werk-protokoll-tabelle tr.werk-zeile-richtig {
+    border-color: var(--farbe-erfolg);
+    background-color: var(--farbe-erfolg-hintergrund);
+  }
+
+  .werk-protokoll-tabelle tr.werk-zeile-falsch {
+    border-color: var(--farbe-fehler);
+    background-color: var(--farbe-fehler-hintergrund);
+  }
+
+  .werk-protokoll-tabelle td {
+    border: none;
+    padding: 0.25rem 0;
+  }
+
+  .werk-protokoll-tabelle td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: var(--schrift-xs);
+    font-weight: 700;
+    color: var(--farbe-text-gedaempft);
+    margin-bottom: 0.1rem;
+  }
+}
+
+/* Fachgespräch & Rückblick */
+.werk-gespraech-hinweis {
+  padding: var(--abstand-sm);
+  border-radius: var(--radius-sm);
+  border-left: 4px solid var(--farbe-primaer);
+  background-color: var(--farbe-flaeche-sekundaer);
+  font-size: var(--schrift-sm);
+  font-weight: 600;
+}
+
+.werk-gespraech-punkte {
+  margin: var(--abstand-sm) 0 0 0;
+  font-weight: 700;
+  color: var(--farbe-primaer);
+}
+
+.werk-rueckblick-status {
+  font-weight: 700;
+  font-size: var(--schrift-sm);
+  white-space: nowrap;
+}
+
+.werk-status-richtig {
+  color: var(--farbe-erfolg);
+}
+
+.werk-status-teilweise {
+  color: var(--farbe-akzent);
+}
+
+.werk-status-falsch {
+  color: var(--farbe-fehler);
+}
+
+@media (prefers-color-scheme: dark) {
+  .pruef-grafik-rahmen,
+  .pruef-grafik-bild {
+    background-color: #ffffff;
+  }
+}

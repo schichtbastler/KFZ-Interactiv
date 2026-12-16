@@ -1,0 +1,588 @@
+/* app/style.css */
+
+:root {
+  /* Farben – Heller Modus */
+  --farbe-hintergrund: #f4f6f9;
+  --farbe-flaeche: #ffffff;
+  --farbe-flaeche-sekundaer: #e9eef5;
+  --farbe-text: #111827;
+  --farbe-text-gedaempft: #4b5563;
+  --farbe-rahmen: #d1d9e6;
+
+  --farbe-primaer: #0d3b66;
+  --farbe-primaer-aktiv: #092b4a;
+  --farbe-primaer-text: #ffffff;
+  --farbe-akzent: #d97706;
+  --farbe-akzent-hell: #fef3c7;
+
+  --farbe-erfolg: #15803d;
+  --farbe-erfolg-hintergrund: #dcfce7;
+  --farbe-fehler: #b91c1c;
+  --farbe-fehler-hintergrund: #fee2e2;
+
+  --farbe-sicherheit-gelb: #facc15;
+  --farbe-sicherheit-schwarz: #111827;
+
+  --farbe-nav-hintergrund: #ffffff;
+  --farbe-nav-aktiv: #0d3b66;
+  --farbe-nav-inaktiv: #4b5563;
+
+  /* Abstände */
+  --abstand-xs: 0.375rem;
+  --abstand-sm: 0.75rem;
+  --abstand-md: 1rem;
+  --abstand-lg: 1.5rem;
+
+  /* Schriftgrößen */
+  --schrift-xs: 0.75rem;
+  --schrift-sm: 0.875rem;
+  --schrift-md: 1rem;
+  --schrift-lg: 1.1875rem;
+  --schrift-xl: 1.375rem;
+
+  /* Formen & Layout */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-voll: 9999px;
+  --schatten-karte: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --nav-hoehe: 4rem;
+  --max-breite: 30rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --farbe-hintergrund: #0b1320;
+    --farbe-flaeche: #142033;
+    --farbe-flaeche-sekundaer: #1e2e47;
+    --farbe-text: #f3f6fb;
+    --farbe-text-gedaempft: #b6c2d4;
+    --farbe-rahmen: #2a3d5a;
+
+    --farbe-primaer: #38bdf8;
+    --farbe-primaer-aktiv: #0ea5e9;
+    --farbe-primaer-text: #081220;
+    --farbe-akzent: #fbbf24;
+    --farbe-akzent-hell: #3b2f10;
+
+    --farbe-erfolg: #4ade80;
+    --farbe-erfolg-hintergrund: #123421;
+    --farbe-fehler: #fca5a5;
+    --farbe-fehler-hintergrund: #3f1519;
+
+    --farbe-nav-hintergrund: #0f192b;
+    --farbe-nav-aktiv: #38bdf8;
+    --farbe-nav-inaktiv: #a3b3c9;
+
+    --schatten-karte: 0 1px 4px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* Basis */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background-color: var(--farbe-hintergrund);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh; /* Fallback für ältere iOS-Versionen (Claude, v0.10) */
+  min-height: 100dvh;
+  /* Lange deutsche Wörter (z. B. „Abschlusswiderstand“) dürfen umbrechen,
+     statt auf schmalen Handys über den Rand zu laufen (Claude, v0.10) */
+  overflow-wrap: break-word;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  font-size: var(--schrift-md);
+  line-height: 1.45;
+  color: var(--farbe-text);
+  background-color: var(--farbe-hintergrund);
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h2 {
+  font-size: var(--schrift-xl);
+  line-height: 1.25;
+  margin-bottom: var(--abstand-sm);
+}
+
+h3 {
+  font-size: var(--schrift-lg);
+  line-height: 1.3;
+  margin-bottom: var(--abstand-sm);
+}
+
+:focus-visible {
+  outline: 3px solid var(--farbe-akzent);
+  outline-offset: 2px;
+}
+
+/* Kopfzeile inkl. oberer Safe Area */
+.kopfzeile {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background-color: #0d3b66;
+  color: #ffffff;
+  padding-top: env(safe-area-inset-top);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  .kopfzeile {
+    background-color: #0b192c;
+    border-bottom-color: var(--farbe-rahmen);
+  }
+}
+
+.kopfzeile-inhalt {
+  max-width: var(--max-breite);
+  margin: 0 auto;
+  padding: var(--abstand-sm) var(--abstand-md);
+  display: flex;
+  align-items: center;
+  min-height: 3.25rem;
+}
+
+.app-titel {
+  margin: 0;
+  font-size: var(--schrift-lg);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+/* Update-Banner */
+.update-bereich {
+  max-width: var(--max-breite);
+  margin: 0 auto;
+  padding: 0 var(--abstand-md);
+}
+
+.update-hinweis {
+  width: 100%;
+  margin-top: var(--abstand-sm);
+  min-height: 44px;
+  padding: var(--abstand-sm) var(--abstand-md);
+  border: 2px solid var(--farbe-akzent);
+  border-radius: var(--radius-md);
+  background-color: var(--farbe-akzent-hell);
+  color: var(--farbe-text);
+  font-family: inherit;
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Hauptbereich mit Platz für untere Navigationsleiste + Safe Area */
+.hauptbereich {
+  max-width: var(--max-breite);
+  margin: 0 auto;
+  padding: var(--abstand-md);
+  padding-left: calc(var(--abstand-md) + env(safe-area-inset-left));
+  padding-right: calc(var(--abstand-md) + env(safe-area-inset-right));
+  padding-bottom: calc(var(--nav-hoehe) + env(safe-area-inset-bottom) + var(--abstand-lg));
+}
+
+.hauptbereich:focus {
+  outline: none;
+}
+
+/* Untere Navigationsleiste */
+.navigation {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  display: grid;
+  /* minmax(0, 1fr): Reiter dürfen schmaler werden als ihr Text (große Schrift, 320 px), Claude v0.10 */
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  background-color: var(--farbe-nav-hintergrund);
+  border-top: 1px solid var(--farbe-rahmen);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+.nav-reiter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  min-height: var(--nav-hoehe);
+  min-width: 44px;
+  padding: 0.35rem 0.25rem;
+  color: var(--farbe-nav-inaktiv);
+  text-decoration: none;
+  font-size: var(--schrift-xs);
+  font-weight: 600;
+  position: relative;
+}
+
+.nav-reiter.aktiv {
+  color: var(--farbe-nav-aktiv);
+  font-weight: 700;
+}
+
+.nav-reiter.aktiv::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 16%;
+  right: 16%;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background-color: var(--farbe-nav-aktiv);
+}
+
+.nav-symbol {
+  width: 1.4rem;
+  height: 1.4rem;
+  flex-shrink: 0;
+}
+
+.nav-text {
+  line-height: 1.1;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: min(1em, 3.4vw);
+}
+
+/* Komponenten */
+.karte {
+  background-color: var(--farbe-flaeche);
+  border: 1px solid var(--farbe-rahmen);
+  border-radius: var(--radius-md);
+  padding: var(--abstand-md);
+  margin-bottom: var(--abstand-md);
+  box-shadow: var(--schatten-karte);
+}
+
+.knopf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--abstand-xs);
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.625rem var(--abstand-md);
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche-sekundaer);
+  color: var(--farbe-text);
+  font-family: inherit;
+  font-size: var(--schrift-md);
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.knopf:active {
+  transform: scale(0.98);
+}
+
+.knopf-primaer {
+  background-color: var(--farbe-primaer);
+  border-color: var(--farbe-primaer);
+  color: var(--farbe-primaer-text);
+}
+
+.knopf-primaer:active {
+  background-color: var(--farbe-primaer-aktiv);
+}
+
+.knopf-voll {
+  width: 100%;
+}
+
+.knopf-gruppe {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--abstand-sm);
+}
+
+.knopf-gruppe > .knopf {
+  flex: 1 1 9rem;
+}
+
+/* Fortschrittsbalken */
+.fortschritt {
+  width: 100%;
+  height: 0.75rem;
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1px solid var(--farbe-rahmen);
+  border-radius: var(--radius-voll);
+  overflow: hidden;
+}
+
+.fortschritt-balken {
+  height: 100%;
+  background-color: var(--farbe-primaer);
+  border-radius: var(--radius-voll);
+  transition: width 0.25s ease;
+}
+
+/* Abzeichen */
+.abzeichen {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-voll);
+  background-color: var(--farbe-akzent-hell);
+  color: var(--farbe-text);
+  border: 1px solid var(--farbe-akzent);
+  font-size: var(--schrift-xs);
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+}
+
+/* Sicherheitshinweis (gelb-schwarz) */
+.hinweis-sicherheit {
+  background-color: var(--farbe-sicherheit-gelb);
+  color: var(--farbe-sicherheit-schwarz);
+  border: 2px solid var(--farbe-sicherheit-schwarz);
+  border-left: 10px solid var(--farbe-sicherheit-schwarz);
+  border-radius: var(--radius-md);
+  padding: var(--abstand-md);
+  margin-bottom: var(--abstand-md);
+  font-weight: 600;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(17, 24, 39, 0.08),
+    rgba(17, 24, 39, 0.08) 8px,
+    transparent 8px,
+    transparent 16px
+  );
+}
+
+/* Installationshinweis für iPhone Safari */
+.hinweis-installation {
+  border-left: 5px solid var(--farbe-primaer);
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.hinweis-installation p {
+  margin-bottom: 0;
+  font-size: var(--schrift-sm);
+}
+
+/* Formulare (mind. 16px gegen iOS-Zoom-Sprung) */
+.formular-gruppe {
+  margin-bottom: var(--abstand-md);
+}
+
+.formular-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: var(--abstand-xs);
+}
+
+.formular-auswahl,
+.formular-eingabe {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.625rem 0.75rem;
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--farbe-text);
+  background-color: var(--farbe-flaeche);
+  border: 1.5px solid var(--farbe-rahmen);
+  border-radius: var(--radius-sm);
+}
+
+/* Start-Ansicht: Profil & Lernfelder */
+.profil-kopf {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+}
+
+.text-gedaempft {
+  color: var(--farbe-text-gedaempft);
+  font-size: var(--schrift-sm);
+}
+
+.jahr-abschnitt {
+  margin-bottom: var(--abstand-lg);
+}
+
+.jahr-ueberschrift {
+  font-size: var(--schrift-md);
+  font-weight: 700;
+  color: var(--farbe-text-gedaempft);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: var(--abstand-sm);
+}
+
+.lernfeld-liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.lernfeld-karte {
+  margin-bottom: 0;
+}
+
+.lernfeld-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-xs);
+}
+
+.lernfeld-nummer {
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  color: var(--farbe-primaer);
+}
+
+.lernfeld-titel {
+  font-weight: 600;
+  margin-bottom: var(--abstand-sm);
+}
+
+.fortschritt-zeile {
+  display: flex;
+  align-items: center;
+  gap: var(--abstand-sm);
+}
+
+.fortschritt-wert {
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  min-width: 3rem;
+  text-align: right;
+  color: var(--farbe-text-gedaempft);
+}
+
+/* Meldungen & Sicherung */
+.meldung {
+  padding: var(--abstand-sm) var(--abstand-md);
+  border-radius: var(--radius-sm);
+  font-size: var(--schrift-sm);
+  font-weight: 600;
+  margin-bottom: var(--abstand-sm);
+}
+
+.meldung-erfolg {
+  background-color: var(--farbe-erfolg-hintergrund);
+  color: var(--farbe-erfolg);
+  border: 1px solid var(--farbe-erfolg);
+}
+
+.meldung-fehler {
+  background-color: var(--farbe-fehler-hintergrund);
+  color: var(--farbe-fehler);
+  border: 1px solid var(--farbe-fehler);
+}
+
+.sicherung-hinweis {
+  font-size: var(--schrift-sm);
+  color: var(--farbe-text-gedaempft);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border-left: 4px solid var(--farbe-akzent);
+  padding: var(--abstand-sm);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--abstand-sm);
+}
+
+.lernfeld-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.lernfeld-link:active {
+  opacity: 0.7;
+}
+
+.versteckt {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Auswahllisten nie breiter als der Bildschirm (Safari nimmt sonst die längste Option als Breite), Claude v0.10 */
+select {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  contain: paint;
+}
+
+/* Weniger Bewegung, wenn im System eingestellt (Claude, v0.10.1) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Maus-Bedienung am Computer: sichtbare Hover-Zustände (Claude, v0.10.1) */
+@media (hover: hover) and (pointer: fine) {
+  .knopf:hover:not(:disabled),
+  .nav-reiter:hover {
+    filter: brightness(0.95);
+  }
+
+  a.karte:hover,
+  .lernfeld-karte:hover,
+  .lernen-lf-karte:hover {
+    border-color: var(--farbe-primaer);
+  }
+}
+
+/* Tablet und Computer: etwas breiter lesen, Navigationsleiste mittig (Claude, v0.10.1) */
+@media (min-width: 768px) {
+  :root {
+    --max-breite: 42rem;
+  }
+
+  .navigation {
+    padding-left: max(env(safe-area-inset-left), calc((100vw - var(--max-breite)) / 2));
+    padding-right: max(env(safe-area-inset-right), calc((100vw - var(--max-breite)) / 2));
+  }
+}

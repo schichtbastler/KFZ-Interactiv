@@ -1,0 +1,682 @@
+/* app/lektion.css */
+/* Stile für Lernen-Bereich (.lernen-...) und Lektions-Player (.lektion-...) */
+
+/* === Lernen-Bereich === */
+
+.lernen-ansicht {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.lernen-kopf {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-xs);
+}
+
+.lernen-kopf h2 {
+  margin-bottom: 0;
+}
+
+/* Filter-Schalter "Nur Prüfung Teil 1" */
+.lernen-filter-schalter {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--abstand-sm);
+  min-height: 44px;
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius-voll);
+  border: 1.5px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche);
+  color: var(--farbe-text);
+  font-family: inherit;
+  font-size: var(--schrift-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lernen-filter-schalter.aktiv {
+  border-color: var(--farbe-primaer);
+  background-color: var(--farbe-flaeche-sekundaer);
+}
+
+.lernen-schalter-spur {
+  position: relative;
+  width: 2.5rem;
+  height: 1.4rem;
+  border-radius: var(--radius-voll);
+  background-color: var(--farbe-rahmen);
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.lernen-filter-schalter.aktiv .lernen-schalter-spur {
+  background-color: var(--farbe-primaer);
+}
+
+.lernen-schalter-knubbel {
+  position: absolute;
+  top: 0.175rem;
+  left: 0.175rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  border-radius: 50%;
+  background-color: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.lernen-filter-schalter.aktiv .lernen-schalter-knubbel {
+  transform: translateX(1.1rem);
+}
+
+/* Listen & Karten im Lernen-Bereich */
+.lernen-liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.lernen-lf-karte,
+.lernen-lektion-karte {
+  display: block;
+  margin-bottom: 0;
+  color: inherit;
+  text-decoration: none;
+  min-height: 44px;
+}
+
+a.lernen-lf-karte:active,
+a.lernen-lektion-karte:active {
+  transform: scale(0.99);
+}
+
+.lernen-lf-inaktiv {
+  opacity: 0.62;
+  background-color: var(--farbe-flaeche-sekundaer);
+  border-style: dashed;
+  cursor: default;
+}
+
+.lernen-karten-kopf {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-xs);
+}
+
+.lernen-lf-nummer {
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  color: var(--farbe-primaer);
+}
+
+.lernen-lf-titel,
+.lernen-lektion-titel {
+  font-weight: 600;
+  margin-bottom: var(--abstand-xs);
+}
+
+.lernen-lf-meta {
+  margin-bottom: var(--abstand-xs);
+}
+
+.lernen-lf-folgt {
+  margin-bottom: 0;
+  font-size: var(--schrift-sm);
+  font-style: italic;
+  color: var(--farbe-text-gedaempft);
+}
+
+.lernen-fortschritt-zeile {
+  display: flex;
+  align-items: center;
+  gap: var(--abstand-sm);
+}
+
+.lernen-fortschritt-wert {
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  min-width: 3rem;
+  text-align: right;
+  color: var(--farbe-text-gedaempft);
+}
+
+.lernen-zurueck {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--farbe-primaer);
+  font-weight: 700;
+  text-decoration: none;
+  align-self: flex-start;
+}
+
+.lernen-detail-kopf {
+  margin-bottom: var(--abstand-xs);
+}
+
+.lernen-detail-kopf h2 {
+  margin-bottom: 0;
+}
+
+.lernen-lektion-fuss {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-xs);
+  margin-top: var(--abstand-sm);
+}
+
+.lernen-status {
+  display: inline-block;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-voll);
+  font-size: var(--schrift-xs);
+  font-weight: 700;
+}
+
+.lernen-status-neu {
+  background-color: var(--farbe-flaeche-sekundaer);
+  color: var(--farbe-text-gedaempft);
+  border: 1px solid var(--farbe-rahmen);
+}
+
+.lernen-status-erledigt {
+  background-color: var(--farbe-erfolg-hintergrund);
+  color: var(--farbe-erfolg);
+  border: 1px solid var(--farbe-erfolg);
+}
+
+/* === Lektions-Player === */
+
+.lektion-player {
+  /* Platz für die feste untere Player-Knopfleiste über der App-Navigation */
+  padding-bottom: 5.5rem;
+}
+
+.lektion-kopf {
+  margin-bottom: var(--abstand-md);
+}
+
+.lektion-kopf-zeile {
+  display: flex;
+  align-items: center;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-xs);
+}
+
+.lektion-schliessen {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche);
+  color: var(--farbe-text);
+  font-family: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.lektion-kopf-titel {
+  margin: 0;
+  font-weight: 700;
+  font-size: var(--schrift-md);
+  line-height: 1.25;
+}
+
+.lektion-kopf-status {
+  margin-bottom: var(--abstand-xs);
+  font-weight: 600;
+}
+
+/* Startbildschirm */
+.lektion-start-abzeichen {
+  margin-bottom: var(--abstand-sm);
+}
+
+.lektion-ziel {
+  font-size: var(--schrift-md);
+  margin-bottom: var(--abstand-md);
+}
+
+.lektion-meta {
+  margin-bottom: var(--abstand-lg);
+}
+
+/* Inhaltsseiten & Blöcke */
+.lektion-seite-titel:focus,
+.lektion-frage-titel:focus,
+.lektion-start h2:focus,
+.lektion-ergebnis h2:focus {
+  outline: none;
+}
+
+.lektion-nachlesen-banner {
+  margin-bottom: var(--abstand-sm);
+  padding: var(--abstand-xs) var(--abstand-sm);
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-akzent-hell);
+  border-left: 4px solid var(--farbe-akzent);
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+}
+
+.lektion-text {
+  margin-bottom: var(--abstand-md);
+}
+
+.lektion-block-kopf {
+  display: flex;
+  align-items: center;
+  gap: var(--abstand-xs);
+  margin-bottom: var(--abstand-xs);
+}
+
+.lektion-block-symbol {
+  width: 1.35rem;
+  height: 1.35rem;
+  flex-shrink: 0;
+}
+
+.lektion-block-titel {
+  font-weight: 700;
+  font-size: var(--schrift-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.lektion-block-text {
+  margin-bottom: 0;
+}
+
+/* Merksatz-Kasten */
+.lektion-merksatz {
+  background-color: #e6f2ff;
+  color: var(--farbe-text);
+  border: 1.5px solid var(--farbe-primaer);
+  border-left: 6px solid var(--farbe-primaer);
+  border-radius: var(--radius-md);
+  padding: var(--abstand-md);
+  margin-bottom: var(--abstand-md);
+}
+
+.lektion-merksatz .lektion-block-kopf {
+  color: var(--farbe-primaer);
+}
+
+/* Sicherheitshinweis (nutzt zusätzlich .hinweis-sicherheit) */
+.lektion-sicherheit .lektion-block-text {
+  font-weight: 600;
+}
+
+/* Grafik-Block */
+.lektion-grafik-rahmen {
+  margin: 0 0 var(--abstand-md) 0;
+}
+
+.lektion-grafik-knopf {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: var(--abstand-xs);
+  border: 1.5px solid var(--farbe-rahmen);
+  border-radius: var(--radius-md);
+  background-color: #ffffff;
+  cursor: zoom-in;
+}
+
+.lektion-grafik-bild {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+  background-color: #ffffff;
+}
+
+.lektion-grafik-hinweis {
+  margin-top: var(--abstand-xs);
+  text-align: center;
+}
+
+/* Begriffsliste */
+.lektion-begriffe {
+  margin: 0 0 var(--abstand-md) 0;
+  border: 1px solid var(--farbe-rahmen);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.lektion-begriff-zeile {
+  padding: var(--abstand-sm) var(--abstand-md);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border-bottom: 1px solid var(--farbe-rahmen);
+}
+
+.lektion-begriff-zeile:last-child {
+  border-bottom: none;
+}
+
+.lektion-begriff-titel {
+  font-weight: 700;
+  color: var(--farbe-primaer);
+  margin-bottom: 0.2rem;
+}
+
+.lektion-begriff-erklaerung {
+  margin: 0;
+}
+
+/* Formel-Block */
+.lektion-formel-kasten {
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1.5px solid var(--farbe-rahmen);
+  border-radius: var(--radius-md);
+  padding: var(--abstand-md);
+  margin-bottom: var(--abstand-md);
+}
+
+.lektion-formel {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--farbe-primaer);
+  margin-bottom: var(--abstand-sm);
+  word-break: break-word;
+}
+
+.lektion-formel-legende {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: var(--schrift-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+/* Beispiel-Schritte */
+.lektion-beispiel {
+  border: 1.5px solid var(--farbe-rahmen);
+  border-radius: var(--radius-md);
+  padding: var(--abstand-md);
+  margin-bottom: var(--abstand-md);
+  background-color: var(--farbe-flaeche-sekundaer);
+}
+
+.lektion-beispiel-titel {
+  font-size: var(--schrift-md);
+  margin-bottom: var(--abstand-sm);
+}
+
+.lektion-beispiel-schritte {
+  margin: 0 0 var(--abstand-sm) 0;
+  padding-left: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.lektion-beispiel-schritt {
+  padding: 0.25rem 0;
+}
+
+.lektion-beispiel-aktionen {
+  margin-top: var(--abstand-sm);
+}
+
+/* Fragen & Antwortknöpfe */
+.lektion-frage-titel {
+  font-size: var(--schrift-lg);
+  margin-bottom: var(--abstand-md);
+}
+
+.lektion-optionen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-md);
+}
+
+.lektion-option {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--abstand-sm);
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem var(--abstand-md);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche);
+  color: var(--farbe-text);
+  font-family: inherit;
+  font-size: var(--schrift-md);
+  font-weight: 500;
+  text-align: left;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.lektion-option:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+.lektion-option:disabled {
+  cursor: default;
+}
+
+.lektion-option-zeichen {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.4rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1.25;
+  flex-shrink: 0;
+}
+
+.lektion-option-text {
+  flex: 1 1 auto;
+}
+
+.lektion-option-richtig {
+  background-color: var(--farbe-erfolg-hintergrund);
+  border-color: var(--farbe-erfolg);
+  color: var(--farbe-erfolg);
+  font-weight: 700;
+}
+
+.lektion-option-falsch {
+  background-color: var(--farbe-fehler-hintergrund);
+  border-color: var(--farbe-fehler);
+  color: var(--farbe-fehler);
+  font-weight: 700;
+}
+
+.lektion-option-neutral {
+  opacity: 0.65;
+}
+
+.lektion-erklaerung {
+  padding: var(--abstand-md);
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--farbe-rahmen);
+}
+
+.lektion-erklaerung-richtig {
+  background-color: var(--farbe-erfolg-hintergrund);
+  border-color: var(--farbe-erfolg);
+}
+
+.lektion-erklaerung-falsch {
+  background-color: var(--farbe-fehler-hintergrund);
+  border-color: var(--farbe-fehler);
+}
+
+.lektion-erklaerung-status {
+  font-weight: 700;
+  margin-bottom: var(--abstand-xs);
+}
+
+.lektion-erklaerung-richtig .lektion-erklaerung-status {
+  color: var(--farbe-erfolg);
+}
+
+.lektion-erklaerung-falsch .lektion-erklaerung-status {
+  color: var(--farbe-fehler);
+}
+
+.lektion-erklaerung-text {
+  margin-bottom: 0;
+  color: var(--farbe-text);
+}
+
+/* Feste untere Knopfleiste im Player ÜBER der App-Navigation */
+.lektion-fussleiste {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--nav-hoehe) + env(safe-area-inset-bottom));
+  z-index: 25;
+  background-color: var(--farbe-flaeche);
+  border-top: 1px solid var(--farbe-rahmen);
+  padding: var(--abstand-sm) var(--abstand-md);
+  padding-left: calc(var(--abstand-md) + env(safe-area-inset-left));
+  padding-right: calc(var(--abstand-md) + env(safe-area-inset-right));
+}
+
+.lektion-fussleiste-inhalt {
+  max-width: var(--max-breite);
+  margin: 0 auto;
+  display: flex;
+  gap: var(--abstand-sm);
+}
+
+.lektion-fussleiste-inhalt > .knopf {
+  flex: 1 1 0;
+}
+
+/* Ergebnisbildschirm */
+.lektion-ergebnis {
+  text-align: center;
+}
+
+.lektion-ergebnis-punkte {
+  font-size: var(--schrift-lg);
+  font-weight: 700;
+  color: var(--farbe-primaer);
+  margin-bottom: var(--abstand-sm);
+}
+
+.lektion-ergebnis-lob {
+  margin-bottom: var(--abstand-lg);
+}
+
+.lektion-ergebnis-aktionen {
+  text-align: left;
+}
+
+/* Vollbild-Grafik-Ebene */
+.lektion-vollbild-hintergrund {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: rgba(8, 18, 32, 0.94);
+  display: flex;
+  flex-direction: column;
+  padding-top: calc(var(--abstand-sm) + env(safe-area-inset-top));
+  padding-bottom: calc(var(--abstand-md) + env(safe-area-inset-bottom));
+  padding-left: calc(var(--abstand-md) + env(safe-area-inset-left));
+  padding-right: calc(var(--abstand-md) + env(safe-area-inset-right));
+}
+
+.lektion-vollbild-kopf {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: var(--abstand-sm);
+}
+
+.lektion-vollbild-schliessen {
+  background-color: #ffffff;
+  color: #111827;
+  border-color: #ffffff;
+}
+
+.lektion-vollbild-buehne {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.lektion-vollbild-bild {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: var(--radius-md);
+  padding: var(--abstand-xs);
+}
+
+.lektion-vollbild-beschreibung {
+  margin: var(--abstand-sm) 0 0 0;
+  color: #f3f6fb;
+  font-size: var(--schrift-sm);
+  text-align: center;
+}
+
+/* Rückfrage-Dialog */
+.lektion-dialog-hintergrund {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background-color: rgba(8, 18, 32, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--abstand-md);
+}
+
+.lektion-dialog {
+  width: 100%;
+  max-width: 24rem;
+  margin-bottom: 0;
+}
+
+.lektion-knopf-gefahr {
+  background-color: var(--farbe-fehler-hintergrund);
+  border-color: var(--farbe-fehler);
+  color: var(--farbe-fehler);
+}
+
+/* Dunkler Modus */
+@media (prefers-color-scheme: dark) {
+  .lektion-merksatz {
+    background-color: #132a45;
+  }
+
+  .lernen-schalter-knubbel {
+    background-color: #f3f6fb;
+  }
+
+  .lernen-filter-schalter.aktiv .lernen-schalter-knubbel {
+    background-color: #081220;
+  }
+}

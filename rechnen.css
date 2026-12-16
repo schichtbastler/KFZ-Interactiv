@@ -1,0 +1,518 @@
+/* Stile für den Rechentrainer (.rechen-...) */
+
+.rechen-ansicht {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.rechen-ansicht h2:focus {
+  outline: none;
+}
+
+/* === Gemischtes Training & Themenliste === */
+
+.rechen-mix-karte {
+  border-left: 5px solid var(--farbe-primaer);
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+  margin-bottom: 0;
+}
+
+.rechen-mix-karte h3,
+.rechen-mix-karte p {
+  margin-bottom: 0;
+}
+
+.rechen-gruppe-karte {
+  margin-bottom: 0;
+}
+
+.rechen-themen-liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.rechen-thema-knopf {
+  width: 100%;
+  min-height: 52px;
+  padding: var(--abstand-sm) var(--abstand-md);
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche-sekundaer);
+  color: var(--farbe-text);
+  font-family: inherit;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  cursor: pointer;
+}
+
+.rechen-thema-knopf:active {
+  transform: scale(0.99);
+}
+
+.rechen-thema-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+  width: 100%;
+}
+
+.rechen-thema-titel {
+  font-weight: 700;
+  font-size: var(--schrift-md);
+}
+
+.rechen-thema-meta {
+  font-size: var(--schrift-xs);
+}
+
+/* === Formelsammlung (aufklappbar) === */
+
+.rechen-sammlung {
+  padding: 0;
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+.rechen-sammlung-kopf {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+  min-height: 48px;
+  padding: var(--abstand-sm) var(--abstand-md);
+  font-weight: 700;
+  color: var(--farbe-primaer);
+  cursor: pointer;
+}
+
+.rechen-sammlung-kopf::-webkit-details-marker,
+.rechen-sammlung-eintrag-kopf::-webkit-details-marker {
+  display: none;
+}
+
+.rechen-pfeil {
+  font-size: 1.15rem;
+  transition: transform 0.2s ease;
+}
+
+.rechen-sammlung[open] > .rechen-sammlung-kopf .rechen-pfeil {
+  transform: rotate(180deg);
+}
+
+.rechen-sammlung-inhalt {
+  padding: 0 var(--abstand-md) var(--abstand-md);
+  border-top: 1px solid var(--farbe-rahmen);
+}
+
+.rechen-sammlung-gruppe {
+  margin: var(--abstand-md) 0 var(--abstand-xs);
+  font-size: var(--schrift-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--farbe-text-gedaempft);
+}
+
+.rechen-sammlung-eintrag {
+  border: 1px solid var(--farbe-rahmen);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--abstand-xs);
+  background-color: var(--farbe-flaeche-sekundaer);
+  overflow: hidden;
+}
+
+.rechen-sammlung-eintrag-kopf {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+  min-height: 44px;
+  padding: var(--abstand-xs) var(--abstand-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.rechen-sammlung-eintrag-koerper {
+  padding: var(--abstand-sm);
+  border-top: 1px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche);
+}
+
+/* === Stufen-Umschalter (Segmented Control) === */
+
+.rechen-stufen {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1px solid var(--farbe-rahmen);
+}
+
+.rechen-stufen-knopf {
+  min-height: 44px;
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-sm);
+  background-color: transparent;
+  color: var(--farbe-text);
+  font-family: inherit;
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rechen-stufen-knopf.aktiv {
+  background-color: var(--farbe-primaer);
+  color: var(--farbe-primaer-text);
+}
+
+/* === Trainingskopf & Aufgabenkarte === */
+
+.rechen-training-kopf {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.rechen-kopf-zeile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+}
+
+.rechen-zurueck {
+  font-size: var(--schrift-sm);
+  padding: 0.5rem 0.75rem;
+}
+
+.rechen-zaehler {
+  font-size: var(--schrift-sm);
+  font-weight: 700;
+  color: var(--farbe-text-gedaempft);
+  font-variant-numeric: tabular-nums;
+}
+
+.rechen-titel-zeile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--abstand-sm);
+}
+
+.rechen-titel-zeile h2 {
+  margin-bottom: 0;
+  font-size: var(--schrift-lg);
+}
+
+.rechen-aufgaben-karte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-md);
+  margin-bottom: 0;
+}
+
+.rechen-aufgabentext {
+  font-size: var(--schrift-md);
+  font-weight: 500;
+  margin-bottom: 0;
+}
+
+/* Gegeben / Gesucht */
+.rechen-daten {
+  margin: 0;
+  border: 1px solid var(--farbe-rahmen);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.rechen-daten-zeile {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: var(--abstand-xs);
+  padding: 0.45rem var(--abstand-sm);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border-bottom: 1px solid var(--farbe-rahmen);
+  font-size: var(--schrift-sm);
+}
+
+.rechen-daten-zeile:last-child {
+  border-bottom: none;
+}
+
+.rechen-daten-zeile dt {
+  font-weight: 700;
+  color: var(--farbe-text-gedaempft);
+}
+
+.rechen-daten-zeile dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Eingabefeld mit nicht überlappendem Einheiten-Suffix */
+.rechen-formular {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.rechen-eingabe-rahmen {
+  display: flex;
+  align-items: stretch;
+  border: 1.5px solid var(--farbe-rahmen);
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-flaeche);
+  overflow: hidden;
+}
+
+.rechen-eingabe-rahmen:focus-within {
+  outline: 3px solid var(--farbe-akzent);
+  outline-offset: 1px;
+}
+
+.rechen-eingabe {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 48px;
+  border: none;
+  border-radius: 0;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: transparent;
+}
+
+.rechen-eingabe:focus-visible {
+  outline: none;
+}
+
+.rechen-einheit-suffix {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 var(--abstand-md);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border-left: 1px solid var(--farbe-rahmen);
+  color: var(--farbe-text-gedaempft);
+  font-weight: 700;
+  font-size: var(--schrift-md);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* === Feedback, Fehlerhinweis & Lösungsweg === */
+
+.rechen-feedback {
+  margin-bottom: 0;
+}
+
+.rechen-fehlerhinweis {
+  margin-bottom: 0;
+  padding: var(--abstand-sm) var(--abstand-md);
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-akzent-hell);
+  border-left: 4px solid var(--farbe-akzent);
+  font-size: var(--schrift-sm);
+  font-weight: 600;
+}
+
+.rechen-loesungsweg {
+  padding: var(--abstand-md);
+  border-radius: var(--radius-md);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1px solid var(--farbe-rahmen);
+}
+
+.rechen-weg-titel {
+  font-size: var(--schrift-md);
+  margin-bottom: var(--abstand-xs);
+}
+
+.rechen-schritte {
+  margin: 0;
+  padding-left: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.rechen-schritt {
+  padding: 0.2rem 0;
+}
+
+.rechen-weg-aktionen {
+  margin-top: var(--abstand-sm);
+}
+
+.rechen-merke {
+  margin: var(--abstand-sm) 0 0 0;
+  padding-top: var(--abstand-sm);
+  border-top: 1px dashed var(--farbe-rahmen);
+  font-size: var(--schrift-sm);
+  color: var(--farbe-text-gedaempft);
+}
+
+.rechen-weiter {
+  margin-top: var(--abstand-xs);
+}
+
+/* === Formelkarte & interaktives Formeldreieck === */
+
+.rechen-formel-bereich {
+  padding: var(--abstand-md);
+  border-radius: var(--radius-md);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1.5px solid var(--farbe-primaer);
+}
+
+.rechen-formelkarte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.rechen-formelliste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.rechen-formel-eintrag {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: var(--abstand-xs) var(--abstand-sm);
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-flaeche);
+  border: 1px solid var(--farbe-rahmen);
+}
+
+.rechen-formel-ausdruck {
+  font-size: var(--schrift-md);
+  color: var(--farbe-primaer);
+}
+
+.rechen-formel-bedeutung {
+  font-size: var(--schrift-xs);
+}
+
+.rechen-dreieck-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--abstand-xs);
+}
+
+.rechen-dreieck-hinweis {
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.rechen-dreieck-svg {
+  width: 100%;
+  max-width: 15.5rem;
+  height: auto;
+  display: block;
+}
+
+.rechen-dreieck-feld {
+  cursor: pointer;
+}
+
+.rechen-dreieck-feld:focus-visible {
+  outline: none;
+}
+
+.rechen-dreieck-flaeche {
+  fill: var(--farbe-flaeche);
+  transition: fill 0.18s ease;
+}
+
+.rechen-dreieck-feld:focus-visible .rechen-dreieck-flaeche {
+  stroke: var(--farbe-akzent);
+  stroke-width: 3;
+}
+
+.rechen-dreieck-text {
+  fill: var(--farbe-primaer);
+  font-size: 24px;
+  font-weight: 800;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.rechen-dreieck-feld.abgedeckt .rechen-dreieck-flaeche {
+  fill: var(--farbe-rahmen);
+}
+
+.rechen-dreieck-feld.abgedeckt .rechen-dreieck-text {
+  fill: var(--farbe-text-gedaempft);
+  opacity: 0.45;
+}
+
+.rechen-dreieck-linie,
+.rechen-dreieck-kontur {
+  stroke: var(--farbe-primaer);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.rechen-dreieck-zeichen-bg {
+  fill: var(--farbe-primaer);
+}
+
+.rechen-dreieck-zeichen {
+  fill: var(--farbe-primaer-text);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.rechen-dreieck-ausgabe {
+  margin: 0;
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radius-voll);
+  background-color: var(--farbe-primaer);
+  color: var(--farbe-primaer-text);
+  font-size: var(--schrift-md);
+  font-weight: 800;
+  text-align: center;
+}
+
+/* === Zusammenfassung === */
+
+.rechen-zusammenfassung {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.rechen-zusammenfassung h2,
+.rechen-zusammenfassung p {
+  margin-bottom: 0;
+}
+
+.rechen-serie-info {
+  font-weight: 700;
+  color: var(--farbe-primaer);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rechen-pfeil,
+  .rechen-dreieck-flaeche {
+    transition: none;
+  }
+}
