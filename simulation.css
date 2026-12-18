@@ -584,3 +584,455 @@
     transition: none;
   }
 }
+
+/* === Funktionsanimationen (Claude, v0.11) === */
+.anim-karte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-md);
+}
+
+.anim-titel {
+  margin: 0;
+}
+
+.anim-buehne {
+  background-color: #ffffff;
+  border: 1.5px solid var(--farbe-rahmen);
+  border-radius: var(--radius-md);
+  padding: var(--abstand-xs);
+  overflow: hidden;
+}
+
+.anim-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+}
+
+.anim-legende {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  font-size: var(--schrift-sm);
+  color: var(--farbe-text-gedaempft);
+}
+
+.anim-legende li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.anim-legende-punkt {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.anim-untertitel {
+  background-color: var(--farbe-flaeche-sekundaer);
+  border-left: 5px solid var(--farbe-primaer);
+  border-radius: var(--radius-sm);
+  padding: var(--abstand-sm) var(--abstand-md);
+  min-height: 7.5rem;
+}
+
+.anim-untertitel p {
+  margin: 0;
+}
+
+.anim-untertitel-titel {
+  font-weight: 700;
+  margin-bottom: 0.25rem !important;
+}
+
+.anim-leiste {
+  position: relative;
+  height: 14px;
+  border-radius: 7px;
+  background-color: var(--farbe-flaeche-sekundaer);
+  border: 1px solid var(--farbe-rahmen);
+  cursor: pointer;
+  margin: 0.4rem 0;
+}
+
+.anim-leiste-fuellung {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  border-radius: 7px;
+  background-color: var(--farbe-primaer);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.anim-marke {
+  position: absolute;
+  top: 50%;
+  width: 22px;
+  height: 22px;
+  margin: -11px 0 0 -11px;
+  border-radius: 50%;
+  border: 2px solid var(--farbe-primaer);
+  background-color: var(--farbe-flaeche);
+  padding: 0;
+  cursor: pointer;
+}
+
+.anim-marke.aktiv {
+  background-color: var(--farbe-primaer);
+}
+
+.anim-steuerung {
+  display: flex;
+  gap: var(--abstand-xs);
+  align-items: stretch;
+}
+
+.anim-knopf {
+  min-width: 3rem;
+  font-size: 1.2rem;
+  padding: 0.4rem 0.6rem;
+}
+
+.anim-tempo {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* === Schieberegler-Labore (Claude, v0.11) === */
+.labor-karte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-md);
+}
+
+.labor-einleitung,
+.labor-fussnote {
+  margin: 0;
+}
+
+.labor-fussnote {
+  font-size: var(--schrift-sm);
+  color: var(--farbe-text-gedaempft);
+}
+
+.labor-werte {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, max-content) minmax(0, 1fr);
+  gap: 0.2rem 0.8rem;
+  margin: 0;
+  padding: var(--abstand-sm) var(--abstand-md);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border-radius: var(--radius-sm);
+}
+
+.labor-werte dt {
+  margin: 0;
+}
+
+.labor-werte dd {
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.labor-meldung {
+  margin: 0;
+  min-height: 1.5em;
+  font-weight: 700;
+}
+
+.labor-status-gut { color: #1b5e20; }
+.labor-status-warnung { color: #bf360c; }
+.labor-status-schlecht { color: #b71c1c; }
+
+.labor-regler {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+}
+
+.labor-zeile-kopf {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.labor-zeile-kopf label {
+  min-width: 0;
+}
+
+.labor-ausgabe {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.labor-schieber {
+  width: 100%;
+  min-height: 2.75rem;
+  margin: 0;
+  accent-color: var(--farbe-primaer);
+  touch-action: pan-y;
+}
+
+.labor-zeile-schalter {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+}
+
+.labor-schalter {
+  width: 1.5rem;
+  height: 1.5rem;
+  accent-color: var(--farbe-primaer);
+  flex-shrink: 0;
+}
+
+.labor-auftraege {
+  border: 1.5px dashed var(--farbe-rahmen);
+  border-radius: var(--radius-sm);
+  padding: var(--abstand-sm) var(--abstand-md);
+}
+
+.labor-auftraege h4 {
+  margin: 0 0 0.3rem;
+}
+
+.labor-auftraege ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.labor-auftraege li {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+
+.labor-haken {
+  flex-shrink: 0;
+  width: 1.2rem;
+  text-align: center;
+  font-weight: 700;
+  color: var(--farbe-text-gedaempft);
+}
+
+.labor-auftraege li.erledigt .labor-haken {
+  color: #1b5e20;
+}
+
+.labor-auftraege li.erledigt {
+  color: #1b5e20;
+}
+
+@media (prefers-color-scheme: dark) {
+  .labor-status-gut,
+  .labor-auftraege li.erledigt,
+  .labor-auftraege li.erledigt .labor-haken { color: #81c784; }
+  .labor-status-warnung { color: #ffb74d; }
+  .labor-status-schlecht { color: #ef9a9a; }
+}
+
+/* === Virtuelles Oszilloskop (Claude, v0.11) === */
+.oszi-karte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-md);
+}
+
+.oszi-kopfzeile .oszi-einstellung,
+.oszi-einstellung {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+
+.oszi-fortschritt,
+.oszi-aufbau,
+.oszi-hinweis,
+.oszi-frage {
+  margin: 0;
+}
+
+.oszi-fortschritt {
+  font-weight: 700;
+  color: var(--farbe-text-gedaempft);
+}
+
+.oszi-aufbau {
+  font-size: var(--schrift-sm);
+  background-color: var(--farbe-flaeche-sekundaer);
+  border-radius: var(--radius-sm);
+  padding: var(--abstand-xs) var(--abstand-sm);
+}
+
+.oszi-schirm {
+  background-color: #263238;
+  border-radius: var(--radius-md);
+  padding: 6px;
+}
+
+.oszi-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.oszi-bedienung {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: var(--abstand-sm);
+}
+
+.oszi-knoepfe {
+  display: flex;
+  gap: var(--abstand-xs);
+  align-items: flex-end;
+  flex-wrap: wrap;
+}
+
+.oszi-knoepfe .knopf {
+  flex: 1 1 auto;
+}
+
+.oszi-hinweis {
+  min-height: 1.2em;
+  font-size: var(--schrift-sm);
+  color: var(--farbe-fehler);
+  font-weight: 700;
+}
+
+.oszi-frage {
+  font-weight: 700;
+}
+
+.oszi-optionen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+  margin: var(--abstand-sm) 0;
+}
+
+.oszi-option {
+  text-align: left;
+  white-space: normal;
+  justify-content: flex-start;
+  height: auto;
+  min-height: 2.75rem;
+}
+
+.oszi-option.richtig {
+  border-color: var(--farbe-erfolg);
+  background-color: var(--farbe-erfolg-hintergrund);
+}
+
+.oszi-option.falsch {
+  border-color: var(--farbe-fehler);
+  background-color: var(--farbe-fehler-hintergrund);
+}
+
+.oszi-option:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.oszi-rueckmeldung {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.oszi-rueckmeldung p {
+  margin: 0;
+}
+
+.oszi-aufloesung {
+  font-size: var(--schrift-sm);
+  color: var(--farbe-text-gedaempft);
+}
+
+.oszi-ende {
+  font-weight: 700;
+}
+
+/* === Finde den Fehler (Claude, v0.11) === */
+.fehlerbild-karte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-sm);
+  margin-bottom: var(--abstand-md);
+}
+
+.fehlerbild-aufgabe,
+.fehlerbild-zaehler,
+.fehlerbild-meldung {
+  margin: 0;
+}
+
+.fehlerbild-svg {
+  cursor: crosshair;
+  touch-action: manipulation;
+}
+
+.fehlerbild-zaehler {
+  font-weight: 700;
+}
+
+.fehlerbild-meldung {
+  min-height: 1.5em;
+}
+
+.fehlerbild-liste {
+  margin: 0;
+  padding-left: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.fehlerbild-liste li.aufgedeckt strong {
+  color: #bf360c;
+}
+
+@media (prefers-color-scheme: dark) {
+  .fehlerbild-liste li.aufgedeckt strong {
+    color: #ffb74d;
+  }
+}
+
+.fehlerbild-karte > .knopf {
+  align-self: flex-start;
+}
+
+/* Fehlerbild: unsichtbare Bildstellen für Tastatur/Screenreader (v0.14.1) */
+.fehlerbild-stelle { pointer-events: none; }
+.fehlerbild-stelle:focus { outline: none; }
+.fehlerbild-stelle-ring { fill: none; stroke: transparent; stroke-width: 3; }
+.fehlerbild-stelle:focus .fehlerbild-stelle-ring {
+  stroke: #1565c0;
+  stroke-dasharray: 5 3;
+  fill: rgba(21, 101, 192, 0.12);
+}
+@media (prefers-color-scheme: dark) {
+  .fehlerbild-stelle:focus .fehlerbild-stelle-ring { stroke: #90caf9; fill: rgba(144, 202, 249, 0.15); }
+}

@@ -1,4 +1,6 @@
 // app/js/ansichten/start.js
+import { waehleVorschlaege, erstelleLernpfadKarte } from "../lernpfad.js";
+import { THEMEN } from "../rechnen/themen.js";
 import { istInstalliert, kannInstallieren, installieren } from "../pwa.js";
 import {
   laden,
@@ -692,6 +694,23 @@ export async function render(ziel) {
     }
 
     const passendeLernfelder = filtereLernfelder(lernfelder, profil, mitLektionen);
+
+    // „Heute dran“ mit Wochenziel (Claude, v0.13)
+    try {
+      const index = await ladeJSON("lektionen/index.json");
+      const meineLernfelder = passendeLernfelder.filter((lf) => (Number(lf.jahr) || 1) <= (Number(profil.jahr) || 1));
+      const vorschlaege = waehleVorschlaege({
+        lektionen: Array.isArray(index.lektionen) ? index.lektionen : [],
+        lernfelder: meineLernfelder,
+        ergebnisse: speicherDaten.lektionen || {},
+        rechenStatistik: speicherDaten.rechnen || {},
+        themen: THEMEN
+      });
+      inhalt.append(erstelleLernpfadKarte(vorschlaege, () => zeichne()));
+    } catch {
+      // ohne Lektionsindex keine Vorschläge
+    }
+
     inhalt.append(erstelleLernfeldUebersicht(passendeLernfelder, fortschritt, profil.jahr));
 
     // Rückmeldung nach Export/Import anzeigen

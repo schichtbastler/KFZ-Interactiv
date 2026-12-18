@@ -1,3 +1,4 @@
+import { erstelleFormel, formelAlsText, erstelleGroessenTabelle } from "../formel.js";
 const SVG_NS = "http://www.w3.org/2000/svg";
 
 function svgEl(tag, attribute = {}) {
@@ -16,8 +17,26 @@ function svgEl(tag, attribute = {}) {
  * @param {{ oben: string, links: string, rechts: string }} dreieck
  * @returns {HTMLElement}
  */
+/** Klammert zusammengesetzte Ausdrücke wie „p/100“, damit „W / (p/100)“ eindeutig bleibt. */
+function klammer(t) {
+  const s = String(t).trim();
+  if (!/[/·*:+\-−]/.test(s)) return s;
+  if (s.startsWith("(") && s.endsWith(")")) {
+    let tiefe = 0;
+    let ganz = true;
+    for (let i = 0; i < s.length; i += 1) {
+      if (s[i] === "(") tiefe += 1;
+      else if (s[i] === ")") tiefe -= 1;
+      if (tiefe === 0 && i < s.length - 1) { ganz = false; break; }
+    }
+    if (ganz) return s;
+  }
+  return `(${s})`;
+}
+
 export function erstelleFormeldreieck(dreieck) {
   const { oben, links, rechts } = dreieck;
+  const vorgabe = dreieck.formeln && typeof dreieck.formeln === "object" ? dreieck.formeln : {};
 
   const behaelter = document.createElement("div");
   behaelter.className = "rechen-dreieck-box";
@@ -43,7 +62,7 @@ export function erstelleFormeldreieck(dreieck) {
       punkte: "130,12 185,105 75,105",
       textX: 130,
       textY: 78,
-      formel: `${oben} = ${links} · ${rechts}`
+      formel: vorgabe.oben || `${oben} = ${klammer(links)} · ${klammer(rechts)}`
     },
     {
       id: "links",
@@ -51,7 +70,7 @@ export function erstelleFormeldreieck(dreieck) {
       punkte: "75,105 130,105 130,198 20,198",
       textX: 84,
       textY: 164,
-      formel: `${links} = ${oben} / ${rechts}`
+      formel: vorgabe.links || `${links} = ${klammer(oben)} / ${klammer(rechts)}`
     },
     {
       id: "rechts",
@@ -59,7 +78,7 @@ export function erstelleFormeldreieck(dreieck) {
       punkte: "130,105 185,105 240,198 130,198",
       textX: 176,
       textY: 164,
-      formel: `${rechts} = ${oben} / ${links}`
+      formel: vorgabe.rechts || `${rechts} = ${klammer(oben)} / ${klammer(links)}`
     }
   ];
 
@@ -77,7 +96,7 @@ export function erstelleFormeldreieck(dreieck) {
       eintrag.gruppe.classList.toggle("abgedeckt", istAbgedeckt);
       eintrag.gruppe.setAttribute("aria-pressed", String(istAbgedeckt));
       if (istAbgedeckt) {
-        ausgabe.textContent = feld.formel;
+        ausgabe.replaceChildren(erstelleFormel(feld.formel, { gross: true }));
       }
     }
   };
@@ -87,7 +106,7 @@ export function erstelleFormeldreieck(dreieck) {
       class: "rechen-dreieck-feld",
       tabindex: "0",
       role: "button",
-      "aria-label": `Größe ${feld.name} abdecken, Formel: ${feld.formel}`
+      "aria-label": `Größe ${feld.name} abdecken, Formel: ${formelAlsText(feld.formel)}`
     });
 
     const flaeche = svgEl("polygon", {
@@ -192,13 +211,22 @@ export function erstelleFormelkarte(formelkarte) {
       const li = document.createElement("li");
       li.className = "rechen-formel-eintrag";
 
-      const formelEl = document.createElement("strong");
+      const formelEl = document.createElement("div");
       formelEl.className = "rechen-formel-ausdruck";
-      formelEl.textContent = String(eintrag.formel || "");
+      // mehrere Formeln in einer Zeile ("a · b · c = d" bleibt, "F1 · F2" mit " · " zwischen Gleichungen wird getrennt)
+      for (const teil of teileFormeln(String(eintrag.formel || ""))) {
+        formelEl.append(erstelleFormel(teil, { gross: true }));
+      }
 
-      const bedeutungEl = document.createElement("span");
-      bedeutungEl.className = "text-gedaempft rechen-formel-bedeutung";
-      bedeutungEl.textContent = String(eintrag.bedeutung || "");
+      const bedeutungEl = document.createElement("div");
+      bedeutungEl.className = "rechen-formel-bedeutung";
+      const zeilen = legendenZeilen(String(eintrag.bedeutung || ""));
+      if (zeilen) {
+        bedeutungEl.append(erstelleGroessenTabelle(zeilen));
+      } else {
+        bedeutungEl.classList.add("text-gedaempft");
+        bedeutungEl.textContent = String(eintrag.bedeutung || "");
+      }
 
       li.append(formelEl, bedeutungEl);
       liste.append(li);
@@ -208,4 +236,29 @@ export function erstelleFormelkarte(formelkarte) {
   }
 
   return kasten;
+}
+
+/** Trennt "1 A = 1000 mA · 1 kΩ = 1000 Ω" in zwei Gleichungen (Claude, v0.12). */
+function teileFormeln(text) {
+  const teile = text.split(" · ");
+  const ergebnis = [];
+  for (const teil of teile) {
+    const letzte = ergebnis.length ? ergebnis[ergebnis.length - 1] : null;
+    const neueGleichung = letzte !== null && letzte.includes("=") && /^[^=]{1,10}=/.test(teil);
+    if (letzte === null || neueGleichung) ergebnis.push(teil);
+    else ergebnis[ergebnis.length - 1] = `${letzte} · ${teil}`;
+  }
+  return ergebnis;
+}
+
+/** "U Spannung in V, R Widerstand in Ω" → Tabellenzeilen, sonst null. */
+function legendenZeilen(text) {
+  const teile = text.split(/,\s+/);
+  const zeilen = [];
+  for (const t of teile) {
+    const m = /^(\S{1,8})\s+([A-ZÄÖÜ][^,]*?)\s+in\s+(\S+)$/.exec(t.trim());
+    if (!m) return null;
+    zeilen.push({ zeichen: m[1], bedeutung: m[2], einheit: m[3] });
+  }
+  return zeilen.length ? zeilen : null;
 }

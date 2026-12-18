@@ -1,4 +1,5 @@
 import {
+  formatiere,
   zufallsZahl,
   waehle,
   mitEinheit,
@@ -751,7 +752,7 @@ export function erzeugeBatterie(stufe = 1) {
     stellen: 1,
     toleranzProzent: 1,
     schritte: [
-      `Nachzuladende Kapazität: **Q_nach = ${qNenn} Ah · ${entladeProzent / 100} = ${mitEinheit(qNach, 1, "Ah")}**`,
+      `Nachzuladende Kapazität: **Q_nach = ${qNenn} Ah · ${formatiere(entladeProzent / 100, 2)} = ${mitEinheit(qNach, 1, "Ah")}**`,
       `Mit Ladefaktor: **Q_Lade = Q_nach · k** = ${mitEinheit(qNach, 1, "Ah")} · ${mitEinheit(faktor, 1, "")} = **${mitEinheit(qNach * faktor, 2, "Ah")}**`,
       `Ladezeit: **t_Lade = Q_Lade / I_Lade** = ${mitEinheit(qNach * faktor, 2, "Ah")} / ${mitEinheit(iLade, 0, "A")}`,
       `Ergebnis: **t_Lade = ${mitEinheit(tLade, 1, "h")}**`

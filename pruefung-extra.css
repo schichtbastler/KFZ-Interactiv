@@ -450,3 +450,109 @@
     min-height: 16px;
   }
 }
+
+/* === Fachgespräch üben (Claude, v0.14) === */
+.fg-einstieg {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  text-decoration: none;
+  color: inherit;
+  border-left: 6px solid var(--farbe-akzent);
+  margin-bottom: var(--abstand-md);
+}
+.fg-einstieg-titel {
+  font-weight: 700;
+  font-size: var(--schrift-lg);
+  color: var(--farbe-primaer);
+}
+.fg-einstieg-titel::before { content: "🗣️ "; }
+.fg-einstieg-text { color: var(--farbe-text-gedaempft); font-size: var(--schrift-sm); }
+
+.fg-zurueck {
+  display: inline-block;
+  margin-bottom: var(--abstand-xs);
+  color: var(--farbe-primaer);
+  font-weight: 600;
+  text-decoration: none;
+  min-height: 44px;
+  line-height: 44px;
+}
+.fg-regeln { margin: var(--abstand-sm) 0 var(--abstand-md); }
+.fg-regeln summary { font-weight: 700; cursor: pointer; min-height: 44px; line-height: 44px; }
+.fg-regel-liste { margin: var(--abstand-xs) 0 0; padding-left: 1.2rem; line-height: 1.5; }
+.fg-gruppe-titel { font-size: var(--schrift-md); margin: var(--abstand-md) 0 var(--abstand-xs); }
+.fg-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--abstand-sm); }
+.fg-eintrag {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  text-decoration: none;
+  color: inherit;
+}
+.fg-eintrag-titel { font-weight: 700; }
+.fg-eintrag-meta { font-size: var(--schrift-sm); }
+.fg-marke {
+  align-self: flex-start;
+  margin-top: 0.25rem;
+  font-size: var(--schrift-xs);
+  font-weight: 700;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--radius-voll);
+  background: var(--farbe-akzent-hell);
+  color: #78350f;
+}
+.fg-marke-gut { background: var(--farbe-erfolg-hintergrund); color: #14532d; }
+
+.fg-titel { margin-top: 0; }
+.fg-auftrag { border-left: 6px solid var(--farbe-primaer); }
+.fg-auftrag-titel {
+  margin: 0 0 0.3rem;
+  font-size: var(--schrift-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--farbe-text-gedaempft);
+}
+.fg-auftrag-text { margin: 0; line-height: 1.55; }
+.fg-fortschritt { margin: var(--abstand-md) 0 0.3rem; font-size: var(--schrift-sm); }
+.fg-balken { height: 6px; border-radius: var(--radius-voll); background: var(--farbe-flaeche-sekundaer); overflow: hidden; margin-bottom: var(--abstand-sm); }
+.fg-balken-fuellung { height: 100%; background: var(--farbe-akzent); transition: width 0.3s; }
+@media (prefers-reduced-motion: reduce) { .fg-balken-fuellung { transition: none; } }
+.fg-art {
+  display: inline-block;
+  margin: 0 0 var(--abstand-xs);
+  font-size: var(--schrift-xs);
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border-radius: var(--radius-voll);
+  background: var(--farbe-flaeche-sekundaer);
+  color: var(--farbe-primaer);
+}
+.fg-art-sicherheit { background: var(--farbe-sicherheit-gelb); color: var(--farbe-sicherheit-schwarz); }
+.fg-pruefer { font-size: var(--schrift-lg); line-height: 1.45; margin: 0 0 var(--abstand-sm); }
+.fg-pruefer:focus { outline: none; }
+.fg-pruefer-label { font-weight: 700; color: var(--farbe-primaer); }
+.fg-knopf { width: 100%; margin-top: var(--abstand-sm); justify-content: center; }
+.fg-auswertung { margin-top: var(--abstand-sm); }
+.fg-hinweis { font-size: var(--schrift-sm); margin: 0.3rem 0 0; }
+.fg-nachfrage { margin: var(--abstand-sm) 0 0; line-height: 1.5; }
+.fg-ergebnis { font-size: var(--schrift-lg); font-weight: 700; }
+.fg-merksatz {
+  background: var(--farbe-akzent-hell);
+  border-left: 5px solid var(--farbe-akzent);
+  border-radius: var(--radius-sm);
+  padding: var(--abstand-sm);
+  color: #3b2606;
+}
+.fg-merksatz::before { content: "Merksatz: "; font-weight: 700; }
+@media (prefers-color-scheme: dark) {
+  .fg-einstieg-titel, .fg-pruefer-label, .fg-zurueck { color: #9cc3ef; }
+  .fg-art { color: #cfe0f5; }
+  .fg-art-sicherheit { color: #111827; }
+  .fg-merksatz { background: #3a2a0c; color: #fde9c4; }
+  .fg-marke { background: #3a2a0c; color: #fde68a; }
+  .fg-marke-gut { background: #14381f; color: #bbf7d0; }
+}
+.fg-auswertung .pruef-muster-titel { margin-top: var(--abstand-md); }
+.fg-auswertung .pruef-muster-titel:first-child { margin-top: 0; }

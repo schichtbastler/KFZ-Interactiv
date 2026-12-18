@@ -8,7 +8,9 @@ import {
   rundeHalb,
   formatiereZahlDE,
   erstelleGrafikFigur,
-  oeffneBestaetigungsDialog
+  oeffneBestaetigungsDialog,
+  merkeFokus,
+  stelleFokusWiederHer
 } from "../pruefung/helfer.js";
 import {
   bereiteAufgabeVor,
@@ -443,6 +445,7 @@ export async function renderFall(ziel, fallId) {
   };
 
   const zeichne = (mitScroll = false) => {
+    const fokusMerk = mitScroll ? null : merkeFokus(ziel); // Tastaturfokus halten (v0.14.1)
     if (beendet) {
       return;
     }
@@ -842,6 +845,7 @@ export async function renderFall(ziel, fallId) {
     }
 
     ziel.replaceChildren(rahmen);
+    stelleFokusWiederHer(ziel, fokusMerk);
 
     if (mitScroll) {
       window.scrollTo(0, 0);

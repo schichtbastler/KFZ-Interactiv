@@ -1,5 +1,16 @@
 import { parseZahlDE, mischeFisherYates } from "../pruefung/helfer.js";
 import { formatiereText } from "../text.js";
+import { erstelleFormel } from "../formel.js";
+import { baueGefuehrteSchritte, erstelleGefuehrteSchritte } from "../rechnen/gefuehrt.js";
+
+const SCHRITTE_SCHLUESSEL = "kfz-interactiv-rechnen-schritte";
+function ladeSchrittModus() {
+  try {
+    return localStorage.getItem(SCHRITTE_SCHLUESSEL) === "1";
+  } catch {
+    return false;
+  }
+}
 import { speichereRechenErgebnis, ladeRechenStatistik } from "../speicher.js";
 import { THEMEN, GRUPPEN } from "../rechnen/themen.js";
 import { mitEinheit } from "../rechnen/zufall.js";
@@ -179,7 +190,7 @@ function erstelleStufenUmschalter(aktuelleStufe, onWechsel, labelText = "Schwier
  *
  * @param {HTMLElement} ziel
  */
-export function render(ziel) {
+export function render(ziel, parameter = {}) {
   let ansicht = "liste"; // "liste" | "training" | "zusammenfassung"
   let gemischteStufe = 1;
 
@@ -203,6 +214,10 @@ export function render(ziel) {
   let letztePruefung = null; // { richtig, hinweis }
   let formelOffen = false;
   let sichtbareSchritte = 1;
+  // Schritt für Schritt (Claude, v0.13)
+  let schrittModus = ladeSchrittModus();
+  let gefuehrtPlan = null;
+  let gefuehrtZustand = { index: 0, falsch: new Set() };
 
   /**
    * Zieht im gemischten Modus das nächste zufällige Thema ohne direkte Wiederholung.
@@ -228,6 +243,8 @@ export function render(ziel) {
     letztePruefung = null;
     formelOffen = false;
     sichtbareSchritte = 1;
+    gefuehrtPlan = baueGefuehrteSchritte(aktuelleAufgabe, aktuellesThema);
+    gefuehrtZustand = { index: 0, falsch: new Set() };
   }
 
   /**
@@ -435,7 +452,11 @@ export function render(ziel) {
       const wertText = g.einheit === "€" ? mitEinheit(g.wert, 2, g.einheit, true) : mitEinheit(g.wert, 4, g.einheit);
       return `${g.zeichen} = ${wertText}`;
     });
-    ddGeg.textContent = gegTeile.join(" · ");
+    // Tabellenbuch-Stil: jede gegebene Größe als Formel, getrennt durch Semikolon (Claude, v0.12)
+    gegTeile.forEach((t, k) => {
+      if (k > 0) ddGeg.append("; ");
+      ddGeg.append(erstelleFormel(t));
+    });
     gegebenZeile.append(dtGeg, ddGeg);
 
     const gesuchtZeile = document.createElement("div");
@@ -444,13 +465,42 @@ export function render(ziel) {
     dtGes.textContent = "Gesucht";
     const ddGes = document.createElement("dd");
     const gObj = aktuelleAufgabe.gesucht;
-    ddGes.textContent = gObj.einheit
-      ? `${gObj.zeichen} (${gObj.name}) in ${gObj.einheit}`
-      : `${gObj.zeichen} (${gObj.name})`;
+    ddGes.append(
+      erstelleFormel(String(gObj.zeichen)),
+      gObj.einheit ? ` (${gObj.name}) in ${gObj.einheit}` : ` (${gObj.name})`
+    );
     gesuchtZeile.append(dtGes, ddGes);
 
     datenListe.append(gegebenZeile, gesuchtZeile);
     karte.append(datenListe);
+
+    // Schritt-für-Schritt-Hilfe (Claude, v0.13)
+    const schalterZeile = document.createElement("label");
+    schalterZeile.className = "rechen-schritt-schalter";
+    const schalter = document.createElement("input");
+    schalter.type = "checkbox";
+    schalter.checked = schrittModus;
+    schalter.addEventListener("change", () => {
+      schrittModus = schalter.checked;
+      try {
+        localStorage.setItem(SCHRITTE_SCHLUESSEL, schrittModus ? "1" : "0");
+      } catch {
+        /* ohne Speicher nur für diese Sitzung */
+      }
+      zeichne(false);
+    });
+    schalterZeile.append(schalter, " Schritt für Schritt (mit Hilfen)");
+    karte.append(schalterZeile);
+    const gefuehrtAktiv = schrittModus && gefuehrtPlan && !geprueft;
+    if (gefuehrtAktiv) {
+      karte.append(erstelleGefuehrteSchritte(gefuehrtPlan, gefuehrtZustand, () => zeichne(false)));
+    } else if (schrittModus && !gefuehrtPlan && !geprueft) {
+      const hinweis = document.createElement("p");
+      hinweis.className = "text-gedaempft rechen-gefuehrt-hinweis";
+      hinweis.textContent = "Für diese Aufgabe gibt es keine Formel-Auswahl. Nutze „Formel zeigen“, wenn du Hilfe brauchst.";
+      karte.append(hinweis);
+    }
+    const formularZeigen = !gefuehrtAktiv || gefuehrtZustand.index >= gefuehrtPlan.length;
 
     // Eingabeformular
     const formular = document.createElement("form");
@@ -567,7 +617,7 @@ export function render(ziel) {
       zeichne(false);
     });
 
-    karte.append(formular);
+    if (formularZeigen) karte.append(formular);
 
     // Aufklappbare Formelkarte / Formeldreieck
     if (formelOffen) {
@@ -625,7 +675,7 @@ export function render(ziel) {
           const li = document.createElement("li");
           li.className = "rechen-schritt";
           // Eigene Nummer im Text entfernen, die Liste nummeriert selbst (Claude)
-          li.append(formatiereText(String(schritte[i]).replace(/^\s*\d+\.\s+/, "")));
+          li.append(formatiereText(String(schritte[i]).replace(/^\s*\d+\.\s+/, ""), { rechenweg: true }));
           schrittListe.append(li);
         }
         wegKasten.append(schrittListe);
@@ -783,5 +833,11 @@ export function render(ziel) {
     }
   }
 
-  zeichne(true);
+  // Direkter Einstieg in ein Thema, z. B. aus „Heute dran“ (#/rechnen/ohm), Claude v0.13
+  const startThema = parameter && parameter.thema ? THEMEN.find((t) => t.id === parameter.thema) : null;
+  if (startThema) {
+    starteRunde("einzel", startThema, startThema.stufe || 1);
+  } else {
+    zeichne(true);
+  }
 }

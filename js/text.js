@@ -1,4 +1,21 @@
 // app/js/text.js
+import { erstelleFormel, zerlegeRechenweg } from "./formel.js";
+
+/**
+ * Text mit {{Formel}}-Markierungen: Formeln im Tabellenbuch-Stil, Rest als Text (Claude, v0.12).
+ * @param {Node} ziel
+ * @param {string} zeile
+ */
+function fuegeMitFormelnEin(ziel, zeile) {
+  const teile = zeile.split(/\{\{(.+?)\}\}/);
+  for (let k = 0; k < teile.length; k += 1) {
+    if (k % 2 === 1) {
+      ziel.appendChild(erstelleFormel(teile[k]));
+    } else if (teile[k].length > 0) {
+      ziel.appendChild(document.createTextNode(teile[k]));
+    }
+  }
+}
 
 /**
  * Fügt einen Textabschnitt als Textknoten und <br>-Elemente in ein Ziel ein.
@@ -16,7 +33,7 @@ function fuegeZeilenEin(ziel, abschnitt) {
       ziel.appendChild(document.createElement("br"));
     }
     if (zeilen[i].length > 0) {
-      ziel.appendChild(document.createTextNode(zeilen[i]));
+      fuegeMitFormelnEin(ziel, zeilen[i]);
     }
   }
 }
@@ -27,12 +44,25 @@ function fuegeZeilenEin(ziel, abschnitt) {
  * Nutzt ausschließlich DOM-Knoten (kein innerHTML).
  *
  * @param {string} text
+ * @param {{ rechenweg?: boolean }} [optionen] rechenweg: "Formel:/Einsetzen:/Ergebnis:"-Zeilen als Formel setzen
  * @returns {DocumentFragment}
  */
-export function formatiereText(text) {
+export function formatiereText(text, optionen = {}) {
   const fragment = document.createDocumentFragment();
   if (text === null || text === undefined) {
     return fragment;
+  }
+
+  // Rechenweg-Zeile ("Einsetzen: I = 12 V / 3 Ω") als Formel setzen (Claude, v0.12)
+  if (optionen.rechenweg) {
+    const rw = zerlegeRechenweg(text);
+    if (rw) {
+      const label = document.createElement("span");
+      label.className = "f-label";
+      label.textContent = `${rw.label}:`;
+      fragment.append(label, " ", erstelleFormel(rw.formel, { ergebnis: rw.ergebnis }));
+      return fragment;
+    }
   }
 
   const eingabe = String(text);

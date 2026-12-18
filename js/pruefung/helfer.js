@@ -313,3 +313,58 @@ export function oeffneBestaetigungsDialog(ziel, optionen) {
 
   return { schliessen: () => schliessen(false) };
 }
+
+const FOKUSIERBAR =
+  'button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])';
+
+/**
+ * Merkt sich, welches Bedienelement in `wurzel` gerade den Tastaturfokus hat,
+ * damit er nach einem Neuzeichnen wiederhergestellt werden kann (v0.14.1).
+ * @param {HTMLElement} wurzel
+ */
+export function merkeFokus(wurzel) {
+  const aktiv = document.activeElement;
+  if (!aktiv || aktiv === document.body || !wurzel.contains(aktiv)) return null;
+  const liste = Array.from(wurzel.querySelectorAll(FOKUSIERBAR));
+  return {
+    index: liste.indexOf(aktiv),
+    tag: aktiv.tagName,
+    typ: aktiv.getAttribute("type") || "",
+    name: aktiv.getAttribute("name") || "",
+    wert: "value" in aktiv ? String(aktiv.value) : "",
+    label: aktiv.getAttribute("aria-label") || "",
+    text: (aktiv.textContent || "").trim().slice(0, 80)
+  };
+}
+
+/**
+ * Setzt den gemerkten Fokus nach dem Neuzeichnen wieder: zuerst auf dasselbe
+ * Element (gleicher Text/Wert, z. B. ein verschobener Eintrag), sonst auf die
+ * gleiche Position.
+ * @param {HTMLElement} wurzel
+ * @param {ReturnType<typeof merkeFokus>} merk
+ */
+export function stelleFokusWiederHer(wurzel, merk) {
+  if (!merk) return;
+  const aktiv = document.activeElement;
+  if (aktiv && aktiv !== document.body && wurzel.contains(aktiv)) return;
+  const liste = Array.from(wurzel.querySelectorAll(FOKUSIERBAR));
+  const gleich = (e) =>
+    e.tagName === merk.tag &&
+    (e.getAttribute("type") || "") === merk.typ &&
+    (e.getAttribute("name") || "") === merk.name &&
+    (e.getAttribute("aria-label") || "") === merk.label &&
+    ("value" in e ? String(e.value) : "") === merk.wert &&
+    (e.textContent || "").trim().slice(0, 80) === merk.text;
+  const kandidaten = liste.filter(gleich);
+  let ziel = null;
+  if (kandidaten.length === 1) ziel = kandidaten[0];
+  else if (kandidaten.length > 1) {
+    ziel = kandidaten.reduce((best, e) =>
+      Math.abs(liste.indexOf(e) - merk.index) < Math.abs(liste.indexOf(best) - merk.index) ? e : best
+    );
+  } else if (merk.index >= 0 && liste.length) {
+    ziel = liste[Math.min(merk.index, liste.length - 1)];
+  }
+  if (ziel) ziel.focus({ preventScroll: true });
+}

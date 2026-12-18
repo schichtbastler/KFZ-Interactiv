@@ -93,16 +93,30 @@ export function starte(container, einstellungen = {}) {
   const svgKarte = document.createElement("div");
   svgKarte.className = "sim-svg-buehne";
 
+  // Eine Messung zählt erst, wenn ein neues Messpaar fertig gesetzt ist –
+  // nicht bei jeder einzelnen Spitze und nicht bei einer Wiederholung (v0.14.1)
+  let letztesPaar = `${zustand.spitzeRot}|${zustand.spitzeSchwarz}`;
+  let gezielteSpitze = false; // Spitze per Knopf gewählt → Einzelwechsel zählt sofort
   const svgAnsicht = erstelleStromkreisSVG((punktId) => {
+    let paarFertig = gezielteSpitze;
+    gezielteSpitze = false;
     if (zustand.aktiveSpitze === "rot") {
       zustand.spitzeRot = punktId;
       zustand.aktiveSpitze = "schwarz";
     } else {
       zustand.spitzeSchwarz = punktId;
       zustand.aktiveSpitze = "rot";
+      paarFertig = true;
     }
-    if (modus === "fehlersuche" && zustand.spitzeRot && zustand.spitzeSchwarz) {
+    const paar = `${zustand.spitzeRot}|${zustand.spitzeSchwarz}`;
+    if (
+      modus === "fehlersuche" &&
+      paarFertig &&
+      zustand.spitzeRot !== zustand.spitzeSchwarz &&
+      paar !== letztesPaar
+    ) {
       zustand.messungen += 1;
+      letztesPaar = paar;
     }
     aktualisiereOberflaeche();
   });
@@ -157,6 +171,7 @@ export function starte(container, einstellungen = {}) {
   rotKnopf.className = "knopf multimeter-spitze-rot";
   rotKnopf.addEventListener("click", () => {
     zustand.aktiveSpitze = "rot";
+    gezielteSpitze = true;
     aktualisiereOberflaeche();
   });
 
@@ -165,6 +180,7 @@ export function starte(container, einstellungen = {}) {
   schwarzKnopf.className = "knopf multimeter-spitze-schwarz";
   schwarzKnopf.addEventListener("click", () => {
     zustand.aktiveSpitze = "schwarz";
+    gezielteSpitze = true;
     aktualisiereOberflaeche();
   });
 
@@ -366,6 +382,7 @@ export function starte(container, einstellungen = {}) {
       zustand.sicherungDurchgebrannt = false;
       zustand.sicherungsHinweis = "";
       zustand.messungen = 0;
+      letztesPaar = `${zustand.spitzeRot}|${zustand.spitzeSchwarz}`;
       zustand.diagnoseOffen = false;
       zustand.diagnoseErgebnis = null;
       berechneUndAktualisiere();

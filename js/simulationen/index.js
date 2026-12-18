@@ -2,7 +2,18 @@
 
 const ERLAUBTE_MODULE = {
   stromkreis: () => import("./stromkreis.js"),
-  messschieber: () => import("./messschieber.js")
+  messschieber: () => import("./messschieber.js"),
+  // Funktionsanimationen und Labore (Claude, v0.11)
+  viertakt: () => import("./animation/viertakt.js"),
+  kaeltekreislauf: () => import("./animation/kaeltekreislauf.js"),
+  "abs-regelung": () => import("./animation/abs.js"),
+  differenzial: () => import("./animation/differenzial.js"),
+  kupplung: () => import("./animation/kupplung.js"),
+  bremshydraulik: () => import("./animation/bremshydraulik.js"),
+  "labor-spannungsfall": () => import("./labor/spannungsfall.js"),
+  "labor-fahrwerk": () => import("./labor/fahrwerk.js"),
+  "labor-uebersetzung": () => import("./labor/uebersetzung.js"),
+  oszilloskop: () => import("./oszi/oszilloskop.js")
 };
 
 /**

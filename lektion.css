@@ -392,21 +392,42 @@ a.lernen-lektion-karte:active {
 
 .lektion-formel {
   text-align: center;
-  font-size: 1.5rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  color: var(--farbe-primaer);
-  margin-bottom: var(--abstand-sm);
-  word-break: break-word;
+  color: var(--farbe-text);
+  margin: var(--abstand-xs) 0 var(--abstand-sm);
+  overflow-x: auto;
+  padding: 0.25rem 0;
 }
 
-.lektion-formel-legende {
-  margin: 0;
-  padding-left: 1.25rem;
+.lektion-formel-titel {
+  margin: 0 0 var(--abstand-xs);
+  font-weight: 700;
   font-size: var(--schrift-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--farbe-text-gedaempft);
+}
+
+.lektion-formel-umstellungen {
   display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem 1.4rem;
+  margin-bottom: var(--abstand-sm);
+  padding-top: var(--abstand-xs);
+  border-top: 1px dashed var(--farbe-rahmen);
+}
+
+.lektion-formel-umstellungen-label {
+  flex-basis: 100%;
+  text-align: center;
+  font-size: var(--schrift-sm);
+  color: var(--farbe-text-gedaempft);
+}
+
+.lektion-formel-hinweis {
+  margin: var(--abstand-xs) 0 0;
+  font-size: var(--schrift-sm);
 }
 
 /* Beispiel-Schritte */
@@ -678,5 +699,142 @@ a.lernen-lektion-karte:active {
 
   .lernen-filter-schalter.aktiv .lernen-schalter-knubbel {
     background-color: #081220;
+  }
+}
+
+/* === Antippbare Fachbegriffe (Claude, v0.11) === */
+.glossar-wort {
+  display: inline;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-height: 0;
+  cursor: help;
+  text-decoration: underline dotted;
+  text-decoration-color: var(--farbe-primaer);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);
+}
+
+.glossar-wort:focus-visible {
+  outline: 2px solid var(--farbe-primaer);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.glossar-blatt {
+  position: fixed;
+  left: 50%;
+  bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  width: min(calc(100% - 1.5rem), 40rem);
+  max-height: 60vh;
+  overflow-y: auto;
+  z-index: 1000;
+  background-color: var(--farbe-flaeche, #ffffff);
+  color: var(--farbe-text, #111827);
+  border: 2px solid var(--farbe-primaer);
+  border-radius: var(--radius-md, 12px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  padding: 0.75rem 1rem 1rem;
+}
+
+.glossar-blatt-kopf {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.glossar-blatt-titel {
+  margin: 0.2rem 0 0.4rem;
+  font-size: 1.15rem;
+}
+
+.glossar-blatt-zu {
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  border: 1px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche-sekundaer);
+  color: inherit;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.glossar-blatt-text {
+  margin: 0;
+}
+
+.glossar-blatt-lf {
+  margin: 0.5rem 0 0;
+  font-size: var(--schrift-sm);
+  color: var(--farbe-text-gedaempft);
+}
+
+/* === Einfacher erklärt (Claude, v0.13) === */
+.lektion-einfach {
+  margin: 0 0 var(--abstand-md);
+}
+
+.lektion-einfach-knopf {
+  width: 100%;
+  justify-content: center;
+  border: 1.5px solid #2e7d32;
+  color: #1b5e20;
+  background-color: #f1f8e9;
+  font-weight: 700;
+}
+
+.lektion-einfach-knopf::before {
+  content: "💬";
+  margin-right: 0.45rem;
+}
+
+.lektion-einfach-inhalt {
+  margin-top: var(--abstand-sm);
+  background-color: #f1f8e9;
+  border: 1.5px solid #81c784;
+  border-left-width: 6px;
+  border-radius: var(--radius-sm);
+  padding: var(--abstand-sm) var(--abstand-md);
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: #1b2a1b;
+}
+
+.lektion-einfach-titel {
+  margin: 0 0 0.3rem;
+  font-weight: 700;
+  font-size: var(--schrift-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #2e7d32;
+}
+
+.lektion-einfach-text {
+  margin: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .lektion-einfach-knopf {
+    background-color: #17301a;
+    color: #c8e6c9;
+    border-color: #66bb6a;
+  }
+
+  .lektion-einfach-inhalt {
+    background-color: #17301a;
+    color: #e8f5e9;
+    border-color: #66bb6a;
+  }
+
+  .lektion-einfach-titel {
+    color: #a5d6a7;
   }
 }

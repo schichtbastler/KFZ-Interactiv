@@ -1,6 +1,6 @@
 // app/sw.js
 // WICHTIG: Bei jeder neuen Version VERSION erhöhen, sonst bekommt das iPhone die Änderungen nicht.
-const VERSION = "v0.10.2";
+const VERSION = "v0.14.1";
 const CACHE_NAME = `kfz-interactiv-${VERSION}`;
 
 // Alle Kern-Dateien der App für das Vorab-Caching
@@ -24,6 +24,9 @@ const APP_DATEIEN = [
   "./js/speicher.js",
   "./js/daten.js",
   "./js/text.js",
+  "./js/formel.js",
+  "./js/lernpfad.js",
+  "./js/rechnen/gefuehrt.js",
   "./js/bloecke-extra.js",
   "./js/pruefung/helfer.js",
   "./js/pruefung/aufgaben.js",
@@ -45,17 +48,37 @@ const APP_DATEIEN = [
   "./js/simulationen/stromkreis-svg.js",
   "./js/simulationen/messschieber.js",
   "./js/simulationen/messschieber-svg.js",
+  "./js/simulationen/animation/rahmen.js",
+  "./js/simulationen/animation/viertakt.js",
+  "./js/simulationen/animation/kaeltekreislauf.js",
+  "./js/simulationen/animation/abs.js",
+  "./js/simulationen/animation/differenzial.js",
+  "./js/simulationen/animation/kupplung.js",
+  "./js/simulationen/animation/bremshydraulik.js",
+  "./js/simulationen/labor/rahmen.js",
+  "./js/simulationen/labor/spannungsfall.js",
+  "./js/simulationen/labor/fahrwerk.js",
+  "./js/simulationen/labor/uebersetzung.js",
+  "./js/simulationen/oszi/signale.js",
+  "./js/simulationen/oszi/oszilloskop.js",
+  "./js/glossar.js",
+  "./js/fehlerbild.js",
   "./js/ansichten/start.js",
   "./js/ansichten/lernen.js",
   "./js/ansichten/werkstatt.js",
   "./js/ansichten/rechnen.js",
   "./js/ansichten/pruefung.js",
   "./js/ansichten/lektion.js",
+  "./js/ansichten/fachgespraech.js",
   // Inhalte vorab laden, damit die App schon beim ersten Offline-Start vollständig ist
   "./inhalte/lernfelder.json",
   "./inhalte/lektionen/index.json",
   "./inhalte/pruefung/aufgaben.json",
-  "./inhalte/werkstatt/index.json"
+  "./inhalte/werkstatt/index.json",
+  "./inhalte/fachgespraech/index.json",
+  "./inhalte/glossar-teil1.json",
+  "./inhalte/glossar-teil2.json",
+  "./inhalte/oszi-aufgaben.json"
 ];
 
 /**
@@ -85,6 +108,16 @@ async function cacheLektionen(cache) {
       const r = await cache.match(url);
       if (r) await cacheGrafiken(cache, await r.json());
     }
+  }
+
+  // Fachgespräch-Szenarien (Claude, v0.14)
+  const fgAntwort = await fetch("./inhalte/fachgespraech/index.json", { cache: "reload" });
+  if (fgAntwort.ok) {
+    const fgIndex = await fgAntwort.json();
+    const fgTeile = (Array.isArray(fgIndex.teile) ? fgIndex.teile : [])
+      .filter((t) => /^[A-Za-z0-9_-]+\.json$/.test(String(t)))
+      .map((t) => `./inhalte/fachgespraech/${t}`);
+    await cache.addAll(fgTeile.map((url) => new Request(url, { cache: "reload" })));
   }
 
   // Grafiken der Prüfungsaufgaben (z. B. Bild-Aufgaben) offline verfügbar machen (Claude, v0.6)

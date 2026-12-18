@@ -44,8 +44,12 @@ export const THEMEN = [
           bedeutung: "U Spannung in V, R Widerstand in Ω, I Stromstärke in A"
         },
         {
-          formel: "1 A = 1000 mA · 1 kΩ = 1000 Ω",
-          bedeutung: "Typische Einheiten bei Sensoren und Steuergeräten"
+          formel: "1 A = 1000 mA",
+          bedeutung: "Strom: 1 Ampere sind 1000 Milliampere"
+        },
+        {
+          formel: "1 kΩ = 1000 Ω",
+          bedeutung: "Widerstand: 1 Kiloohm sind 1000 Ohm"
         }
       ],
       dreieck: { oben: "U", links: "R", rechts: "I" }
@@ -90,8 +94,12 @@ export const THEMEN = [
           bedeutung: "Gesamtwiderstand ist die Summe aller Einzelwiderstände"
         },
         {
-          formel: "I = U_ges / R_ges · U₁ = I · R₁",
-          bedeutung: "Der Strom ist überall gleich, Teilspannungen addieren sich"
+          formel: "I = U_ges / R_ges",
+          bedeutung: "Der Strom ist überall gleich"
+        },
+        {
+          formel: "U₁ = I · R₁",
+          bedeutung: "Teilspannung an einem Widerstand – die Teilspannungen addieren sich"
         }
       ],
       dreieck: { oben: "U", links: "R", rechts: "I" }
@@ -280,7 +288,7 @@ export const THEMEN = [
     id: "reifen",
     titel: "Reifenmaße & Abrollumfang",
     gruppe: "Mechanik",
-    lernfeld: "LF05",
+    lernfeld: "LF01",
     stufe: 1,
     formelkarte: {
       formeln: [
@@ -406,7 +414,12 @@ export const THEMEN = [
           bedeutung: "Minus bei Rabatt, Plus bei Aufschlag oder Mehrwertsteuer"
         }
       ],
-      dreieck: { oben: "W", links: "G", rechts: "p/100" }
+      dreieck: {
+        oben: "W",
+        links: "G",
+        rechts: "p/100",
+        formeln: { oben: "W = G · p / 100", links: "G = W · 100 / p", rechts: "p = W · 100 / G" }
+      }
     },
     erzeuge: erzeugeProzent
   },
@@ -461,16 +474,28 @@ export const THEMEN = [
     formelkarte: {
       formeln: [
         {
-          formel: "1 A = 1000 mA · 1 kΩ = 1000 Ω",
-          bedeutung: "Elektrik-Vorsätze (milli = 1/1000, kilo = 1000)"
+          formel: "1 A = 1000 mA",
+          bedeutung: "milli = 1/1000"
         },
         {
-          formel: "1 cm² = 100 mm² · 1 l = 1000 cm³",
-          bedeutung: "Flächen- und Volumenumrechnung"
+          formel: "1 kΩ = 1000 Ω",
+          bedeutung: "kilo = 1000"
         },
         {
-          formel: "1 bar = 100 kPa · 1 m/s = 3,6 km/h",
-          bedeutung: "Druck und Geschwindigkeit"
+          formel: "1 cm² = 100 mm²",
+          bedeutung: "Flächenumrechnung"
+        },
+        {
+          formel: "1 l = 1000 cm³",
+          bedeutung: "Volumenumrechnung"
+        },
+        {
+          formel: "1 bar = 100 kPa",
+          bedeutung: "Druck"
+        },
+        {
+          formel: "1 m/s = 3,6 km/h",
+          bedeutung: "Geschwindigkeit"
         }
       ],
       dreieck: null

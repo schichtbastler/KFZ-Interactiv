@@ -1,4 +1,5 @@
 // app/js/speicher.js
+import { protokolliere, loescheLernpfad, exportiereLernpfad, importiereLernpfad } from "./lernpfad.js";
 
 const SPEICHER_SCHLUESSEL = "kfz-interactiv-v1";
 const AKTUELLE_VERSION = 1;
@@ -21,6 +22,33 @@ function erstelleStandardDaten() {
 }
 
 const ERLAUBTE_ID = /^[A-Za-z0-9-]{1,40}$/;
+const FACHGESPRAECH_SCHLUESSEL = "kfz-interactiv-fachgespraech";
+
+/** Prüft die Fachgespräch-Bestwerte { [id]: { beste, letztes, datum } } (Claude, v0.14.1). */
+function normalisiereFachgespraech(roh) {
+  const aus = {};
+  if (!roh || typeof roh !== "object" || Array.isArray(roh)) return aus;
+  for (const [id, e] of Object.entries(roh).slice(0, 200)) {
+    if (!ERLAUBTE_ID.test(id) || !e || typeof e !== "object") continue;
+    const beste = Number(e.beste);
+    if (!Number.isFinite(beste)) continue;
+    const letztes = Number(e.letztes);
+    aus[id] = {
+      beste: Math.min(100, Math.max(0, Math.round(beste))),
+      letztes: Math.min(100, Math.max(0, Math.round(Number.isFinite(letztes) ? letztes : beste))),
+      datum: typeof e.datum === "string" && !Number.isNaN(Date.parse(e.datum)) ? e.datum.slice(0, 40) : null
+    };
+  }
+  return aus;
+}
+
+function ladeFachgespraechRoh() {
+  try {
+    return normalisiereFachgespraech(JSON.parse(window.localStorage.getItem(FACHGESPRAECH_SCHLUESSEL) || "{}"));
+  } catch {
+    return {};
+  }
+}
 
 /**
  * Prüft und normalisiert ein Datenobjekt streng nach dem Datenmodell.
@@ -276,9 +304,14 @@ export function zuruecksetzen() {
     // auch laufende Prüfung und Install-Hinweis entfernen (Claude, v0.10.1)
     window.localStorage.removeItem("kfz-interactiv-laufende-pruefung");
     window.localStorage.removeItem("kfz-interactiv-install-hinweis-bis");
+    // Lernpfad und Hilfe-Einstellungen (Claude, v0.13)
+    window.localStorage.removeItem("kfz-interactiv-einfach-offen");
+    window.localStorage.removeItem("kfz-interactiv-rechnen-schritte");
+    window.localStorage.removeItem("kfz-interactiv-fachgespraech");
   } catch {
     // Fehler ignorieren
   }
+  loescheLernpfad();
   return erstelleStandardDaten();
 }
 
@@ -303,7 +336,12 @@ export async function exportierenAlsDatei() {
     const monat = String(jetzt.getMonth() + 1).padStart(2, "0");
     const tag = String(jetzt.getDate()).padStart(2, "0");
     const dateiname = `kfz-interactiv-sicherung-${jahr}-${monat}-${tag}.json`;
-    const inhalt = JSON.stringify(daten, null, 2);
+    // Lernpfad und Fachgespräch liegen in eigenen Schlüsseln – mitsichern (v0.14.1)
+    const inhalt = JSON.stringify(
+      { ...daten, lernpfad: exportiereLernpfad(), fachgespraech: ladeFachgespraechRoh() },
+      null,
+      2
+    );
 
     // 1. Weg: Teilen-Menü – nur auf Handy/Tablet. Am Computer (Mac-Safari, Edge unter
     // Windows) direkt herunterladen statt das Teilen-Menü zu öffnen (Claude, v0.10.1)
@@ -398,6 +436,21 @@ export async function importierenAusDatei(file) {
     );
   }
 
+  // Optionale Zusatzdaten (ab v0.14.1, ältere Sicherungen haben sie nicht)
+  if (geparst.lernpfad && typeof geparst.lernpfad === "object") {
+    importiereLernpfad(geparst.lernpfad);
+  }
+  if (geparst.fachgespraech && typeof geparst.fachgespraech === "object") {
+    try {
+      window.localStorage.setItem(
+        FACHGESPRAECH_SCHLUESSEL,
+        JSON.stringify(normalisiereFachgespraech(geparst.fachgespraech))
+      );
+    } catch {
+      /* Speicher voll oder gesperrt – Hauptdaten sind trotzdem übernommen */
+    }
+  }
+
   return pruefung.daten;
 }
 
@@ -431,6 +484,7 @@ export function speichereLektionErgebnis(lektionId, punkte, maxPunkte) {
     maxPunkte: Math.round(maxPunkte),
     abgeschlossenAm: new Date().toISOString()
   };
+  protokolliere("lektion", lektionId);
   return speichern(daten);
 }
 
@@ -466,6 +520,7 @@ export function speichereWerkstattErgebnis(fallId, punkte, maxPunkte) {
   } else {
     daten.werkstatt[fallId] = { punkte, maxPunkte, datum: new Date().toISOString() };
   }
+  protokolliere("werkstatt", fallId);
   return speichern(daten);
 }
 
@@ -484,6 +539,7 @@ export function speicherePruefung(ergebnis) {
   const daten = laden();
   daten.pruefungen.push({ ...ergebnis, datum: new Date().toISOString() });
   daten.pruefungen = daten.pruefungen.slice(-50);
+  protokolliere("pruefung", (ergebnis && (ergebnis.bereich || ergebnis.bereichId)) || "");
   return speichern(daten);
 }
 
@@ -512,6 +568,7 @@ export function speichereRechenErgebnis(themaId, richtig) {
   }
   e.datum = new Date().toISOString();
   daten.rechnen[themaId] = e;
+  protokolliere("rechnen", themaId);
   return speichern(daten);
 }
 

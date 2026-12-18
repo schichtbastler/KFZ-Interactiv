@@ -1,4 +1,5 @@
 import {
+  formatiere,
   zufallsZahl,
   waehle,
   mitEinheit,
@@ -521,7 +522,7 @@ export function erzeugeReifen(stufe = 1) {
       stellen: 1,
       toleranzProzent: 1,
       schritte: [
-        `1. Flankenhöhe: **H = ${reifen.b} mm · ${reifen.q / 100} = ${mitEinheit(flanke, 2, "mm")}**`,
+        `1. Flankenhöhe: **H = ${reifen.b} mm · ${formatiere(reifen.q / 100, 2)} = ${mitEinheit(flanke, 2, "mm")}**`,
         `2. Felgendurchmesser: **d_Felge = ${reifen.zoll} · 25,4 mm = ${mitEinheit(felgeMm, 1, "mm")}**`,
         `3. Außendurchmesser (2 Flanken!): **d = d_Felge + 2 · H** = ${mitEinheit(felgeMm, 1, "mm")} + 2 · ${mitEinheit(flanke, 2, "mm")}`,
         `Ergebnis: **d = ${mitEinheit(durchmesser, 1, "mm")}**`
@@ -546,7 +547,7 @@ export function erzeugeReifen(stufe = 1) {
     stellen: 0,
     toleranzProzent: 1,
     schritte: [
-      `1. Flankenhöhe: **H = ${reifen.b} mm · ${reifen.q / 100} = ${mitEinheit(flanke, 2, "mm")}**`,
+      `1. Flankenhöhe: **H = ${reifen.b} mm · ${formatiere(reifen.q / 100, 2)} = ${mitEinheit(flanke, 2, "mm")}**`,
       `2. Felgendurchmesser: **d_Felge = ${reifen.zoll} · 25,4 mm = ${mitEinheit(felgeMm, 1, "mm")}**`,
       `3. Außendurchmesser: **d = d_Felge + 2 · H = ${mitEinheit(durchmesser, 1, "mm")}**`,
       `4. Abrollumfang: **U = π · d** = π · ${mitEinheit(durchmesser, 1, "mm")}`,

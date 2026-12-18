@@ -9,6 +9,7 @@ import { render as renderWerkstatt } from "./ansichten/werkstatt.js";
 import { render as renderRechnen } from "./ansichten/rechnen.js";
 import { render as renderPruefung } from "./ansichten/pruefung.js";
 import { render as renderLektion } from "./ansichten/lektion.js";
+import { render as renderFachgespraech } from "./ansichten/fachgespraech.js";
 
 // Routen: "#/<bereich>" oder "#/<bereich>/<parameter>".
 // navReiter = welcher Reiter unten hervorgehoben wird.
@@ -17,8 +18,9 @@ const ROUTEN = {
   lernen: { render: renderLernen, navReiter: "#/lernen", parameter: "lernfeld" },
   lektion: { render: renderLektion, navReiter: "#/lernen", parameter: "lektion", pflichtParameter: true },
   werkstatt: { render: renderWerkstatt, navReiter: "#/werkstatt", parameter: "fall" },
-  rechnen: { render: renderRechnen, navReiter: "#/rechnen" },
-  pruefung: { render: renderPruefung, navReiter: "#/pruefung" }
+  rechnen: { render: renderRechnen, navReiter: "#/rechnen", parameter: "thema" },
+  pruefung: { render: renderPruefung, navReiter: "#/pruefung" },
+  fachgespraech: { render: renderFachgespraech, navReiter: "#/pruefung", parameter: "szenario" }
 };
 
 const ERLAUBTER_PARAMETER = /^[A-Za-z0-9-]{1,40}$/;

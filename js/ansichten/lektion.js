@@ -7,8 +7,11 @@ import {
   setzeLernfeldFortschritt
 } from "../speicher.js";
 import { formatiereText } from "../text.js";
+import { erstelleFormel, erstelleGroessenTabelle, zerlegeLegende } from "../formel.js";
 import { starteSimulation } from "../simulationen/index.js";
 import { erstelleSchrittfolge, erstelleVertiefung } from "../bloecke-extra.js";
+import { markiereBegriffe, schliesseGlossar, istGlossarOffen } from "../glossar.js";
+import { erstelleFehlerbild } from "../fehlerbild.js";
 
 /** Hält den Tastaturfokus innerhalb eines Dialogs (Tab / Umschalt+Tab), Claude v0.10.1 */
 function fokusFalle(container, event) {
@@ -174,6 +177,53 @@ async function aktualisiereLernfeldFortschritt(lernfeldId) {
   }
 }
 
+const EINFACH_SCHLUESSEL = "kfz-interactiv-einfach-offen";
+
+function einfachOffen() {
+  try {
+    return localStorage.getItem(EINFACH_SCHLUESSEL) === "1";
+  } catch {
+    return false;
+  }
+}
+
+/** Knopf „Einfacher erklärt“ mit aufklappbarer Kurzfassung; merkt sich den Zustand. */
+function erstelleEinfachBox(text) {
+  const box = document.createElement("div");
+  box.className = "lektion-einfach";
+  const knopf = document.createElement("button");
+  knopf.type = "button";
+  knopf.className = "knopf lektion-einfach-knopf";
+  const inhalt = document.createElement("div");
+  inhalt.className = "lektion-einfach-inhalt";
+  inhalt.id = `einfach-${Math.random().toString(36).slice(2, 8)}`;
+  knopf.setAttribute("aria-controls", inhalt.id);
+  const titel = document.createElement("p");
+  titel.className = "lektion-einfach-titel";
+  titel.textContent = "Einfach erklärt";
+  const text_ = document.createElement("p");
+  text_.className = "lektion-einfach-text";
+  text_.append(formatiereText(text));
+  inhalt.append(titel, text_);
+  const setze = (offen) => {
+    inhalt.hidden = !offen;
+    knopf.setAttribute("aria-expanded", String(offen));
+    knopf.textContent = offen ? "Einfache Erklärung ausblenden" : "Einfacher erklärt";
+  };
+  setze(einfachOffen());
+  knopf.addEventListener("click", () => {
+    const offen = inhalt.hidden;
+    setze(offen);
+    try {
+      localStorage.setItem(EINFACH_SCHLUESSEL, offen ? "1" : "0");
+    } catch {
+      /* privater Modus – dann nur für diese Seite */
+    }
+  });
+  box.append(knopf, inhalt);
+  return box;
+}
+
 /**
  * Erstellt ein DOM-Element für einen einzelnen Inhaltsblock einer Lektionsseite.
  */
@@ -309,25 +359,56 @@ function erstelleInhaltsBlock(
     }
 
     case "formel": {
+      // Formelkasten im Tabellenbuch-Stil (Claude, v0.12)
       const kasten = document.createElement("section");
       kasten.className = "lektion-formel-kasten";
 
-      const formel = document.createElement("p");
+      if (block.titel) {
+        const t = document.createElement("p");
+        t.className = "lektion-formel-titel";
+        t.textContent = String(block.titel);
+        kasten.append(t);
+      }
+
+      const formel = document.createElement("div");
       formel.className = "lektion-formel";
-      formel.textContent = String(block.formel || "");
+      formel.append(erstelleFormel(String(block.formel || ""), { gross: true }));
       kasten.append(formel);
 
-      if (Array.isArray(block.legende) && block.legende.length > 0) {
-        const legendeListe = document.createElement("ul");
-        legendeListe.className = "lektion-formel-legende";
+      const umstellungen = Array.isArray(block.umstellungen) ? block.umstellungen : [];
+      if (umstellungen.length) {
+        const u = document.createElement("div");
+        u.className = "lektion-formel-umstellungen";
+        const l = document.createElement("span");
+        l.className = "lektion-formel-umstellungen-label";
+        l.textContent = block.umstellungenTitel ? String(block.umstellungenTitel) : "Umgestellt:";
+        u.append(l);
+        for (const f of umstellungen) u.append(erstelleFormel(String(f), { gross: true }));
+        kasten.append(u);
+      }
 
-        for (const zeile of block.legende) {
-          const li = document.createElement("li");
-          li.append(formatiereText(zeile || ""));
-          legendeListe.append(li);
+      const tabellenZeilen = [];
+      const hinweise = [];
+      if (Array.isArray(block.groessen)) {
+        for (const g of block.groessen) {
+          if (g && g.zeichen) tabellenZeilen.push({ zeichen: String(g.zeichen), bedeutung: String(g.bedeutung || ""), einheit: g.einheit ? String(g.einheit) : "" });
         }
+      }
+      if (Array.isArray(block.legende)) {
+        for (const zeile of block.legende) {
+          const z = zerlegeLegende(zeile);
+          if (z) tabellenZeilen.push(z);
+          else hinweise.push(String(zeile || ""));
+        }
+      }
+      if (block.hinweis) hinweise.push(String(block.hinweis));
 
-        kasten.append(legendeListe);
+      if (tabellenZeilen.length) kasten.append(erstelleGroessenTabelle(tabellenZeilen));
+      for (const h of hinweise) {
+        const p = document.createElement("p");
+        p.className = "lektion-formel-hinweis";
+        p.append(formatiereText(h, { rechenweg: true }));
+        kasten.append(p);
       }
 
       return kasten;
@@ -375,7 +456,7 @@ function erstelleInhaltsBlock(
         for (let i = 0; i < Math.min(sichtbar, schritte.length); i += 1) {
           const li = document.createElement("li");
           li.className = "lektion-beispiel-schritt";
-          li.append(formatiereText(schritte[i] || ""));
+          li.append(formatiereText(schritte[i] || "", { rechenweg: true }));
           liste.append(li);
         }
 
@@ -411,6 +492,9 @@ function erstelleInhaltsBlock(
 
     case "schrittfolge":
       return erstelleSchrittfolge(block, formatiereText);
+
+    case "fehlerbild":
+      return erstelleFehlerbild(block);
 
     case "vertiefung": {
       let nr = 0;
@@ -493,6 +577,9 @@ export async function render(ziel, parameter = {}) {
   let aktuelleOptionen = [];
   let aktuelleFrageBeantwortet = false;
   let gewaehlterOriginalIndex = null;
+  // Zweiter Versuch mit Tipp (Claude, v0.13)
+  let tippFalsch = null; // beim ersten Versuch gewählte falsche Option
+  let tippGestrichen = null; // zusätzlich durchgestrichene Option (wenn kein eigener Tipp)
   let ergebnisGespeichert = false;
   // true, wenn die aktuelle Frage schon einmal falsch beantwortet wurde
   let istWiederholungsFrage = false;
@@ -537,6 +624,8 @@ export async function render(ziel, parameter = {}) {
     );
     aktuelleFrageBeantwortet = false;
     gewaehlterOriginalIndex = null;
+    tippFalsch = null;
+    tippGestrichen = null;
     istWiederholungsFrage = ersterVersuchAbgeschlossen.has(warteschlange[0]);
   }
 
@@ -772,6 +861,7 @@ export async function render(ziel, parameter = {}) {
    * @param {boolean} [mitFokusWechsel]
    */
   function zeichne(mitFokusWechsel = false) {
+    schliesseGlossar(); // offenes Erklärungsblatt gehört zur alten Seite (v0.14.1)
     if (aktivesOverlay) {
       aktivesOverlay.schliessen();
     }
@@ -828,6 +918,7 @@ export async function render(ziel, parameter = {}) {
     player.append(kopf);
 
     let fokusZiel = null;
+    let glossarZiel = null;
 
     // 1. STARTBILDSCHIRM
     if (phase === "start") {
@@ -854,6 +945,10 @@ export async function render(ziel, parameter = {}) {
         karte.append(zielText);
       }
 
+      const glossarTipp = document.createElement("p");
+      glossarTipp.className = "text-gedaempft lektion-glossar-tipp";
+      glossarTipp.textContent = "Tipp: Gepunktet unterstrichene Fachbegriffe kannst du antippen – dann erscheint eine kurze Erklärung.";
+
       const meta = document.createElement("p");
       meta.className = "text-gedaempft lektion-meta";
       const metaTeile = [];
@@ -871,7 +966,7 @@ export async function render(ziel, parameter = {}) {
         );
       }
       meta.textContent = metaTeile.join(" · ");
-      karte.append(meta);
+      karte.append(meta, glossarTipp);
 
       const startKnopf = document.createElement("button");
       startKnopf.type = "button";
@@ -916,6 +1011,12 @@ export async function render(ziel, parameter = {}) {
       seitenTitel.textContent = String(seite.titel || `Seite ${aktiverIndex + 1}`);
       fokusZiel = seitenTitel;
       seitenKarte.append(seitenTitel);
+      glossarZiel = seitenKarte;
+
+      // „Einfacher erklärt“: Kurzfassung in einfacher Sprache (Claude, v0.13)
+      if (typeof seite.einfach === "string" && seite.einfach.trim()) {
+        seitenKarte.append(erstelleEinfachBox(seite.einfach));
+      }
 
       const bloecke = Array.isArray(seite.bloecke) ? seite.bloecke : [];
       for (let i = 0; i < bloecke.length; i += 1) {
@@ -1063,7 +1164,13 @@ export async function render(ziel, parameter = {}) {
         textSpan.className = "lektion-option-text";
         textSpan.append(formatiereText(eintrag.text));
 
-        if (aktuelleFrageBeantwortet) {
+        const istTippFalsch = !aktuelleFrageBeantwortet && (eintrag.originalIndex === tippFalsch || eintrag.originalIndex === tippGestrichen);
+        if (istTippFalsch) {
+          knopf.disabled = true;
+          knopf.classList.add(eintrag.originalIndex === tippFalsch ? "lektion-option-falsch" : "lektion-option-gestrichen");
+          zeichen.textContent = "✗";
+          knopf.setAttribute("aria-label", `${eintrag.text} – ${eintrag.originalIndex === tippFalsch ? "deine falsche Antwort" : "durchgestrichen"}`);
+        } else if (aktuelleFrageBeantwortet) {
           knopf.disabled = true;
 
           if (eintrag.originalIndex === frage.richtig) {
@@ -1077,10 +1184,23 @@ export async function render(ziel, parameter = {}) {
           }
         } else {
           knopf.addEventListener("click", () => {
+            const richtig = eintrag.originalIndex === frage.richtig;
+            // Erster Fehlversuch: Tipp zeigen und noch einmal probieren lassen (Claude, v0.13)
+            if (!richtig && tippFalsch === null && aktuelleOptionen.length > 2) {
+              tippFalsch = eintrag.originalIndex;
+              if (!frage.tipp && aktuelleOptionen.length > 3) {
+                const rest = aktuelleOptionen.filter((o) => o.originalIndex !== frage.richtig && o.originalIndex !== tippFalsch);
+                if (rest.length) tippGestrichen = rest[Math.floor(Math.random() * rest.length)].originalIndex;
+              }
+              if (!ersterVersuchAbgeschlossen.has(frageIndex)) ersterVersuchAbgeschlossen.add(frageIndex);
+              zeichne(false);
+              const tippEl = ziel.querySelector(".lektion-tipp");
+              if (tippEl) tippEl.scrollIntoView({ behavior: "smooth", block: "center" });
+              return;
+            }
             aktuelleFrageBeantwortet = true;
             gewaehlterOriginalIndex = eintrag.originalIndex;
 
-            const richtig = eintrag.originalIndex === frage.richtig;
             if (!ersterVersuchAbgeschlossen.has(frageIndex)) {
               ersterVersuchAbgeschlossen.add(frageIndex);
               if (richtig) {
@@ -1111,6 +1231,23 @@ export async function render(ziel, parameter = {}) {
       const rueckmeldung = document.createElement("div");
       rueckmeldung.className = "lektion-rueckmeldung";
       rueckmeldung.setAttribute("aria-live", "polite");
+
+      if (!aktuelleFrageBeantwortet && tippFalsch !== null) {
+        const tippKasten = document.createElement("div");
+        tippKasten.className = "lektion-tipp";
+        const kopfZeile = document.createElement("p");
+        kopfZeile.className = "lektion-tipp-status";
+        kopfZeile.textContent = "Noch nicht – versuch es noch einmal!";
+        const tippText = document.createElement("p");
+        tippText.className = "lektion-tipp-text";
+        const label = document.createElement("strong");
+        label.textContent = "Tipp: ";
+        tippText.append(label, formatiereText(frage.tipp || (tippGestrichen !== null
+          ? "Lies die Frage noch einmal Wort für Wort. Eine weitere falsche Antwort ist jetzt durchgestrichen."
+          : "Lies die Frage noch einmal Wort für Wort. Welche Antwort passt genau zu dem, was gefragt ist?")));
+        tippKasten.append(kopfZeile, tippText);
+        rueckmeldung.append(tippKasten);
+      }
 
       if (aktuelleFrageBeantwortet) {
         const erklaerungKasten = document.createElement("div");
@@ -1273,6 +1410,11 @@ export async function render(ziel, parameter = {}) {
 
     ziel.replaceChildren(player);
 
+    // Fachbegriffe antippbar machen (Claude, v0.11)
+    if (glossarZiel) {
+      markiereBegriffe(glossarZiel).catch(() => {});
+    }
+
     if (mitFokusWechsel) {
       window.scrollTo(0, 0);
       if (fokusZiel) {
@@ -1284,9 +1426,13 @@ export async function render(ziel, parameter = {}) {
   // Beim Verlassen der Lektion laufende Simulationen beenden
   // Pfeiltasten am Computer: ← zurück, → weiter (nur auf Inhaltsseiten), Claude v0.10.1
   const onPfeiltaste = (event) => {
-    if (aktivesOverlay || event.altKey || event.ctrlKey || event.metaKey) return;
+    if (aktivesOverlay || istGlossarOffen() || event.altKey || event.ctrlKey || event.metaKey) return;
     const ziel = event.target;
-    if (ziel && (ziel.closest("input, textarea, select, [contenteditable]") || ziel.closest(".sim-stromkreis, .messschieber-karte"))) return;
+    if (
+      ziel &&
+      (ziel.closest("input, textarea, select, [contenteditable]") ||
+        ziel.closest(".sim-stromkreis, .messschieber-karte, .oszi-karte, .fehlerbild-karte, .anim-karte, .labor-karte, .glossar-blatt"))
+    ) return;
     if (!document.querySelector(".lektion-seite-titel")) return;
     const knoepfe = document.querySelectorAll(".lektion-fussleiste button");
     if (event.key === "ArrowRight") {

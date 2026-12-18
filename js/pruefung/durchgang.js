@@ -4,13 +4,29 @@ import { formatiereText } from "../text.js";
 import {
   mischeFisherYates,
   formatiereTimer,
-  oeffneBestaetigungsDialog
+  oeffneBestaetigungsDialog,
+  merkeFokus,
+  stelleFokusWiederHer
 } from "./helfer.js";
 import {
   bereiteAufgabeVor,
   erstelleAufgabe,
-  istAufgabeBeantwortet
+  istAufgabeBeantwortet,
+  bewerteAufgabe
 } from "./aufgaben.js";
+
+// Allgemeine Tipps, wenn eine Aufgabe (noch) keinen eigenen Tipp hat (Claude, v0.13)
+const ALLGEMEINE_TIPPS = {
+  auswahl: "Streich in Gedanken zuerst die Antworten, die sicher falsch sind. Was bleibt übrig?",
+  mehrfach: "Hier können mehrere Antworten richtig sein. Prüfe jede Antwort einzeln: Stimmt sie – ja oder nein?",
+  zahl: "Prüfe Formel, Einheiten und Komma. Hast du richtig umgestellt und alle Werte in passende Einheiten umgerechnet?",
+  zuordnung: "Fang mit dem Paar an, bei dem du dir ganz sicher bist. Die übrigen ergeben sich dann leichter.",
+  reihenfolge: "Überlege, was ganz am Anfang und was ganz am Ende passieren muss – dann füll die Mitte auf.",
+  lueckentext: "Lies den ganzen Satz bis zum Ende. Welches Wort passt fachlich und grammatisch in die Lücke?",
+  kategorien: "Nimm dir jeden Begriff einzeln vor und frag dich: Wozu gehört er wirklich?",
+  hotspot: "Schau dir das Bild in Ruhe an und überlege, wo das gesuchte Bauteil im Fahrzeug sitzt.",
+  protokoll: "Vergleiche jeden Messwert mit dem Sollwert. Liegt er im erlaubten Bereich?"
+};
 
 // Aufgabenübersicht im Durchgang auf- oder zugeklappt (bleibt beim Blättern erhalten)
 let uebersichtOffen = false;
@@ -410,6 +426,7 @@ export function renderDurchgang(ziel, pruefDaten, laufend, callbacks) {
       return;
     }
 
+    const fokusMerk = nachObenScrollen ? null : merkeFokus(ziel); // Tastaturfokus halten (v0.14.1)
     const rahmen = document.createElement("div");
     rahmen.className = "pruef-durchgang";
 
@@ -640,10 +657,41 @@ export function renderDurchgang(ziel, pruefDaten, laufend, callbacks) {
               bisher && Array.isArray(bisher.abgehakt) ? bisher.abgehakt : []
           };
         }
+        // Erster Fehlversuch: Tipp zeigen, noch einmal versuchen lassen (Claude, v0.13)
+        if (aufgabe.typ !== "offen") {
+          if (!laufend.tipps) laufend.tipps = {};
+          let ergebnis = null;
+          try { ergebnis = bewerteAufgabe(aufgabe, laufend.antworten[aufgabe.id]); } catch { ergebnis = null; }
+          const vollRichtig = ergebnis && ergebnis.punkte >= ergebnis.max;
+          if (!vollRichtig && !laufend.tipps[aufgabe.id]) {
+            laufend.tipps[aufgabe.id] = true;
+            speichereLaufendenStand(laufend);
+            zeichne(false);
+            const tippEl = ziel.querySelector(".pruef-tipp");
+            if (tippEl) tippEl.scrollIntoView({ behavior: "smooth", block: "center" });
+            return;
+          }
+        }
         laufend.geprueft[aufgabe.id] = true;
         speichereLaufendenStand(laufend);
         zeichne(false);
       });
+      if (laufend.tipps && laufend.tipps[aufgabe.id] && aufgabe.typ !== "offen") {
+        const tippKasten = document.createElement("div");
+        tippKasten.className = "lektion-tipp pruef-tipp";
+        tippKasten.setAttribute("role", "status");
+        const status = document.createElement("p");
+        status.className = "lektion-tipp-status";
+        status.textContent = "Noch nicht ganz richtig – versuch es noch einmal!";
+        const tippText = document.createElement("p");
+        tippText.className = "lektion-tipp-text";
+        const label = document.createElement("strong");
+        label.textContent = "Tipp: ";
+        tippText.append(label, formatiereText(aufgabe.tipp || ALLGEMEINE_TIPPS[aufgabe.typ] || "Lies die Aufgabe noch einmal Wort für Wort."));
+        tippKasten.append(status, tippText);
+        karte.append(tippKasten);
+        pruefenKnopf.textContent = "Nochmal prüfen";
+      }
       karte.append(pruefenKnopf);
     }
 
@@ -698,6 +746,7 @@ export function renderDurchgang(ziel, pruefDaten, laufend, callbacks) {
 
     ziel.replaceChildren(rahmen);
     aktualisiereTimerAnzeige();
+    stelleFokusWiederHer(ziel, fokusMerk);
 
     if (nachObenScrollen) {
       window.scrollTo(0, 0);

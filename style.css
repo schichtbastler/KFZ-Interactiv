@@ -586,3 +586,343 @@ select {
     padding-right: max(env(safe-area-inset-right), calc((100vw - var(--max-breite)) / 2));
   }
 }
+
+/* === Formeln im Tabellenbuch-Stil (Claude, v0.12) ===
+   Formelzeichen kursiv, Zahlen und Einheiten gerade, Bruchstrich statt ":" oder "/",
+   Mal-Punkt, tiefgestellte Indizes, Ergebnis doppelt unterstrichen. */
+.f {
+  display: inline;
+  font-style: normal;
+  font-weight: 500;
+  font-variant-numeric: lining-nums;
+  line-height: 1.2;
+  white-space: normal;
+}
+
+.f-innen {
+  display: inline;
+}
+
+.f-gross {
+  font-size: 1.3em;
+}
+
+.f-zeichen {
+  font-style: italic;
+  font-family: "Times New Roman", Times, "Noto Serif", Georgia, serif;
+  font-size: 1.12em;
+  white-space: nowrap;
+}
+
+.f-zeichen .f-index,
+.f-wort .f-index {
+  font-style: normal;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.62em;
+  margin-left: 0.05em;
+}
+
+.f-index {
+  vertical-align: -0.35em;
+  line-height: 0;
+}
+
+.f-exponent {
+  font-size: 0.68em;
+  font-style: normal;
+  vertical-align: 0.6em;
+  line-height: 0;
+  margin-left: 0.05em;
+}
+
+.f-wort {
+  white-space: nowrap;
+}
+
+.f-groesse {
+  white-space: nowrap;
+}
+
+.f-einheit {
+  margin-left: 0.22em;
+}
+
+.f-vgl {
+  margin: 0 0.35em;
+}
+
+.f-mal,
+.f-op {
+  margin: 0 0.22em;
+}
+
+.f-mal {
+  font-weight: 700;
+}
+
+.f-funktion {
+  margin-right: 0.15em;
+}
+
+.f-potenz {
+  white-space: nowrap;
+}
+
+.f-bruch {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: stretch;
+  vertical-align: middle;
+  text-align: center;
+  margin: 0.15em 0.15em;
+  white-space: nowrap;
+}
+
+.f-zaehler,
+.f-nenner {
+  display: block;
+  padding: 0 0.2em;
+  line-height: 1.25;
+}
+
+.f-zaehler {
+  padding-bottom: 0.12em;
+}
+
+.f-nenner {
+  border-top: 0.09em solid currentColor;
+  padding-top: 0.12em;
+}
+
+.f-bruch .f-bruch {
+  font-size: 0.95em;
+}
+
+.f-wurzel {
+  display: inline-flex;
+  align-items: stretch;
+  white-space: nowrap;
+}
+
+.f-wurzelzeichen {
+  font-size: 1.1em;
+}
+
+.f-wurzelinhalt {
+  border-top: 0.08em solid currentColor;
+  padding: 0.05em 0.1em 0;
+}
+
+.f-ergebnis .f-innen {
+  border-bottom: 0.2em double currentColor;
+  padding-bottom: 0.08em;
+}
+
+.f-label {
+  font-weight: 700;
+  color: var(--farbe-text-gedaempft);
+}
+
+/* Größentabelle (Formelzeichen | Größe | Einheit) */
+.f-tabelle {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--schrift-sm);
+  margin-top: var(--abstand-xs);
+  background-color: var(--farbe-flaeche);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.f-tabelle th {
+  text-align: left;
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--farbe-text-gedaempft);
+  padding: 0.3rem 0.5rem;
+  border-bottom: 1.5px solid var(--farbe-rahmen);
+}
+
+.f-tabelle td {
+  padding: 0.35rem 0.5rem;
+  border-bottom: 1px solid var(--farbe-rahmen);
+  vertical-align: middle;
+}
+
+.f-tabelle tr:last-child td {
+  border-bottom: none;
+}
+
+.f-tabelle-zeichen {
+  width: 3.2rem;
+  font-size: 1.05rem;
+}
+
+.f-tabelle-einheit {
+  white-space: nowrap;
+  width: 4.5rem;
+}
+
+.f-tabelle-zusatz {
+  display: block;
+  color: var(--farbe-text-gedaempft);
+}
+
+.f-klammergruppe {
+  white-space: nowrap;
+}
+
+.f-klammer-gross > .f-klammer {
+  font-size: 2.1em;
+  font-weight: 300;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+/* === Tipp beim ersten Fehlversuch (Claude, v0.13) === */
+.lektion-tipp {
+  background-color: #fff8e1;
+  border: 1.5px solid #f9a825;
+  border-left-width: 6px;
+  border-radius: var(--radius-sm);
+  padding: var(--abstand-sm) var(--abstand-md);
+  margin: var(--abstand-sm) 0;
+  color: #3e2723;
+}
+
+.lektion-tipp p {
+  margin: 0;
+}
+
+.lektion-tipp-status {
+  font-weight: 700;
+  margin-bottom: 0.3rem !important;
+}
+
+.lektion-option-gestrichen {
+  opacity: 0.55;
+}
+
+.lektion-option-gestrichen .lektion-option-text {
+  text-decoration: line-through;
+}
+
+@media (prefers-color-scheme: dark) {
+  .lektion-tipp {
+    background-color: #33290a;
+    border-color: #f9a825;
+    color: #fdf3d0;
+  }
+}
+
+/* === Heute dran / Wochenziel (Claude, v0.13) === */
+.lernpfad-karte {
+  border: 2px solid var(--farbe-primaer);
+}
+
+.lernpfad-titel {
+  margin-top: 0;
+}
+
+.lernpfad-motivation {
+  margin: 0 0 var(--abstand-sm);
+}
+
+.lernpfad-liste {
+  list-style: none;
+  margin: 0 0 var(--abstand-md);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--abstand-xs);
+}
+
+.lernpfad-eintrag {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 3.25rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--farbe-rahmen);
+  background-color: var(--farbe-flaeche-sekundaer);
+  color: var(--farbe-text);
+  text-decoration: none;
+}
+
+.lernpfad-eintrag:focus-visible {
+  outline: 3px solid var(--farbe-primaer);
+  outline-offset: 2px;
+}
+
+.lernpfad-symbol {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.lernpfad-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.lernpfad-eintrag-titel {
+  font-weight: 700;
+}
+
+.lernpfad-grund {
+  font-size: var(--schrift-sm);
+  color: var(--farbe-text-gedaempft);
+}
+
+.lernpfad-pfeil {
+  font-size: 1.6rem;
+  color: var(--farbe-primaer);
+  flex-shrink: 0;
+}
+
+.lernpfad-woche-kopf {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.lernpfad-ziel {
+  width: auto;
+  min-width: 0;
+}
+
+.lernpfad-erklaerung {
+  margin: 0.4rem 0 0;
+  font-size: var(--schrift-sm);
+}
+
+.lernpfad-feier {
+  margin: 0 0 var(--abstand-sm);
+  padding: var(--abstand-sm) var(--abstand-md);
+  border-radius: var(--radius-sm);
+  background-color: var(--farbe-erfolg-hintergrund);
+  color: var(--farbe-erfolg);
+  font-weight: 700;
+}
+
+.lernpfad-feier-neu {
+  animation: lernpfad-pop 0.6s ease-out 2;
+}
+
+@keyframes lernpfad-pop {
+  0% { transform: scale(0.96); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lernpfad-feier-neu {
+    animation: none;
+  }
+}

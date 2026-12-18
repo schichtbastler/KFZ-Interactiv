@@ -312,6 +312,19 @@ export async function render(ziel) {
 
     container.append(ueberschrift, einleitung);
 
+    // Einstieg „Fachgespräch üben“ (Claude, v0.14)
+    const fgKarte = document.createElement("a");
+    fgKarte.className = "karte fg-einstieg";
+    fgKarte.href = "#/fachgespraech";
+    const fgTitel = document.createElement("span");
+    fgTitel.className = "fg-einstieg-titel";
+    fgTitel.textContent = "Fachgespräch üben";
+    const fgText = document.createElement("span");
+    fgText.className = "fg-einstieg-text";
+    fgText.textContent = "Prüferfragen zu echten Werkstattaufträgen – mit Musterantworten und Checkliste.";
+    fgKarte.append(fgTitel, fgText);
+    container.append(fgKarte);
+
     // Hinweis auf laufende Prüfung aus localStorage
     const laufend = ladeLaufendePruefung();
     if (laufend) {
