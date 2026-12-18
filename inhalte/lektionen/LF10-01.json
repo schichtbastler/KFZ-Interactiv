@@ -30,7 +30,8 @@
           "typ": "merksatz",
           "text": "Achsvermessung heißt: messen, mit Sollwerten vergleichen, einstellen, dokumentieren."
         }
-      ]
+      ],
+      "einfach": "Zieht das Auto zur Seite oder steht das Lenkrad schief? Oft stimmt dann die **Achsgeometrie** nicht.\nDu vermisst die Achsen nach Unfällen, Bordsteinkontakt, einseitigem Reifenabrieb oder nach Fahrwerksreparaturen.\nBei Autos mit Kamera oder Radar musst du erst vermessen und danach die Assistenzsysteme kalibrieren.\nAchsvermessung bedeutet immer: messen, mit Sollwerten vergleichen, sauber einstellen und dokumentieren."
     },
     {
       "titel": "Die Fahrwerkswinkel",
@@ -69,7 +70,8 @@
           "typ": "merksatz",
           "text": "Spur ist fast immer einstellbar, Sturz und Nachlauf nur bei manchen Fahrzeugen, Spreizung praktisch nie."
         }
-      ]
+      ],
+      "einfach": "Vier **Fahrwerkswinkel** bestimmen, wie das Auto fährt:\n1. Spur (von oben gesehen): Vorspur heißt vorn enger, Nachspur vorn weiter. Gesamtspur ist links plus rechts.\n2. Sturz (von vorn gesehen): Negativ heißt Rad oben nach innen, positiv oben nach außen.\n3. Nachlauf (von der Seite): Hält das Auto geradeaus und zieht das Lenkrad nach Kurven zurück – wie ein Einkaufswagenrad.\n4. Spreizung (von vorn): Meist nicht einstellbar. Weicht sie ab, ist oft etwas verbogen.\nSpur kannst du fast immer einstellen, Sturz und Nachlauf nur bei manchen Autos."
     },
     {
       "titel": "Was falsche Werte anrichten",
@@ -104,6 +106,10 @@
           ]
         },
         {
+          "typ": "simulation",
+          "modul": "labor-fahrwerk"
+        },
+        {
           "typ": "vertiefung",
           "titel": "Zieht das Auto immer wegen der Achsgeometrie?",
           "bloecke": [
@@ -113,7 +119,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Falsche Winkel siehst du oft direkt am **Reifenverschleiß** oder merkst sie beim Fahren:\nZu viel Vorspur frisst die Außenschulter ab. Zu viel Nachspur oder negativer Sturz frisst die Innenschulter ab.\nSind Sturz oder Nachlauf links und rechts verschieden, zieht das Auto zu einer Seite.\nSteht das Lenkrad beim Geradeausfahren schief, sind die Einzelspuren links und rechts ungleich.\nPrüfe vor der Vermessung immer zuerst Luftdruck, schleifende Bremsen und Spiel an Lagern."
     },
     {
       "titel": "Vorbereiten – sonst misst du Unsinn",
@@ -134,7 +141,8 @@
           "typ": "sicherheit",
           "text": "Drehteller erst entriegeln, wenn das Fahrzeug steht und gesichert ist. Beim Arbeiten unter dem Fahrzeug auf der Hebebühne: Hebebühne gegen Absenken sichern und nie unter eine nur am Wagenheber hängende Last."
         }
-      ]
+      ],
+      "einfach": "Ohne gute **Vorbereitung** liefert die Achsvermessung falsche Werte:\n1. Prüfe Reifengröße, Profil und stelle den Luftdruck nach Vorgabe ein.\n2. Prüfe Gelenke, Spurstangen und Radlager auf Spiel. Kaputte Teile erst tauschen!\n3. Stelle Beladung, Tank und Fahrzeughöhe nach Herstellervorgabe ein.\n4. Stelle das Auto gerade auf den Messplatz, bringe die Messköpfe an und mache den Felgenschlagausgleich.\n5. Setze den Bremspedalfeststeller ein.\nSicherheit: Entriegele die Drehteller erst, wenn das Auto sicher steht. Sichere die Hebebühne immer gegen Absenken."
     },
     {
       "titel": "Einstellen in der richtigen Reihenfolge",
@@ -155,7 +163,8 @@
           "typ": "merksatz",
           "text": "Erst hinten, dann vorne. Erst Sturz und Nachlauf, dann die Spur."
         }
-      ]
+      ],
+      "einfach": "Stelle die Achsen immer in dieser festen **Reihenfolge** ein:\n1. Miss und stelle zuerst die Hinterachse ein (falls einstellbar). Sie gibt die Fahrachse vor.\n2. Stelle vorn zuerst Sturz und Nachlauf ein, weil beide die Spur verändern.\n3. Stelle das Lenkrad mit der Waage gerade und stelle zuletzt die Spur vorn ein.\n4. Ziehe Kontermuttern mit Drehmoment fest und achte auf unverdrehte Faltenbälge.\n5. Drucke das Protokoll aus, gleiche bei Bedarf Lenkwinkelsensor und Kamera/Radar ab und mache eine Probefahrt."
     },
     {
       "titel": "Das Wichtigste",
@@ -187,7 +196,8 @@
       "richtig": 0,
       "erklaerung": "Bei zu viel Vorspur werden die Räder ständig nach innen gezogen und radieren an der Außenschulter.",
       "seite": 2,
-      "id": "LF10-01-F1"
+      "id": "LF10-01-F1",
+      "tipp": "Stell dir von oben vor, die Räder zeigen vorn zu stark zueinander. Welche Kante des Reifens radiert dann über den Asphalt?"
     },
     {
       "frage": "Das Auto fährt geradeaus, aber das Lenkrad steht schief. Die Gesamtspur stimmt. Was ist wahrscheinlich?",
@@ -200,7 +210,8 @@
       "richtig": 0,
       "erklaerung": "Die Gesamtspur sagt nichts über die Verteilung. Sind die Einzelspuren ungleich, steht das Lenkrad schief.",
       "seite": 2,
-      "id": "LF10-01-F2"
+      "id": "LF10-01-F2",
+      "tipp": "Die Gesamtspur ist die Summe aus zwei Einzelwerten. Kann die Summe stimmen, obwohl die beiden Werte nicht zueinander passen?"
     },
     {
       "frage": "In welcher Reihenfolge wird eingestellt?",
@@ -213,7 +224,8 @@
       "richtig": 0,
       "erklaerung": "Die Hinterachse bestimmt die Fahrachse. Sturz und Nachlauf verändern die Spur, darum kommt die Spur zuletzt.",
       "seite": 4,
-      "id": "LF10-01-F3"
+      "id": "LF10-01-F3",
+      "tipp": "Die Hinterachse gibt die Richtung vor. Und an der Vorderachse verstellt sich die Spur immer mit, wenn du vorher Sturz oder Nachlauf änderst."
     },
     {
       "frage": "Warum prüfst du vor der Vermessung Gelenke und Lager auf Spiel?",
@@ -226,7 +238,8 @@
       "richtig": 0,
       "erklaerung": "Spiel macht die Messwerte unzuverlässig. Erst instand setzen, dann vermessen.",
       "seite": 3,
-      "id": "LF10-01-F4"
+      "id": "LF10-01-F4",
+      "tipp": "Stell dir vor, du stellst etwas millimetergenau ein, aber das Gelenk hat Spiel und wackelt hin und her. Wie genau bleibt deine Einstellung?"
     },
     {
       "frage": "Was bewirkt der Nachlauf?",
@@ -239,7 +252,8 @@
       "richtig": 0,
       "erklaerung": "Die Lenkachse trifft die Straße vor dem Radaufstand. Das Rad wird „nachgezogen“ und stellt sich gerade.",
       "seite": 1,
-      "id": "LF10-01-F5"
+      "id": "LF10-01-F5",
+      "tipp": "Denk an das kleine Rad an einem Einkaufswagen: Es dreht sich beim Schieben immer von selbst in Fahrtrichtung."
     }
   ]
 }

@@ -38,7 +38,8 @@
           "typ": "merksatz",
           "text": "Fällt ABS aus, bremst das Auto trotzdem – nur ohne Regelung."
         }
-      ]
+      ],
+      "einfach": "Blockiert ein Rad beim Bremsen, rutscht es nur noch geradeaus. Du kannst nicht mehr lenken.\nDagegen helfen vier wichtige **Regelsysteme**:\n1. ABS verhindert das Blockieren der Räder beim Bremsen.\n2. ASR verhindert durchdrehende Antriebsräder beim Anfahren.\n3. EBV verteilt die Bremskraft sicher zwischen Vorder- und Hinterachse.\n4. ESP bremst beim Schleudern einzelne Räder ab und hält das Auto auf Kurs.\nFällt das ABS aus, bremst das Auto normal weiter – nur ohne Blockierschutz."
     },
     {
       "titel": "So regelt ABS",
@@ -49,6 +50,10 @@
           "alt": "ABS-Regelkreis: Ein Drehzahlsensor am Impulsrad meldet die Raddrehzahl an das Steuergerät. Das Steuergerät steuert Ventile im Hydraulikaggregat, das den Bremsdruck zur Radbremse regelt. Darunter die drei Regelstufen Druck halten, Druck abbauen, Druck aufbauen."
         },
         {
+          "typ": "simulation",
+          "modul": "abs-regelung"
+        },
+        {
           "typ": "text",
           "text": "Das Steuergerät vergleicht die Drehzahlen aller Räder. Wird ein Rad deutlich langsamer als die anderen, droht es zu blockieren. Dann **hält**, **senkt** und **erhöht** das Hydraulikaggregat den Druck an diesem Rad – mehrmals pro Sekunde."
         },
@@ -56,7 +61,8 @@
           "typ": "merksatz",
           "text": "Pulsiert das Bremspedal bei einer Vollbremsung, arbeitet das ABS. Das ist normal – Kunden darauf hinweisen."
         }
-      ]
+      ],
+      "einfach": "Das **ABS**-Steuergerät vergleicht ständig die Drehzahl aller vier Räder.\nWird ein Rad beim starken Bremsen plötzlich viel langsamer, droht es zu blockieren.\nSofort regelt das Hydraulikaggregat den Bremsdruck an genau diesem Rad: halten, senken, wieder erhöhen.\nDas passiert mehrmals in jeder Sekunde.\nDabei pulsiert das Bremspedal unter dem Fuß – das ist normal und kein Fehler."
     },
     {
       "titel": "Raddrehzahlsensoren",
@@ -93,7 +99,8 @@
             "Versorgung und Leitungen zum Steuergerät nach Stromlaufplan prüfen."
           ]
         }
-      ]
+      ],
+      "einfach": "**Raddrehzahlsensoren** messen an jedem Rad die Geschwindigkeit über ein Impulsrad oder einen Magnetring.\nPassive Induktivsensoren erzeugen selbst Wechselspannung (Sinus), liefern aber im Schritttempo kaum Signal.\nAktive Sensoren (Hall) brauchen Strom vom Steuergerät und geben ein klares Rechtecksignal ab fast 0 km/h.\nRost unter dem Sensor vergrößert den Luftspalt und stört das Signal.\nPrüfe sie so: Fehlerspeicher lesen, Istwerte im Tester vergleichen, Sichtprüfung machen, Signal mit Oszilloskop und Leitungen prüfen."
     },
     {
       "titel": "ESP: Fahrerwunsch gegen Fahrzeugbewegung",
@@ -144,7 +151,8 @@
           "typ": "merksatz",
           "text": "Nach Arbeiten an der Lenkung oder nach einer Achsvermessung muss der Lenkwinkelsensor oft neu abgeglichen werden – sonst greift ESP falsch ein."
         }
-      ]
+      ],
+      "einfach": "**ESP** vergleicht ständig zwei Fragen: Wohin lenkst du, und wohin fährt das Auto wirklich?\nDen Fahrerwunsch misst der Lenkwinkelsensor. Die echte Bewegung messen Raddrehzahl-, Gierraten- (Drehung) und Querbeschleunigungssensor.\nSchiebt das Auto geradeaus aus der Kurve (Untersteuern), bremst ESP vor allem das kurveninnere Hinterrad.\nBricht das Heck aus (Übersteuern), bremst ESP vor allem das kurvenäußere Vorderrad.\nNach einer Achsvermessung oder Lenkungsarbeit musst du den Lenkwinkelsensor oft neu abgleichen."
     },
     {
       "titel": "Werkstatt-Praxis",
@@ -174,7 +182,8 @@
           "typ": "sicherheit",
           "text": "Elektrische Feststellbremse: Wird der Kolben ohne Servicestellung zurückgedrückt, kann der Stellmotor beschädigt werden. Nach jeder Arbeit an der Bremse: Funktionsprüfung und Probefahrt."
         }
-      ]
+      ],
+      "einfach": "Beachte bei modernen Bremsanlagen vier wichtige **Praxisregeln**:\nWurde das ABS-Aggregat geöffnet, entlüftest du oft per Diagnosetester nach Herstellervorgabe.\nBei elektrischer Feststellbremse fährst du die Kolben vor dem Belagwechsel per Tester in die Servicestellung.\nAchte auf gleiche Reifengrößen und ähnliches Profil, sonst regeln ABS und ESP falsch.\nLeuchten ABS- und Bremswarnleuchte zusammen, prüfe sofort Fehlerspeicher, Bremsflüssigkeitsstand und EBV.\nSicherheit: Drücke Kolben nie ohne Servicestellung zurück (Stellmotor geht kaputt!). Mache nach jeder Bremsenarbeit eine Funktionsprüfung und Probefahrt."
     },
     {
       "titel": "Das Wichtigste",
@@ -206,7 +215,8 @@
       "richtig": 0,
       "erklaerung": "Ein blockiertes Rad kann keine Seitenführung übertragen. ABS verhindert das Blockieren.",
       "seite": 0,
-      "id": "LF10-02-F1"
+      "id": "LF10-02-F1",
+      "tipp": "Ein stehendes, rutschendes Rad folgt nicht mehr der Lenkung. Was bleibt dank ABS also erhalten, wenn du voll auf die Bremse steigst?"
     },
     {
       "frage": "Woran erkennst du einen aktiven Raddrehzahlsensor?",
@@ -219,7 +229,8 @@
       "richtig": 0,
       "erklaerung": "Aktive Sensoren werden vom Steuergerät versorgt und geben ein digitales Rechtecksignal aus.",
       "seite": 2,
-      "id": "LF10-02-F2"
+      "id": "LF10-02-F2",
+      "tipp": "„Aktiv“ bedeutet: Der Sensor braucht Strom vom Steuergerät und erzeugt damit ein sauberes digitales Signal schon ab Schrittgeschwindigkeit."
     },
     {
       "frage": "Das Fahrzeug untersteuert in einer Kurve. Welches Rad bremst ESP vorrangig?",
@@ -232,7 +243,8 @@
       "richtig": 0,
       "erklaerung": "Beim Untersteuern dreht ESP das Auto durch Bremsen des kurveninneren Hinterrads in die Kurve.",
       "seite": 3,
-      "id": "LF10-02-F3"
+      "id": "LF10-02-F3",
+      "tipp": "Beim Untersteuern schiebt das Auto geradeaus über die Vorderräder. Welches einzelne Rad bremst man ab, um das Auto in die Kurve zu ziehen?"
     },
     {
       "frage": "Nach einem Belagwechsel hinten zeigt die elektrische Feststellbremse einen Fehler. Was wurde wahrscheinlich versäumt?",
@@ -245,7 +257,8 @@
       "richtig": 0,
       "erklaerung": "Ohne Servicestellung lässt sich der Kolben nicht richtig zurückstellen, Stellmotor oder Getriebe können Schaden nehmen.",
       "seite": 4,
-      "id": "LF10-02-F4"
+      "id": "LF10-02-F4",
+      "tipp": "Die elektrische Feststellbremse hat einen Motor am Sattel. Welcher Schritt per Tester fehlt, wenn der Kolben falsch zurückgedrückt wurde?"
     },
     {
       "frage": "Warum muss der Lenkwinkelsensor nach einer Achsvermessung oft abgeglichen werden?",
@@ -258,7 +271,8 @@
       "richtig": 0,
       "erklaerung": "Steht das Lenkrad gerade, muss der Sensor auch „gerade“ melden. Sonst glaubt ESP, das Auto fahre anders als gewollt.",
       "seite": 3,
-      "id": "LF10-02-F5"
+      "id": "LF10-02-F5",
+      "tipp": "ESP vergleicht ständig, wohin du lenkst und wohin das Auto wirklich fährt. Was passiert, wenn „geradeaus“ für den Sensor schief ist?"
     }
   ]
 }

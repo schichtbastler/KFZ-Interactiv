@@ -1,0 +1,1088 @@
+{
+ "begriffe": [
+  {
+   "begriff": "ABE",
+   "formen": [
+    "ABE",
+    "Allgemeine Betriebserlaubnis"
+   ],
+   "erklaerung": "Genehmigung für ein Bauteil an bestimmten Fahrzeugen. Wenn alle Auflagen erfüllt sind, ist oft keine Abnahme nötig. Das Dokument muss im Fahrzeug mitgeführt werden.",
+   "lernfeld": "LF04"
+  },
+  {
+   "begriff": "Abgasuntersuchung",
+   "formen": [
+    "Abgasuntersuchung",
+    "AU"
+   ],
+   "erklaerung": "Gesetzliche Prüfung der Abgaswerte als Teil der Hauptuntersuchung. Der Motor muss betriebswarm sein; geprüft werden OBD-Daten und das Abgas am Endrohr.",
+   "lernfeld": "LF12"
+  },
+  {
+   "begriff": "Abrollumfang",
+   "formen": [
+    "Abrollumfang",
+    "Abrollumfangs",
+    "Abrollumfänge"
+   ],
+   "erklaerung": "Wegstrecke, die ein Reifen bei einer vollen Radumdrehung zurücklegt. Wichtig für Tacho, indirektes RDKS und Allradantriebe mit gleichen Reifengrößen.",
+   "lernfeld": "LF01"
+  },
+  {
+   "begriff": "ABS",
+   "formen": [
+    "ABS",
+    "Antiblockiersystem"
+   ],
+   "erklaerung": "Regelsystem, das beim starken Bremsen das Blockieren der Räder verhindert. So bleibt das Fahrzeug auch bei einer Vollbremsung lenkbar.",
+   "lernfeld": "LF10"
+  },
+  {
+   "begriff": "Abschlusswiderstand",
+   "formen": [
+    "Abschlusswiderstand",
+    "Abschlusswiderstände",
+    "Abschlusswiderstands",
+    "Abschlusswiderstandes"
+   ],
+   "erklaerung": "Widerstand an beiden Enden eines High-Speed-CAN-Bus mit meist 120 Ω. Er verhindert störende Signalreflexionen; parallel ergeben zwei davon etwa 60 Ω.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "ACC",
+   "formen": [
+    "ACC",
+    "Abstandsregeltempomat",
+    "Abstandsregeltempomaten"
+   ],
+   "erklaerung": "Tempomat mit Abstandshaltung über Radar und oft Frontkamera. Er passt das Tempo automatisch an vorausfahrende Fahrzeuge an, ersetzt aber nicht deine Aufmerksamkeit.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Achsmanschette",
+   "formen": [
+    "Achsmanschette",
+    "Achsmanschetten",
+    "Gelenkmanschette",
+    "Gelenkmanschetten"
+   ],
+   "erklaerung": "Gummibalg über einem Gleichlaufgelenk der Antriebswelle. Ist sie gerissen, tritt Fett aus und Schmutz dringt ein – deshalb sofort erneuern.",
+   "lernfeld": "LF13"
+  },
+  {
+   "begriff": "Achsvermessung",
+   "formen": [
+    "Achsvermessung",
+    "Achsvermessungen",
+    "Fahrwerksvermessung",
+    "Fahrwerksvermessungen"
+   ],
+   "erklaerung": "Genaues Messen und Einstellen von Spur, Sturz und weiteren Fahrwerkswinkeln. Nötig nach Fahrwerksreparaturen, einseitigem Reifenverschleiß oder Unfall.",
+   "lernfeld": "LF10"
+  },
+  {
+   "begriff": "AGM",
+   "formen": [
+    "AGM",
+    "AGM-Batterie",
+    "AGM-Batterien"
+   ],
+   "erklaerung": "Starterbatterie, bei der die Säure in einem Glasfaservlies gebunden ist. Sie hält häufige Start-Stopp-Zyklen aus und muss nach Herstellervorgabe ersetzt und angelernt werden.",
+   "lernfeld": "LF06"
+  },
+  {
+   "begriff": "AGR",
+   "formen": [
+    "AGR",
+    "Abgasrückführung",
+    "AGR-Ventil",
+    "AGR-Ventils"
+   ],
+   "erklaerung": "System, das einen Teil der Abgase zurück in den Ansaugtrakt leitet. Das senkt die Verbrennungstemperatur und verringert schädliche Stickoxide (NOx).",
+   "lernfeld": "LF08"
+  },
+  {
+   "begriff": "Airbag",
+   "formen": [
+    "Airbag",
+    "Airbags",
+    "Airbag-Modul",
+    "Airbag-Module",
+    "Airbag-Moduls"
+   ],
+   "erklaerung": "Pyrotechnisches Luftkissen der passiven Sicherheit. Es schützt nur zusammen mit dem Gurt. Arbeiten nur durch unterwiesene Personen nach Herstellervorgabe.",
+   "lernfeld": "LF09"
+  },
+  {
+   "begriff": "Allradantrieb",
+   "formen": [
+    "Allradantrieb",
+    "Allradantriebs",
+    "Allrad"
+   ],
+   "erklaerung": "Antriebsart, bei der alle vier Räder angetrieben werden. Achte immer auf möglichst gleichen Abrollumfang aller vier Reifen nach Herstellervorgabe.",
+   "lernfeld": "LF13"
+  },
+  {
+   "begriff": "Alpine-Symbol",
+   "formen": [
+    "Alpine-Symbol",
+    "Alpine-Symbols"
+   ],
+   "erklaerung": "Bergpiktogramm mit Schneeflocke auf der Reifenflanke. Nur Reifen mit diesem Zeichen gelten bei winterlichen Straßenverhältnissen als zulässige Winterreifen.",
+   "lernfeld": "LF01"
+  },
+  {
+   "begriff": "Altöl",
+   "formen": [
+    "Altöl",
+    "Altöls",
+    "Altöle"
+   ],
+   "erklaerung": "Gebrauchtes Motor- oder Getriebeöl, das umweltgefährdende Stoffe enthält. Es muss sauber getrennt aufgefangen und als Sondermüll entsorgt werden.",
+   "lernfeld": "LF01"
+  },
+  {
+   "begriff": "Amplitude",
+   "formen": [
+    "Amplitude",
+    "Amplituden"
+   ],
+   "erklaerung": "Maximale Höhe eines Signals auf dem Oszilloskop, gemessen in Volt. Bei induktiven Sensoren steigt sie mit der Drehzahl; ist sie zu klein, stimmt oft der Luftspalt nicht.",
+   "lernfeld": "LF03"
+  },
+  {
+   "begriff": "Anlernen",
+   "formen": [
+    "Anlernen",
+    "anlernen",
+    "angelernt"
+   ],
+   "erklaerung": "Einlernen von Endanschlägen, Sensoren oder neuen Bauteilen im Steuergerät. Nötig z. B. nach Batterietausch, bei Fensterhebern oder beim RDKS nach Herstellervorgabe.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Antriebswelle",
+   "formen": [
+    "Antriebswelle",
+    "Antriebswellen",
+    "Gelenkwelle",
+    "Gelenkwellen"
+   ],
+   "erklaerung": "Welle mit Gelenken, die das Drehmoment vom Ausgleichsgetriebe an das angetriebene Rad überträgt. Sie gleicht dabei das Einfedern und Lenken aus.",
+   "lernfeld": "LF13"
+  },
+  {
+   "begriff": "Aquaplaning",
+   "formen": [
+    "Aquaplaning"
+   ],
+   "erklaerung": "Aufschwimmen der Reifen auf einem Wasserfilm bei nasser Straße. Das Auto lässt sich dann weder lenken noch bremsen; genug Profiltiefe senkt die Gefahr deutlich.",
+   "lernfeld": "LF01"
+  },
+  {
+   "begriff": "Arbeitswert",
+   "formen": [
+    "Arbeitswert",
+    "Arbeitswerte",
+    "AW"
+   ],
+   "erklaerung": "Zeiteinheit für die Abrechnung von Werkstattarbeiten. Je nach Hersteller entspricht 1 AW meistens 5 Minuten oder 6 Minuten Arbeitszeit.",
+   "lernfeld": "BB"
+  },
+  {
+   "begriff": "ASR",
+   "formen": [
+    "ASR",
+    "Antriebsschlupfregelung"
+   ],
+   "erklaerung": "Regelsystem, das beim Anfahren oder Beschleunigen das Durchdrehen der Antriebsräder verhindert. Es bremst das durchdrehende Rad ab oder drosselt die Motorleistung.",
+   "lernfeld": "LF10"
+  },
+  {
+   "begriff": "Ausbildungsnachweis",
+   "formen": [
+    "Ausbildungsnachweis",
+    "Ausbildungsnachweise",
+    "Berichtsheft",
+    "Berichtshefts"
+   ],
+   "erklaerung": "Schriftliche oder digitale Übersicht deiner Tätigkeiten in Betrieb und Berufsschule. Er muss regelmäßig geführt werden und ist Voraussetzung für die Prüfungszulassung.",
+   "lernfeld": "BB"
+  },
+  {
+   "begriff": "Ausbildungsrahmenplan",
+   "formen": [
+    "Ausbildungsrahmenplan",
+    "Ausbildungsrahmenplans"
+   ],
+   "erklaerung": "Plan aus der Ausbildungsordnung, der festlegt, welche Inhalte dir der Betrieb in welchem Ausbildungsjahr vermitteln muss.",
+   "lernfeld": "BB"
+  },
+  {
+   "begriff": "Ausgleichskegelrad",
+   "formen": [
+    "Ausgleichskegelrad",
+    "Ausgleichskegelräder",
+    "Ausgleichsräder"
+   ],
+   "erklaerung": "Kleine Zahnräder im Ausgleichsgetriebe (Differenzial). Sie stehen bei Geradeausfahrt still und drehen sich in Kurven, um unterschiedliche Raddrehzahlen auszugleichen.",
+   "lernfeld": "LF13"
+  },
+  {
+   "begriff": "Ausrücklager",
+   "formen": [
+    "Ausrücklager",
+    "Ausrücklagers"
+   ],
+   "erklaerung": "Lager, das beim Treten des Kupplungspedals gegen die Tellerfeder der Druckplatte drückt und die Kupplung trennt. Ein defektes Lager macht beim Treten oft mahlende Geräusche.",
+   "lernfeld": "LF07"
+  },
+  {
+   "begriff": "Auswuchten",
+   "formen": [
+    "Auswuchten",
+    "auswuchten",
+    "ausgewuchtet"
+   ],
+   "erklaerung": "Ausgleichen ungleicher Gewichtsverteilung an Reifen und Felge mit kleinen Gewichten. Nach jeder Reifenmontage nötig, damit das Lenkrad nicht flattert.",
+   "lernfeld": "LF01"
+  },
+  {
+   "begriff": "Automotive Ethernet",
+   "formen": [
+    "Automotive Ethernet"
+   ],
+   "erklaerung": "Sehr schnelles Datennetzwerk im modernen Fahrzeug. Es überträgt große Datenmengen für Kameras, Fahrerassistenzsysteme, Infotainment und schnelle Software-Updates.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Berufsschule",
+   "formen": [
+    "Berufsschule"
+   ],
+   "erklaerung": "Schulischer Teil deiner dualen Ausbildung. Dort lernst du die fachliche Theorie nach Lernfeldern sowie allgemeine Fächer wie Wirtschafts- und Sozialkunde.",
+   "lernfeld": "BB"
+  },
+  {
+   "begriff": "Betriebsanweisung",
+   "formen": [
+    "Betriebsanweisung",
+    "Betriebsanweisungen"
+   ],
+   "erklaerung": "Verbindliche Sicherheitsregel im Betrieb für bestimmte Maschinen oder Gefahrstoffe. Sie zeigt kurz Gefahren, nötige Schutzausrüstung und Verhalten im Notfall.",
+   "lernfeld": "LF01"
+  },
+  {
+   "begriff": "Betriebserlaubnis",
+   "formen": [
+    "Betriebserlaubnis"
+   ],
+   "erklaerung": "Amtliche Zulassung eines Fahrzeugs für den öffentlichen Straßenverkehr. Durch unzulässige Umbauten kann sie erlöschen – dann darf das Fahrzeug nicht mehr gefahren werden.",
+   "lernfeld": "LF04"
+  },
+  {
+   "begriff": "Betriebsrat",
+   "formen": [
+    "Betriebsrat",
+    "Betriebsrats"
+   ],
+   "erklaerung": "Gewählte Vertretung der Arbeitnehmer in einem Betrieb ab fünf wahlberechtigten Mitarbeitern. Er achtet auf faire Arbeitsbedingungen und die Einhaltung von Gesetzen.",
+   "lernfeld": "BB"
+  },
+  {
+   "begriff": "Bordnetz",
+   "formen": [
+    "Bordnetz",
+    "Bordnetzes",
+    "Bordnetze"
+   ],
+   "erklaerung": "Gesamtes elektrisches Leitungs- und Versorgungsnetz im Fahrzeug mit Batterie, Generator, Sicherungen und Verbrauchern. Bei Pkw meist ein 12 V System.",
+   "lernfeld": "LF03"
+  },
+  {
+   "begriff": "Bremsassistent",
+   "formen": [
+    "Bremsassistent",
+    "Bremsassistenten"
+   ],
+   "erklaerung": "System, das eine hektische Notbremsung erkennt und den Bremsdruck selbstständig bis in den ABS-Regelbereich verstärkt. So wird der Bremsweg kürzer.",
+   "lernfeld": "LF10"
+  },
+  {
+   "begriff": "Bremsflüssigkeit",
+   "formen": [
+    "Bremsflüssigkeit",
+    "Bremsflüssigkeiten"
+   ],
+   "erklaerung": "Hydraulikflüssigkeit, die die Fußkraft im Bremssystem überträgt. Sie zieht Wasser an und muss nach Herstellervorgabe geprüft und regelmäßig gewechselt werden.",
+   "lernfeld": "LF05"
+  },
+  {
+   "begriff": "Bremskolben",
+   "formen": [
+    "Bremskolben",
+    "Bremskolbens"
+   ],
+   "erklaerung": "Zylindrischer Kolben im Bremssattel. Der hydraulische Bremsdruck schiebt ihn heraus, sodass er die Bremsbeläge fest gegen die Bremsscheibe drückt.",
+   "lernfeld": "LF05"
+  },
+  {
+   "begriff": "Bremskraftverstärker",
+   "formen": [
+    "Bremskraftverstärker",
+    "Bremskraftverstärkers",
+    "BKV"
+   ],
+   "erklaerung": "Bauteil zwischen Bremspedal und Hauptbremszylinder, das deine Fußkraft meist per Unterdruck oder elektrisch vervielfacht. Fällt er aus, wird das Pedal sehr hart.",
+   "lernfeld": "LF05"
+  },
+  {
+   "begriff": "Bremssattel",
+   "formen": [
+    "Bremssattel",
+    "Bremssättel",
+    "Bremssattels"
+   ],
+   "erklaerung": "Gehäuse über der Bremsscheibe, das die Bremsbeläge und den Bremskolben trägt. Beim Bremsen presst er die Beläge von beiden Seiten an die Scheibe.",
+   "lernfeld": "LF05"
+  },
+  {
+   "begriff": "Bügelmessschraube",
+   "formen": [
+    "Bügelmessschraube",
+    "Bügelmessschrauben",
+    "Mikrometer"
+   ],
+   "erklaerung": "Sehr genaues Messwerkzeug mit einer Auflösung von meist 0,01 mm. Du misst damit z. B. Bremsscheibendicken oder Wellendurchmesser und drehst immer an der Gefühlsratsche.",
+   "lernfeld": "LF02"
+  },
+  {
+   "begriff": "Busruhe",
+   "formen": [
+    "Busruhe"
+   ],
+   "erklaerung": "Schlafzustand der Steuergeräte und Datenbusse nach dem Abschließen des Fahrzeugs. Schläft ein Bus nicht ein, entlädt der erhöhte Ruhestrom schnell die Batterie.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "CAN-Bus",
+   "formen": [
+    "CAN-Bus",
+    "CAN"
+   ],
+   "erklaerung": "Wichtigstes Bussystem im Fahrzeug mit zwei verdrillten Leitungen (CAN-High und CAN-Low). Es verbindet viele Steuergeräte und spart zahlreiche Einzelkabel.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "CAN-High",
+   "formen": [
+    "CAN-High",
+    "CAN-H"
+   ],
+   "erklaerung": "Eine der beiden Datenleitungen des CAN-Bus. Beim High-Speed-CAN liegt sie im Ruhezustand bei etwa 2,5 V und steigt beim Senden (dominant) auf etwa 3,5 V.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "CAN-Low",
+   "formen": [
+    "CAN-Low",
+    "CAN-L"
+   ],
+   "erklaerung": "Zweite Datenleitung des CAN-Bus, verdrillt mit CAN-High. Beim High-Speed-CAN liegt sie im Ruhezustand bei etwa 2,5 V und fällt beim Senden (dominant) auf etwa 1,5 V.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Codieren",
+   "formen": [
+    "Codieren",
+    "codieren",
+    "Codierung",
+    "codiert"
+   ],
+   "erklaerung": "Anpassen der Ausstattungsdaten in einem Steuergerät per Diagnosetester. Nötig z. B. beim Tausch eines Steuergeräts oder beim Nachrüsten einer Anhängerkupplung.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Dehnschraube",
+   "formen": [
+    "Dehnschraube",
+    "Dehnschrauben"
+   ],
+   "erklaerung": "Spezielle Schraube, die beim Anziehen mit Drehwinkel bewusst dauerhaft gelängt wird. Sie darf nur einmal benutzt werden und muss nach jedem Lösen neu.",
+   "lernfeld": "LF02"
+  },
+  {
+   "begriff": "Diagnosetester",
+   "formen": [
+    "Diagnosetester",
+    "Diagnosetesters"
+   ],
+   "erklaerung": "Werkstattgerät zum Auslesen von Fehlerspeichern und Messwerten über die OBD-Buchse. Damit führst du auch Stellgliedtests, Codierungen und Kalibrierungen durch.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Differenzial",
+   "formen": [
+    "Differenzial",
+    "Differenzials",
+    "Ausgleichsgetriebe",
+    "Ausgleichsgetriebes"
+   ],
+   "erklaerung": "Getriebe an der Antriebsachse, das in Kurven unterschiedliche Drehzahlen zwischen innerem und äußerem Rad erlaubt. Ohne Differenzial würden die Reifen radieren.",
+   "lernfeld": "LF13"
+  },
+  {
+   "begriff": "dominant",
+   "formen": [
+    "dominant",
+    "dominante",
+    "dominanten",
+    "dominanter"
+   ],
+   "erklaerung": "Aktiver Signalzustand auf dem CAN-Bus, der ein rezessives Signal überschreibt. Beim High-Speed-CAN liegt CAN-High dabei bei ca. 3,5 V und CAN-Low bei ca. 1,5 V.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Doppelkupplungsgetriebe",
+   "formen": [
+    "Doppelkupplungsgetriebe",
+    "Doppelkupplungsgetriebes",
+    "DKG",
+    "DSG"
+   ],
+   "erklaerung": "Automatisches Getriebe mit zwei Teilgetrieben und zwei Kupplungen. Der nächste Gang liegt schon bereit, sodass Schaltvorgänge fast ohne Zugkraftpause gelingen.",
+   "lernfeld": "LF13"
+  },
+  {
+   "begriff": "DOT-Nummer",
+   "formen": [
+    "DOT-Nummer",
+    "DOT-Angabe"
+   ],
+   "erklaerung": "Kennzeichnung auf der Reifenflanke. Ihre letzten vier Ziffern nennen das Herstellungsdatum: erst die Kalenderwoche, dann das Jahr (z. B. 2319 = Woche 23/2019).",
+   "lernfeld": "LF01"
+  },
+  {
+   "begriff": "Drehmomentschlüssel",
+   "formen": [
+    "Drehmomentschlüssel",
+    "Drehmomentschlüssels"
+   ],
+   "erklaerung": "Messwerkzeug zum genauen Festziehen von Schrauben nach Herstellervorgabe. Nicht zum Lösen nutzen, beim ersten Klick stoppen, entspannen und regelmäßig prüfen lassen.",
+   "lernfeld": "LF02"
+  },
+  {
+   "begriff": "Druckplatte",
+   "formen": [
+    "Druckplatte",
+    "Druckplatten"
+   ],
+   "erklaerung": "Bauteil der Kupplung mit Tellerfeder. Im eingekuppelten Zustand presst sie die Mitnehmerscheibe fest gegen das Schwungrad, um das Motordrehmoment zu übertragen.",
+   "lernfeld": "LF07"
+  },
+  {
+   "begriff": "Druckverlusttest",
+   "formen": [
+    "Druckverlusttest",
+    "Druckverlusttests",
+    "Druckverlustprüfung"
+   ],
+   "erklaerung": "Diagnoseverfahren am Motor, bei dem Druckluft in den Zylinder im Zünd-OT geleitet wird. Wo es zischt oder blubbert, liegt die undichte Stelle (Ventile, Ringe, Dichtung).",
+   "lernfeld": "LF13"
+  },
+  {
+   "begriff": "dynamische Kalibrierung",
+   "formen": [
+    "dynamische Kalibrierung",
+    "dynamischen Kalibrierung"
+   ],
+   "erklaerung": "Ausrichten von Assistenzsensoren während einer festgelegten Fahrt mit dem Diagnosetester. Ablauf, Geschwindigkeit und Streckenbedingungen richten sich nach Herstellervorgabe.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "EBV",
+   "formen": [
+    "EBV",
+    "elektronische Bremskraftverteilung"
+   ],
+   "erklaerung": "Funktion im ABS-Steuergerät, die den Bremsdruck an der Hinterachse begrenzt. So überbremst die entlastete Hinterachse beim starken Bremsen nicht und das Heck bleibt stabil.",
+   "lernfeld": "LF10"
+  },
+  {
+   "begriff": "EFB",
+   "formen": [
+    "EFB",
+    "EFB-Batterie",
+    "EFB-Batterien"
+   ],
+   "erklaerung": "Weiterentwickelte Nassbatterie mit höherer Zyklenfestigkeit für einfache Start-Stopp-Systeme. Beim Wechsel immer passenden Batterietyp nach Herstellervorgabe einbauen.",
+   "lernfeld": "LF06"
+  },
+  {
+   "begriff": "Einspritzventil",
+   "formen": [
+    "Einspritzventil",
+    "Einspritzventile",
+    "Einspritzventils",
+    "Injektor",
+    "Injektoren"
+   ],
+   "erklaerung": "Elektrisch angesteuertes Ventil, das Kraftstoff fein zerstäubt in das Saugrohr oder direkt in den Brennraum spritzt. Undichte Ventile führen zu zu fettem Gemisch.",
+   "lernfeld": "LF08"
+  },
+  {
+   "begriff": "Einzelabnahme",
+   "formen": [
+    "Einzelabnahme",
+    "Einzelabnahmen"
+   ],
+   "erklaerung": "Individuelle Prüfung eines Umbaus durch einen amtlich anerkannten Sachverständigen. Sie ist nötig, wenn für ein Teil keine ABE und kein passendes Teilegutachten vorliegen.",
+   "lernfeld": "LF04"
+  },
+  {
+   "begriff": "elektrische Feststellbremse",
+   "formen": [
+    "elektrische Feststellbremse",
+    "elektrischen Feststellbremse",
+    "EPB"
+   ],
+   "erklaerung": "Parkbremse mit Elektromotoren an den hinteren Bremssätteln statt Handbremshebel. Vor dem Belagwechsel muss sie per Tester nach Herstellervorgabe in Servicestellung.",
+   "lernfeld": "LF10"
+  },
+  {
+   "begriff": "Entlüften",
+   "formen": [
+    "Entlüften",
+    "entlüften",
+    "Entlüftung"
+   ],
+   "erklaerung": "Entfernen von Luft aus dem hydraulischen Bremssystem oder der Kupplung. Luft lässt sich zusammendrücken und sorgt für ein schwammiges Pedal bis zum Bremsausfall.",
+   "lernfeld": "LF05"
+  },
+  {
+   "begriff": "E-Prüfzeichen",
+   "formen": [
+    "E-Prüfzeichen",
+    "E-Prüfzeichens",
+    "ECE-Prüfzeichen",
+    "E-Zeichen"
+   ],
+   "erklaerung": "Buchstabe „E“ mit Länderzahl im Kreis auf einem Bauteil, z. B. einer Leuchte. Es zeigt eine europaweite Bauartgenehmigung für den vorgesehenen Einsatzzweck an.",
+   "lernfeld": "LF04"
+  },
+  {
+   "begriff": "ESP",
+   "formen": [
+    "ESP",
+    "Elektronisches Stabilitätsprogramm"
+   ],
+   "erklaerung": "Fahrdynamikregelung, die ein Schleudern in Kurven erkennt und einzelne Räder gezielt abbremst. Dafür vergleicht es Lenkwinkel, Gierrate und Raddrehzahlen.",
+   "lernfeld": "LF10"
+  },
+  {
+   "begriff": "Expansionsventil",
+   "formen": [
+    "Expansionsventil",
+    "Expansionsventils"
+   ],
+   "erklaerung": "Regelventil im Klimakreislauf zwischen Hochdruck- und Niederdruckseite. Es lässt den Druck des flüssigen Kältemittels stark abfallen, damit es im Verdampfer verdampft.",
+   "lernfeld": "LF09"
+  },
+  {
+   "begriff": "Fading",
+   "formen": [
+    "Fading"
+   ],
+   "erklaerung": "Nachlassen der Bremswirkung bei sehr stark erhitzter Bremse, z. B. bei langer Bergabfahrt. Durch die Hitze sinkt der Reibwert zwischen Bremsbelag und Bremsscheibe.",
+   "lernfeld": "LF05"
+  },
+  {
+   "begriff": "Fehlerspeicher",
+   "formen": [
+    "Fehlerspeicher",
+    "Fehlerspeichers"
+   ],
+   "erklaerung": "Speicher in einem Steuergerät, der erkannte Störungen als Fehlercodes festhält. Das Auslesen ist der erste Schritt zur Diagnose, ersetzt aber kein eigenes Messen.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Feingewinde",
+   "formen": [
+    "Feingewinde",
+    "Feingewindes"
+   ],
+   "erklaerung": "Gewinde mit kleinerer Steigung als ein Regelgewinde, z. B. M10x1,25. Es lockert sich durch Vibrationen schwerer und wird oft an Radschrauben und Fahrwerk genutzt.",
+   "lernfeld": "LF02"
+  },
+  {
+   "begriff": "Festigkeitsklasse",
+   "formen": [
+    "Festigkeitsklasse",
+    "Festigkeitsklassen"
+   ],
+   "erklaerung": "Zahlenangabe auf dem Schraubenkopf, z. B. 8.8 oder 10.9. Sie zeigt Zugfestigkeit und Streckgrenze an. Niemals eine Schraube durch eine schwächere Klasse ersetzen.",
+   "lernfeld": "LF02"
+  },
+  {
+   "begriff": "Flashen",
+   "formen": [
+    "Flashen",
+    "flashen"
+   ],
+   "erklaerung": "Aufspielen neuer Software auf ein Steuergerät über den Diagnosetester. Während des Vorgangs muss die Bordspannung nach Herstellervorgabe stabil gestützt werden.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "FlexRay",
+   "formen": [
+    "FlexRay"
+   ],
+   "erklaerung": "Besonders schnelles und ausfallsicheres Bussystem mit festem Zeitraster. Es wird vor allem bei sicherheitskritischen Fahrwerks- und Fahrdynamiksystemen eingesetzt.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Formiergas",
+   "formen": [
+    "Formiergas"
+   ],
+   "erklaerung": "Prüfgas aus Stickstoff und einem kleinen Anteil Wasserstoff für die Dichtheitsprüfung an leeren Klimaanlagen. Ein elektronischer Gasspürer findet damit selbst kleinste Lecks.",
+   "lernfeld": "LF09"
+  },
+  {
+   "begriff": "Frequenz",
+   "formen": [
+    "Frequenz",
+    "Frequenzen"
+   ],
+   "erklaerung": "Anzahl der Schwingungen oder Impulse pro Sekunde, gemessen in Hertz (Hz). Bei Raddrehzahlsensoren steigt die Frequenz proportional zur Geschwindigkeit des Rades.",
+   "lernfeld": "LF03"
+  },
+  {
+   "begriff": "Frontkamera",
+   "formen": [
+    "Frontkamera",
+    "Frontkameras"
+   ],
+   "erklaerung": "Umfeldkamera hinter der Windschutzscheibe für Spurhalteassistent, Verkehrszeichenerkennung und Notbremsassistent. Nach Scheibentausch nach Herstellervorgabe kalibrieren.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Garantie",
+   "formen": [
+    "Garantie",
+    "Garantien"
+   ],
+   "erklaerung": "Freiwillige Zusatzleistung eines Herstellers oder Händlers über die gesetzliche Gewährleistung hinaus. Umfang und Bedingungen legt der Garantiegeber selbst fest.",
+   "lernfeld": "BB"
+  },
+  {
+   "begriff": "Gateway",
+   "formen": [
+    "Gateway",
+    "Gateways"
+   ],
+   "erklaerung": "Zentrales Steuergerät, das verschiedene Bussysteme im Auto miteinander verbindet und Daten übersetzt. Es bildet zugleich die Schnittstelle für den Diagnosetester.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Generator",
+   "formen": [
+    "Generator",
+    "Generators",
+    "Lichtmaschine",
+    "Lichtmaschinen"
+   ],
+   "erklaerung": "Vom Motor über den Riemen angetriebener Stromerzeuger. Er versorgt bei laufendem Motor das Bordnetz mit elektrischer Energie und lädt die Starterbatterie auf.",
+   "lernfeld": "LF06"
+  },
+  {
+   "begriff": "Geschwindigkeitsindex",
+   "formen": [
+    "Geschwindigkeitsindex",
+    "Geschwindigkeitsindizes"
+   ],
+   "erklaerung": "Buchstabe am Ende der Reifenbezeichnung, z. B. V bei 205/55 R16 91V. Er gibt laut Tabelle die maximal zulässige Höchstgeschwindigkeit für diesen Reifen an.",
+   "lernfeld": "LF01"
+  },
+  {
+   "begriff": "Gesellenprüfung",
+   "formen": [
+    "Gesellenprüfung",
+    "Gesellenprüfungen"
+   ],
+   "erklaerung": "Abschlussprüfung im Handwerk in zwei Teilen (gestreckte Prüfung). Teil 1 findet vor Ende des 2. Ausbildungsjahres statt und zählt 35 %, Teil 2 am Ende zählt 65 %.",
+   "lernfeld": "BB"
+  },
+  {
+   "begriff": "Gewährleistung",
+   "formen": [
+    "Gewährleistung",
+    "Sachmängelhaftung"
+   ],
+   "erklaerung": "Gesetzliche Pflicht einer Werkstatt oder eines Händlers, für Mängel an einer Reparatur oder Ware einzustehen. Sie gilt unabhängig von einer freiwilligen Garantie.",
+   "lernfeld": "BB"
+  },
+  {
+   "begriff": "Gierrate",
+   "formen": [
+    "Gierrate",
+    "Gierratensensor",
+    "Gierratensensors"
+   ],
+   "erklaerung": "Drehgeschwindigkeit des Fahrzeugs um seine senkrechte Hochachse (Schleuderbewegung). Der Gierratensensor meldet sie dem ESP, damit es rechtzeitig gegensteuern kann.",
+   "lernfeld": "LF10"
+  },
+  {
+   "begriff": "Gleichlaufgelenk",
+   "formen": [
+    "Gleichlaufgelenk",
+    "Gleichlaufgelenke",
+    "Gleichlaufgelenks"
+   ],
+   "erklaerung": "Gelenk an der Antriebswelle, das Drehzahl und Drehmoment auch bei starkem Lenkeinschlag gleichmäßig überträgt. Verschleiß zeigt sich oft durch Knacken in Kurven.",
+   "lernfeld": "LF13"
+  },
+  {
+   "begriff": "Gleichrichter",
+   "formen": [
+    "Gleichrichter",
+    "Gleichrichters"
+   ],
+   "erklaerung": "Baugruppe aus Dioden im Generator. Er wandelt den erzeugten Drehstrom in Gleichstrom um, damit die Batterie geladen wird. Eine defekte Diode stört die Ladespannung.",
+   "lernfeld": "LF06"
+  },
+  {
+   "begriff": "Gurtkraftbegrenzer",
+   "formen": [
+    "Gurtkraftbegrenzer",
+    "Gurtkraftbegrenzers"
+   ],
+   "erklaerung": "Bauteil im Gurtsystem, das bei einem starken Aufprall ab einer bestimmten Belastung gezielt etwas Gurtband nachgibt. Das schützt den Brustkorb vor Verletzungen.",
+   "lernfeld": "LF09"
+  },
+  {
+   "begriff": "Gurtstraffer",
+   "formen": [
+    "Gurtstraffer",
+    "Gurtstraffers"
+   ],
+   "erklaerung": "Meist pyrotechnisches Bauteil, das den Sicherheitsgurt bei einem Unfall blitzschnell straff zieht. Es gelten dieselben strengen Sicherheitsregeln wie beim Airbag.",
+   "lernfeld": "LF09"
+  },
+  {
+   "begriff": "Hallgeber",
+   "formen": [
+    "Hallgeber",
+    "Hallgebers",
+    "Hallsensor",
+    "Hallsensoren"
+   ],
+   "erklaerung": "Aktiver Magnetfeldsensor mit eigener Spannungsversorgung. Er liefert ein sauberes Rechtecksignal schon ab fast 0 km/h, z. B. als Nockenwellen- oder Raddrehzahlsensor.",
+   "lernfeld": "LF08"
+  },
+  {
+   "begriff": "Hauptbremszylinder",
+   "formen": [
+    "Hauptbremszylinder",
+    "Hauptbremszylinders",
+    "HBZ"
+   ],
+   "erklaerung": "Hydraulischer Kolbenzylinder unter dem Bremsflüssigkeitsbehälter. Er wandelt die verstärkte Pedalkraft in Bremsdruck für die beiden getrennten Bremskreise um.",
+   "lernfeld": "LF05"
+  },
+  {
+   "begriff": "Hauptuntersuchung",
+   "formen": [
+    "Hauptuntersuchung",
+    "HU"
+   ],
+   "erklaerung": "Regelmäßige gesetzliche Prüfung eines Fahrzeugs auf Verkehrssicherheit und Umweltverträglichkeit durch eine anerkannte Prüforganisation. Sie beinhaltet auch die AU.",
+   "lernfeld": "LF12"
+  },
+  {
+   "begriff": "Hochvolt",
+   "formen": [
+    "Hochvolt",
+    "HV",
+    "Hochvoltsystem",
+    "Hochvoltsysteme"
+   ],
+   "erklaerung": "Elektrische Anlagen im Fahrzeug mit Gleichspannung über 60 V bis 1500 V oder Wechselspannung über 30 V bis 1000 V (orange Leitungen). Es besteht Lebensgefahr durch Stromschlag.",
+   "lernfeld": "LF06"
+  },
+  {
+   "begriff": "Hub",
+   "formen": [
+    "Hub",
+    "Kolbenhub",
+    "Kolbenhubs"
+   ],
+   "erklaerung": "Wegstrecke, die der Kolben im Zylinder zwischen oberem und unterem Totpunkt zurücklegt. Zusammen mit der Bohrung bestimmt der Hub den Hubraum eines Zylinders.",
+   "lernfeld": "LF04"
+  },
+  {
+   "begriff": "Hubraum",
+   "formen": [
+    "Hubraum",
+    "Hubraums",
+    "Einzelhubraum",
+    "Gesamthubraum"
+   ],
+   "erklaerung": "Rauminhalt, den ein Kolben (Einzelhubraum) oder alle Kolben zusammen (Gesamthubraum) zwischen UT und OT verdrängen. Angegeben meist in cm³ oder Litern.",
+   "lernfeld": "LF04"
+  },
+  {
+   "begriff": "HV-Fachkraft",
+   "formen": [
+    "HV-Fachkraft",
+    "HV-Fachkräfte",
+    "Fachkundige Person Hochvolt"
+   ],
+   "erklaerung": "Speziell geschulte Fachkraft mit nachgewiesener Hochvolt-Qualifikation. Nur sie darf Hochvoltsysteme freischalten und je nach Qualifikationsstufe daran arbeiten.",
+   "lernfeld": "LF06"
+  },
+  {
+   "begriff": "hygroskopisch",
+   "formen": [
+    "hygroskopisch",
+    "hygroskopische"
+   ],
+   "erklaerung": "Eigenschaft eines Stoffes, Wasser aus der Luft anzuziehen – besonders wichtig bei Bremsflüssigkeit. Durch aufgenommenes Wasser sinkt ihr Siedepunkt gefährlich ab.",
+   "lernfeld": "LF05"
+  },
+  {
+   "begriff": "Impulsrad",
+   "formen": [
+    "Impulsrad",
+    "Impulsräder",
+    "Impulsrads",
+    "Geberrad",
+    "Geberrads"
+   ],
+   "erklaerung": "Zahnrad oder Magnetring auf Kurbelwelle, Nockenwelle oder Radnabe. Ein Drehzahlsensor tastet es ab; fehlende oder verschmutzte Zähne stören das Signal sofort.",
+   "lernfeld": "LF08"
+  },
+  {
+   "begriff": "Induktivgeber",
+   "formen": [
+    "Induktivgeber",
+    "Induktivgebers",
+    "Induktivsensor",
+    "Induktivsensoren"
+   ],
+   "erklaerung": "Passiver Drehzahlsensor aus Magnet und Spule ohne eigene Stromversorgung. Er erzeugt beim Drehen eine sinusförmige Wechselspannung, die mit der Drehzahl größer wird.",
+   "lernfeld": "LF08"
+  },
+  {
+   "begriff": "JAV",
+   "formen": [
+    "JAV",
+    "Jugend- und Auszubildendenvertretung"
+   ],
+   "erklaerung": "Gewählte Vertretung für jugendliche Beschäftigte und Auszubildende im Betrieb. Sie arbeitet eng mit dem Betriebsrat zusammen und setzt sich für eine gute Ausbildung ein.",
+   "lernfeld": "BB"
+  },
+  {
+   "begriff": "Kalibrierung",
+   "formen": [
+    "Kalibrierung",
+    "Kalibrierungen",
+    "kalibrieren",
+    "kalibriert"
+   ],
+   "erklaerung": "Genaues Ausrichten und Einmessen von Sensoren wie Frontkamera oder Radar auf die Fahrzeugachse. Nötig z. B. nach Scheibentausch oder Achsvermessung nach Herstellervorgabe.",
+   "lernfeld": "LF11"
+  },
+  {
+   "begriff": "Kältemittel",
+   "formen": [
+    "Kältemittel",
+    "Kältemittels"
+   ],
+   "erklaerung": "Spezialstoff im Klimakreislauf (z. B. R1234yf), der im Verdampfer Wärme aus dem Innenraum aufnimmt und außen abgibt. Niemals mischen oder in die Umwelt ablassen.",
+   "lernfeld": "LF09"
+  },
+  {
+   "begriff": "Kälteprüfstrom",
+   "formen": [
+    "Kälteprüfstrom",
+    "Kälteprüfstroms",
+    "CCA"
+   ],
+   "erklaerung": "Hoher Strom in Ampere, den eine Starterbatterie bei Kälte (z. B. -18 °C) kurzzeitig liefern kann. Wichtig für die Startfähigkeit im Winter und beim Batterietest.",
+   "lernfeld": "LF06"
+  },
+  {
+   "begriff": "Katalysator",
+   "formen": [
+    "Katalysator",
+    "Katalysators",
+    "Kat"
+   ],
+   "erklaerung": "Bauteil in der Abgasanlage, das schädliche Abgase chemisch in weniger schädliche Stoffe umwandelt. Er arbeitet erst bei Betriebstemperatur und verträgt keine Zündaussetzer.",
+   "lernfeld": "LF08"
+  },
+  {
+   "begriff": "Keilrippenriemen",
+   "formen": [
+    "Keilrippenriemen",
+    "Keilrippenriemens"
+   ],
+   "erklaerung": "Flacher Gummiriemen mit Längsrippen, der Nebenaggregate wie Generator und Klimakompressor antreibt. Bei der Inspektion auf Risse, Ausfransungen und Spannung prüfen.",
+   "lernfeld": "LF07"
+  },
+  {
+   "begriff": "Klemme 15",
+   "formen": [
+    "Klemme 15",
+    "Kl. 15"
+   ],
+   "erklaerung": "Genormte Bezeichnung für geschaltetes Plus (Zündungsplus). Hier liegt erst 12 V Spannung an, wenn die Zündung eingeschaltet wird.",
+   "lernfeld": "LF03"
+  },
+  {
+   "begriff": "Klemme 30",
+   "formen": [
+    "Klemme 30",
+    "Kl. 30"
+   ],
+   "erklaerung": "Genormte Bezeichnung für Dauerplus direkt von der Batterie. Diese Leitung führt immer Batteriespannung, auch wenn die Zündung ausgeschaltet ist.",
+   "lernfeld": "LF03"
+  },
+  {
+   "begriff": "Klemme 31",
+   "formen": [
+    "Klemme 31",
+    "Kl. 31"
+   ],
+   "erklaerung": "Genormte Bezeichnung für die Masseleitung (Batterie-Minus bzw. Fahrzeugkarosserie). Sie schließt den Stromkreis zurück zur Batterie.",
+   "lernfeld": "LF03"
+  },
+  {
+   "begriff": "Klemme 50",
+   "formen": [
+    "Klemme 50",
+    "Kl. 50"
+   ],
+   "erklaerung": "Genormte Bezeichnung für die Steuerleitung zum Starter (Anlasser). Sie führt nur dann Spannung, wenn der Zündschlüssel auf Starten steht bzw. der Startknopf aktiv ist.",
+   "lernfeld": "LF06"
+  },
+  {
+   "begriff": "Klemme 61",
+   "formen": [
+    "Klemme 61",
+    "Kl. 61"
+   ],
+   "erklaerung": "Genormte Bezeichnung für den Anschluss der Ladekontrollleuchte am Generator (oft auch D+). Lädt der Generator korrekt, erlischt die rote Batterielampe im Tacho.",
+   "lernfeld": "LF06"
+  },
+  {
+   "begriff": "Klemme 85",
+   "formen": [
+    "Klemme 85",
+    "Kl. 85"
+   ],
+   "erklaerung": "Genormter Anschluss für den Ausgang der Magnetspule im Arbeitsstromrelais (meist Steuer-Masse). Zusammen mit Klemme 86 bildet sie den Steuerstromkreis.",
+   "lernfeld": "LF03"
+  },
+  {
+   "begriff": "Klemme 86",
+   "formen": [
+    "Klemme 86",
+    "Kl. 86"
+   ],
+   "erklaerung": "Genormter Anschluss für den Eingang der Magnetspule im Arbeitsstromrelais (meist Steuer-Plus). Liegt Spannung an, zieht das Relais an und schließt den Arbeitskontakt.",
+   "lernfeld": "LF03"
+  },
+  {
+   "begriff": "Klemme 87",
+   "formen": [
+    "Klemme 87",
+    "Kl. 87"
+   ],
+   "erklaerung": "Genormter Ausgang des Arbeitskontakts am Schließer-Relais zum Verbraucher. Zieht das Relais an, wird Klemme 30 über den Kontakt mit Klemme 87 verbunden.",
+   "lernfeld": "LF03"
+  },
+  {
+   "begriff": "Kolbenringe",
+   "formen": [
+    "Kolbenringe",
+    "Kolbenring",
+    "Kolbenringen"
+   ],
+   "erklaerung": "Metallringe in Nuten am Kolben (Verdichtungs- und Ölabstreifringe). Sie dichten den Brennraum ab, leiten Wärme ab und streifen Öl von der Zylinderwand ab.",
+   "lernfeld": "LF13"
+  },
+  {
+   "begriff": "Kompression",
+   "formen": [
+    "Kompression",
+    "Kompressionsdruck",
+    "Kompressionsdrucks"
+   ],
+   "erklaerung": "Maximaler Verdichtungsdruck, den ein Zylinder beim Durchdrehen mit dem Anlasser aufbaut. Zu niedrige Werte zeigen Undichtigkeiten an Ventilen, Kolbenringen oder Dichtung.",
+   "lernfeld": "LF13"
+  },
+  {
+   "begriff": "Kompressor",
+   "formen": [
+    "Kompressor",
+    "Kompressors",
+    "Klimakompressor",
+    "Klimakompressors"
+   ],
+   "erklaerung": "Pumpe der Klimaanlage, die gasförmiges Kältemittel ansaugt und stark verdichtet. Er darf niemals flüssiges Kältemittel ansaugen, sonst droht ein Totalschaden.",
+   "lernfeld": "LF09"
+  },
+  {
+   "begriff": "Kondensator",
+   "formen": [
+    "Kondensator",
+    "Kondensators"
+   ],
+   "erklaerung": "In der Klimaanlage der Wärmetauscher vorn im Fahrtwind, der heißes Gas verflüssigt. In der Elektrik ein Bauteil, das kurzzeitig elektrische Energie speichert.",
+   "lernfeld": "LF09"
+  },
+  {
+   "begriff": "Kostenvoranschlag",
+   "formen": [
+    "Kostenvoranschlag",
+    "Kostenvoranschlags",
+    "Kostenvoranschläge"
+   ],
+   "erklaerung": "Schriftliche Übersicht über die voraussichtlichen Kosten einer Reparatur. Wird er deutlich überschritten, muss die Werkstatt den Kunden vorab informieren.",
+   "lernfeld": "BB"
+  },
+  {
+   "begriff": "Kupplung",
+   "formen": [
+    "Kupplung",
+    "Kupplungen"
+   ],
+   "erklaerung": "Bauteil zwischen Motor und Schaltgetriebe, das den Kraftfluss zum Anfahren und Schalten sanft trennt und verbindet. Bei Verschleiß rutscht sie beim Beschleunigen durch.",
+   "lernfeld": "LF07"
+  },
+  {
+   "begriff": "Kurbelwellensensor",
+   "formen": [
+    "Kurbelwellensensor",
+    "Kurbelwellensensors",
+    "Kurbelwellengeber",
+    "Kurbelwellengebers"
+   ],
+   "erklaerung": "Sensor, der Drehzahl und exakte Stellung der Kurbelwelle über ein Impulsrad erfasst. Fällt er aus, springt der Motor meist gar nicht mehr an.",
+   "lernfeld": "LF08"
+  },
+  {
+   "begriff": "Kurzschluss",
+   "formen": [
+    "Kurzschluss",
+    "Kurzschlusses",
+    "Kurzschlüsse"
+   ],
+   "erklaerung": "Ungewollte direkte Verbindung zwischen Plusleitung und Masse mit extrem geringem Widerstand. Der Strom steigt schlagartig an – die Sicherung muss dann sofort auslösen.",
+   "lernfeld": "LF03"
+  }
+ ]
+}

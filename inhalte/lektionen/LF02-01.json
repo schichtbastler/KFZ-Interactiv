@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Ein falsch abgelesenes Maß ist schlimmer als keins: Du verlässt dich darauf."
         }
-      ]
+      ],
+      "einfach": "In der Werkstatt entscheidet oft ein winziger **Zehntelmillimeter** über gut oder kaputt.\nMit dem Messschieber misst du Außen-, Innen- und Tiefenmaße auf 0,1 mm genau.\nDafür musst du die Skala sicher ablesen können.\nEin falsch abgelesenes Maß ist gefährlich, weil du dich darauf verlässt."
     },
     {
       "titel": "Die Teile des Messschiebers",
@@ -59,7 +60,8 @@
           "typ": "sicherheit",
           "text": "Messschnäbel sind scharf. Nie an drehenden Teilen messen und den Messschieber nicht als Anreißwerkzeug oder Hebel missbrauchen – sonst misst er falsch."
         }
-      ]
+      ],
+      "einfach": "Ein **Messschieber** hat sechs wichtige Teile.\nGroße Messschnäbel messen außen, kleine Kreuzschnäbel messen innen, die Stange hinten misst Tiefen.\nAuf der Hauptskala liest du ganze Millimeter ab. Auf dem Nonius (kleine Schiebeskala) stehen die Zehntel.\nDie Feststellschraube hält dein Maß sicher fest.\nSicherheit: Die Schnäbel sind scharf. Miss nie an drehenden Teilen und nutze das Werkzeug nie zum Kratzen oder Hebeln."
     },
     {
       "titel": "So liest du ab",
@@ -70,7 +72,7 @@
           "schritte": [
             "**Ganze Millimeter:** Schau, wo der **0-Strich des Nonius** auf der Hauptskala steht. Lies den Millimeterstrich **links** davon ab – z. B. 23 mm.",
             "**Zehntel:** Suche den Nonius-Strich, der sich **genau mit einem Strich der Hauptskala deckt** – z. B. Strich 7.",
-            "**Zusammensetzen:** 23 mm + 0,7 mm = **23,7 mm**."
+            "**Zusammensetzen:** {{23 mm + 0,7 mm = 23,7 mm}}."
           ]
         },
         {
@@ -103,7 +105,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Du liest den Messschieber in drei einfachen Schritten ab:\n1. Schau, wo die 0 vom **Nonius** steht. Lies die ganzen Millimeter links davon ab (Beispiel: 23 mm).\n2. Suche den Nonius-Strich, der genau auf einem Strich der Hauptskala liegt (Beispiel: Strich 7).\n3. Zähle beide zusammen: {{23 mm + 0,7 mm = 23,7 mm}}.\nÜbe das direkt im Simulator. Es gibt auch feinere Skalen mit 0,05 mm oder 0,02 mm – die funktionieren genau gleich."
     },
     {
       "titel": "Üben: 5 Ablesungen",
@@ -119,7 +122,8 @@
             "modus": "ueben"
           }
         }
-      ]
+      ],
+      "einfach": "Jetzt testest du dein Wissen ohne Hilfe.\nSchau bei jeder der 5 **Übungen** genau in die Lupe.\nLies erst die ganzen Millimeter ab und dann die Zehntel. Tippe das Maß mit Komma oder Punkt ein."
     },
     {
       "titel": "Das Wichtigste",
@@ -151,7 +155,8 @@
       ],
       "richtig": 0,
       "erklaerung": "Ganze Millimeter links vom Nullstrich: 41. Zehntel vom deckungsgleichen Strich: 3. Zusammen 41,3 mm.",
-      "seite": 2
+      "seite": 2,
+      "tipp": "Lies zuerst die ganzen Millimeter direkt links vom Nullstrich ab und hänge dann die Zehntel vom deckungsgleichen Strich an."
     },
     {
       "id": "LF02-01-F2",
@@ -164,7 +169,8 @@
       ],
       "richtig": 0,
       "erklaerung": "Die kleinen Kreuzschnäbel oben sind für Innenmaße gemacht. Die Tiefenmaßstange misst Tiefen, die großen Schnäbel Außenmaße.",
-      "seite": 1
+      "seite": 1,
+      "tipp": "Schau dir im Kopf die drei Messbereiche am Messschieber an: Die kleinen, schmalen Schnäbel oben passen in Löcher hinein."
     },
     {
       "id": "LF02-01-F3",
@@ -177,7 +183,8 @@
       ],
       "richtig": 0,
       "erklaerung": "Schmutz oder ein verbogener Schnabel verfälschen jede Messung. Deshalb vorher Nullstellung und Sauberkeit prüfen.",
-      "seite": 4
+      "seite": 4,
+      "tipp": "Bevor du losmisst, musst du sicher sein, dass kein Schmutz dazwischenhängt und die Skala am Anfang genau stimmt."
     }
   ]
 }

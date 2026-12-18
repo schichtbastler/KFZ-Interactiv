@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Prüfen heißt: jede Leuchte einschalten und **anschauen** – auch die, die man vom Fahrersitz nicht sieht."
         }
-      ]
+      ],
+      "einfach": "Gutes **Licht** schützt dich und andere im Straßenverkehr.\nSteht ein Scheinwerfer zu hoch, blendet er den Gegenverkehr. Steht er zu tief, siehst du nachts zu wenig.\nDeshalb prüfst du bei jeder Inspektion und vor der Hauptuntersuchung alle Lampen und ihre Einstellung.\nSchalte wirklich jede einzelne Leuchte ein und schaue sie von außen genau an."
     },
     {
       "titel": "Rundgang Beleuchtung",
@@ -55,7 +56,8 @@
           "typ": "sicherheit",
           "text": "**Xenon-Scheinwerfer** arbeiten beim Zünden mit sehr hohen Spannungen (über 20 kV). Arbeiten daran nur bei ausgeschaltetem Licht und nach Herstellervorgabe. LED-Scheinwerfer sind meist nur als Einheit tauschbar."
         }
-      ]
+      ],
+      "einfach": "Beim **Rundgang** prüfst du alle Lichter vorn, hinten und im Tacho.\nPrüfe auch die Gläser auf Risse, Wasser oder matte Stellen.\nBlinkt ein Blinker doppelt so schnell, ist auf dieser Seite meist eine Lampe kaputt.\nAchtung Sicherheit bei Xenon-Scheinwerfern: Beim Zünden entstehen über 20 kV Spannung! Arbeite daran nur bei ausgeschaltetem Licht und nach Herstellervorgabe.\nDefekte LED-Scheinwerfer werden meistens komplett getauscht."
     },
     {
       "titel": "Vorbereitung zum Einstellen",
@@ -75,7 +77,8 @@
           "typ": "merksatz",
           "text": "Die Vorbereitung ist die halbe Einstellung. Falscher Reifendruck oder schräger Boden verfälschen das Ergebnis."
         }
-      ]
+      ],
+      "einfach": "Vor dem **Einstellen** bereitest du das Auto genau vor:\n1. Stelle das Fahrzeug auf einen ganz ebenen Prüfplatz.\n2. Prüfe und korrigiere den Reifendruck an allen Rädern.\n3. Belaste den Fahrersitz nach Vorgabe (etwa 75 kg).\n4. Drehe die Leuchtweitenregulierung auf Stellung 0.\n5. Richte das Einstellgerät sauber zum Fahrzeug aus. Sonst stimmt deine Messung nicht."
     },
     {
       "titel": "Die Hell-Dunkel-Grenze",
@@ -95,16 +98,37 @@
         },
         {
           "typ": "formel",
-          "formel": "Absenkung = Entfernung × Neigung",
-          "legende": [
-            "Beispiel: 10 m × 1,2 % = 12 cm"
-          ]
+          "titel": "Scheinwerfer-Absenkung",
+          "formel": "h_Abs = e · q",
+          "umstellungen": [
+            "q = h_Abs / e",
+            "e = h_Abs / q"
+          ],
+          "groessen": [
+            {
+              "zeichen": "h_Abs",
+              "bedeutung": "Absenkung der Hell-Dunkel-Grenze",
+              "einheit": "m, cm"
+            },
+            {
+              "zeichen": "e",
+              "bedeutung": "Entfernung zum Scheinwerfer",
+              "einheit": "m"
+            },
+            {
+              "zeichen": "q",
+              "bedeutung": "Neigungsmaß (z. B. 1,2 % = 0,012)",
+              "einheit": "%"
+            }
+          ],
+          "hinweis": "Beispiel: {{h_Abs = 10 m · 1,2 % = 0,12 m = 12 cm}}"
         },
         {
           "typ": "merksatz",
           "text": "Am Einstellgerät die Neigung einstellen, dann den Scheinwerfer so justieren, dass der waagerechte Teil der Hell-Dunkel-Grenze auf der Markierung liegt."
         }
-      ]
+      ],
+      "einfach": "Beim Abblendlicht siehst du eine klare **Hell-Dunkel-Grenze**.\nLinks liegt sie waagerecht, rechts steigt sie an. So leuchtet das Licht den Rand gut aus, ohne zu blenden.\nDie Neigung steht auf dem Scheinwerfer, zum Beispiel 1,0 %.\nDu rechnest die Absenkung mit {{h_Abs = e · q}}. Bei 1,0 % liegt das Licht auf 10 m genau 10 cm tiefer.\nStelle den Wert am Gerät ein und bringe die waagerechte Linie auf die Markierung."
     },
     {
       "titel": "Fehlersuche Beleuchtung",
@@ -148,7 +172,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Fällt eine Lampe aus, suchst du den **Fehler** in fester Reihenfolge:\n1. Prüfe zuerst die Glühlampe selbst.\n2. Miss unter Last am Stecker die Spannung und den Spannungsfall.\n3. Prüfe Sicherung und Relais mithilfe des Schaltplans.\n4. Lies bei modernen Autos den Fehlerspeicher des Steuergeräts aus.\nMeldet das Auto „Lampe defekt“, obwohl sie brennt? Oft fließt zu wenig Strom durch Rost am Stecker oder falsche, unzulässige LED-Lampen."
     },
     {
       "titel": "Das Wichtigste",
@@ -180,7 +205,8 @@
       "richtig": 0,
       "erklaerung": "Falscher Reifendruck oder ein schräger Boden verändern die Neigung des Fahrzeugs und damit die Einstellung.",
       "seite": 2,
-      "id": "LF01-01-F1"
+      "id": "LF01-01-F1",
+      "tipp": "Überlege, was die Höhe und Neigung des ganzen Fahrzeugs beeinflusst, sodass der Lichtkegel höher oder tiefer strahlt."
     },
     {
       "frage": "Auf dem Scheinwerfer steht „1,2 %“. Wie tief liegt die Hell-Dunkel-Grenze auf 10 m Entfernung unter der Scheinwerfermitte?",
@@ -191,9 +217,10 @@
         "12 mm"
       ],
       "richtig": 0,
-      "erklaerung": "Absenkung = 10 m × 1,2 % = 0,12 m = 12 cm.",
+      "erklaerung": "{{h_Abs = 10 m · 1,2 % = 0,12 m = 12 cm}}.",
       "seite": 3,
-      "id": "LF01-01-F2"
+      "id": "LF01-01-F2",
+      "tipp": "Nutze {{h_Abs = e · q}}. Rechne 10 m mal 1,2 % (also 0,012) und wandle das Ergebnis aus Metern sauber in Zentimeter um."
     },
     {
       "frage": "In welcher Stellung muss die Leuchtweitenregulierung beim Einstellen stehen?",
@@ -206,7 +233,8 @@
       "richtig": 0,
       "erklaerung": "Stellung 0 ist die Grundstellung für das unbeladene Fahrzeug. Nur so stimmt die Grundeinstellung.",
       "seite": 2,
-      "id": "LF01-01-F3"
+      "id": "LF01-01-F3",
+      "tipp": "Du stellst den Scheinwerfer für das normale, unbeladene Fahrzeug ein. Welche Zahl am Rädchen steht für die Grundstellung?"
     },
     {
       "frage": "Der Blinker links blinkt plötzlich doppelt so schnell. Was ist die wahrscheinlichste Ursache?",
@@ -219,7 +247,8 @@
       "richtig": 0,
       "erklaerung": "Die Blinkfrequenz verdoppelt sich als Warnung, wenn auf einer Seite eine Leuchte ausfällt.",
       "seite": 1,
-      "id": "LF01-01-F4"
+      "id": "LF01-01-F4",
+      "tipp": "Das schnelle Blinken ist eine gewollte Warnung für den Fahrer: Auf derselben Seite fließt weniger Strom als normal. Warum?"
     },
     {
       "frage": "Warum ist bei Xenon-Scheinwerfern besondere Vorsicht nötig?",
@@ -232,7 +261,8 @@
       "richtig": 0,
       "erklaerung": "Das Zündgerät erzeugt zum Zünden Spannungen von über 20 kV. Daran nur bei ausgeschaltetem Licht und nach Herstellervorgabe arbeiten.",
       "seite": 1,
-      "id": "LF01-01-F5"
+      "id": "LF01-01-F5",
+      "tipp": "In Xenon-Lampen springt beim Einschalten ein Lichtbogen über. Was braucht das Vorschaltgerät kurzzeitig dafür?"
     }
   ]
 }

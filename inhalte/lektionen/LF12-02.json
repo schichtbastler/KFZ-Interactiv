@@ -34,7 +34,8 @@
           "typ": "sicherheit",
           "text": "Abgase enthalten giftiges Kohlenmonoxid (CO). Motor in der Halle nur mit angeschlossener **Abgasabsaugung** laufen lassen."
         }
-      ]
+      ],
+      "einfach": "Die **Abgasuntersuchung** (AU) gehört fest zur Hauptuntersuchung. Sie prüft, ob die Abgasreinigung sauber arbeitet.\nDurchführen dürfen sie die Prüforganisation oder eine anerkannte Werkstatt (höchstens 1 Monat vor der HU).\nZur AU gehören heute immer zwei Dinge: das Auslesen per OBD und die Messung mit der Sonde am Endrohr.\nSicherheit: Abgas enthält giftiges Kohlenmonoxid (CO). Lass Motoren in der Halle nur mit Abgasabsaugung laufen!"
     },
     {
       "titel": "Ablauf beim Ottomotor",
@@ -68,7 +69,8 @@
           "typ": "merksatz",
           "text": "Falschluft vor der Lambdasonde verfälscht die Regelung und die Messung. Undichte Abgasanlage zuerst beheben."
         }
-      ]
+      ],
+      "einfach": "So läuft die AU beim **Ottomotor** mit Katalysator ab:\n1. Fahrzeugdaten laden und Sichtprüfung machen (Auspuff dicht, Kat da, Motorkontrollleuchte geht).\n2. Motor auf Betriebstemperatur bringen und Messfühler anschließen.\n3. Per OBD Fehlerspeicher und Bereitschaftscodes (Readiness) prüfen.\n4. Am Endrohr CO und Lambda (Luftverhältnis, muss sehr nah bei 1 liegen) messen und mit Sollwerten vergleichen.\nWichtig: Eine undichte Abgasanlage saugt Falschluft an und verfälscht die Messung – immer zuerst reparieren."
     },
     {
       "titel": "Ablauf beim Dieselmotor",
@@ -98,7 +100,8 @@
           "typ": "merksatz",
           "text": "Diesel ab Euro 6: Partikel werden gezählt. Ein defekter Partikelfilter fällt durch."
         }
-      ]
+      ],
+      "einfach": "Beim **Dieselmotor** gibt es zwei verschiedene Messverfahren:\nBei älteren Dieseln wird im Leerlauf kurz Vollgas gegeben (freie Beschleunigung) und die Rauchtrübung gemessen.\nSeit Juli 2023 wird bei Dieseln ab Euro 6 im Leerlauf die Partikelanzahl gezählt (Grenzwert 250 000 pro cm³).\nSo fallen selbst kleine Risse im Partikelfilter sofort auf.\nSicherheit: Prüfe vor der freien Beschleunigung Ölstand, Zahnriemen-Intervall und Motorgeräusche – im Zweifel den Meister fragen!"
     },
     {
       "titel": "Durchgefallen – woran liegt's?",
@@ -142,7 +145,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Fällt ein Auto durch die **AU**, steckt meist einer dieser Fehler dahinter:\nEine alte, träge Lambdasonde, ein gealterter Katalysator, Zündaussetzer oder ein Loch im Auspuff (Falschluft).\nBei modernen Dieseln zeigt ein zu hoher Partikelwert oft einen gerissenen Partikelfilter an.\nAuch Fehler im Speicher oder fehlende Bereitschaftscodes (Readiness) verhindern das Bestehen.\nWichtig: Fehler kurz vor der AU löschen hilft nicht! Dadurch verschwinden die Readiness-Codes und müssen erst wieder neu erfahren werden."
     },
     {
       "titel": "Das Wichtigste",
@@ -174,7 +178,8 @@
       "richtig": 0,
       "erklaerung": "Der geregelte Katalysator arbeitet nur bei λ ≈ 1 optimal.",
       "seite": 1,
-      "id": "LF12-02-F1"
+      "id": "LF12-02-F1",
+      "tipp": "Der Dreiwegekatalysator braucht ein exakt ausgewogenes Luft-Kraftstoff-Verhältnis. Welches bekannte Verhältnis soll ganz nah bei 1 liegen?"
     },
     {
       "frage": "Was wird seit Juli 2023 bei Dieselfahrzeugen ab Euro 6 bei der AU gemessen?",
@@ -187,7 +192,8 @@
       "richtig": 0,
       "erklaerung": "Für Euro-6-Diesel wird die Partikelanzahl gezählt, Grenzwert 250 000 Partikel pro cm³.",
       "seite": 2,
-      "id": "LF12-02-F2"
+      "id": "LF12-02-F2",
+      "tipp": "Seit 2023 wird bei modernen Dieselfahrzeugen ganz genau geprüft, ob der Partikelfilter noch dicht ist und Ruß zurückhält."
     },
     {
       "frage": "Ein Kollege löscht kurz vor der AU den Fehlerspeicher. Warum ist das keine gute Idee?",
@@ -200,7 +206,8 @@
       "richtig": 0,
       "erklaerung": "Nach dem Löschen müssen die Überwachungstests erst wieder durchlaufen. Und der Fehler selbst ist ja nicht behoben.",
       "seite": 3,
-      "id": "LF12-02-F3"
+      "id": "LF12-02-F3",
+      "tipp": "Nach dem Löschen setzt das Steuergerät seine internen Selbsttests zurück. Das AU-Gerät erkennt sofort, dass diese Prüfungen fehlen."
     },
     {
       "frage": "Warum muss bei der AU in der Halle die Abgasabsaugung angeschlossen sein?",
@@ -213,7 +220,8 @@
       "richtig": 0,
       "erklaerung": "CO ist farb- und geruchlos und schon in geringer Menge gefährlich.",
       "seite": 0,
-      "id": "LF12-02-F4"
+      "id": "LF12-02-F4",
+      "tipp": "In Abgasen steckt ein unsichtbares, geruchloses Giftgas, das in geschlossenen Hallen lebensgefährlich ist."
     }
   ]
 }

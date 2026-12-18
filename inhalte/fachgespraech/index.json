@@ -1,0 +1,9 @@
+{
+ "version": "0.14",
+ "teile": [
+  "fachgespraech-teil1.json",
+  "fachgespraech-teil2.json",
+  "fachgespraech-teil3.json",
+  "fachgespraech-teil4.json"
+ ]
+}

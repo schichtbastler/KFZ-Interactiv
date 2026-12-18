@@ -1,0 +1,1418 @@
+{
+ "szenarien": [
+  {
+   "id": "FG-01",
+   "titel": "Bremsleuchte links ohne Funktion",
+   "lernfeld": "LF03",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Die linke Bremsleuchte geht gar nicht mehr, eine neue Glühlampe habe ich schon probiert.“ Kompaktwagen, Benziner, 9 Jahre alt. Auftrag: Ursache suchen, Fehler beheben und Messwerte dokumentieren.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Die neue Lampe leuchtet nicht, rechts und die dritte Bremsleuchte gehen aber. Wie gehst du jetzt systematisch vor?",
+     "stichworte": [
+      {
+       "text": "Sichtprüfung an Fassung, Stecker und Lampe",
+       "woerter": [
+        "sicht",
+        "fassung",
+        "steck",
+        "lamp"
+       ]
+      },
+      {
+       "text": "Schaltplan lesen, linke Seite abgrenzen",
+       "woerter": [
+        "schaltplan",
+        "stromlauf",
+        "links",
+        "gemeinsam"
+       ]
+      },
+      {
+       "text": "Spannung unter Last am Stecker messen",
+       "woerter": [
+        "spannung",
+        "last",
+        "multimeter"
+       ]
+      },
+      {
+       "text": "Masseverbindung und Sicherung prüfen",
+       "woerter": [
+        "masse",
+        "sicherung"
+       ]
+      }
+     ],
+     "musterantwort": "Weil rechts und die dritte Bremsleuchte gehen, sind Schalter und gemeinsame Sicherung in Ordnung. Ich schaue zuerst in den Schaltplan, was nur links versorgt. Dann prüfe ich Fassung und Stecker auf Korrosion und messe bei getretenem Bremspedal die Spannung direkt am linken Stecker.",
+     "nachfrage": "Warum kannst du den Bremslichtschalter direkt ausschließen?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Die Lampe glimmt jetzt nur schwach. Du misst unter Last 2,8 V Spannungsfall auf der Masseseite. Was bedeutet das?",
+     "stichworte": [
+      {
+       "text": "Wert viel zu hoch (Übergangswiderstand)",
+       "woerter": [
+        "übergang",
+        "widerstand",
+        "fehler"
+       ]
+      },
+      {
+       "text": "Ursache: Korrosion, Rost oder lockerer Massepunkt",
+       "woerter": [
+        "rost",
+        "korros",
+        "locker",
+        "massepunkt"
+       ]
+      },
+      {
+       "text": "Spannung fehlt an der Lampe (Reihenschaltung)",
+       "woerter": [
+        "fehlt",
+        "lampe",
+        "reihe",
+        "teil"
+       ]
+      },
+      {
+       "text": "Teilstrecke weiter eingrenzen",
+       "woerter": [
+        "eingrenz",
+        "stück",
+        "steck",
+        "kabel"
+       ]
+      }
+     ],
+     "musterantwort": "Über einer guten Masseleitung dürfen nur wenige Hundertstel bis Zehntel Volt abfallen. **2,8 V** sind viel zu viel und zeigen einen **Übergangswiderstand**, zum Beispiel durch Rost am Massepunkt oder am Stecker. Diese Spannung fehlt der Lampe, deshalb leuchtet sie nur schwach.",
+     "nachfrage": "Wie grenzt du ein, ob es der Stecker oder der Massepunkt an der Karosserie ist?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum misst du den Spannungsfall unbedingt unter Last und nicht einfach mit dem Ohmmeter bei abgezogenem Stecker?",
+     "stichworte": [
+      {
+       "text": "Ohne Strom kein Spannungsfall ({{U = R · I}})",
+       "woerter": [
+        "last",
+        "u = r",
+        "null"
+       ]
+      },
+      {
+       "text": "Ohmmeter nutzt nur winzigen Prüfstrom",
+       "woerter": [
+        "ohm",
+        "klein",
+        "winzig",
+        "prüfstrom"
+       ]
+      },
+      {
+       "text": "Korrosion fällt oft erst bei Betriebsstrom auf",
+       "woerter": [
+        "korros",
+        "kontakt",
+        "betrieb",
+        "ampere"
+       ]
+      }
+     ],
+     "musterantwort": "Nach {{U = R · I}} fällt ohne Strom gar keine Spannung ab. Am abgezogenen Stecker messe ich oft volle Bordspannung, obwohl der Kontakt vergammelt ist. Das Ohmmeter schickt nur winzigen Strom – ein schlechter Kontakt zeigt sich erst richtig unter Last.",
+     "nachfrage": "Was passiert mit der Helligkeit der Lampe, wenn fast 3 V verloren gehen?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf achtest du bei Arbeitssicherheit und Werkzeug, wenn du am Stromkreis misst und den Massepunkt instand setzt?",
+     "stichworte": [
+      {
+       "text": "Schmuck und Uhren ablegen (Kurzschlussgefahr)",
+       "woerter": [
+        "schmuck",
+        "uhr",
+        "ring",
+        "kurzschluss"
+       ]
+      },
+      {
+       "text": "Richtige Multimeter-Buchse (V/Ω, nicht A)",
+       "woerter": [
+        "buchse",
+        "v/ω",
+        "volt",
+        "multimeter"
+       ]
+      },
+      {
+       "text": "Steckerkontakte nicht aufbiegen",
+       "woerter": [
+        "kontakt",
+        "aufbieg",
+        "pin",
+        "prüfspitz"
+       ]
+      },
+      {
+       "text": "Vor Arbeiten ggf. Batterie abklemmen (erst Minus)",
+       "woerter": [
+        "batterie",
+        "abklemm",
+        "minus"
+       ]
+      }
+     ],
+     "musterantwort": "Ich lege Ringe und Uhren ab, damit kein Kurzschluss entsteht. Am Multimeter prüfe ich, dass die rote Leitung in **V/Ω** steckt und nicht in der A-Buchse. Beim Messen biege ich keine Steckerkontakte auf, und vor dem Lösen von Leitungen klemme ich bei Bedarf erst den Minuspol ab.",
+     "nachfrage": "Warum darfst du die Prüfspitze nicht einfach vorn in den Kontakt drücken?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Warum nutzt das Auto überhaupt die Karosserie als Masse (Klemme 31) statt einzelner Rückleitungen?",
+     "stichworte": [
+      {
+       "text": "Spart Kupferkabel, Gewicht und Kosten",
+       "woerter": [
+        "kabel",
+        "kupfer",
+        "gewicht",
+        "kost",
+        "spar"
+       ]
+      },
+      {
+       "text": "Karosserie ist mit Batterie-Minus verbunden",
+       "woerter": [
+        "minus",
+        "karosserie",
+        "rückleit",
+        "31"
+       ]
+      },
+      {
+       "text": "Nachteil: Rost an Schraub- und Massepunkten",
+       "woerter": [
+        "rost",
+        "korros",
+        "schraub",
+        "massepunkt"
+       ]
+      }
+     ],
+     "musterantwort": "Die Metallkarosserie ist überall und mit Batterie-Minus verbunden. So spart man hunderte Rückleitungen, also viel Kupfer, Gewicht und Kosten. Der Nachteil ist, dass Massepunkte durch Feuchtigkeit und Rost oft Probleme machen.",
+     "nachfrage": "Wie schützt du den gereinigten Massepunkt nach der Reparatur?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde holt das Auto ab und fragt, warum der Lampenwechsel allein nicht gereicht hat. Wie erklärst du es ihm?",
+     "stichworte": [
+      {
+       "text": "Einfache Alltagssprache ohne Fachjargon",
+       "woerter": [
+        "rost",
+        "verbindung",
+        "einfach"
+       ]
+      },
+      {
+       "text": "Ursache verständlich nennen (verrosteter Kontakt)",
+       "woerter": [
+        "ursach",
+        "kontakt",
+        "stecker",
+        "masse"
+       ]
+      },
+      {
+       "text": "Reparatur und Abschlussprüfung kurz erklären",
+       "woerter": [
+        "reinig",
+        "geprüft",
+        "leucht",
+        "wieder"
+       ]
+      }
+     ],
+     "musterantwort": "Ich sage ihm einfach: „Ihre neue Lampe war gut, aber die Metallverbindung für den Rückstrom war stark verrostet. Dadurch kam nicht genug Strom an der Lampe an. Wir haben die Verbindung blank gemacht, gegen Rost geschützt und alles unter Last nachgemessen.“",
+     "nachfrage": "Was gehört zusätzlich in deine Dokumentation auf dem Auftrag?"
+    }
+   ],
+   "merksatz": "Spannungsfall immer unter Last messen – nach der Reparatur erneut messen und den Wert dokumentieren."
+  },
+  {
+   "id": "FG-02",
+   "titel": "Sicherung Signalhorn brennt sofort durch",
+   "lernfeld": "LF03",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Die Hupe geht nicht. Ich habe schon zweimal eine neue 15-A-Sicherung eingesetzt, die knallt beim Hupen sofort wieder durch.“ Kleinwagen, 7 Jahre alt. Auftrag: Ursache suchen und beheben.",
+   "fragen": [
+    {
+     "art": "wissen",
+     "frage": "Welche Aufgabe hat die Sicherung im Stromkreis des Signalhorns eigentlich?",
+     "stichworte": [
+      {
+       "text": "Schützt die Leitung vor Überhitzung und Brand",
+       "woerter": [
+        "leitung",
+        "kabel",
+        "überhitz",
+        "brand"
+       ]
+      },
+      {
+       "text": "Schmilzt als Sollbruchstelle bei zu hohem Strom",
+       "woerter": [
+        "schmilz",
+        "sollbruch",
+        "trenn",
+        "überstrom"
+       ]
+      },
+      {
+       "text": "Auf Leitungsquerschnitt abgestimmt",
+       "woerter": [
+        "querschnitt",
+        "nennstrom",
+        "abgestimmt"
+       ]
+      }
+     ],
+     "musterantwort": "Die Sicherung ist eine gewollte Sollbruchstelle und schützt in erster Linie die **Leitung** vor Überhitzung und Kabelbrand. Ihr Nennwert passt genau zum Leitungsquerschnitt. Sie schützt also nicht das Signalhorn selbst.",
+     "nachfrage": "Welche Farbe hat eine genormte 15-A-Flachstecksicherung?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Der Kunde schlägt vor, einfach eine 25-A-Sicherung einzusetzen, damit sie hält. Was antwortest du ihm und warum?",
+     "stichworte": [
+      {
+       "text": "Klares Nein, immer gleichen Nennstrom verwenden",
+       "woerter": [
+        "nein",
+        "gleich",
+        "15",
+        "nennstrom"
+       ]
+      },
+      {
+       "text": "Leitung wird sonst zu heiß (Kabelbrandgefahr)",
+       "woerter": [
+        "brand",
+        "heiß",
+        "glüh",
+        "leitung"
+       ]
+      },
+      {
+       "text": "Sicherung ist nur Hinweis, Ursache muss weg",
+       "woerter": [
+        "ursach",
+        "hinweis",
+        "kurzschluss",
+        "beheb"
+       ]
+      }
+     ],
+     "musterantwort": "Das lehne ich klar ab. Eine Sicherung darf nur durch denselben Nennstrom nach Herstellervorgabe ersetzt werden. Mit 25 A würde bei einem Kurzschluss nicht die Sicherung, sondern der Kabelbaum glühen und brennen.",
+     "nachfrage": "Woran erkennst du den Unterschied zwischen Kurzschluss und Überlast?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Die Sicherung brennt erst beim Drücken der Hupe sofort durch. Wie grenzt du den Kurzschluss systematisch ein?",
+     "stichworte": [
+      {
+       "text": "Schaltplan holen (Sicherung, Relais, Hupe)",
+       "woerter": [
+        "schaltplan",
+        "stromlauf",
+        "relais",
+        "plan"
+       ]
+      },
+      {
+       "text": "Stecker vom Signalhorn abziehen und testen",
+       "woerter": [
+        "steck",
+        "abzieh",
+        "hupe",
+        "signalhorn"
+       ]
+      },
+      {
+       "text": "Leitung vom Relais zur Hupe auf Masseschluss prüfen",
+       "woerter": [
+        "masseschluss",
+        "kurzschluss",
+        "leitung",
+        "durchgang"
+       ]
+      },
+      {
+       "text": "Sichtprüfung auf Scheuerstellen am Kabelbaum",
+       "woerter": [
+        "scheuer",
+        "sicht",
+        "kabel",
+        "gequetscht"
+       ]
+      }
+     ],
+     "musterantwort": "Ich schaue zuerst in den Schaltplan. Weil die Sicherung erst beim Hupen fliegt, liegt der Fehler hinter dem Schalter bzw. dem Relais. Ich ziehe den Stecker am Signalhorn ab und prüfe Leitung und Horn getrennt auf **Masseschluss** sowie auf Scheuerstellen vorn am Träger.",
+     "nachfrage": "Wie verhinderst du beim Testen, dass du fünf Sicherungen verbrauchst?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Bei gezogenem Relais und abgezogenem Hupenstecker misst du an der Plusleitung zur Hupe gegen Masse 0,4 Ω. Was heißt das?",
+     "stichworte": [
+      {
+       "text": "Fast 0 Ω = Kurzschluss gegen Masse in der Leitung",
+       "woerter": [
+        "kurzschluss",
+        "masse",
+        "leitung",
+        "0"
+       ]
+      },
+      {
+       "text": "Signalhorn selbst ist dadurch nicht der Grund",
+       "woerter": [
+        "horn",
+        "hupe",
+        "abgezog"
+       ]
+      },
+      {
+       "text": "Kabelverlauf prüfen und Scheuerstelle reparieren",
+       "woerter": [
+        "scheuer",
+        "kabel",
+        "instand",
+        "reparier"
+       ]
+      }
+     ],
+     "musterantwort": "Weil Relais und Hupe abgesteckt sind, müsste ich gegen Masse unendlich (**OL**) messen. **0,4 Ω** zeigen direkt, dass die Plusleitung selbst einen **Kurzschluss gegen Masse** hat – wahrscheinlich durchgescheuert am Blech. Das Signalhorn war nicht kaputt.",
+     "nachfrage": "Warum muss die Zündung bzw. Spannung bei dieser Messung sicher weg sein?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Die Leitung ist vorn am Stoßfängerträger durchgescheuert. Worauf achtest du bei Sicherheit und fachgerechter Instandsetzung?",
+     "stichworte": [
+      {
+       "text": "Batterie abklemmen (erst Minus) vor Reparatur",
+       "woerter": [
+        "batterie",
+        "abklemm",
+        "minus"
+       ]
+      },
+      {
+       "text": "Leitung nach Herstellervorgabe reparieren (Querschnitt)",
+       "woerter": [
+        "hersteller",
+        "querschnitt",
+        "crimp",
+        "reparatur"
+       ]
+      },
+      {
+       "text": "Wasserdicht isolieren und scheuerfrei verlegen",
+       "woerter": [
+        "dicht",
+        "schrumpf",
+        "scheuer",
+        "befestig"
+       ]
+      },
+      {
+       "text": "Korrekte 15-A-Sicherung einsetzen und testen",
+       "woerter": [
+        "15",
+        "sicherung",
+        "funktion"
+       ]
+      }
+     ],
+     "musterantwort": "Vor der Kabelreparatur klemme ich den Minuspol ab. Ich setze die Leitung mit gleichem Querschnitt nach Herstellervorgabe instand, isoliere sie wasserdicht und verlege sie mit Schutzschlauch weg von der scharfen Kante. Erst danach kommt eine neue 15-A-Sicherung rein.",
+     "nachfrage": "Warum darfst du im Spritzwasserbereich nicht einfach normales Isolierband nehmen?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Das Signalhorn wird über ein Arbeitsstromrelais geschaltet. Wofür stehen die Klemmen 85, 86, 30 und 87?",
+     "stichworte": [
+      {
+       "text": "85 und 86 sind die Relaisspule (Steuerkreis)",
+       "woerter": [
+        "85",
+        "86",
+        "spule",
+        "steuer"
+       ]
+      },
+      {
+       "text": "30 ist Eingang Laststrom (Dauerplus)",
+       "woerter": [
+        "30",
+        "eingang",
+        "dauerplus",
+        "last"
+       ]
+      },
+      {
+       "text": "87 ist Ausgang Schließer zum Verbraucher",
+       "woerter": [
+        "87",
+        "ausgang",
+        "schließer",
+        "verbraucher"
+       ]
+      }
+     ],
+     "musterantwort": "**85 und 86** sind die Anschlüsse der Magnetspule im Steuerkreis. **30** ist der Eingang für den großen Laststrom, meist Dauerplus, und **87** ist der Schließer-Ausgang Richtung Signalhorn. So wird der kleine Hupentaster im Lenkrad entlastet.",
+     "nachfrage": "Was ist anders bei einem Relais mit Klemme 87a?"
+    }
+   ],
+   "merksatz": "Eine Sicherung ist nie selbst der Fehler – erst Ursache finden, niemals stärker absichern oder überbrücken."
+  },
+  {
+   "id": "FG-03",
+   "titel": "Scheinwerfer einstellen nach Lampenwechsel",
+   "lernfeld": "LF01",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Mein Abblendlicht rechts war kaputt. Bitte neue Halogenlampe einbauen und Scheinwerfer prüfen, der Gegenverkehr hat zuletzt oft aufgeblendet.“ Kombi, 6 Jahre alt.",
+   "fragen": [
+    {
+     "art": "sicherheit",
+     "frage": "Du baust eine neue H7-Halogenlampe ein. Worauf achtest du beim Anfassen und bei der Sicherheit?",
+     "stichworte": [
+      {
+       "text": "Licht und Zündung aus vor dem Wechsel",
+       "woerter": [
+        "licht",
+        "aus",
+        "zündung"
+       ]
+      },
+      {
+       "text": "Glaskolben nicht mit bloßen Fingern anfassen",
+       "woerter": [
+        "glas",
+        "finger",
+        "fett",
+        "sockel"
+       ]
+      },
+      {
+       "text": "Sitz der Lampe in der Fassung genau prüfen",
+       "woerter": [
+        "sitz",
+        "fassung",
+        "rast"
+       ]
+      }
+     ],
+     "musterantwort": "Zuerst schalte ich Licht und Zündung aus. Die Halogenlampe fasse ich nur am Sockel oder mit sauberem Handschuh an, weil Hautfett auf dem heißen Glas einbrennt und die Lampe schnell zerstört. Außerdem achte ich exakt auf den richtigen Sitz, sonst streut das Licht wild.",
+     "nachfrage": "Was machst du, wenn du den Glaskolben versehentlich doch berührt hast?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Bevor du das Scheinwerfereinstellgerät vor das Auto rollst: Was musst du am Fahrzeug alles vorbereiten?",
+     "stichworte": [
+      {
+       "text": "Fahrzeug auf ebenen, geprüften Einstellplatz stellen",
+       "woerter": [
+        "eben",
+        "platz",
+        "boden",
+        "fläche"
+       ]
+      },
+      {
+       "text": "Reifendruck an allen Rädern nach Vorgabe prüfen",
+       "woerter": [
+        "reifen",
+        "druck",
+        "luftdruck"
+       ]
+      },
+      {
+       "text": "Leuchtweitenregulierung auf Stellung 0",
+       "woerter": [
+        "leuchtweit",
+        "0",
+        "grundstell"
+       ]
+      },
+      {
+       "text": "Beladung nach Herstellervorgabe, Gläser reinigen",
+       "woerter": [
+        "belad",
+        "75",
+        "sauber",
+        "reinig",
+        "hersteller"
+       ]
+      }
+     ],
+     "musterantwort": "Das Auto muss auf einem ebenen, geprüften Einstellplatz stehen. Ich prüfe den **Reifenluftdruck** nach Herstellervorgabe, stelle die **Leuchtweitenregulierung** auf **0**, stelle den vorgeschriebenen Beladungszustand her und reinige die Scheinwerfergläser. Danach richte ich das Gerät genau zum Fahrzeug aus.",
+     "nachfrage": "Warum muss die Leuchtweitenregulierung unbedingt auf 0 stehen?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Auf dem Scheinwerfergehäuse steht als Neigungsmaß „1,2 %“. Wie tief liegt die Hell-Dunkel-Grenze auf 10 m Entfernung?",
+     "stichworte": [
+      {
+       "text": "Formel {{h_Abs = e · q}} nutzen",
+       "woerter": [
+        "formel",
+        "entfern",
+        "neigung",
+        "h_abs"
+       ]
+      },
+      {
+       "text": "Rechnung: 10 m mal 1,2 % = 0,12 m",
+       "woerter": [
+        "10",
+        "1,2",
+        "0,12"
+       ]
+      },
+      {
+       "text": "Ergebnis: 12 cm unter Scheinwerfermitte",
+       "woerter": [
+        "12",
+        "cm",
+        "tiefer"
+       ]
+      }
+     ],
+     "musterantwort": "Nach der Formel {{h_Abs = e · q}} rechne ich 10 m mal 1,2 %, also 10 m mal 0,012. Das ergibt 0,12 m, also genau **12 cm** unter der Scheinwerfermitte. Diesen Wert von 1,2 % stelle ich am Scheinwerfereinstellgerät ein.",
+     "nachfrage": "Wie hoch muss das Licht also auf 1 m Entfernung abfallen?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Wie sieht eine richtige Hell-Dunkel-Grenze beim Abblendlicht im Rechtsverkehr auf der Prüfwand aus?",
+     "stichworte": [
+      {
+       "text": "Links waagerecht auf der Einstelllinie",
+       "woerter": [
+        "links",
+        "waagerecht",
+        "linie",
+        "markier"
+       ]
+      },
+      {
+       "text": "Ab der Mitte nach rechts ansteigend",
+       "woerter": [
+        "rechts",
+        "steig",
+        "knick",
+        "mitte"
+       ]
+      },
+      {
+       "text": "Leuchtet rechten Rand aus, blendet Gegenverkehr nicht",
+       "woerter": [
+        "rand",
+        "blend",
+        "gegenverkehr"
+       ]
+      }
+     ],
+     "musterantwort": "Links verläuft die **Hell-Dunkel-Grenze** waagerecht auf der Markierung, damit der Gegenverkehr nicht geblendet wird. Ab dem Mittelpunkt steigt sie nach rechts an, um den rechten Fahrbahnrand und Schilder weiter auszuleuchten.",
+     "nachfrage": "Was bedeutet es, wenn das Lichtbild total unscharf ohne klare Grenze ist?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum reicht es beim Einstellen nicht aus, nur den Scheinwerfer rechts zu prüfen, an dem du die Lampe gewechselt hast?",
+     "stichworte": [
+      {
+       "text": "Gegenverkehr hat aufgeblendet – beide Seiten prüfen",
+       "woerter": [
+        "links",
+        "gegenverkehr",
+        "blend"
+       ]
+      },
+      {
+       "text": "Auch links kann verstellt sein",
+       "woerter": [
+        "verstell",
+        "sicher",
+        "vollständig"
+       ]
+      },
+      {
+       "text": "Kompletter Beleuchtungsrundgang gehört dazu",
+       "woerter": [
+        "rundgang",
+        "alle",
+        "leucht"
+       ]
+      }
+     ],
+     "musterantwort": "Weil der Kunde gemeldet hat, dass der Gegenverkehr aufblendet, kann auch der linke Scheinwerfer zu hoch stehen. Außerdem gehört nach einem Lampenwechsel die Prüfung beider Scheinwerfer und aller übrigen Leuchten zum sicheren Service.",
+     "nachfrage": "Woran merkst du beim Rundgang sofort, dass eine Blinklampe kaputt ist?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Woran lag es, dass der Gegenverkehr aufgeblendet hat, und welchen Tipp gibst du dem Kunden für Urlaubsfahrten mit viel Gepäck?",
+     "stichworte": [
+      {
+       "text": "Ursache nennen (falsch sitzende Lampe / zu hoch)",
+       "woerter": [
+        "sitz",
+        "eingestell",
+        "blend"
+       ]
+      },
+      {
+       "text": "Manuelle Leuchtweitenregulierung bei Beladung nutzen",
+       "woerter": [
+        "leuchtweit",
+        "belad",
+        "gepäck",
+        "runter",
+        "dreh"
+       ]
+      },
+      {
+       "text": "Nach dem Entladen wieder auf 0 zurückstellen",
+       "woerter": [
+        "entlad",
+        "zurück",
+        "0"
+       ]
+      }
+     ],
+     "musterantwort": "Ich erkläre ihm, dass der Scheinwerfer zu hoch stand und jetzt sauber nach Herstellervorgabe eingestellt ist. Für volle Urlaubsfahrten weise ich auf das Rädchen der **Leuchtweitenregulierung** hin: Bei schwerem Kofferraum herunterdrehen und danach wieder auf 0 stellen.",
+     "nachfrage": "Gibt es Fahrzeuge, bei denen der Fahrer das nicht mehr von Hand drehen muss?"
+    }
+   ],
+   "merksatz": "Ohne ebenen Platz, richtigen Reifendruck, Beladung und Stellung 0 stimmt keine Scheinwerfereinstellung."
+  },
+  {
+   "id": "FG-04",
+   "titel": "Bremsbeläge und Scheiben vorn erneuern",
+   "lernfeld": "LF02",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Beim Bremsen rubbelt das Lenkrad leicht, und die Beläge waren beim letzten Service schon dünn.“ Mittelklasse-Pkw, Faustsattelbremse vorn. Auftrag: Vorderachsbremse prüfen und bei Bedarf erneuern.",
+   "fragen": [
+    {
+     "art": "messwert",
+     "frage": "Du misst vorn links an der Bremsscheibe 21,6 mm und einen Seitenschlag von 0,09 mm. Auf der Scheibe steht „MIN TH 22,0 mm“. Was sagst du dazu?",
+     "stichworte": [
+      {
+       "text": "Scheibe ist unter Mindestdicke (verschleißgrenze)",
+       "woerter": [
+        "mindest",
+        "min th",
+        "verschliss"
+       ]
+      },
+      {
+       "text": "Seitenschlag mit Herstellervorgabe vergleichen",
+       "woerter": [
+        "seitenschlag",
+        "hersteller",
+        "rubbel"
+       ]
+      },
+      {
+       "text": "Bremsscheiben und Beläge achsweise erneuern",
+       "woerter": [
+        "achsweise",
+        "erneuer",
+        "tausch"
+       ]
+      }
+     ],
+     "musterantwort": "Mit **21,6 mm** liegt die Scheibe unter der Mindestdicke von **22,0 mm**, und der Seitenschlag von 0,09 mm erklärt das Rubbeln – den genauen Grenzwert prüfe ich nach Herstellervorgabe. Ich muss Scheiben und Beläge vorn **achsweise** auf beiden Seiten erneuern.",
+     "nachfrage": "Was musst du vor dem Messen des Seitenschlags mit der Messuhr unbedingt ausschließen?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Auf welche wichtigen Schritte achtest du beim Einbau der neuen Scheiben und Beläge am Faustsattel?",
+     "stichworte": [
+      {
+       "text": "Radnabe metallisch blank reinigen (kein Schlag)",
+       "woerter": [
+        "nabe",
+        "blank",
+        "rost",
+        "reinig",
+        "plan"
+       ]
+      },
+      {
+       "text": "Führungsbolzen und Belagführungen prüfen/reinigen",
+       "woerter": [
+        "führung",
+        "bolzen",
+        "gängig",
+        "sattel"
+       ]
+      },
+      {
+       "text": "Bremsflüssigkeitsstand beim Zurückdrücken beobachten",
+       "woerter": [
+        "stand",
+        "behälter",
+        "überlauf",
+        "kolben"
+       ]
+      },
+      {
+       "text": "Neue Schrauben/Drehmoment nach Herstellervorgabe",
+       "woerter": [
+        "drehmoment",
+        "hersteller",
+        "schraub"
+       ]
+      }
+     ],
+     "musterantwort": "Ich reinige die **Radnabe** komplett rostfrei, damit die neue Scheibe plan aufliegt. Beim Zurückdrücken des Kolbens achte ich auf den Ausgleichsbehälter, damit nichts überläuft. Ich prüfe die Führungsbolzen des Faustsattels auf Leichtgängigkeit und ziehe alle Schrauben nach Herstellervorgabe fest.",
+     "nachfrage": "Was passiert, wenn die Führungsbolzen am Faustsattel klemmen?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf musst du bei Arbeitssicherheit und nach dem Zusammenbau achten, bevor das Fahrzeug von der Bühne fährt?",
+     "stichworte": [
+      {
+       "text": "Bremssattel nie am Bremsschlauch hängen lassen",
+       "woerter": [
+        "schlauch",
+        "häng",
+        "haken"
+       ]
+      },
+      {
+       "text": "Bremsstaub nicht mit Druckluft abblasen",
+       "woerter": [
+        "staub",
+        "druckluft",
+        "nass",
+        "reiniger"
+       ]
+      },
+      {
+       "text": "Bremspedal mehrmals treten bis fester Druckpunkt",
+       "woerter": [
+        "pedal",
+        "pump",
+        "druckpunkt",
+        "hart"
+       ]
+      },
+      {
+       "text": "Dichtheit prüfen, Radschrauben mit Drehmoment, Probefahrt",
+       "woerter": [
+        "dicht",
+        "drehmoment",
+        "probefahrt",
+        "prüfstand"
+       ]
+      }
+     ],
+     "musterantwort": "Ich hänge den Sattel immer mit einem Haken auf, nie am Schlauch, und blase Bremsstaub niemals mit Druckluft ab. Ganz wichtig vor dem Losfahren: Ich trete das **Bremspedal** mehrmals, bis ein fester **Druckpunkt** da ist. Danach mache ich eine Sichtprüfung, Rollenprüfstand und Probefahrt.",
+     "nachfrage": "Was passiert beim ersten Bremsen, wenn du das Pumpen am Pedal vergisst?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum darfst du nicht einfach nur die linke verschlissene Seite erneuern, wenn rechts noch 22,2 mm gemessen wurden?",
+     "stichworte": [
+      {
+       "text": "Immer achsweise erneuern (gleiche Reibwerte)",
+       "woerter": [
+        "achsweise",
+        "gleich",
+        "reib"
+       ]
+      },
+      {
+       "text": "Sonst zieht das Auto beim Bremsen schief",
+       "woerter": [
+        "schief",
+        "zieht",
+        "ungleich"
+       ]
+      },
+      {
+       "text": "Auch rechts nah an Verschleißgrenze",
+       "woerter": [
+        "grenz",
+        "nah",
+        "bald",
+        "verschliss"
+       ]
+      }
+     ],
+     "musterantwort": "Bremsscheiben und Beläge werden immer **achsweise** erneuert. Sonst entstehen links und rechts unterschiedliche Reibwerte, und das Auto zieht beim starken Bremsen gefährlich zur Seite. Außerdem ist rechts auch fast an der Verschleißgrenze.",
+     "nachfrage": "Womit misst du die Bremsscheibendicke genauer – Messschieber oder Bügelmessschraube?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Wie funktioniert eigentlich ein Faustsattel mit nur einem Bremskolben auf der Innenseite?",
+     "stichworte": [
+      {
+       "text": "Hydraulikdruck schiebt Kolben an inneren Belag",
+       "woerter": [
+        "druck",
+        "kolben",
+        "innen",
+        "belag"
+       ]
+      },
+      {
+       "text": "Sattel ist auf Führungsbolzen verschiebbar",
+       "woerter": [
+        "verschieb",
+        "gleit",
+        "führung",
+        "bolzen"
+       ]
+      },
+      {
+       "text": "Zieht dadurch äußeren Belag gegen die Scheibe",
+       "woerter": [
+        "außen",
+        "zieh",
+        "gegen"
+       ]
+      }
+     ],
+     "musterantwort": "Beim Bremsen drückt der Hydraulikdruck den Kolben gegen den inneren Belag. Weil der Faustsattel auf den Führungsbolzen beweglich gelagert ist, verschiebt er sich gleichzeitig und zieht den äußeren Belag gleich stark an die Scheibe.",
+     "nachfrage": "Wie ist das bei einem Festsattel gelöst?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Die neuen Bremsen sind montiert. Welchen wichtigen Hinweis gibst du dem Kunden bei der Fahrzeugübergabe mit?",
+     "stichworte": [
+      {
+       "text": "Neue Beläge und Scheiben vorsichtig einbremsen",
+       "woerter": [
+        "einbrems",
+        "vorsicht",
+        "anfang",
+        "kilometer"
+       ]
+      },
+      {
+       "text": "Gewaltbremsungen am Anfang möglichst vermeiden",
+       "woerter": [
+        "vollbrems",
+        "stark",
+        "vermeid",
+        "heiß"
+       ]
+      },
+      {
+       "text": "Ggf. Hinweis auf Radschrauben nachziehen",
+       "woerter": [
+        "radschraub",
+        "nachzieh",
+        "50"
+       ]
+      }
+     ],
+     "musterantwort": "Ich weise den Kunden darauf hin, die neuen Scheiben und Beläge auf den ersten paar hundert Kilometern nach Herstellervorgabe ruhig **einzubremsen** und unnötige Vollbremsungen zu vermeiden. So tragen die Beläge vollflächig und verglasen nicht.",
+     "nachfrage": "Was tust du mit den Messwerten der alten Scheiben auf dem Werkstattauftrag?"
+    }
+   ],
+   "merksatz": "Radnabe blank, Führungen gängig, achsweise tauschen und vor dem Losfahren immer Druckpunkt pumpen."
+  },
+  {
+   "id": "FG-05",
+   "titel": "Bremsflüssigkeit wechseln und entlüften",
+   "lernfeld": "LF02",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Die Serviceanzeige meldet, dass die Bremsflüssigkeit fällig ist – aber im Behälter ist doch noch genug drin.“ Kompaktwagen, ABS/ESP, 4 Jahre alt. Auftrag: Bremsflüssigkeit prüfen und nach Vorgabe wechseln.",
+   "fragen": [
+    {
+     "art": "kunde",
+     "frage": "Der Kunde fragt: „Warum soll ich die Bremsflüssigkeit wechseln lassen, es fehlt doch gar nichts?“ Wie erklärst du es ihm?",
+     "stichworte": [
+      {
+       "text": "Bremsflüssigkeit zieht Wasser an (hygroskopisch)",
+       "woerter": [
+        "wasser",
+        "hygroskop",
+        "feucht",
+        "zieht"
+       ]
+      },
+      {
+       "text": "Siedepunkt sinkt dadurch stark ab",
+       "woerter": [
+        "siedepunkt",
+        "sink",
+        "koch"
+       ]
+      },
+      {
+       "text": "Bei heißer Bremse Dampfblasen, Pedal fällt durch",
+       "woerter": [
+        "dampf",
+        "blase",
+        "pedal",
+        "durchfall",
+        "ausfall"
+       ]
+      }
+     ],
+     "musterantwort": "Ich erkläre ihm, dass Bremsflüssigkeit mit der Zeit Wasser aus der Luft anzieht. Dadurch kocht sie bei starkem Bremsen viel früher und bildet **Dampfblasen**. Dampf lässt sich zusammendrücken – dann fällt das Bremspedal durch und die Bremse wirkt nicht mehr.",
+     "nachfrage": "Worauf weist ein zu niedriger Stand im Behälter dagegen hin?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Dein Bremsflüssigkeitstester zeigt einen Siedepunkt von 155 °C (über 3 % Wassergehalt) an. Wie bewertest du das?",
+     "stichworte": [
+      {
+       "text": "Wassergehalt zu hoch / Siedepunkt zu niedrig",
+       "woerter": [
+        "niedrig",
+        "wasser",
+        "siedepunkt"
+       ]
+      },
+      {
+       "text": "Nicht in Ordnung – Wechsel dringend nötig",
+       "woerter": [
+        "wechsel",
+        "erneuer",
+        "n. i. o",
+        "muss"
+       ]
+      },
+      {
+       "text": "Sollwert und Spezifikation nach Herstellervorgabe",
+       "woerter": [
+        "hersteller",
+        "dot",
+        "vorgab"
+       ]
+      }
+     ],
+     "musterantwort": "Der Wert ist deutlich **nicht in Ordnung**. Bei über 3 % Wasser bzw. 155 °C liegt der Siedepunkt viel zu tief – die Gefahr von Dampfblasen ist groß. Die Bremsflüssigkeit muss sofort nach Herstellervorgabe gewechselt werden.",
+     "nachfrage": "Welche Bremsflüssigkeitssorte darfst du einfüllen?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Wie gehst du beim Wechseln mit dem Befüll- und Entlüftungsgerät Schritt für Schritt vor?",
+     "stichworte": [
+      {
+       "text": "Nur vorgeschriebene Sorte aus verschlossenem Gebinde",
+       "woerter": [
+        "vorgeschrieb",
+        "hersteller",
+        "verschloss",
+        "dot"
+       ]
+      },
+      {
+       "text": "Gerät anschließen, Druck nach Vorgabe einstellen",
+       "woerter": [
+        "gerät",
+        "druck",
+        "behälter",
+        "anschließ"
+       ]
+      },
+      {
+       "text": "Entlüftungsreihenfolge nach Herstellervorgabe",
+       "woerter": [
+        "reihenfolge",
+        "hersteller",
+        "entfernt",
+        "hinten"
+       ]
+      },
+      {
+       "text": "Ablassen bis klare, blasenfreie Flüssigkeit kommt",
+       "woerter": [
+        "klar",
+        "blasenfrei",
+        "luft",
+        "auffang"
+       ]
+      },
+      {
+       "text": "Stand, Drehmoment, Staubkappen, Pedal und Dichtheit",
+       "woerter": [
+        "stand",
+        "drehmoment",
+        "kappe",
+        "pedal",
+        "dicht"
+       ]
+      }
+     ],
+     "musterantwort": "Ich schließe das Entlüftungsgerät mit der vorgeschriebenen Flüssigkeit an und stelle den Druck nach Herstellervorgabe ein. Dann öffne ich die Ventile in der vorgeschriebenen Reihenfolge, bis **klare, blasenfreie** Flüssigkeit austritt. Zum Schluss prüfe ich Stand, Drehmoment, Staubkappen, festen Druckpunkt und Dichtheit.",
+     "nachfrage": "Wann brauchst du beim Entlüften zusätzlich den Diagnosetester?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Welche Sicherheits- und Umweltregeln gelten im Umgang mit Bremsflüssigkeit?",
+     "stichworte": [
+      {
+       "text": "Schutzbrille und geeignete Handschuhe tragen",
+       "woerter": [
+        "brille",
+        "handschuh",
+        "psa",
+        "schutz"
+       ]
+      },
+      {
+       "text": "Giftig und greift Lack an – Spritzer sofort abwaschen",
+       "woerter": [
+        "gift",
+        "lack",
+        "wasser",
+        "abwasch"
+       ]
+      },
+      {
+       "text": "Getrennt als Sonderabfall sammeln, nie ins Altöl",
+       "woerter": [
+        "sonderabfall",
+        "getrennt",
+        "altöl",
+        "misch"
+       ]
+      }
+     ],
+     "musterantwort": "Bremsflüssigkeit ist gesundheitsschädlich und greift sofort den Autolack an. Ich trage **Schutzbrille** und Handschuhe und spüle Spritzer sofort mit viel Wasser ab. Alte Bremsflüssigkeit sammle ich streng getrennt als gefährlichen Abfall – niemals ins Altöl mischen!",
+     "nachfrage": "Warum darf Bremsflüssigkeit keinesfalls in den Altöltank?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum verwendest du zum Nachfüllen oder Wechseln niemals eine Bremsflüssigkeitsflasche, die schon monatelang offen herumstand?",
+     "stichworte": [
+      {
+       "text": "Zieht auch in der offenen Flasche Luftfeuchtigkeit an",
+       "woerter": [
+        "wasser",
+        "luft",
+        "feucht",
+        "hygroskop"
+       ]
+      },
+      {
+       "text": "Siedepunkt wäre von Anfang an zu niedrig",
+       "woerter": [
+        "siedepunkt",
+        "niedrig",
+        "alt",
+        "schlecht"
+       ]
+      },
+      {
+       "text": "Immer frisch aus dicht verschlossenem Gebinde",
+       "woerter": [
+        "frisch",
+        "verschloss",
+        "gebinde"
+       ]
+      }
+     ],
+     "musterantwort": "Weil Bremsflüssigkeit **hygroskopisch** ist, zieht sie auch in einer offenen Flasche Feuchtigkeit aus der Werkstatluft an. Dann fülle ich quasi schon gealterte Flüssigkeit mit zu niedrigem Siedepunkt ein. Deshalb nutze ich nur frische, dicht verschlossene Gebinde.",
+     "nachfrage": "Vergisst du bei Fahrzeugen mit hydraulischer Kupplung manchmal etwas beim Wechsel?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Wie überträgt die Bremsflüssigkeit eigentlich deine Fußkraft bis an die Räder, und warum stört Luft so extrem?",
+     "stichworte": [
+      {
+       "text": "Flüssigkeiten sind fast nicht zusammendrückbar",
+       "woerter": [
+        "flüssig",
+        "zusammendrück",
+        "inkompress",
+        "druck"
+       ]
+      },
+      {
+       "text": "Druck ist überall gleich ({{p = F / A}})",
+       "woerter": [
+        "druck",
+        "gleich",
+        "p = f",
+        "kraft"
+       ]
+      },
+      {
+       "text": "Luft lässt sich zusammendrücken (schwammiges Pedal)",
+       "woerter": [
+        "luft",
+        "gas",
+        "schwamm",
+        "weich",
+        "durchfall"
+       ]
+      }
+     ],
+     "musterantwort": "Bremsflüssigkeit lässt sich nicht zusammendrücken und leitet den Druck {{p = F / A}} sofort überall gleich groß bis zu den Radkolben weiter. Luft oder Dampfblasen dagegen lassen sich zusammendrücken – die Kraft verpufft im Gas und das Pedal wird weich oder fällt durch.",
+     "nachfrage": "Warum entsteht am Radkolben eine viel größere Kraft als am Hauptbremszylinder?"
+    }
+   ],
+   "merksatz": "Bremsflüssigkeit ist hygroskopisch – nur nach Herstellervorgabe wechseln, getrennt entsorgen, Druckpunkt prüfen."
+  },
+  {
+   "id": "FG-06",
+   "titel": "Radwechsel mit RDKS und Reifenprüfung",
+   "lernfeld": "LF01",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Bitte Winterräder montieren, sie liegen im Kofferraum. Letzten Winter ging ab und zu die Reifendruck-Lampe an.“ Kompaktwagen, 5 Jahre alt, direktes RDKS.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Bevor du die Winterräder montierst: Worauf prüfst du die Reifen genau?",
+     "stichworte": [
+      {
+       "text": "Profiltiefe (gesetzlich 1,6 mm, Winter empf. 4 mm)",
+       "woerter": [
+        "profil",
+        "1,6",
+        "4",
+        "mm"
+       ]
+      },
+      {
+       "text": "Alpine-Symbol (Schneeflocke im Berg) vorhanden",
+       "woerter": [
+        "alpine",
+        "schneeflock",
+        "berg",
+        "winter"
+       ]
+      },
+      {
+       "text": "Reifenalter über DOT-Nummer prüfen",
+       "woerter": [
+        "dot",
+        "alter",
+        "jahr",
+        "woche"
+       ]
+      },
+      {
+       "text": "Schäden innen und außen (Beulen, Risse, Nägel)",
+       "woerter": [
+        "schad",
+        "beul",
+        "riss",
+        "innen",
+        "außen"
+       ]
+      },
+      {
+       "text": "Reifengröße und Laufrichtung prüfen",
+       "woerter": [
+        "größ",
+        "laufricht",
+        "rotation",
+        "dimension"
+       ]
+      }
+     ],
+     "musterantwort": "Ich prüfe die Profiltiefe (gesetzlich **1,6 mm**, für Winter empfehle ich mindestens **4 mm**), das **Alpine-Symbol**, die richtige Größe und das Alter über die DOT-Nummer. Außerdem schaue ich Innen- und Außenseite genau auf Beulen, Risse oder Nägel an und achte auf die Laufrichtung.",
+     "nachfrage": "Reicht heute für Winterreifen noch eine reine „M+S“-Kennzeichnung?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Auf einem Winterreifen steht „205/55 R16 91H“ und „DOT 4215“, dazu hat er eine kleine Beule an der Innenflanke. Wie entscheidest du?",
+     "stichworte": [
+      {
+       "text": "DOT 4215 = Woche 42 im Jahr 2015 (über 10 Jahre alt)",
+       "woerter": [
+        "42",
+        "2015",
+        "alt",
+        "10"
+       ]
+      },
+      {
+       "text": "Beule an Flanke = Karkassenbruch (Platzgefahr)",
+       "woerter": [
+        "beul",
+        "karkass",
+        "bruch",
+        "platz"
+       ]
+      },
+      {
+       "text": "Nicht montieren, Mangel melden und Kunden informieren",
+       "woerter": [
+        "erneuer",
+        "meister",
+        "kunde",
+        "dokument"
+       ]
+      }
+     ],
+     "musterantwort": "Der Reifen ist mit **DOT 4215** aus der 42. Woche 2015 schon über 10 Jahre alt und damit ausgehärtet. Noch schlimmer ist die Beule an der Flanke: Das ist ein **Karkassenbruch** mit akuter Platzgefahr. Den Reifen darf ich nicht montieren – ich melde es sofort dem Meister und informiere den Kunden.",
+     "nachfrage": "Darf man einen kleinen Schaden an der Reifenflanke vulkanisieren lassen?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Der beschädigte Reifen wird nach Rücksprache ersetzt, die übrigen Winterräder sind in Ordnung. Worauf achtest du beim Radwechsel für maximale Sicherheit?",
+     "stichworte": [
+      {
+       "text": "Radnabe und Felgenauflage sauber reinigen",
+       "woerter": [
+        "nabe",
+        "auflag",
+        "reinig",
+        "rost"
+       ]
+      },
+      {
+       "text": "Kein Fett/Kupferpaste auf Gewinde und Anlagefläche",
+       "woerter": [
+        "kein",
+        "fett",
+        "kupfer",
+        "schmier"
+       ]
+      },
+      {
+       "text": "Schrauben von Hand ansetzen, über Kreuz voranziehen",
+       "woerter": [
+        "hand",
+        "kreuz",
+        "voranzieh"
+       ]
+      },
+      {
+       "text": "Mit Drehmomentschlüssel über Kreuz nach Vorgabe",
+       "woerter": [
+        "drehmoment",
+        "hersteller",
+        "kreuz",
+        "vorgab"
+       ]
+      }
+     ],
+     "musterantwort": "Ich reinige Radnabe und Felgenauflage gründlich von Rost, trage aber kein Fett auf Gewinde oder Anlageflächen auf. Die Schrauben drehe ich von Hand an, ziehe sie vorsichtig über Kreuz vor und danach am Boden mit dem **Drehmomentschlüssel** über Kreuz nach Herstellervorgabe fest.",
+     "nachfrage": "Warum darfst du Radschraubengewinde nicht einfetten?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Das Auto hat ein direktes RDKS, und die Lampe ging im Winter oft an. Wie funktioniert es und was prüfst du?",
+     "stichworte": [
+      {
+       "text": "Funksensor am Ventil misst Druck direkt im Rad",
+       "woerter": [
+        "sensor",
+        "ventil",
+        "funk",
+        "druck"
+       ]
+      },
+      {
+       "text": "Reifendruck kalt nach Angabe am Fahrzeug einstellen",
+       "woerter": [
+        "kalt",
+        "druck",
+        "tankklapp",
+        "b-säul"
+       ]
+      },
+      {
+       "text": "Sensoren per RDKS-Tester prüfen (Batterie, Funktion)",
+       "woerter": [
+        "tester",
+        "batterie",
+        "ausles"
+       ]
+      },
+      {
+       "text": "System nach Herstellervorgabe anlernen",
+       "woerter": [
+        "anlern",
+        "hersteller",
+        "vorgab"
+       ]
+      }
+     ],
+     "musterantwort": "Beim direkten **RDKS** sitzt in jedem Rad ein Funksensor am Ventil. Bei Kälte sinkt der Luftdruck oft leicht ab, oder eine Sensorbatterie wird schwach. Ich stelle zuerst den Druck kalt nach Angabe am Fahrzeug ein, prüfe die Sensoren mit dem RDKS-Gerät und lerne sie nach Herstellervorgabe an.",
+     "nachfrage": "Wie erkennt dagegen ein indirektes RDKS einen Druckverlust?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum prüfst du den Reifenluftdruck immer am kalten Reifen und nicht direkt nach einer langen Autobahnfahrt?",
+     "stichworte": [
+      {
+       "text": "Luft im Reifen erwärmt sich beim Fahren",
+       "woerter": [
+        "warm",
+        "heiß",
+        "erwärm",
+        "fahr"
+       ]
+      },
+      {
+       "text": "Warme Luft dehnt sich aus, Druck steigt an",
+       "woerter": [
+        "dehn",
+        "steig",
+        "höher",
+        "mehr"
+       ]
+      },
+      {
+       "text": "Heiß gemessener Wert täuscht zu hohen Druck vor",
+       "woerter": [
+        "täusch",
+        "falsch",
+        "ablass",
+        "zu wenig"
+       ]
+      }
+     ],
+     "musterantwort": "Durch das Walken beim Fahren wird die Luft im Reifen warm und dehnt sich aus – der Druck steigt. Wenn ich heiß auf den Sollwert ablasse, hat der Reifen am nächsten Morgen im kalten Zustand zu wenig Luftdruck.",
+     "nachfrage": "Wo am Fahrzeug findest du die richtigen Sollwerte für den Luftdruck?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Welche zwei wichtigen Hinweise gibst du dem Kunden nach dem Radwechsel mit auf den Weg?",
+     "stichworte": [
+      {
+       "text": "Radschrauben nach ca. 50 km nachziehen (falls vorgeschrieben)",
+       "woerter": [
+        "nachzieh",
+        "50",
+        "radschraub",
+        "kontroll"
+       ]
+      },
+      {
+       "text": "Bei Winterreifen mit niedrigerem Index Tempolimit beachten",
+       "woerter": [
+        "geschwindig",
+        "aufkleb",
+        "tempo",
+        "winter"
+       ]
+      },
+      {
+       "text": "Luftdruck regelmäßig kalt kontrollieren",
+       "woerter": [
+        "luftdruck",
+        "druck",
+        "kalt"
+       ]
+      }
+     ],
+     "musterantwort": "Ich erinnere ihn daran, die Radschrauben nach etwa 50 km nachziehen zu lassen, falls vorgeschrieben, und den Luftdruck regelmäßig kalt zu prüfen. Haben die Winterreifen einen niedrigeren Geschwindigkeitsindex, weise ich auf den Tempo-Hinweis im Sichtfeld hin.",
+     "nachfrage": "Woran merkst du während der Fahrt, wenn ein Rad nicht richtig ausgewuchtet ist?"
+    }
+   ],
+   "merksatz": "Anlageflächen sauber, Schrauben trocken über Kreuz nach Herstellervorgabe anziehen, Druck kalt einstellen, RDKS anlernen."
+  }
+ ]
+}

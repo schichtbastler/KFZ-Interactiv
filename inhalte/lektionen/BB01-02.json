@@ -25,7 +25,8 @@
           "typ": "text",
           "text": "Das Gute an Teil 1: Es geht um echte Werkstattarbeit, die du aus deinem Alltag kennst – genau wie bei einem normalen **Serviceauftrag** am Kundenfahrzeug."
         }
-      ]
+      ],
+      "einfach": "Die Gesellenprüfung ist **gestreckt**. Teil 1 ersetzt die alte Zwischenprüfung und zählt schon voll mit.\nTeil 1 findet vor dem Ende des 2. Ausbildungsjahres statt. Er macht 35 % deiner Gesamtnote aus.\nDu bearbeitest dort einen echten Serviceauftrag, wie jeden Tag in der Werkstatt.\nDazu gehört ein kurzes Fachgespräch mit den Prüfern. Wenn du den Ablauf kennst, holst du hier sicher Punkte."
     },
     {
       "titel": "Ablauf und Systeme in Teil 1",
@@ -67,7 +68,8 @@
           "typ": "sicherheit",
           "text": "Arbeitssicherheit zählt von der ersten Minute an: Trage **Sicherheitsschuhe** und passende Arbeitskleidung, lege **Schmuck und Uhren** vor Arbeiten an der Elektrik ab, sichere das Fahrzeug gegen Wegrollen und beachte Warnhinweise an Hochvolt- oder Airbagsystemen."
         }
-      ]
+      ],
+      "einfach": "Teil 1 hat einen praktischen **Serviceauftrag** und eine schriftliche Prüfung.\nWährend oder nach der Praxis stellen die Prüfer Fragen zu deiner Arbeit. Dieses Fachgespräch dauert höchstens 10 Minuten.\nDu arbeitest an Bordnetz, Beleuchtung, Ladestrom, Startanlage und Bremsmechanik.\nSicherheit zählt von Anfang an: Trage Sicherheitsschuhe und Arbeitskleidung. Lege Schmuck und Uhren bei Elektrik ab.\nSichere das Auto gegen Wegrollen und beachte Warnzeichen an Airbag und Hochvolt."
     },
     {
       "titel": "So läuft das Fachgespräch ab",
@@ -94,7 +96,8 @@
           "typ": "text",
           "text": "Typische Fehler von Azubis: einfach **drauflos raten**, komplett **schweigen** oder **auswendig gelernte Sätze** aufsagen, die gar nichts mit dem aktuellen Fahrzeug oder Messwert zu tun haben. Prüfer merken das sofort."
         }
-      ]
+      ],
+      "einfach": "Das **Fachgespräch** ist ein normales Werkstattgespräch. Die Prüfer wollen wissen, warum du etwas tust.\n1. Höre ruhig zu und frage bei Unklarheiten kurz nach.\n2. Zeige beim Erklären auf das Bauteil oder dein Protokoll.\n3. Vergleiche deinen Messwert (Istwert) mit dem Sollwert nach Herstellervorgabe.\n4. Nenne wichtige Sicherheitsregeln und nutze saubere Fachbegriffe.\nRate niemals einfach drauflos und schweige nicht. Sage auch keine auswendig gelernten Sätze ohne Bezug zu deiner Arbeit."
     },
     {
       "titel": "Typische Prüferfragen zum Üben",
@@ -163,7 +166,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Übe typische **Prüferfragen** laut in eigenen Worten. Vergleiche erst danach mit der Antwort.\nDie sechs Themen helfen dir besonders: Spannungsfall unter Last messen, Batterie abklemmen (erst Minus, dann Plus) und Ruhestrom nach Herstellervorgabe prüfen.\nÜbe auch Bremsflüssigkeit (Füllstand und Siedepunkt), Relaisklemmen (85/86 steuern 30/87) und die Vorbereitung zum Scheinwerfereinstellen.\nBeachte bei allem die Herstellervorgabe und die Sicherheit, zum Beispiel bei der Strommessung in Reihe."
     },
     {
       "titel": "Vorbereitung und Tipps gegen Nervosität",
@@ -190,7 +194,8 @@
           "typ": "merksatz",
           "text": "Prüfer wollen dich nicht reinlegen – sie wollen sehen, dass du **sicher, planvoll und sorgfältig** am Kundenfahrzeug arbeitest."
         }
-      ]
+      ],
+      "einfach": "Vor einer Prüfung nervös zu sein, ist völlig normal. Gute **Vorbereitung** nimmt dir den Druck.\n1. Übe den sicheren Umgang mit dem Multimeter.\n2. Erkläre dir in der Werkstatt selbst laut deine Arbeitsschritte.\n3. Übe das Nachschlagen in Schaltplänen und Herstellerunterlagen.\n4. Schreibe Messwerte immer mit Einheit und Bewertung auf.\nWeißt du einen Sollwert nicht? Sage ehrlich, dass du ihn in den Herstellerunterlagen nachschlägst."
     },
     {
       "titel": "Das Wichtigste",
@@ -222,7 +227,8 @@
       "richtig": 2,
       "erklaerung": "Prüfung Teil 1 fließt mit 35 % in das Gesamtergebnis der Gesellenprüfung ein. Das situative Fachgespräch im Rahmen der Arbeitsaufgabe dauert höchstens 10 Minuten.",
       "seite": 1,
-      "id": "BB01-02-F1"
+      "id": "BB01-02-F1",
+      "tipp": "Teil 1 zählt schon deutlich mehr als ein Viertel, aber weniger als die Hälfte der Gesamtnote. Das Gespräch bleibt sehr kurz und knackig."
     },
     {
       "frage": "Womit überzeugst du die Prüfer im Fachgespräch am meisten?",
@@ -235,7 +241,8 @@
       "richtig": 1,
       "erklaerung": "Prüfer bewerten dein fachliches Verständnis: planvolles Vorgehen, Arbeitssicherheit, der saubere Soll-Ist-Vergleich und eine vollständige Dokumentation.",
       "seite": 2,
-      "id": "BB01-02-F2"
+      "id": "BB01-02-F2",
+      "tipp": "Prüfer wollen sehen, dass du wie eine Fachkraft arbeitest: planvoll, sicher und mit sauberem Vergleich zwischen Messwert und Sollwert."
     },
     {
       "frage": "Warum wird beim Abklemmen einer Starterbatterie immer zuerst der Minuspol (Masse) gelöst?",
@@ -248,7 +255,8 @@
       "richtig": 0,
       "erklaerung": "Ist die Masseleitung zuerst getrennt, hat die Karosserie keine Verbindung mehr zum Minuspol der Batterie. Ein Abrutschen am Pluspol gegen Metall verursacht dann keinen gefährlichen Kurzschluss.",
       "seite": 3,
-      "id": "BB01-02-F3"
+      "id": "BB01-02-F3",
+      "tipp": "Stell dir vor, dein Schraubenschlüssel rutscht am Pluspol ab und berührt Blech der Karosserie. Wann fliegen dabei keine Funken?"
     },
     {
       "frage": "Welches Verhalten ist ein typischer Fehler von Azubis im Fachgespräch?",
@@ -261,7 +269,8 @@
       "richtig": 3,
       "erklaerung": "Auswendig gelernte Phrasen ohne Bezug zum Fahrzeug oder Raten fallen sofort auf. Besser ist eine kurze, ehrliche Erklärung direkt anhand deiner Arbeit.",
       "seite": 2,
-      "id": "BB01-02-F4"
+      "id": "BB01-02-F4",
+      "tipp": "Das Fachgespräch dreht sich genau um deine aktuelle Arbeit am Fahrzeug. Was merken Prüfer sofort als unsicher oder unpassend?"
     },
     {
       "frage": "Du weißt einen fahrzeugspezifischen Sollwert im Fachgespräch nicht auswendig. Wie reagierst du am besten?",
@@ -274,7 +283,8 @@
       "richtig": 2,
       "erklaerung": "Niemand muss alle fahrzeugspezifischen Daten im Kopf haben. Ehrlich auf die Herstellerunterlagen zu verweisen zeigt genau die Arbeitsweise, die in der Werkstatt zählt.",
       "seite": 4,
-      "id": "BB01-02-F5"
+      "id": "BB01-02-F5",
+      "tipp": "Niemand kennt alle Werte aller Autos auswendig. Wie handelt ein guter Mechatroniker ehrlich und fachlich sauber?"
     }
   ]
 }

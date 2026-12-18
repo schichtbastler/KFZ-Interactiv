@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Eine vollständig nach Plan durchgeführte und dokumentierte Inspektion ist wichtig für Garantie- und Kulanzansprüche beim Hersteller."
         }
-      ]
+      ],
+      "einfach": "Bei einer **Inspektion** schaust du nicht einfach nach Gefühl über das Auto.\nDer Fahrzeughersteller legt genau fest, was nach welcher Zeit oder Strecke geprüft und getauscht wird.\nDu arbeitest den Wartungsplan Punkt für Punkt ab und hakst alles sauber ab.\nEine genaue Inspektion mit Nachweis schützt die Garantie und Kulanz für den Kunden."
     },
     {
       "titel": "Typische Prüfpunkte",
@@ -55,7 +56,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Bei einer Inspektion prüfst du sechs große **Bereiche**:\n1. Flüssigkeiten: Motoröl, Kühlmittel mit Frostschutz, Bremsflüssigkeit und Waschwasser.\n2. Sichtprüfung: Lecks, Schläuche, Achsmanschetten, Auspuff und Unterboden.\n3. Bremse: Beläge, Scheiben, Leitungen und Handbremse.\n4. Reifen: Profil, Schäden, Luftdruck und Alter (DOT).\n5. Elektrik und Filter: Licht, Hupe, Wischer, Batterie, Fehlerspeicher sowie Luft-, Innenraum- und Kraftstofffilter."
     },
     {
       "titel": "Systematisch arbeiten",
@@ -74,7 +76,8 @@
           "typ": "merksatz",
           "text": "Arbeitsreihenfolge so planen, dass das Fahrzeug möglichst selten auf- und abgebockt wird."
         }
-      ]
+      ],
+      "einfach": "Arbeite bei der Inspektion immer in fester **Reihenfolge**:\n1. Annahme: Notiere Kilometerstand und Kundenwünsche. Lies den Fehlerspeicher aus.\n2. Prüfung: Arbeite erst oben im Motorraum, dann auf der Bühne unten, dann an Rädern und Bremsen.\n3. Bewertung: Schreibe Messwerte auf und entscheide, was gut ist oder repariert werden muss.\n4. Abschluss: Mache die Endkontrolle, stelle die Serviceanzeige zurück und dokumentiere alles.\nPlane so, dass du das Auto möglichst selten hoch- und runterfährst."
     },
     {
       "titel": "Zusatzarbeiten und Kunde",
@@ -104,7 +107,8 @@
           "typ": "sicherheit",
           "text": "Bei Mängeln, die die Verkehrssicherheit gefährden, den Kunden ausdrücklich warnen und das schriftlich festhalten."
         }
-      ]
+      ],
+      "einfach": "Findest du kaputte Teile außerhalb des Auftrags? Repariere sie nicht einfach ohne Erlaubnis!\n1. Schreibe den Schaden mit genauem Messwert auf (zum Beispiel Belag 2,5 mm statt 3 mm).\n2. Rufe den Kunden an, nenne die Kosten und hole seine **Zustimmung** ein.\n3. Lehnt der Kunde ab, vermerke das schriftlich auf dem Auftrag.\nSicherheit: Ist das Auto nicht mehr verkehrssicher, warne den Kunden deutlich und halte es schriftlich fest."
     },
     {
       "titel": "Abschluss",
@@ -130,7 +134,8 @@
           "typ": "merksatz",
           "text": "Was nicht dokumentiert ist, gilt als nicht gemacht."
         }
-      ]
+      ],
+      "einfach": "Zum **Abschluss** der Inspektion machst du das Auto fertig für den Kunden:\n1. Stelle die Serviceanzeige nach Herstellervorgabe zurück (per Tester oder Menü).\n2. Trage den Service ins digitale oder gedruckte Serviceheft ein.\n3. Mache die Endkontrolle: Ölstand prüfen, Radschrauben mit Drehmoment, Schutzbezüge raus, bei Bedarf Probefahrt.\nMerke dir: Was nicht aufgeschrieben ist, zählt als nicht gemacht."
     }
   ],
   "fragen": [
@@ -145,7 +150,8 @@
       "richtig": 0,
       "erklaerung": "Umfang und Intervalle legt der Hersteller fest – abhängig von Fahrzeug, Motor und oft vom Fahrprofil.",
       "seite": 0,
-      "id": "LF05-01-F1"
+      "id": "LF05-01-F1",
+      "tipp": "Jedes Fahrzeugmodell und jeder Motor hat eigene Prüfpunkte und Intervalle. Wo steht das verbindlich genau für dieses Auto?"
     },
     {
       "frage": "Bei der Inspektion entdeckst du eine gerissene Antriebswellenmanschette. Was tust du?",
@@ -158,7 +164,8 @@
       "richtig": 0,
       "erklaerung": "Zusatzarbeiten nur nach Rücksprache. Der Befund wird in jedem Fall dokumentiert.",
       "seite": 3,
-      "id": "LF05-01-F2"
+      "id": "LF05-01-F2",
+      "tipp": "Ein Schaden gehört niemals verschwiegen – aber du darfst auch nichts einfach ohne Einverständnis auf die Rechnung setzen."
     },
     {
       "frage": "Warum wird die Inspektion genau nach Herstellervorgabe durchgeführt und dokumentiert?",
@@ -171,7 +178,8 @@
       "richtig": 0,
       "erklaerung": "Der Nachweis ist für den Kunden wichtig, z. B. bei Garantiefällen oder beim Verkauf.",
       "seite": 0,
-      "id": "LF05-01-F3"
+      "id": "LF05-01-F3",
+      "tipp": "Überlege, was passiert, wenn später ein Motorschaden auftritt und der Kunde beweisen muss, dass das Auto ordentlich gewartet wurde."
     }
   ]
 }

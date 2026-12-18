@@ -25,7 +25,8 @@
           "typ": "text",
           "text": "Ein praktisches Beispiel: Der ABS-Raddrehzahlsensor meldet die Geschwindigkeit an das ABS-Steuergerät. Über den Datenbus nutzen dann auch Tacho, Getriebe, Einparkhilfe und Tempomat denselben Wert."
         }
-      ]
+      ],
+      "einfach": "In einem modernen Auto arbeiten viele **Steuergeräte** gleichzeitig – für Motor, Bremse, Licht oder Klima.\nOhne gemeinsame Datenleitung bräuchte jedes Signal ein eigenes Kabel. Der Kabelbaum wäre riesig und extrem schwer.\nDeshalb nutzen Autos Bussysteme (Datenleitungen, auf denen viele Steuergeräte digitale Nachrichten teilen).\nEin Beispiel: Der ABS-Sensor misst die Geschwindigkeit einmal. Über den Bus nutzen sofort auch Tacho, Getriebe und Tempomat diesen Wert."
     },
     {
       "titel": "Der CAN-Bus: Aufbau und Signale",
@@ -65,6 +66,32 @@
           ]
         },
         {
+          "typ": "formel",
+          "titel": "Parallelschaltung (CAN-Abschlusswiderstände)",
+          "formel": "R_ges = (R_1 · R_2) / (R_1 + R_2)",
+          "umstellungen": [
+            "1 / R_ges = 1 / R_1 + 1 / R_2"
+          ],
+          "groessen": [
+            {
+              "zeichen": "R_ges",
+              "bedeutung": "Gesamtwiderstand zwischen CAN-H und CAN-L",
+              "einheit": "Ω"
+            },
+            {
+              "zeichen": "R_1",
+              "bedeutung": "erster Abschlusswiderstand",
+              "einheit": "Ω"
+            },
+            {
+              "zeichen": "R_2",
+              "bedeutung": "zweiter Abschlusswiderstand",
+              "einheit": "Ω"
+            }
+          ],
+          "hinweis": "High-Speed-CAN in Ruhe: {{R_ges = (120 Ω · 120 Ω) / (120 Ω + 120 Ω) = 60 Ω}}"
+        },
+        {
           "typ": "vertiefung",
           "titel": "Warum heißt es „dominant“ und „rezessiv“?",
           "bloecke": [
@@ -74,7 +101,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Der **CAN-Bus** nutzt zwei verdrillte Leitungen: CAN-High und CAN-Low. Durch das Verdrillen heben sich äußere Störungen auf.\nDie Steuergeräte schauen nur auf den Spannungsunterschied zwischen beiden Leitungen (Differenzsignal).\nBeim High-Speed-CAN liegen im Ruhezustand (rezessiv) beide bei ca. 2,5 V. Beim Senden (dominant) springt High auf ca. 3,5 V und Low auf ca. 1,5 V.\nWichtige Botschaften (dominant) setzen sich dabei automatisch durch.\nAn beiden Enden sitzt je ein 120-Ω-Abschlusswiderstand parallel: {{R_ges = (R_1 · R_2) / (R_1 + R_2)}} ergibt in Ruhe ca. 60 Ω."
     },
     {
       "titel": "LIN, Gateway und weitere Bussysteme",
@@ -108,7 +136,8 @@
           "typ": "merksatz",
           "text": "Das **Gateway** verbindet die einzelnen Bussysteme miteinander. Fällt das Gateway aus oder fehlt ihm die Spannungsversorgung, ist oft keine Diagnose mehr über die OBD-Buchse möglich."
         }
-      ]
+      ],
+      "einfach": "Autos nutzen je nach Aufgabe verschiedene **Bussysteme**:\n1. LIN-Bus: Ein langsamer, günstiger Eindraht-Bus (ein Master befiehlt, Slaves antworten). Typisch für Regensensor oder Fensterheberschalter.\n2. FlexRay: Sehr schnell und sicher, genutzt für anspruchsvolle Fahrwerks- und Fahrdynamiksysteme.\n3. Automotive Ethernet: Extrem schnell für Kameras, Fahrerassistenz und große Software-Updates.\nDas Gateway ist der Übersetzer zwischen allen Bussen und der Anschluss für deinen Diagnosetester. Fällt es aus, klappt oft keine Diagnose mehr."
     },
     {
       "titel": "Diagnose am CAN-Bus",
@@ -135,8 +164,22 @@
             "**Abschlusswiderstand messen:** Zwischen CAN-High und CAN-Low mit dem Ohmmeter messen. Sollwert beim High-Speed-CAN: etwa **60 Ω** (genauen Wert nach Herstellervorgabe prüfen).",
             "**Kurzschlussprüfung:** Beide Busleitungen getrennt gegen Fahrzeugmasse und gegen Batterie-Plus auf Kurzschluss prüfen."
           ]
+        },
+        {
+          "typ": "simulation",
+          "modul": "oszilloskop",
+          "einstellungen": {
+            "modus": "aufgabe",
+            "signale": [
+              "can-ok",
+              "can-h-masse",
+              "can-h-l-kurzschluss",
+              "can-l-plus"
+            ]
+          }
         }
-      ]
+      ],
+      "einfach": "Bei Busfehlern melden oft viele Steuergeräte gleichzeitig Störungen. Tausche niemals blind das erste Steuergerät!\nSo prüfst du den **CAN-Bus** systematisch:\n1. Lies den Fehlerspeicher aller Steuergeräte aus.\n2. Prüfe mit dem Oszilloskop (Zündung an), ob CAN-High und CAN-Low sauber spiegelbildlich schalten.\n3. Klemme die Batterie nach Herstellervorgabe ab und warte, bis der Bus komplett spannungsfrei in Ruhe ist.\n4. Miss zwischen High und Low ca. 60 Ω (nach Herstellervorgabe) und prüfe auf Kurzschluss gegen Masse und Plus.\nSicherheit: Miss Widerstand niemals bei eingeschaltetem Bus – sonst stimmen die Werte nicht und Geräte können Schaden nehmen!"
     },
     {
       "titel": "Typische Busfehler und Ruhestrom",
@@ -180,7 +223,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Hinter Busproblemen stecken oft **Stecker**, Kabel oder Masse – nicht gleich ein kaputtes Steuergerät.\nKurzschluss High gegen Low zeigt ca. 0 Ω und keine Kommunikation. Kurzschluss gegen Masse oder Plus zieht die Linie auf 0 V oder 12 V.\nMisst du 120 Ω statt 60 Ω, fehlt ein Abschlusswiderstand (Unterbrechung oder Stecker ab). Feuchte Stecker sorgen oft für Fehler bei Regen.\nWird die Batterie über Nacht leer, schläft der Bus vielleicht nicht ein (keine Busruhe).\nPrüfe die Busruhe nach Herstellervorgabe und miss bei der Suche besser den Spannungsfall über Sicherungen, statt sie zu ziehen."
     },
     {
       "titel": "Das Wichtigste",
@@ -212,7 +256,8 @@
       "richtig": 2,
       "erklaerung": "An beiden Enden des High-Speed-CAN sitzt je ein Abschlusswiderstand von 120 Ω zwischen CAN-High und CAN-Low. Durch die Parallelschaltung ergibt sich ein Gesamtwiderstand von ca. 60 Ω.",
       "seite": 1,
-      "id": "LF11-01-F1"
+      "id": "LF11-01-F1",
+      "tipp": "Die zwei Abschlusswiderstände liegen parallel. Rechne mit {{R_ges = (R_1 · R_2) / (R_1 + R_2)}}."
     },
     {
       "frage": "Wodurch zeichnet sich der LIN-Bus im Fahrzeug aus?",
@@ -225,7 +270,8 @@
       "richtig": 0,
       "erklaerung": "LIN (Local Interconnect Network) ist ein einfacher, kostengünstiger Eindraht-Bus mit einem Master und mehreren Slaves für langsamere Komfort- und Sensoraufgaben.",
       "seite": 2,
-      "id": "LF11-01-F2"
+      "id": "LF11-01-F2",
+      "tipp": "LIN ist die einfache, günstige Lösung für langsame Komfortteile. Wie viele Leitungen braucht er, und wer gibt den Takt vor?"
     },
     {
       "frage": "Welche Aufgabe übernimmt das Gateway im vernetzten Fahrzeug?",
@@ -238,7 +284,8 @@
       "richtig": 2,
       "erklaerung": "Das Gateway vermittelt Nachrichten zwischen unterschiedlichen Bussystemen (z. B. Antriebs- und Komfort-CAN) und leitet Diagnoseabfragen über die OBD-Schnittstelle weiter.",
       "seite": 2,
-      "id": "LF11-01-F3"
+      "id": "LF11-01-F3",
+      "tipp": "Ein Gateway ist wie ein Dolmetscher. Zwischen wem muss im Auto übersetzt werden?"
     },
     {
       "frage": "Worauf musst du achten, bevor du den Abschlusswiderstand eines CAN-Bus mit dem Ohmmeter misst?",
@@ -251,7 +298,8 @@
       "richtig": 3,
       "erklaerung": "Eine Widerstandsmessung darf nur am spannungsfreien Bus erfolgen. Anliegende Busspannung verfälscht die Messung komplett und kann Schäden verursachen.",
       "seite": 3,
-      "id": "LF11-01-F4"
+      "id": "LF11-01-F4",
+      "tipp": "Denk an die Grundregel für jede Widerstandsmessung im Kfz: Fremde Spannung auf der Leitung verfälscht alles und kann Schaden anrichten."
     },
     {
       "frage": "Bei der Widerstandsmessung am spannungsfreien High-Speed-CAN misst du genau 120 Ω statt 60 Ω. Worauf deutet das am ehesten hin?",
@@ -264,7 +312,8 @@
       "richtig": 1,
       "erklaerung": "Sind beide 120 Ω Widerstände angeschlossen, ergeben sie parallel etwa 60 Ω. Misst du 120 Ω, fehlt genau einer der beiden Abschlusswiderstände – meist durch eine Unterbrechung oder einen getrennten Stecker.",
       "seite": 4,
-      "id": "LF11-01-F5"
+      "id": "LF11-01-F5",
+      "tipp": "Normal liegen zwei 120-Ω-Widerstände parallel. Überlege, was der Messwert verrät, wenn einer davon nicht mehr mitgemessen wird."
     }
   ]
 }

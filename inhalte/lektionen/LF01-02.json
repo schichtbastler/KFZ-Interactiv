@@ -25,7 +25,8 @@
           "typ": "sicherheit",
           "text": "Lass niemals ein Fahrzeug mit sichtbaren Reifenschäden, zu wenig Profil oder unsicher befestigten Rädern aus der Werkstatt fahren. Melde jeden Mangel sofort dem Meister und dokumentiere ihn auf dem Auftrag."
         }
-      ]
+      ],
+      "einfach": "Die **Reifen** sind die einzige Verbindung zwischen Auto und Straße.\nDas Auto steht nur auf vier kleinen Flächen, etwa so groß wie Postkarten.\nDeshalb prüfst du bei fast jedem Auftrag Reifen, Profil und Luftdruck. Das zählt auch in Prüfung Teil 1.\nSicherheit: Lass nie ein Auto mit kaputten Reifen, zu wenig Profil oder losen Rädern losfahren. Melde Mängel sofort dem Meister."
     },
     {
       "titel": "Reifenbezeichnung und Alter (DOT)",
@@ -56,7 +57,7 @@
             },
             {
               "begriff": "16",
-              "erklaerung": "**Felgendurchmesser** in Zoll (1 Zoll = 25,4 mm)."
+              "erklaerung": "**Felgendurchmesser** in Zoll ({{1 Zoll = 25,4 mm}})."
             },
             {
               "begriff": "91V",
@@ -82,7 +83,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Auf der Reifenflanke stehen alle **Daten**, zum Beispiel 205/55 R16 91V.\n205 ist die Breite in mm. 55 bedeutet: Die Flanke ist 55 % so hoch wie breit (nicht 55 mm!).\nR steht für Radialreifen, 16 für die Felge in Zoll ({{1 Zoll = 25,4 mm}}).\n91 zeigt die Traglast, V das Höchsttempo laut Tabelle. Bei langsameren Winterreifen brauchst du einen Hinweis im Blickfeld.\nDOT 2319 ist das Alter: Woche 23 im Jahr 2019. Alte Reifen werden hart und sollten ab etwa 10 Jahren neu."
     },
     {
       "titel": "Profiltiefe, Winterreifen und Schäden",
@@ -124,7 +126,8 @@
           "typ": "sicherheit",
           "text": "Prüfe bei der Sichtkontrolle immer die **Innen- und Außenseite** der Reifen. Typischer Fehler in der Werkstatt: Nur von außen schauen und einen abgefahrenen Innenrand oder eine Beule an der Innenseite übersehen."
         }
-      ]
+      ],
+      "einfach": "Das Gesetz verlangt mindestens 1,6 mm **Profiltiefe**. Empfohlen sind 3 mm im Sommer und 4 mm im Winter.\nMit zu wenig Profil schwimmt der Reifen bei Regen auf (Aquaplaning).\nBei Schnee und Eis ist das Alpine-Symbol (Berg mit Schneeflocke) Pflicht. Nur „M+S“ reicht nicht mehr.\nBeulen an der Flanke bedeuten einen inneren Gewebebruch – sofort tauschen! Seitenwände darfst du nie reparieren.\nSicherheit: Schau dir immer die Außen- und die Innenseite jedes Reifens an."
     },
     {
       "titel": "Reifendruck und RDKS",
@@ -164,7 +167,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Prüfe den **Reifendruck** immer an kalten Reifen. Warme Luft dehnt sich aus und täuscht falsche Werte vor.\nDie Sollwerte stehen in der Tankklappe, an der B-Säule oder im Handbuch. Zu wenig Druck frisst Sprit und macht den Reifen heiß.\nEin direktes RDKS (Reifendruck-Kontrollsystem) misst mit Funksensoren am Ventil. Ein indirektes nutzt die ABS-Sensoren, weil platte Räder schneller drehen.\nStelle immer erst den richtigen Druck ein. Danach setzt du das RDKS nach Herstellervorgabe zurück oder lernst es an."
     },
     {
       "titel": "Radwechsel sauber durchführen",
@@ -188,7 +192,8 @@
           "typ": "sicherheit",
           "text": "Trage **kein Fett und keine Kupferpaste** auf die Radanlagefläche oder das Gewinde der Radschrauben auf, sofern der Hersteller es nicht ausdrücklich vorschreibt. Schmiermittel verringern die Reibung – beim gleichen Drehmoment wird die Schraube dann stark überdehnt."
         }
-      ]
+      ],
+      "einfach": "So machst du einen sauberen **Radwechsel**:\n1. Reinige Radnabe und Felgenauflage von Rost und Schmutz.\n2. Achte auf den „Rotation“-Pfeil für die Laufrichtung und drehe Schrauben von Hand an.\n3. Ziehe die Schrauben vorsichtig über Kreuz an, nie mit vollem Schlagschrauber.\n4. Lass das Auto ab und ziehe über Kreuz mit Drehmomentschlüssel nach Herstellervorgabe fest.\n5. Prüfe Luftdruck kalt, initialisiere das RDKS nach Herstellervorgabe und erinnere ans Nachziehen.\nSicherheit: Kein Fett oder Kupferpaste auf Gewinde oder Anlagefläche (außer Hersteller erlaubt es)!"
     },
     {
       "titel": "Auswuchten und Unwucht",
@@ -215,7 +220,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Kein Rad ist rundherum genau gleich schwer. Beim **Auswuchten** gleicht die Maschine das mit kleinen Gewichten aus.\nFehlt ein Gewicht, entsteht eine Unwucht. Das fühlt sich an wie eine schlagende Waschmaschine beim Schleudern.\nDann flattert das Lenkrad, und Radlager, Stoßdämpfer, Gelenke sowie Reifen verschleißen viel schneller.\nNach jeder Reifenmontage musst du das Rad auswuchten. Entferne vorher alte Gewichte und Steine aus dem Profil."
     },
     {
       "titel": "Das Wichtigste",
@@ -247,7 +253,8 @@
       "richtig": 2,
       "erklaerung": "Bei der vierstelligen DOT-Angabe stehen die ersten beiden Ziffern für die Produktionswoche (23) und die letzten beiden Ziffern für das Produktionsjahr (2019).",
       "seite": 1,
-      "id": "LF01-02-F1"
+      "id": "LF01-02-F1",
+      "tipp": "Die vier Ziffern der DOT-Angabe sind ein Datum in zwei Zweiergruppen: erst die Produktionswoche, dann das Jahr."
     },
     {
       "frage": "Welche Profiltiefe ist in Deutschland für Pkw-Reifen gesetzlich mindestens vorgeschrieben?",
@@ -260,7 +267,8 @@
       "richtig": 1,
       "erklaerung": "Gesetzlich vorgeschrieben sind mindestens 1,6 mm. Die Werte 3 mm (Sommer) und 4 mm (Winter) sind sinnvolle Werkstatt-Empfehlungen für gute Nasshaftung.",
       "seite": 2,
-      "id": "LF01-02-F2"
+      "id": "LF01-02-F2",
+      "tipp": "Verwechsle nicht die Werkstatt-Empfehlung (3 oder 4 mm) mit der strengen gesetzlichen Untergrenze im Straßenverkehr."
     },
     {
       "frage": "Wie erkennt ein indirektes Reifendruck-Kontrollsystem (RDKS) einen Druckverlust?",
@@ -273,7 +281,8 @@
       "richtig": 3,
       "erklaerung": "Ein indirektes RDKS hat keine Sensoren im Rad. Verliert ein Reifen Luft, wird sein Abrollumfang kleiner und das Rad dreht im Vergleich zu den anderen schneller – das erkennen die ABS-Sensoren.",
       "seite": 3,
-      "id": "LF01-02-F3"
+      "id": "LF01-02-F3",
+      "tipp": "Ein indirektes System hat keinen eigenen Drucksensor im Rad. Wie merkt das Auto trotzdem, dass ein Reifen platt und kleiner wird?"
     },
     {
       "frage": "Wie ziehst du die Radschrauben beim Radwechsel fachgerecht fest?",
@@ -286,7 +295,8 @@
       "richtig": 0,
       "erklaerung": "Nur durch das Anziehen über Kreuz mit dem kalibrierten Drehmomentschlüssel nach Herstellervorgabe liegt das Rad plan an und die Schrauben werden gleichmäßig vorgespannt.",
       "seite": 4,
-      "id": "LF01-02-F4"
+      "id": "LF01-02-F4",
+      "tipp": "Das Rad soll gleichmäßig und plan anliegen, ohne zu verziehen – und die Schrauben brauchen die exakte Vorspannkraft."
     },
     {
       "frage": "Welche Folge hat eine starke Unwucht an einem Vorderrad am ehesten?",
@@ -299,7 +309,8 @@
       "richtig": 2,
       "erklaerung": "Durch die ungleiche Massenverteilung entstehen bei der Drehung Schwingungen. Sie führen zu spürbarem Lenkradflattern und belasten Radlager, Stoßdämpfer, Gelenke und Reifen.",
       "seite": 5,
-      "id": "LF01-02-F5"
+      "id": "LF01-02-F5",
+      "tipp": "Stell dir eine Waschmaschine beim Schleudern vor, wenn die Wäsche ungleich liegt. Wie spürst du das vorn am Auto?"
     }
   ]
 }

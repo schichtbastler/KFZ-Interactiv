@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Wer den Stromkreis versteht, findet jeden Fehler in der Kfz-Elektrik schneller."
         }
-      ]
+      ],
+      "einfach": "Eine Bremsleuchte geht nicht mehr. Du baust eine neue Lampe ein, aber sie bleibt dunkel.\nJetzt musst du systematisch den Fehler im Auto suchen.\nDafür musst du wissen, wie der Strom fließt.\nWer den **Stromkreis** versteht, findet jeden Elektrikfehler viel schneller."
     },
     {
       "titel": "Der Stromkreis",
@@ -57,7 +58,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Jeder **Stromkreis** braucht vier Teile: Batterie, Hinleitung mit Sicherung und Schalter, Verbraucher und Rückleitung.\nStrom fließt nur, wenn der Kreis komplett geschlossen ist. Ein kaputtes Kabel oder ein loser Stecker stoppt ihn.\nAls Rückleitung nutzt das Auto die Metallkarosserie. Das nennt man Masse (Klemme 31).\nSo spart man viele Kilo Kupferkabel.\nRost, Lack oder Wasser an Massepunkten machen aber sehr oft Probleme. Prüfe auch immer die Massebänder."
     },
     {
       "titel": "Spannung, Strom, Widerstand",
@@ -87,38 +89,92 @@
           "typ": "merksatz",
           "text": "Mehr Spannung → mehr Strom. Mehr Widerstand → weniger Strom."
         }
-      ]
+      ],
+      "einfach": "In der Elektrik gibt es drei Grundgrößen. Ein Gartenschlauch hilft beim Verstehen:\nDie **Spannung** U (in Volt, V) ist der Druck, der den Strom antreibt – wie Wasserdruck. Im Pkw sind es 12 V.\nDer Strom I (in Ampere, A) ist die fließende Menge – wie die Wassermenge im Schlauch.\nDer Widerstand R (in Ohm, Ω) bremst den Strom – wie ein Knick im Schlauch.\nMehr Spannung bringt mehr Strom. Mehr Widerstand lässt weniger Strom durch."
     },
     {
       "titel": "Das Ohmsche Gesetz",
       "bloecke": [
         {
           "typ": "formel",
-          "formel": "U = R × I",
-          "legende": [
-            "U = Spannung in Volt (V)",
-            "R = Widerstand in Ohm (Ω)",
-            "I = Strom in Ampere (A)"
-          ]
+          "titel": "Ohmsches Gesetz",
+          "formel": "U = R · I",
+          "umstellungen": [
+            "R = U / I",
+            "I = U / R"
+          ],
+          "groessen": [
+            {
+              "zeichen": "U",
+              "bedeutung": "Spannung",
+              "einheit": "V"
+            },
+            {
+              "zeichen": "R",
+              "bedeutung": "Widerstand",
+              "einheit": "Ω"
+            },
+            {
+              "zeichen": "I",
+              "bedeutung": "Stromstärke",
+              "einheit": "A"
+            }
+          ],
+          "hinweis": "Beispiel: {{U = 2 Ω · 6 A = 12 V}}"
         },
         {
           "typ": "text",
-          "text": "Umgestellt bekommst du jede Größe: **I = U : R** und **R = U : I**."
+          "text": "Umgestellt bekommst du jede Größe: {{I = U / R}} und {{R = U / I}}."
         },
         {
           "typ": "beispiel",
           "titel": "Beispiel: Wie viel Strom fließt durch die Bremsleuchte?",
           "schritte": [
-            "Gegeben: Bordnetzspannung U = 12 V. Die leuchtende Lampe hat einen Widerstand von etwa R = 6,9 Ω.",
+            "Gegeben: Bordnetzspannung {{U = 12 V}}. Die leuchtende Lampe hat einen Widerstand von etwa {{R = 6,9 Ω}}.",
             "Gesucht: der Strom I.",
-            "Formel: I = U : R",
-            "Einsetzen: I = 12 V : 6,9 Ω",
-            "Ergebnis: I ≈ 1,74 A"
+            "Formel: I = U / R",
+            "Einsetzen: I = 12 V / 6,9 Ω",
+            "Ergebnis: I ≈ 1,74 A"
           ]
         },
         {
           "typ": "text",
-          "text": "Probe mit der Leistung auf der Lampe (21 W): P = U × I = 12 V × 1,74 A ≈ 21 W. Passt!"
+          "text": "Probe mit der Leistung auf der Lampe (21 W): {{P = U · I = 12 V · 1,74 A ≈ 21 W}}. Passt!"
+        },
+        {
+          "typ": "formel",
+          "titel": "Elektrische Leistung",
+          "formel": "P = U · I",
+          "umstellungen": [
+            "I = P / U",
+            "U = P / I",
+            "P = U² / R",
+            "P = I² · R"
+          ],
+          "groessen": [
+            {
+              "zeichen": "P",
+              "bedeutung": "Leistung",
+              "einheit": "W"
+            },
+            {
+              "zeichen": "U",
+              "bedeutung": "Spannung",
+              "einheit": "V"
+            },
+            {
+              "zeichen": "I",
+              "bedeutung": "Stromstärke",
+              "einheit": "A"
+            },
+            {
+              "zeichen": "R",
+              "bedeutung": "Widerstand",
+              "einheit": "Ω"
+            }
+          ],
+          "hinweis": "Beispiel 21-W-Lampe an 12 V: {{I = 21 W / 12 V = 1,75 A}}",
+          "umstellungenTitel": "Weitere Formeln:"
         },
         {
           "typ": "vertiefung",
@@ -138,7 +194,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Spannung, Strom und Widerstand hängen fest zusammen. Das ist das **Ohmsche** Gesetz: {{U = R · I}}.\nUmgestellt gilt {{I = U / R}} und {{R = U / I}}.\nBeispiel Bremsleuchte: Bei {{U = 12 V}} und {{R = 6,9 Ω}} fließen {{I = 12 V / 6,9 Ω ≈ 1,74 A}}.\nFür die Leistung gilt {{P = U · I}}. Hier sind es {{12 V · 1,74 A ≈ 21 W}}.\nWichtig: Eine kalte Glühlampe hat nur rund ein Zehntel ihres heißen Widerstands. Das ist beim Messen völlig normal."
     },
     {
       "titel": "Richtig messen",
@@ -182,7 +239,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "So misst du mit dem Multimeter richtig:\n1. Spannung misst du **parallel** zum Bauteil (rot an Plus, schwarz an Masse).\n2. Strom misst du in Reihe (Leitung trennen, rote Leitung in A-Buchse).\n3. Widerstand misst du nur stromlos. Den Spannungsfall misst du immer unter Last (Verbraucher an).\nSicherheit: Ein Kurzschluss bei 12 V kann Brände auslösen! Lege Ringe und Uhren ab und klemme erst Minus, dann Plus ab.\nFasse orangefarbene Hochvoltleitungen niemals an."
     },
     {
       "titel": "Selbst messen: der Stromkreis-Simulator",
@@ -208,7 +266,8 @@
             "modus": "frei"
           }
         }
-      ]
+      ],
+      "einfach": "Jetzt probierst du das Messen direkt im **Simulator** aus.\n1. Tippe auf Bremspedal treten, damit die Lampe leuchtet.\n2. Miss zwischen M4 und M5 die Spannung an der Lampe.\n3. Miss zwischen M5 und M6 den Spannungsfall der Masseleitung (fast 0 V).\n4. Baue den rostigen Massepunkt ein und miss M5 zu M6 noch einmal. Beobachte die Lampe!"
     },
     {
       "titel": "Fehlersuche wie in der Prüfung",
@@ -239,7 +298,8 @@
           "typ": "merksatz",
           "text": "Wenige gezielte Messungen sind besser als viele zufällige. Im Fachgespräch der Prüfung musst du erklären können, **warum** du wo gemessen hast."
         }
-      ]
+      ],
+      "einfach": "Im Simulator steckt jetzt ein versteckter **Fehler**. Gehe ruhig und mit Plan vor.\nSchau zuerst genau hin und miss dann gezielt von Plus Richtung Masse.\nSicherheit: Rutsche am echten Auto nicht mit Prüfspitzen ab und biege keine Kontakte auf.\nMiss niemals an gelben Airbag-Steckern!\nWenige gezielte Messungen sind besser als Raten. In der Prüfung musst du jeden Schritt begründen."
     },
     {
       "titel": "Das Wichtigste",
@@ -250,7 +310,7 @@
         },
         {
           "typ": "merksatz",
-          "text": "**U = R × I** – Spannung in Volt, Widerstand in Ohm, Strom in Ampere."
+          "text": "{{U = R · I}} – Spannung in Volt, Widerstand in Ohm, Strom in Ampere."
         },
         {
           "typ": "merksatz",
@@ -271,7 +331,8 @@
       ],
       "richtig": 0,
       "erklaerung": "Strom fließt nur im geschlossenen Kreis. Ein korrodierter Stecker oder eine lose Masseverbindung unterbricht ihn genauso wie ein gerissenes Kabel.",
-      "seite": 1
+      "seite": 1,
+      "tipp": "Denk an einen geschlossenen Stromkreis: Auch der Rückweg vom Verbraucher zurück zur Batterie muss sauber verbunden sein."
     },
     {
       "id": "LF03-01-F2",
@@ -284,7 +345,8 @@
       ],
       "richtig": 0,
       "erklaerung": "Strom I wird in Ampere gemessen. Volt ist die Einheit der Spannung, Ohm die des Widerstands und Watt die der Leistung.",
-      "seite": 2
+      "seite": 2,
+      "tipp": "Verwechsle die vier Grundgrößen nicht: Volt gehört zur Spannung, Ohm zum Widerstand, Watt zur Leistung – welche Einheit bleibt für I?"
     },
     {
       "id": "LF03-01-F3",
@@ -296,8 +358,9 @@
         "16 A"
       ],
       "richtig": 0,
-      "erklaerung": "I = U : R = 12 V : 4 Ω = 3 A. Wer 48 A rechnet, hat multipliziert statt geteilt.",
-      "seite": 3
+      "erklaerung": "{{I = U / R = 12 V / 4 Ω = 3 A}}. Wer 48 A rechnet, hat multipliziert statt geteilt.",
+      "seite": 3,
+      "tipp": "Nutze das Ohmsche Gesetz {{U = R · I}} und stelle es nach I um: {{I = U / R}}. Teile also Spannung durch Widerstand."
     },
     {
       "id": "LF03-01-F4",
@@ -310,7 +373,8 @@
       ],
       "richtig": 0,
       "erklaerung": "Spannung misst man immer parallel zum Bauteil. In Reihe misst man Strom, und Widerstände misst man nur stromlos.",
-      "seite": 4
+      "seite": 4,
+      "tipp": "Für eine Spannungsmessung trennst du keine Leitung auf – du misst den Unterschied zwischen Plus- und Minusseite am laufenden Bauteil."
     },
     {
       "id": "LF03-01-F5",
@@ -323,7 +387,8 @@
       ],
       "richtig": 0,
       "erklaerung": "Über einer intakten Masseleitung fallen nur Hundertstel Volt ab. 3,85 V bedeuten: Dort sitzt ein Widerstand, der der Lampe Spannung „wegnimmt“. Bei durchgebrannter Sicherung oder offenem Schalter würde gar kein Strom fließen.",
-      "seite": 6
+      "seite": 6,
+      "tipp": "Eine gute Masseleitung hat fast 0 V Spannungsfall. Wenn dort unter Last mehrere Volt hängen bleiben, bremst etwas den Strom."
     },
     {
       "id": "LF03-01-F6",
@@ -336,7 +401,8 @@
       ],
       "richtig": 0,
       "erklaerung": "Der offene Schalter trennt M3 von Plus. Über die Lampe ist M3 aber mit Masse verbunden – deshalb misst du 0 V. Vor dem Schalter (M2) liegen die vollen 12,6 V an.",
-      "seite": 5
+      "seite": 5,
+      "tipp": "Der Schalter ist offen, also kommt von Plus nichts durch. Über den Glühfaden der Lampe besteht aber Verbindung zur Masse."
     }
   ]
 }

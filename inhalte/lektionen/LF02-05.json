@@ -25,7 +25,8 @@
           "typ": "sicherheit",
           "text": "Verwende an sicherheitsrelevanten Bauteilen wie Bremse, Lenkung und Fahrwerk immer die vorgeschriebenen Schrauben, Muttern und Anziehvorschriften **nach Herstellervorgabe**."
         }
-      ]
+      ],
+      "einfach": "Hunderte **Schrauben** halten ein Auto sicher zusammen.\nZiehst du eine Schraube zu locker an, löst sie sich durch Rütteln. Ziehst du sie zu fest an, reißt sie ab.\nEine richtig angezogene Schraube wirkt wie eine starke Feder. Sie spannt die Bauteile fest gegeneinander (Vorspannkraft).\nSicherheit: Halte dich an Bremse, Lenkung und Fahrwerk immer exakt an die Schrauben und Vorschriften nach Herstellervorgabe."
     },
     {
       "titel": "Gewinde richtig erkennen",
@@ -59,7 +60,8 @@
           "typ": "text",
           "text": "Praxis-Tipp: Drehe jede Schraube zuerst **von Hand** mehrere Gänge ein. Klemmt sie schon nach einer Umdrehung, nimm niemals den Schlagschrauber, sondern prüfe zuerst Gewindegröße, Steigung und Sauberkeit."
         }
-      ]
+      ],
+      "einfach": "Am Auto findest du fast nur metrische **Gewinde** (Buchstabe M).\nBeim Regelgewinde (z. B. M10) ist der Abstand der Rillen genormt. Beim Feingewinde (z. B. M10x1,25) sind die Rillen enger – das lockert sich schwerer.\nRechtsgewinde drehst du im Uhrzeigersinn fest. Linksgewinde drehen genau andersherum fest.\nDrehe jede Schraube zuerst von Hand ein. Klemmt sie, nutze nie Gewalt oder den Schlagschrauber, sonst zerstörst du das Gewinde."
     },
     {
       "titel": "Festigkeitsklassen verstehen",
@@ -75,7 +77,36 @@
         },
         {
           "typ": "text",
-          "text": "So rechnest du die Zahlen schnell im Kopf um: Die **erste Zahl mal 100** ergibt die **Zugfestigkeit** in N/mm² (ab wann die Schraube abreißt). Bei einer **10.9**-Schraube sind das **1000 N/mm²**. Beide Zahlen **miteinander mal 10** ergeben die **Streckgrenze** in N/mm² (ab wann sich die Schraube dauerhaft verbiegt oder längt). Bei 10.9 sind das 10 × 9 × 10 = **900 N/mm²**."
+          "text": "So rechnest du die Zahlen schnell im Kopf um: Die **erste Zahl mal 100** ergibt die **Zugfestigkeit** in N/mm² (ab wann die Schraube abreißt). Bei einer **10.9**-Schraube sind das **1000 N/mm²**. Beide Zahlen **miteinander mal 10** ergeben die **Streckgrenze** in N/mm² (ab wann sich die Schraube dauerhaft verbiegt oder längt). Bei 10.9 sind das {{10 · 9 · 10 = 900 N/mm²}}."
+        },
+        {
+          "typ": "formel",
+          "titel": "Schrauben-Festigkeitsklasse",
+          "formel": "R_m = Z_1 · 100 N/mm²",
+          "umstellungen": [],
+          "groessen": [
+            {
+              "zeichen": "R_m",
+              "bedeutung": "Zugfestigkeit",
+              "einheit": "N/mm²"
+            },
+            {
+              "zeichen": "R_e",
+              "bedeutung": "Streckgrenze",
+              "einheit": "N/mm²"
+            },
+            {
+              "zeichen": "Z_1",
+              "bedeutung": "erste Kennzahl auf dem Schraubenkopf",
+              "einheit": "–"
+            },
+            {
+              "zeichen": "Z_2",
+              "bedeutung": "zweite Kennzahl nach dem Punkt",
+              "einheit": "–"
+            }
+          ],
+          "hinweis": "Streckgrenze: {{R_e = Z_1 · Z_2 · 10 N/mm²}}. Beispiel 10.9: {{R_m = 10 · 100 N/mm² = 1000 N/mm²}}, {{R_e = 10 · 9 · 10 N/mm² = 900 N/mm²}}"
         },
         {
           "typ": "sicherheit",
@@ -91,7 +122,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Auf dem Schraubenkopf steht die **Festigkeitsklasse**, zum Beispiel 8.8 oder 10.9. Sie zeigt, wie viel die Schraube aushält.\nErste Zahl mal 100 gibt die Zugfestigkeit (Abreißgrenze): {{R_m = Z_1 · 100 N/mm²}}. Bei 10.9 sind das 1000 N/mm².\nBeide Zahlen mal 10 geben die Streckgrenze (ab wann sie dauerhaft länger bleibt): {{10 · 9 · 10 = 900 N/mm²}}.\nSicherheit: Baue niemals eine schwächere Schraube ein (z. B. 8.8 statt 10.9). Sie kann während der Fahrt abreißen!"
     },
     {
       "titel": "Anziehverfahren und Dehnschrauben",
@@ -125,7 +157,8 @@
           "typ": "text",
           "text": "Achte bei mehreren Schrauben an einem Bauteil (wie Zylinderkopf, Ölwanne oder Rad) immer auf die **Anziehreihenfolge** nach Herstellervorgabe – meist von innen nach außen oder über Kreuz, damit sich nichts verzieht."
         }
-      ]
+      ],
+      "einfach": "Es gibt zwei wichtige Verfahren zum Anziehen:\nBeim drehmomentgesteuerten Anziehen ziehst du mit dem Drehmomentschlüssel auf den festen Nm-Wert nach Herstellervorgabe.\nBeim drehwinkelgesteuerten Anziehen ziehst du erst leicht an (Fügemoment) und drehst dann um einen festen Winkel weiter.\n**Dehnschrauben** werden dabei bewusst dauerhaft gelängt. Deshalb darfst du sie nur einmal benutzen – nach dem Lösen immer neu!\nBeachte bei mehreren Schrauben immer die Anziehreihenfolge nach Herstellervorgabe."
     },
     {
       "titel": "Drehmomentschlüssel richtig einsetzen",
@@ -158,7 +191,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Der **Drehmomentschlüssel** ist ein empfindliches Messwerkzeug, kein grober Hebel.\n1. Stelle das Drehmoment nach Herstellervorgabe ein und verriegele die Skala.\n2. Fasse in der Mitte des Griffs an und ziehe langsam und gleichmäßig.\n3. Beim ersten „Klick“ sofort stoppen! Zweites Nachdrücken zieht die Schraube zu fest an.\n4. Entspanne den Schlüssel danach nach Herstellerangabe.\nSicherheit: Nutze ihn nie zum Lösen, stecke nie eine Verlängerung auf und achte auf die regelmäßige Prüfung."
     },
     {
       "titel": "Schraubensicherungen und Gewindereparatur",
@@ -198,7 +232,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Motor und Straße rütteln stark. Deshalb brauchen wichtige Schrauben eine **Schraubensicherung**.\nFlüssige Schraubensicherung ist ein Klebstoff für Gewinde (nach Herstellervorgabe). Reinige und entfette das Gewinde vorher gut.\nSelbstsichernde Muttern klemmen nach dem Lösen schlechter. Erneuere sie nach Herstellervorgabe.\nEin Splint ist ein gebogener Metallstift durch Bolzen und Mutter. Benutze immer einen neuen Splint.\nSchmutzige Gewinde reinigst du mit einem Gewindebohrer. Ausgerissene Gewinde reparierst du mit einem Gewindeeinsatz aus Stahl."
     },
     {
       "titel": "Das Wichtigste",
@@ -230,7 +265,8 @@
       "richtig": 1,
       "erklaerung": "M10 steht für das metrische Gewinde mit 10 mm Außendurchmesser. Da die Steigung 1,25 mm extra angegeben ist, handelt es sich um ein Feingewinde.",
       "seite": 1,
-      "id": "LF02-05-F1"
+      "id": "LF02-05-F1",
+      "tipp": "„M“ steht für metrisches Gewinde, die 10 für den Durchmesser. Warum steht hinter dem „x“ extra noch eine kleine Zahl?"
     },
     {
       "frage": "Auf dem Kopf einer Schraube steht die Festigkeitsklasse „10.9“. Welche Werte ergeben sich daraus?",
@@ -241,9 +277,10 @@
         "1000 N/mm² Zugfestigkeit und 900 N/mm² Streckgrenze"
       ],
       "richtig": 3,
-      "erklaerung": "Erste Zahl × 100 ergibt die Zugfestigkeit (10 × 100 = 1000 N/mm²). Erste Zahl × zweite Zahl × 10 ergibt die Streckgrenze (10 × 9 × 10 = 900 N/mm²).",
+      "erklaerung": "Erste Zahl · 100 ergibt die Zugfestigkeit ({{10 · 100 = 1000 N/mm²}}). Erste Zahl · zweite Zahl · 10 ergibt die Streckgrenze ({{10 · 9 · 10 = 900 N/mm²}}).",
       "seite": 2,
-      "id": "LF02-05-F2"
+      "id": "LF02-05-F2",
+      "tipp": "Erste Zahl mal 100 ergibt die Zugfestigkeit, beide Zahlen mal 10 ergeben die Streckgrenze. Achte darauf, welcher Wert größer ist!"
     },
     {
       "frage": "Warum müssen Dehnschrauben nach dem Ausbau immer durch neue ersetzt werden?",
@@ -256,7 +293,8 @@
       "richtig": 2,
       "erklaerung": "Dehnschrauben werden beim drehwinkelgesteuerten Anziehen bewusst über die Streckgrenze hinaus gedehnt. Eine Wiederverwendung ist nicht zulässig, da sie nicht mehr sicher vorspannen oder abreißen.",
       "seite": 3,
-      "id": "LF02-05-F3"
+      "id": "LF02-05-F3",
+      "tipp": "Schau dir das Wort genau an: Eine Dehnschraube wird beim Anziehen bewusst über ihre elastische Grenze hinaus dauerhaft gedehnt."
     },
     {
       "frage": "Welche Aussage zur richtigen Benutzung eines Drehmomentschlüssels stimmt?",
@@ -269,7 +307,8 @@
       "richtig": 0,
       "erklaerung": "Ein Drehmomentschlüssel ist ein empfindliches Messwerkzeug. Lösen, Verlängerungen und Nachknacken verfälschen den Wert und können die Mechanik beschädigen.",
       "seite": 4,
-      "id": "LF02-05-F4"
+      "id": "LF02-05-F4",
+      "tipp": "Denk daran: Ein Drehmomentschlüssel ist ein empfindliches Messwerkzeug. Alles mit Gewalt, Verlängerung oder Nachdrücken verfälscht ihn."
     },
     {
       "frage": "Das Gewinde für die Ölablassschraube in einer Aluminium-Ölwanne ist ausgerissen. Wie reparierst du es fachgerecht?",
@@ -282,7 +321,8 @@
       "richtig": 2,
       "erklaerung": "Bei ausgerissenen Gewindegängen fehlt Material – Nachschneiden allein hält nicht. Mit einem Gewindeeinsatz wird ein neues, voll belastbares Gewinde im ursprünglichen Maß hergestellt.",
       "seite": 5,
-      "id": "LF02-05-F5"
+      "id": "LF02-05-F5",
+      "tipp": "Wenn die Gewindegänge im weichen Aluminium ausgerissen sind, fehlt dort Material. Wie bekommst du wieder ein stabiles Originalmaß?"
     }
   ]
 }

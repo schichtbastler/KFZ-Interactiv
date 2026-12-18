@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Spannung parallel, Strom in Reihe, Widerstand nur stromlos."
         }
-      ]
+      ],
+      "einfach": "Das **Multimeter** ist dein wichtigstes Werkzeug für die Autoelektrik und für Prüfung Teil 1.\nSchließt du es falsch an, zeigt es falsche Werte an oder seine Sicherung brennt durch.\nStelle dir vor jeder Messung drei kurze Fragen: Was messe ich? Wo stecken die Kabel? Welcher Bereich ist gewählt?\nMerke dir den wichtigsten Satz: Spannung parallel, Strom in Reihe, Widerstand nur stromlos."
     },
     {
       "titel": "Spannung messen",
@@ -66,7 +67,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "So misst du **Spannung** richtig:\nStecke Rot in V/Ω und Schwarz in COM. Stelle das Gerät im Auto auf Gleichspannung (V⎓).\nHalte die Spitzen parallel an zwei Punkte. Der Stromkreis bleibt dabei einfach geschlossen.\nEin Minus vor der Zahl heißt nur, dass Rot und Schwarz vertauscht sind.\nNutze an Steuergeräten nie eine normale Prüflampe. Sie zieht zu viel Strom und kann das Steuergerät zerstören."
     },
     {
       "titel": "Strom messen",
@@ -97,7 +99,8 @@
           "typ": "sicherheit",
           "text": "Nie mit der Leitung in der A-Buchse Spannung messen! Das Messgerät ist dann ein Kurzschluss: Die interne Sicherung brennt durch, im schlimmsten Fall wird das Gerät oder die Leitung beschädigt."
         }
-      ]
+      ],
+      "einfach": "So misst du **Strom** richtig:\nStecke Rot in die A-Buchse (oder mA für kleine Ströme) und Schwarz in COM.\nDu musst den Stromkreis auftrennen und das Gerät in Reihe dazwischenschalten. Der Strom fließt dann durch das Gerät.\nFür große Ströme nimmst du lieber eine Strommesszange.\nSicherheit: Miss mit dem Kabel in der A-Buchse niemals Spannung! Das erzeugt sofort einen gefährlichen Kurzschluss."
     },
     {
       "titel": "Widerstand und Durchgang",
@@ -127,7 +130,8 @@
           "typ": "merksatz",
           "text": "Ein Ohmmeter misst mit winzigem Strom. Was erst bei mehreren Ampere stört, bleibt ihm verborgen."
         }
-      ]
+      ],
+      "einfach": "So misst du **Widerstand** richtig:\nSchalte den Strom vorher immer aus und klemme das Bauteil ab. Fremde Spannung verfälscht den Wert oder zerstört das Gerät.\nHalte erst beide Spitzen zusammen. Ziehe diesen kleinen Kabelwiderstand bei kleinen Messwerten ab.\nDer Piepser (Durchgangsprüfer) hilft schnell bei Sicherungen und Kabeln.\nWichtig: Rost an Steckern fällt dem Ohmmeter oft nicht auf. Dafür misst du besser den Spannungsfall unter Last."
     },
     {
       "titel": "Üben im Simulator",
@@ -144,10 +148,15 @@
           }
         },
         {
+          "typ": "fehlerbild",
+          "szene": "multimeter-falsch"
+        },
+        {
           "typ": "merksatz",
           "text": "Messwert ohne Sollwert sagt nichts. Vergleiche immer: Was müsste hier anliegen?"
         }
-      ]
+      ],
+      "einfach": "Probiere das Messen jetzt direkt im **Simulator** aus.\nMiss zuerst die normale Spannung an verschiedenen Punkten im Bremslichtkreis.\nBaue danach über das Menü einen Fehler ein und finde ihn durch Messen.\nVergleiche jeden Messwert immer mit dem erwarteten Sollwert."
     },
     {
       "titel": "Das Wichtigste",
@@ -179,7 +188,8 @@
       "richtig": 0,
       "erklaerung": "Spannung wird parallel gemessen, die rote Leitung steckt in V/Ω.",
       "seite": 1,
-      "id": "LF02-03-F1"
+      "id": "LF02-03-F1",
+      "tipp": "Für Spannung bleibt der Stromkreis geschlossen, du greifst sie an beiden Enden des Bauteils ab. Welche Buchse gehört zur Spannung?"
     },
     {
       "frage": "Was passiert, wenn du mit der roten Leitung in der A-Buchse an die Batteriepole gehst?",
@@ -192,7 +202,8 @@
       "richtig": 0,
       "erklaerung": "In der A-Buchse hat das Messgerät fast keinen Widerstand. An einer Spannungsquelle ist das ein Kurzschluss.",
       "seite": 2,
-      "id": "LF02-03-F2"
+      "id": "LF02-03-F2",
+      "tipp": "Im Strommessbereich ist das Multimeter innen fast wie ein blankes Stück Draht. Was passiert, wenn du damit Plus und Minus verbindest?"
     },
     {
       "frage": "Du hältst die Prüfspitzen im Ohm-Bereich zusammen und liest 0,3 Ω ab. Was bedeutet das?",
@@ -205,7 +216,8 @@
       "richtig": 0,
       "erklaerung": "Messleitungen haben selbst einen kleinen Widerstand. Bei kleinen Werten fällt er ins Gewicht.",
       "seite": 3,
-      "id": "LF02-03-F3"
+      "id": "LF02-03-F3",
+      "tipp": "Wenn beide Spitzen sich direkt berühren, misst du nur deine eigenen Kabel und Kontakte. Wie gehst du bei sehr kleinen Werten damit um?"
     },
     {
       "frage": "Warum misst du Übergangswiderstände besser über den Spannungsfall als mit dem Ohmmeter?",
@@ -218,7 +230,8 @@
       "richtig": 0,
       "erklaerung": "Das Ohmmeter misst mit sehr kleinem Strom. Ein korrodierter Kontakt fällt oft erst unter Last auf.",
       "seite": 3,
-      "id": "LF02-03-F4"
+      "id": "LF02-03-F4",
+      "tipp": "Ein Ohmmeter schickt nur winzigen Strom durch das Kabel. Ein rostiger Stecker fällt oft erst auf, wenn richtig Leistung drüberläuft."
     }
   ]
 }

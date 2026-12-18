@@ -17,7 +17,8 @@
           "typ": "merksatz",
           "text": "Das falsche Öl kann einen modernen Motor oder den Partikelfilter schädigen. Entscheidend ist die **Herstellerfreigabe**, nicht nur die Viskosität."
         }
-      ]
+      ],
+      "einfach": "**Motoröl** hat fünf Aufgaben im Motor: Es schmiert, kühlt, dichtet, reinigt und schützt vor Rost.\nMit der Zeit wird Öl alt, weil Ruß und Sprit hineinkommen und Zusätze verbraucht werden.\nWichtig: Ein falsches Öl kann moderne Motoren oder den Partikelfilter zerstören.\nAchte deshalb immer auf die Herstellerfreigabe, nicht nur auf die Viskosität."
     },
     {
       "titel": "Ölstand messen",
@@ -35,7 +36,8 @@
           "typ": "sicherheit",
           "text": "Nie über MAX füllen: Zu viel Öl kann aufschäumen, Dichtungen belasten und den Katalysator schädigen."
         }
-      ]
+      ],
+      "einfach": "Viele moderne Autos haben keinen Ölpeilstab mehr.\nDort prüfst du den **Ölstand** über einen Sensor im Tacho-Menü oder mit dem Diagnosegerät.\nSicherheit: Fülle niemals Öl über die MAX-Markierung ein!\nZu viel Öl schäumt auf, belastet Dichtungen und kann den Katalysator zerstören."
     },
     {
       "titel": "Die Ölbezeichnung",
@@ -61,7 +63,8 @@
           "typ": "merksatz",
           "text": "Gewählt wird nach Freigabe: Ein 5W-30 ohne passende Freigabe ist für das Fahrzeug das falsche Öl."
         }
-      ]
+      ],
+      "einfach": "Auf der Ölflasche stehen drei wichtige Angaben:\n1. Die Viskosität (Zähflüssigkeit), zum Beispiel 5W-30. Die Zahl vor dem W (Winter) zeigt das Kaltverhalten – kleiner fließt bei Frost besser. Die 30 gilt für warmen Motor.\n2. Die **Herstellerfreigabe**: Sie muss exakt zum Auto passen und steht im Handbuch.\n3. ACEA oder API sind allgemeine Klassen (für Partikelfilter braucht es aschearme Öle).\nEntscheidend ist immer die passende Herstellerfreigabe!"
     },
     {
       "titel": "Ölwechsel",
@@ -92,7 +95,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "So machst du einen sauberen **Ölwechsel**:\n1. Warmes Öl fließt besser. Hebe das Auto sicher an und stelle die Wanne drunter.\n2. Schraube aufdrehen und Öl ablaufen lassen – Vorsicht, heiß!\n3. Neuen Ölfilter einbauen (Dichtung leicht einölen, nach Vorgabe anziehen).\n4. Ablassschraube mit neuem Dichtring und richtigem Drehmoment festziehen. Alte Ringe dichten nicht mehr und gefährden das Gewinde.\n5. Vorgeschriebenes Öl einfüllen, Motor kurz starten, Dichtheit und Ölstand prüfen, Service zurückstellen."
     },
     {
       "titel": "Umwelt",
@@ -118,7 +122,8 @@
           "typ": "merksatz",
           "text": "Ein Liter Altöl kann rund eine Million Liter Trinkwasser verunreinigen."
         }
-      ]
+      ],
+      "einfach": "Schütze beim Ölwechsel immer die **Umwelt**.\nGieße Altöl in den eigenen Altölbehälter und mische niemals andere Flüssigkeiten hinein.\nAlte Ölfilter und Öllappen gehören getrennt in den gefährlichen Abfall.\nLäuft Öl auf den Boden, binde es sofort mit Ölbindemittel.\nMerke dir: Ein Liter Altöl verdirbt rund eine Million Liter Trinkwasser."
     }
   ],
   "fragen": [
@@ -133,7 +138,8 @@
       "richtig": 0,
       "erklaerung": "Das Öl muss sich in der Ölwanne sammeln, und das Fahrzeug muss waagerecht stehen.",
       "seite": 1,
-      "id": "LF05-02-F1"
+      "id": "LF05-02-F1",
+      "tipp": "Wenn der Motor läuft, ist das Öl oben im Motor unterwegs – und schräg stehend täuscht der Pegel in der Ölwanne."
     },
     {
       "frage": "Was bedeutet das „W“ in 5W-30?",
@@ -146,7 +152,8 @@
       "richtig": 0,
       "erklaerung": "Je kleiner die Zahl vor dem W, desto besser fließt das Öl bei Kälte.",
       "seite": 2,
-      "id": "LF05-02-F2"
+      "id": "LF05-02-F2",
+      "tipp": "Das Öl muss vor allem morgens bei Frost schnell überall ankommen. Wofür steht der Buchstabe W?"
     },
     {
       "frage": "Wonach wählst du das Motoröl für ein Fahrzeug aus?",
@@ -159,7 +166,8 @@
       "richtig": 0,
       "erklaerung": "Die Freigabe stellt sicher, dass das Öl zu Motor und Abgasnachbehandlung passt.",
       "seite": 2,
-      "id": "LF05-02-F3"
+      "id": "LF05-02-F3",
+      "tipp": "Moderne Motoren mit Partikelfilter oder Nassriemen vertragen nicht jedes 5W-30. Welches Kriterium ist deshalb entscheidend?"
     },
     {
       "frage": "Warum bekommt die Ablassschraube einen neuen Dichtring?",
@@ -172,7 +180,8 @@
       "richtig": 0,
       "erklaerung": "Dichtringe verformen sich beim Anziehen. Ein alter Ring verleitet zum Überdrehen und gefährdet das Gewinde.",
       "seite": 3,
-      "id": "LF05-02-F4"
+      "id": "LF05-02-F4",
+      "tipp": "Ein Dichtring aus Kupfer oder Alu wird beim ersten Festziehen plattgedrückt. Was passiert, wenn du ihn nochmal benutzt?"
     }
   ]
 }

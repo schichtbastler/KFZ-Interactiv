@@ -1,0 +1,1476 @@
+{
+ "szenarien": [
+  {
+   "id": "FG-07",
+   "titel": "Batterie morgens leer – Ruhestrom suchen",
+   "lernfeld": "LF06",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Schon zweimal war morgens die Batterie komplett leer, dabei ist sie erst ein Jahr alt.“ Kompaktwagen mit Start-Stopp und AGM-Batterie. Auftrag: Batterie, Ladeanlage und Ruhestrom prüfen.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Wie gehst du bei dieser Beanstandung Schritt für Schritt vor, statt einfach eine neue Batterie einzubauen?",
+     "stichworte": [
+      {
+       "text": "Ladezustand und Batterie mit Batterietester prüfen",
+       "woerter": [
+        "batterietest",
+        "ladezustand",
+        "ruhespannung",
+        "laden"
+       ]
+      },
+      {
+       "text": "Ladeanlage (Generator-Ladespannung) prüfen",
+       "woerter": [
+        "generator",
+        "lade",
+        "lichtmaschine"
+       ]
+      },
+      {
+       "text": "Ruhestrom nach Einschlafzeit messen",
+       "woerter": [
+        "ruhestrom",
+        "schlaf",
+        "busruhe"
+       ]
+      },
+      {
+       "text": "Fehlerspeicher und nachgerüstete Verbraucher prüfen",
+       "woerter": [
+        "fehlerspeicher",
+        "nachgerüst",
+        "verbraucher",
+        "zubehör"
+       ]
+      }
+     ],
+     "musterantwort": "Ich prüfe alle drei möglichen Ursachen der Reihe nach: Zuerst lade ich die Batterie falls nötig und prüfe sie mit dem Batterietester. Dann messe ich die Ladespannung des Generators. Ist beides gut, führe ich eine **Ruhestrommessung** durch und schaue auch nach nachgerüstetem Zubehör.",
+     "nachfrage": "Warum darfst du die Ruhespannung nicht direkt nach einer Fahrt ablesen?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum musst du vor dem Ablesen des Ruhestroms das Auto abschließen und lange warten?",
+     "stichworte": [
+      {
+       "text": "Steuergeräte laufen nach dem Abstellen noch nach",
+       "woerter": [
+        "steuergerät",
+        "nachlauf",
+        "aktiv",
+        "wach"
+       ]
+      },
+      {
+       "text": "Wartezeit nach Herstellervorgabe bis Busruhe",
+       "woerter": [
+        "warte",
+        "busruhe",
+        "schlaf",
+        "hersteller"
+       ]
+      },
+      {
+       "text": "Zu frühes Messen zeigt scheinbar zu hohen Strom",
+       "woerter": [
+        "früh",
+        "verfälsch",
+        "falsch"
+       ]
+      }
+     ],
+     "musterantwort": "Moderne Fahrzeuge haben viele Steuergeräte, die nach dem Abschließen noch Minuten bis über eine halbe Stunde nachlaufen. Erst nach der **Wartezeit nach Herstellervorgabe** gehen alle in die Busruhe. Messe ich zu früh, halte ich ein gesundes Auto für kaputt.",
+     "nachfrage": "Was musst du mit dem Motorhaubenschloss machen, wenn die Haube beim Messen offen steht?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Nach 45 Minuten in Ruhe zeigt deine Strommesszange immer noch 0,42 A (420 mA) an. Wie bewertest du das und was machst du jetzt?",
+     "stichworte": [
+      {
+       "text": "Wert deutlich zu hoch (Sollwert nach Herstellervorgabe)",
+       "woerter": [
+        "viel",
+        "hersteller",
+        "n. i. o"
+       ]
+      },
+      {
+       "text": "Verbraucher/Stromkreis systematisch eingrenzen",
+       "woerter": [
+        "eingrenz",
+        "stromkreis",
+        "verbraucher",
+        "such"
+       ]
+      },
+      {
+       "text": "Spannungsfall über Sicherungen messen (ohne Ziehen)",
+       "woerter": [
+        "spannungsfall",
+        "sicherung",
+        "ohne zieh",
+        "aufwach"
+       ]
+      }
+     ],
+     "musterantwort": "**420 mA** nach 45 Minuten sind deutlich zu hoch – den genauen Grenzwert prüfe ich nach Herstellervorgabe, typisch sind nur wenige zehn Milliampere. Um den Stromkreis zu finden, messe ich am besten im Millivoltbereich den **Spannungsfall über jede Sicherung**, ohne sie zu ziehen.",
+     "nachfrage": "Warum ist das Herausziehen von Sicherungen bei modernen Autos oft problematisch?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf achtest du bei der Sicherheit an der Starterbatterie und beim Messen des Ruhestroms?",
+     "stichworte": [
+      {
+       "text": "Schutzbrille und säurefeste Handschuhe tragen",
+       "woerter": [
+        "brille",
+        "handschuh",
+        "säure",
+        "psa"
+       ]
+      },
+      {
+       "text": "Keine Funken oder Feuer (Knallgasgefahr)",
+       "woerter": [
+        "funken",
+        "feuer",
+        "knallgas",
+        "lüft"
+       ]
+      },
+      {
+       "text": "Abklemmen erst Minus, anklemmen erst Plus",
+       "woerter": [
+        "minus",
+        "plus",
+        "abklemm"
+       ]
+      },
+      {
+       "text": "Bei Reihenmessung nie Zündung an oder starten",
+       "woerter": [
+        "reihe",
+        "zündung",
+        "start",
+        "sicherung"
+       ]
+      }
+     ],
+     "musterantwort": "Wegen Schwefelsäure und **Knallgas** trage ich Schutzbrille und Handschuhe und halte Funken fern. Klemme ich die Batterie ab, löse ich immer erst Minus, beim Anklemmen erst Plus. Messe ich den Ruhestrom in Reihe mit dem Multimeter, darf ich niemals die Zündung einschalten oder starten.",
+     "nachfrage": "Warum nutze ich für die Ruhestrommessung oft lieber eine geeignete Strommesszange?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Angenommen, die AGM-Batterie wäre durch mehrfache Tiefentladung doch defekt. Worauf musst du beim Austausch unbedingt achten?",
+     "stichworte": [
+      {
+       "text": "Wieder eine gleichwertige AGM-Batterie verbauen",
+       "woerter": [
+        "agm",
+        "gleichwert",
+        "typ",
+        "hersteller"
+       ]
+      },
+      {
+       "text": "Passende Kapazität und Kälteprüfstrom beachten",
+       "woerter": [
+        "kapazit",
+        "kälteprüf",
+        "ah",
+        "en"
+       ]
+      },
+      {
+       "text": "Neue Batterie per Diagnosetester anmelden/anlernen",
+       "woerter": [
+        "anmeld",
+        "anlern",
+        "tester",
+        "sensor",
+        "energiemanag"
+       ]
+      }
+     ],
+     "musterantwort": "In ein Start-Stopp-Auto mit **AGM-Batterie** darf nur wieder eine passende AGM-Batterie nach Herstellervorgabe. Danach melde ich die neue Batterie per Diagnosetester am Batteriemanagementsystem an, damit das Fahrzeug die Ladekennlinie korrekt anpasst.",
+     "nachfrage": "Wo sitzt bei solchen Fahrzeugen meist der Batteriesensor?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Die Ursache war eine nachträglich eingesteckte Dashcam auf Dauerplus. Wie erklärst du es dem Kunden?",
+     "stichworte": [
+      {
+       "text": "Batterie und Lichtmaschine sind in Ordnung",
+       "woerter": [
+        "batterie",
+        "generator",
+        "lichtmaschine",
+        "in ordnung"
+       ]
+      },
+      {
+       "text": "Kamera zieht im Stand dauerhaft Strom (Klemme 30)",
+       "woerter": [
+        "kamera",
+        "dashcam",
+        "dauer",
+        "stand"
+       ]
+      },
+      {
+       "text": "Lösung vorschlagen (Zündungsplus / Spannungswächter)",
+       "woerter": [
+        "zündung",
+        "aussteck",
+        "wächter",
+        "abschalt"
+       ]
+      }
+     ],
+     "musterantwort": "Ich beruhige ihn: „Ihre Batterie und Lichtmaschine sind top. Aber Ihre Kamera steckt auf Dauerstrom und saugt das Auto über Nacht leer. Wir können sie entweder auf Zündungsplus umklemmen oder mit einem Batteriewächter anschließen, dann passiert das nicht mehr.“",
+     "nachfrage": "Was machst du zum Abschluss noch mit der entladenen Batterie?"
+    }
+   ],
+   "merksatz": "Batterie leer? Erst Batterie testen, dann Generator prüfen, dann Ruhestrom nach Busruhe messen."
+  },
+  {
+   "id": "FG-08",
+   "titel": "Batterielampe leuchtet während der Fahrt",
+   "lernfeld": "LF06",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Auf dem Weg zur Arbeit ging plötzlich die rote Batterielampe an, ich bin direkt hergefahren.“ Limousine, Diesel, 8 Jahre alt. Auftrag: Ladestromsystem prüfen.",
+   "fragen": [
+    {
+     "art": "wissen",
+     "frage": "Welche Aufgabe hat der Generator mit Gleichrichter und Regler bei laufendem Motor?",
+     "stichworte": [
+      {
+       "text": "Versorgt Bordnetz und lädt die Batterie nach",
+       "woerter": [
+        "bordnetz",
+        "lädt",
+        "batterie",
+        "versorg"
+       ]
+      },
+      {
+       "text": "Generator erzeugt Drehstrom (Wechselstrom)",
+       "woerter": [
+        "drehstrom",
+        "wechsel",
+        "riemen"
+       ]
+      },
+      {
+       "text": "Gleichrichter (Dioden) macht daraus Gleichstrom",
+       "woerter": [
+        "gleichrichter",
+        "diode",
+        "gleichstrom"
+       ]
+      },
+      {
+       "text": "Regler hält Ladespannung konstant",
+       "woerter": [
+        "regler",
+        "konstant",
+        "begrenz"
+       ]
+      }
+     ],
+     "musterantwort": "Bei laufendem Motor versorgt der Generator alle Verbraucher und lädt die Batterie nach. Er erzeugt innen Drehstrom, der **Gleichrichter** macht mit Dioden daraus Gleichstrom, und der **Regler** hält die Spannung unabhängig von der Drehzahl konstant.",
+     "nachfrage": "Was bedeutet es, wenn die rote Ladekontrollleuchte bei laufendem Motor an bleibt?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Der Wagen steht jetzt bei dir in der Halle. Was prüfst du in welcher Reihenfolge?",
+     "stichworte": [
+      {
+       "text": "Sichtprüfung Keilrippenriemen und Anschlüsse",
+       "woerter": [
+        "riemen",
+        "sicht",
+        "kabel",
+        "b+"
+       ]
+      },
+      {
+       "text": "Batteriezustand vorher prüfen",
+       "woerter": [
+        "batterie",
+        "vorher",
+        "zustand"
+       ]
+      },
+      {
+       "text": "Ladespannung bei erhöhter Drehzahl und Last messen",
+       "woerter": [
+        "ladespannung",
+        "2000",
+        "last",
+        "verbraucher"
+       ]
+      },
+      {
+       "text": "Spannungsfall an B+ und Masse sowie Fehlerspeicher",
+       "woerter": [
+        "spannungsfall",
+        "masse",
+        "fehlerspeicher",
+        "hersteller"
+       ]
+      }
+     ],
+     "musterantwort": "Zuerst mache ich eine Sichtprüfung am **Keilrippenriemen** und an den Kabeln am Generator. Dann prüfe ich die Batterie, weil eine defekte Batterie die Messwerte verfälscht. Anschließend messe ich die Ladespannung bei erhöhter Drehzahl mit und ohne große Verbraucher sowie den Spannungsfall an B+ und Masse.",
+     "nachfrage": "Welche Verbraucher schaltest du für die Lastprüfung typischerweise ein?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Der Riemen ist intakt. Bei laufendem Motor (ca. 2000 1/min) misst du an der Batterie 11,9 V, direkt am Generator B+ aber ebenfalls nur 12,0 V. Was schließt du daraus?",
+     "stichworte": [
+      {
+       "text": "Ladespannung viel zu niedrig (Generator lädt nicht)",
+       "woerter": [
+        "niedrig",
+        "lädt nicht",
+        "13,8"
+       ]
+      },
+      {
+       "text": "Auch an B+ nur 12 V: Generator selbst liefert nichts",
+       "woerter": [
+        "b+",
+        "generator lie",
+        "generator selbst",
+        "kommt nichts",
+        "erzeugt nichts"
+       ]
+      },
+      {
+       "text": "Fehler am Generator, Regler, Kohlen oder Ansteuerung",
+       "woerter": [
+        "generator",
+        "regler",
+        "kohle",
+        "ansteuer",
+        "erreg"
+       ]
+      }
+     ],
+     "musterantwort": "Beide Werte liegen unter der Ruhespannung einer vollen Batterie und weit unter der Ladespannung (ca. 13,8 bis 14,8 V nach Herstellervorgabe). Weil auch direkt am **B+** nur 12 V anliegen, liefert der Generator selbst nichts – an der Ladeleitung liegt es nicht. Jetzt prüfe ich Ansteuerung (Erregung bzw. LIN), Regler, Kohlebürsten und Generator.",
+     "nachfrage": "Was wäre dagegen dein erster Verdacht, wenn du 15,9 V an der Batterie misst?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum musst du bei modernen Fahrzeugen vor einer vorschnellen Diagnose auch an das intelligente Generatormanagement denken?",
+     "stichworte": [
+      {
+       "text": "Steuergerät regelt Ladespannung bedarfsgerecht",
+       "woerter": [
+        "steuergerät",
+        "regel",
+        "intelligent",
+        "bedarf"
+       ]
+      },
+      {
+       "text": "Senkt Spannung beim Beschleunigen (Spritsparen)",
+       "woerter": [
+        "senk",
+        "beschleun",
+        "spar"
+       ]
+      },
+      {
+       "text": "Erhöht beim Schubbetrieb (Rekuperation)",
+       "woerter": [
+        "rekuper",
+        "brems",
+        "schub",
+        "höher"
+       ]
+      },
+      {
+       "text": "Prüfbedingungen nach Herstellervorgabe beachten",
+       "woerter": [
+        "hersteller",
+        "vorgab",
+        "tester"
+       ]
+      }
+     ],
+     "musterantwort": "Moderne Autos regeln die Ladespannung über ein Steuergerät. Beim Beschleunigen wird sie zum Spritsparen abgesenkt und beim Bremsen zur **Rekuperation** angehoben. Deshalb halte ich mich beim Prüfen genau an die **Herstellervorgabe** und nutze bei Bedarf den Diagnosetester.",
+     "nachfrage": "Wie erkennst du mit dem Oszilloskop eine defekte Diode im Gleichrichter?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Du musst den Generator ausbauen. Welche Sicherheitsregeln beachtest du vorher und beim Probelauf?",
+     "stichworte": [
+      {
+       "text": "Batterie abklemmen (erst Minus) wegen Dauerplus B+",
+       "woerter": [
+        "batterie",
+        "abklemm",
+        "minus",
+        "b+",
+        "dauerplus"
+       ]
+      },
+      {
+       "text": "Schmuck/Uhren ab, keine weite Kleidung",
+       "woerter": [
+        "schmuck",
+        "uhr",
+        "kleidung",
+        "haar"
+       ]
+      },
+      {
+       "text": "Bei laufendem Motor nicht in Riemen/Lüfter greifen",
+       "woerter": [
+        "riemen",
+        "lüfter",
+        "greif",
+        "drehend"
+       ]
+      },
+      {
+       "text": "Abgasabsaugung beim Motorlauf in der Halle",
+       "woerter": [
+        "abgas",
+        "absaug",
+        "co"
+       ]
+      }
+     ],
+     "musterantwort": "Vor dem Ausbau klemme ich unbedingt die Batterie ab (erst Minus), weil an **B+** ungesichertes Dauerplus mit enormer Stromstärke liegt. Beim Probelauf schließe ich die **Abgasabsaugung** an, halte Hände, Kabel und Kleidung weit weg von Riemen und Lüfter.",
+     "nachfrage": "Warum kann ein elektrischer Kühlerlüfter sogar bei ausgeschalteter Zündung gefährlich werden?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde fragt, ob er mit leuchtender roter Batterielampe noch 80 km bis nach Hause hätte fahren können. Was sagst du ihm?",
+     "stichworte": [
+      {
+       "text": "Klares Nein – war richtig, direkt herzufahren",
+       "woerter": [
+        "nein",
+        "sofort"
+       ]
+      },
+      {
+       "text": "Auto fährt nur noch auf Batterie, bis sie leer ist",
+       "woerter": [
+        "batterie",
+        "leer",
+        "liegenbleib"
+       ]
+      },
+      {
+       "text": "Sicherheits- und Lenksysteme können ausfallen",
+       "woerter": [
+        "ausfall",
+        "servo",
+        "abs",
+        "licht",
+        "sicher"
+       ]
+      }
+     ],
+     "musterantwort": "Ich sage ihm, dass er genau richtig gehandelt hat. Ohne Generator fährt das Auto nur noch aus der Batterie. Auf 80 km wäre sie leer gewesen – dann fallen erst Licht, Servolenkung und Assistenzsysteme aus, bis der Motor ganz stehen bleibt.",
+     "nachfrage": "Was prüfst du nach dem Einbau des neuen Generators noch an der Batterie?"
+    }
+   ],
+   "merksatz": "Bei Ladeproblemen immer Riemen, Batterie, Ladespannung unter Last und Spannungsfall an B+ und Masse prüfen."
+  },
+  {
+   "id": "FG-09",
+   "titel": "Motor dreht beim Starten nur langsam / Klacken",
+   "lernfeld": "LF06",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Mal dreht der Motor beim Anlassen extrem langsam durch, mal hört man nur ein lautes Klacken.“ Pkw, Diesel, 10 Jahre alt. Auftrag: Startanlage prüfen.",
+   "fragen": [
+    {
+     "art": "wissen",
+     "frage": "Erkläre mir kurz, was im Starter passiert, wenn du den Schlüssel auf Starten drehst.",
+     "stichworte": [
+      {
+       "text": "Klemme 50 steuert den Magnetschalter an",
+       "woerter": [
+        "50",
+        "magnetschalt",
+        "steuer"
+       ]
+      },
+      {
+       "text": "Einrückhebel schiebt Ritzel in Zahnkranz",
+       "woerter": [
+        "ritzel",
+        "zahnkranz",
+        "einspur",
+        "hebel"
+       ]
+      },
+      {
+       "text": "Hauptkontakt verbindet Klemme 30 mit Startermotor",
+       "woerter": [
+        "30",
+        "hauptkontakt",
+        "startermotor"
+       ]
+      },
+      {
+       "text": "Freilauf schützt Starter vor Überdrehen",
+       "woerter": [
+        "freilauf",
+        "überdreh",
+        "trenn"
+       ]
+      }
+     ],
+     "musterantwort": "Über **Klemme 50** bekommt der Magnetschalter Strom und zieht an. Dadurch schiebt der Hebel das **Ritzel** in den Zahnkranz und schließt gleichzeitig den Hauptkontakt von **Klemme 30** zum Startermotor. Springt der Motor an, trennt der Freilauf, damit der Starter nicht überdreht wird.",
+     "nachfrage": "Warum hat der Magnetschalter sowohl eine Einzugs- als auch eine Haltewicklung?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Du hörst beim Startversuch nur ein deutliches Klacken, der Motor dreht nicht. Wie gehst du jetzt vor?",
+     "stichworte": [
+      {
+       "text": "Zuerst Batterie mit Batterietester prüfen",
+       "woerter": [
+        "batterie",
+        "tester",
+        "startspannung",
+        "zuerst"
+       ]
+      },
+      {
+       "text": "Klacken heißt: Klemme 50 und Magnetschalter ziehen an",
+       "woerter": [
+        "klack",
+        "50",
+        "magnetschalt",
+        "kommt an"
+       ]
+      },
+      {
+       "text": "Spannungsfall an Hauptplus (Kl. 30) und Masseband messen",
+       "woerter": [
+        "spannungsfall",
+        "30",
+        "masseband",
+        "hauptleit"
+       ]
+      },
+      {
+       "text": "Hauptkontakt im Magnetschalter bzw. Starter prüfen",
+       "woerter": [
+        "hauptkontakt",
+        "verbrannt",
+        "starter",
+        "motor"
+       ]
+      }
+     ],
+     "musterantwort": "Als Erstes prüfe ich immer die **Batterie** unter Last. Weil es klackt, kommt das Steuersignal an Klemme 50 an und der Magnetschalter zieht an. Deshalb messe ich beim Startversuch den **Spannungsfall** auf der dicken Plusleitung, am Motor-Masseband und über dem Hauptkontakt.",
+     "nachfrage": "Wie verhinderst du beim Messen, dass der Motor unerwartet anspringt?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Die Batterie ist top. Beim Startversuch misst du zwischen Startergehäuse und Batterie-Minus 2,4 V Spannungsfall. Was hast du gefunden?",
+     "stichworte": [
+      {
+       "text": "Richtwert liegt bei max. wenigen Zehntel Volt",
+       "woerter": [
+        "zehntel",
+        "0,5",
+        "hersteller"
+       ]
+      },
+      {
+       "text": "Hoher Übergangswiderstand in der Masseverbindung",
+       "woerter": [
+        "übergang",
+        "widerstand",
+        "masse",
+        "band"
+       ]
+      },
+      {
+       "text": "Motor-Masseband korrodiert, lose oder gebrochen",
+       "woerter": [
+        "masseband",
+        "rost",
+        "korros",
+        "lose",
+        "gebroch"
+       ]
+      },
+      {
+       "text": "Reinigen bzw. Masseband erneuern und nachmessen",
+       "woerter": [
+        "reinig",
+        "erneuer",
+        "nachmess"
+       ]
+      }
+     ],
+     "musterantwort": "Auf der Masseseite dürfen beim Starten nur wenige Zehntel Volt abfallen (genauen Wert nach Herstellervorgabe prüfen). **2,4 V** zeigen einen starken Übergangswiderstand – meist ist das **Masseband** zwischen Motor/Getriebe und Karosserie stark korrodiert oder fast durchgerissen. Ich erneuere bzw. reinige es und messe erneut.",
+     "nachfrage": "Wie hoch darf die Batteriespannung beim Starten bei Raumtemperatur ungefähr höchstens einbrechen?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum merkst du ein schlechtes Masseband oft gerade beim Starten, während das Innenlicht ganz normal hell brennt?",
+     "stichworte": [
+      {
+       "text": "Starter zieht sehr hohen Strom (weit über 100 A)",
+       "woerter": [
+        "100",
+        "ampere",
+        "starter"
+       ]
+      },
+      {
+       "text": "Formel {{U = R · I}} erklärt großen Spannungsfall",
+       "woerter": [
+        "u = r",
+        "spannungsfall",
+        "formel"
+       ]
+      },
+      {
+       "text": "Bei kleinem Strom der Innenlampe fällt kaum U ab",
+       "woerter": [
+        "klein",
+        "innenlicht",
+        "lampe",
+        "kaum"
+       ]
+      }
+     ],
+     "musterantwort": "Nach {{U = R · I}} hängt der Spannungsfall direkt von der Stromstärke ab. Beim Innenlicht fließt weniger als 1 A – da fällt am schlechten Masseband fast nichts ab. Beim **Starter** fließen über 100 A, sodass dort sofort mehrere Volt verloren gehen.",
+     "nachfrage": "Was ist das typische Geräusch, wenn der Starter schnell heult, der Motor aber steht?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf musst du bei der Sicherheit achten, während du am Startsystem misst oder arbeitest?",
+     "stichworte": [
+      {
+       "text": "Gang raus / Automatik auf P, Feststellbremse an",
+       "woerter": [
+        "gang",
+        "p",
+        "handbremse",
+        "feststell",
+        "wegroll"
+       ]
+      },
+      {
+       "text": "Hände und Messkabel weg von Riemen und Lüfter",
+       "woerter": [
+        "hände",
+        "kabel",
+        "riemen",
+        "lüfter",
+        "drehend"
+       ]
+      },
+      {
+       "text": "Vor Ausbau Batterie abklemmen (Kl. 30 ungesichert)",
+       "woerter": [
+        "batterie",
+        "abklemm",
+        "minus",
+        "30",
+        "ungesichert"
+       ]
+      },
+      {
+       "text": "Schmuck/Uhren ablegen",
+       "woerter": [
+        "schmuck",
+        "uhr",
+        "ring"
+       ]
+      }
+     ],
+     "musterantwort": "Vor dem Startversuch ziehe ich die Feststellbremse an und stelle auf Leerlauf bzw. P. Hände und Messleitungen bleiben weit weg von Riemen und Lüftern. Wenn ich am Starter schraube, klemme ich erst Batterie-Minus ab, weil die dicke **Klemme-30-Leitung** ungesichert ist.",
+     "nachfrage": "Warum wird die dicke Leitung von der Batterie zum Starter nicht mit einer normalen Sicherung abgesichert?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde hatte schon Angst vor einem sehr teuren neuen Starter. Wie erklärst du ihm die gefundene Lösung?",
+     "stichworte": [
+      {
+       "text": "Starter und Batterie sind in Ordnung",
+       "woerter": [
+        "starter",
+        "anlasser",
+        "batterie",
+        "in ordnung"
+       ]
+      },
+      {
+       "text": "Verrostetes Massekabel war die Ursache",
+       "woerter": [
+        "masse",
+        "kabel",
+        "band",
+        "rost",
+        "korros"
+       ]
+      },
+      {
+       "text": "Nach Austausch startet der Motor wieder kraftvoll",
+       "woerter": [
+        "erneuer",
+        "tausch",
+        "start",
+        "geprüft"
+       ]
+      }
+     ],
+     "musterantwort": "Ich sage ihm: „Gute Nachricht – Ihr Anlasser und die Batterie sind noch gut. Nur das dicke Massekabel am Motor war stark verrostet, sodass beim Starten nicht genug Strom durchkam. Wir haben ein neues Masseband eingebaut und den Startstromkreis nochmal durchgemessen.“",
+     "nachfrage": "Welche Messwerte trägst du zum Nachweis auf dem Protokoll ein?"
+    }
+   ],
+   "merksatz": "Beim Startfehler immer zuerst Batterie prüfen, dann Spannungsfall an Hauptplus und Masseband unter Last messen."
+  },
+  {
+   "id": "FG-10",
+   "titel": "Inspektion nach Wartungsplan mit Zusatzmangel",
+   "lernfeld": "LF05",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Bitte die fällige 60 000-km-Inspektion durchführen, sonst ist mir nichts aufgefallen.“ Kompaktwagen, Benziner, 4 Jahre alt. Auf der Bühne entdeckst du eine gerissene Achsmanschette vorn links.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Wie planst du die Inspektion, damit du nichts vergisst und nicht unnötig Zeit verlierst?",
+     "stichworte": [
+      {
+       "text": "Fahrzeugspezifischen Wartungsplan ausdrucken/öffnen",
+       "woerter": [
+        "wartungsplan",
+        "hersteller",
+        "plan",
+        "liste"
+       ]
+      },
+      {
+       "text": "Sinnvolle Reihenfolge (oben, unten, Räder/Bremse)",
+       "woerter": [
+        "reihenfolge",
+        "oben",
+        "unten",
+        "bühne",
+        "selten"
+       ]
+      },
+      {
+       "text": "Fehlerspeicher auslesen und alle Punkte abhaken",
+       "woerter": [
+        "fehlerspeicher",
+        "abhak",
+        "messwert",
+        "notier"
+       ]
+      },
+      {
+       "text": "Serviceintervall zurückstellen und Endkontrolle",
+       "woerter": [
+        "service",
+        "zurückstell",
+        "endkontroll",
+        "dokument"
+       ]
+      }
+     ],
+     "musterantwort": "Ich hole mir zuerst den genauen **Wartungsplan** des Herstellers für dieses Fahrzeug und lese den Fehlerspeicher aus. Dann arbeite ich logisch in Zonen – erst Motorraum und Licht, dann auf der Bühne unten, dann Räder und Bremsen –, damit ich das Auto nicht ständig hoch- und runterfahre.",
+     "nachfrage": "Warum reicht eine allgemeine Checkliste für alle Automarken nicht aus?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Du entdeckst die gerissene Achsmanschette vorn links, sie steht aber nicht im Auftrag. Warum reparierst du sie nicht einfach sofort mit?",
+     "stichworte": [
+      {
+       "text": "Zusatzarbeiten nur nach Rücksprache und Freigabe",
+       "woerter": [
+        "rücksprache",
+        "freigabe",
+        "zustimm",
+        "auftrag"
+       ]
+      },
+      {
+       "text": "Kunde entscheidet über zusätzliche Kosten",
+       "woerter": [
+        "kunde",
+        "kost",
+        "entscheid",
+        "bezahl"
+       ]
+      },
+      {
+       "text": "Mangel dokumentieren und Meister/Berater melden",
+       "woerter": [
+        "dokument",
+        "notier",
+        "meister",
+        "berater"
+       ]
+      }
+     ],
+     "musterantwort": "Ohne Auftrag darf ich keine zusätzlichen Reparaturen ausführen, sonst muss der Kunde sie unter Umständen gar nicht bezahlen. Ich dokumentiere den Schaden genau, melde ihn dem Serviceberater oder Meister und warte auf die **Kundenfreigabe**.",
+     "nachfrage": "Was machst du, wenn der Kunde die Reparatur ablehnt?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde ruft zurück und fragt: „Ist so ein kleiner Riss im Gummi überhaupt schlimm, oder kann ich noch ein Jahr warten?“ Wie erklärst du es ihm?",
+     "stichworte": [
+      {
+       "text": "Schmierfett tritt aus dem Gelenk aus",
+       "woerter": [
+        "fett",
+        "raus",
+        "austritt",
+        "schmier"
+       ]
+      },
+      {
+       "text": "Wasser und Schmutz dringen ins Gelenk ein",
+       "woerter": [
+        "wasser",
+        "schmutz",
+        "sand",
+        "rein"
+       ]
+      },
+      {
+       "text": "Sonst wird bald teures Antriebswellengelenk kaputt",
+       "woerter": [
+        "gelenk",
+        "teuer",
+        "verschleiß",
+        "antriebswelle"
+       ]
+      }
+     ],
+     "musterantwort": "Ich erkläre es ihm einfach: „Die Gummimanschette schützt das teure Antriebsgelenk. Durch den Riss fliegt jetzt das Fett raus und Wasser sowie Sand kommen rein. Wenn wir nur die Manschette früh tauschen, bleibt es günstig – warten wir, geht bald das ganze Gelenk kaputt.“",
+     "nachfrage": "Woran merkt ein Fahrer später, dass das äußere Gelenk schon verschlissen ist?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Beim Prüfen des Kühlmittels zeigt dein Refraktometer einen Frostschutz bis −14 °C an. Wie bewertest du diesen Wert?",
+     "stichworte": [
+      {
+       "text": "Frostschutz zu gering (Soll meist ca. −25 bis −35 °C)",
+       "woerter": [
+        "gering",
+        "wenig",
+        "niedrig",
+        "hersteller"
+       ]
+      },
+      {
+       "text": "Mit Herstellervorgabe vergleichen",
+       "woerter": [
+        "hersteller",
+        "vorgab",
+        "sollwert"
+       ]
+      },
+      {
+       "text": "Gefahr von Frostschaden und weniger Korrosionsschutz",
+       "woerter": [
+        "frost",
+        "einfrier",
+        "korros",
+        "schad"
+       ]
+      },
+      {
+       "text": "Nur freigegebenes Kühlmittel richtig mischen",
+       "woerter": [
+        "freigeb",
+        "misch",
+        "sorte"
+       ]
+      }
+     ],
+     "musterantwort": "**−14 °C** sind für den Winter deutlich zu wenig – der genaue Sollwert richtet sich nach Herstellervorgabe, liegt aber deutlich tiefer. Bei strengem Frost drohen Motorschäden, außerdem lässt der Korrosionsschutz nach. Ich korrigiere nach Rücksprache nur mit freigegebenem Kühlmittel.",
+     "nachfrage": "Warum darfst du niemals einfach zwei beliebige Kühlmittelsorten mischen?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf achtest du bei Arbeitssicherheit und Endkontrolle während der gesamten Inspektion?",
+     "stichworte": [
+      {
+       "text": "Aufnahmepunkte der Hebebühne prüfen, kurz anheben",
+       "woerter": [
+        "aufnahme",
+        "hebebühne",
+        "kurz",
+        "sitz"
+       ]
+      },
+      {
+       "text": "Kühlerdeckel nie heiß öffnen (Verbrühungsgefahr)",
+       "woerter": [
+        "heiß",
+        "kühler",
+        "verbrüh",
+        "druck"
+       ]
+      },
+      {
+       "text": "Radschrauben mit Drehmoment, Flüssigkeitsstände prüfen",
+       "woerter": [
+        "drehmoment",
+        "ölstand",
+        "endkontroll"
+       ]
+      },
+      {
+       "text": "Schutzbezüge entfernen und sauber dokumentieren",
+       "woerter": [
+        "schutz",
+        "sauber",
+        "dokument",
+        "vier-augen"
+       ]
+      }
+     ],
+     "musterantwort": "Auf der Bühne setze ich genau an den Aufnahmepunkten an und prüfe nach kurzem Anheben den sicheren Sitz. Den Kühlmittelbehälter öffne ich niemals bei heißem Motor. Bei der Endkontrolle prüfe ich Ölstand, Radschraubendrehmoment, nehme Schutzbezüge raus und dokumentiere alles im Serviceprotokoll.",
+     "nachfrage": "Warum ist die vollständige Dokumentation der Inspektion auch für den Kunden so wichtig?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Warum liest du bei einer Inspektion auch dann den Fehlerspeicher aus, wenn im Tacho keine Warnlampe leuchtet?",
+     "stichworte": [
+      {
+       "text": "Nicht jeder Fehler schaltet sofort eine Lampe an",
+       "woerter": [
+        "lampe",
+        "nicht jeder",
+        "warnleucht",
+        "sporad"
+       ]
+      },
+      {
+       "text": "Frühe Hinweise auf Defekte (z. B. schwache Batterie)",
+       "woerter": [
+        "früh",
+        "hinweis",
+        "sporad",
+        "batterie"
+       ]
+      },
+      {
+       "text": "Gehört oft zum Hersteller-Wartungsplan",
+       "woerter": [
+        "wartungsplan",
+        "hersteller",
+        "protokoll"
+       ]
+      }
+     ],
+     "musterantwort": "Viele sporadische Fehler oder Hinweise – etwa eine schwächelnde Glühkerze oder Unterspannung – lassen noch keine Warnlampe angehen. Durch das Auslesen erkenne ich Probleme frühzeitig, und es gehört bei den meisten Fahrzeugen direkt zum Wartungsplan.",
+     "nachfrage": "Was machst du am Ende der Inspektion mit der Serviceintervallanzeige?"
+    }
+   ],
+   "merksatz": "Inspektion streng nach Hersteller-Wartungsplan – Zusatzmängel dokumentieren und nur nach Kundenfreigabe reparieren."
+  },
+  {
+   "id": "FG-11",
+   "titel": "Ölwechsel mit Filter und richtige Ölfreigabe",
+   "lernfeld": "LF05",
+   "teil": "Teil 1",
+   "auftrag": "Kunde: „Bitte einmal Ölwechsel mit Filter. Ich habe im Kofferraum noch einen 5W-30-Kanister aus dem Baumarkt, nehmt ruhig den.“ Diesel-Pkw mit Partikelfilter, 5 Jahre alt.",
+   "fragen": [
+    {
+     "art": "begruenden",
+     "frage": "Auf dem Kanister des Kunden steht zwar 5W-30, aber es fehlt die passende Herstellerfreigabe. Darfst du das Öl einfüllen?",
+     "stichworte": [
+      {
+       "text": "Nein, Herstellerfreigabe ist entscheidend, nicht nur 5W-30",
+       "woerter": [
+        "nein",
+        "freigabe",
+        "hersteller",
+        "norm"
+       ]
+      },
+      {
+       "text": "Falsches Öl schädigt Partikelfilter (Asche) oder Motor",
+       "woerter": [
+        "partikelfilter",
+        "asche",
+        "schäd",
+        "dpf",
+        "motor"
+       ]
+      },
+      {
+       "text": "Kunden informieren und passendes Öl verwenden",
+       "woerter": [
+        "kunde",
+        "informier",
+        "passend"
+       ]
+      }
+     ],
+     "musterantwort": "Nein, auf keinen Fall. Die Viskosität **5W-30** allein reicht nicht – entscheidend ist die genaue **Herstellerfreigabe**. Ein Diesel mit Partikelfilter braucht ein aschearmes Öl, sonst verstopft der Filter und der Motor kann Schaden nehmen. Ich spreche das sofort mit Meister und Kunden ab.",
+     "nachfrage": "Wo schlägst du die vorgeschriebene Ölnorm und genaue Füllmenge nach?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Erkläre mir kurz, was die Bezeichnung „5W-30“ eigentlich bedeutet.",
+     "stichworte": [
+      {
+       "text": "Mehrbereichsöl (SAE-Viskositätsklasse)",
+       "woerter": [
+        "mehrbereich",
+        "viskosit",
+        "sae",
+        "zäh"
+       ]
+      },
+      {
+       "text": "5W steht für Verhalten bei Kälte (Winter)",
+       "woerter": [
+        "5w",
+        "winter",
+        "kalt",
+        "fließ"
+       ]
+      },
+      {
+       "text": "Je kleiner vor dem W, desto dünnflüssiger kalt",
+       "woerter": [
+        "kleiner",
+        "dünn",
+        "frost",
+        "kaltstart"
+       ]
+      },
+      {
+       "text": "30 steht für Zähflüssigkeit bei Betriebstemperatur",
+       "woerter": [
+        "30",
+        "warm",
+        "betriebstemperatur",
+        "100"
+       ]
+      }
+     ],
+     "musterantwort": "Das ist die **SAE-Viskositätsklasse** eines Mehrbereichsöls. Das **W** steht für Winter: Je kleiner die Zahl davor, desto dünnflüssiger ist das Öl beim Kaltstart und desto schneller schmiert es. Die **30** beschreibt das Fließverhalten bei heißem, betriebswarmem Motor.",
+     "nachfrage": "Welche Aufgaben hat Motoröl neben dem Schmieren noch?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Beschreibe deinen genauen Ablauf beim Motorölwechsel mit Filterwechsel.",
+     "stichworte": [
+      {
+       "text": "Motor betriebswarm, sicher anheben, Auffangwanne",
+       "woerter": [
+        "warm",
+        "wanne",
+        "anheb",
+        "ablass"
+       ]
+      },
+      {
+       "text": "Altöl ablassen und Ölfilter erneuern (Dichtung einölen)",
+       "woerter": [
+        "filter",
+        "dichtung",
+        "einöl",
+        "ablass"
+       ]
+      },
+      {
+       "text": "Ablassschraube mit neuem Dichtring und Drehmoment",
+       "woerter": [
+        "dichtring",
+        "drehmoment",
+        "hersteller"
+       ]
+      },
+      {
+       "text": "Vorgeschriebenes Öl einfüllen, Probelauf, Dichtheit",
+       "woerter": [
+        "einfüll",
+        "probelauf",
+        "lauf",
+        "dicht",
+        "öldruck"
+       ]
+      },
+      {
+       "text": "Ölstand nach kurzer Wartezeit prüfen, dokumentieren",
+       "woerter": [
+        "ölstand",
+        "warte",
+        "service",
+        "dokument"
+       ]
+      }
+     ],
+     "musterantwort": "Bei betriebswarmem Motor hebe ich das Auto an und lasse das Altöl sauber in die Auffangwanne ab. Ich erneuere den **Ölfilter** mit leicht eingeölter Dichtung und ziehe die Ablassschraube mit **neuem Dichtring** nach Herstellervorgabe fest. Nach dem Einfüllen lasse ich den Motor kurz laufen, prüfe auf Dichtheit und kontrolliere nach kurzer Wartezeit den Ölstand.",
+     "nachfrage": "Warum musst du nach dem Einfüllen erst kurz den Motor starten, bevor du den endgültigen Ölstand misst?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Nach dem Probelauf prüfst du den Ölstand am Messstab: Er steht 8 mm über der MAX-Markierung. Was machst du?",
+     "stichworte": [
+      {
+       "text": "Auf keinen Fall so lassen – überschüssiges Öl ablassen/absaugen",
+       "woerter": [
+        "ablass",
+        "absaug",
+        "korrigier",
+        "nicht so"
+       ]
+      },
+      {
+       "text": "Zu viel Öl kann aufschäumen (Schmierung schlechter)",
+       "woerter": [
+        "schaum",
+        "schäum",
+        "kurbelwelle"
+       ]
+      },
+      {
+       "text": "Gefahr für Dichtungen, Katalysator und Partikelfilter",
+       "woerter": [
+        "dichtung",
+        "kat",
+        "partikelfilter",
+        "schad"
+       ]
+      }
+     ],
+     "musterantwort": "Das darf ich auf keinen Fall so lassen, sondern muss das überschüssige Öl sofort absaugen oder ablassen, bis der Stand zwischen Min und Max liegt. Zu viel Öl kann durch die Kurbelwelle **aufschäumen**, belastet Dichtungen und kann Katalysator oder Partikelfilter schwer beschädigen.",
+     "nachfrage": "Wie prüfst du den Ölstand bei Fahrzeugen ohne klassischen Ölpeilstab?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Welche Sicherheits- und Umweltregeln beachtest du beim Ölwechsel?",
+     "stichworte": [
+      {
+       "text": "Vorsicht vor heißem Altöl (Handschuhe, Schutzbrille)",
+       "woerter": [
+        "heiß",
+        "verbrüh",
+        "handschuh",
+        "brille"
+       ]
+      },
+      {
+       "text": "Altöl getrennt sammeln, nie mit anderen Stoffen mischen",
+       "woerter": [
+        "altöl",
+        "getrennt",
+        "nicht misch"
+       ]
+      },
+      {
+       "text": "Ölfilter und Öllappen in den gefährlichen Abfall",
+       "woerter": [
+        "filter",
+        "lappen",
+        "gefährlich",
+        "sonderabfall"
+       ]
+      },
+      {
+       "text": "Tropfen sofort mit Ölbindemittel binden, nie in Gully",
+       "woerter": [
+        "bindemittel",
+        "gully",
+        "wasser",
+        "trinkwasser"
+       ]
+      }
+     ],
+     "musterantwort": "Warmes Motoröl kann zu Verbrühungen führen – ich trage geeignete Handschuhe und Schutzbrille. **Altöl** kommt rein in den Altölbehälter, niemals gemischt mit Bremsflüssigkeit oder Kühlmittel. Alte Filter und Lappen kommen in den gefährlichen Abfall, Tropfen binde ich sofort ab.",
+     "nachfrage": "Warum erneuerst du bei jedem Ölwechsel den Dichtring an der Ablassschraube?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Wie erklärst du dem Kunden höflich, warum ihr sein mitgebrachtes 5W-30 nicht verwenden konntet?",
+     "stichworte": [
+      {
+       "text": "Verständlich erklären, dass 5W-30 allein nicht reicht",
+       "woerter": [
+        "5w-30",
+        "reicht nicht",
+        "freigabe"
+       ]
+      },
+      {
+       "text": "Schutz für teuren Partikelfilter und Motor betonen",
+       "woerter": [
+        "partikelfilter",
+        "motor",
+        "schutz",
+        "teuer"
+       ]
+      },
+      {
+       "text": "Ölzettel/Nachweis über richtiges Öl erwähnen",
+       "woerter": [
+        "zettel",
+        "nachweis",
+        "service"
+       ]
+      }
+     ],
+     "musterantwort": "Ich sage ihm freundlich: „Ihr Öl hat zwar die richtige Dicke 5W-30, aber nicht die spezielle Freigabe für Ihren Diesel mit Partikelfilter. Ohne diese aschearme Freigabe setzt sich der teure Filter schnell zu. Mit dem freigegebenen Öl ist Ihr Motor sicher geschützt.“",
+     "nachfrage": "Was machst du am Ende noch im Motorraum und im Kombiinstrument?"
+    }
+   ],
+   "merksatz": "Immer nach Herstellerfreigabe auswählen, neuen Dichtring mit Drehmoment nutzen, nie über MAX füllen, Altöl sauber trennen."
+  },
+  {
+   "id": "FG-12",
+   "titel": "Anhängevorrichtung mit Elektrosatz nachrüsten",
+   "lernfeld": "LF04/LF14",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Ich möchte eine abnehmbare Anhängevorrichtung für unseren Wohnwagen nachrüsten lassen.“ Kombi, 3 Jahre alt, Einparkhilfe hinten, CAN-Bus. Auftrag: Fachgerechter Einbau mit 13-poligem Elektrosatz und Codierung.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Bevor du überhaupt den Stoßfänger abbaust: Was prüfst du bei diesem Nachrüstauftrag ganz zuerst?",
+     "stichworte": [
+      {
+       "text": "Fahrzeugdaten prüfen (zulässige Anhänge- und Stützlast)",
+       "woerter": [
+        "anhängelast",
+        "stützlast",
+        "fahrzeugdaten",
+        "schein"
+       ]
+      },
+      {
+       "text": "Herstellerfreigabe (z. B. größerer Kühler nötig?)",
+       "woerter": [
+        "freigabe",
+        "hersteller",
+        "kühler",
+        "machbar"
+       ]
+      },
+      {
+       "text": "Rechtliches: E-Prüfzeichen, ABE oder Teilegutachten",
+       "woerter": [
+        "e-prüf",
+        "e-zeichen",
+        "abe",
+        "gutachten",
+        "betriebserlaubnis"
+       ]
+      },
+      {
+       "text": "Vollständiges Angebot mit Kundenfreigabe",
+       "woerter": [
+        "angebot",
+        "kost",
+        "freigabe"
+       ]
+      }
+     ],
+     "musterantwort": "Ich prüfe anhand der Fahrzeugpapiere und der FIN zuerst, ob das Fahrzeug überhaupt eine zulässige **Anhängelast** und **Stützlast** hat und ob laut Hersteller ein stärkerer Kühler nötig ist. Dann prüfe ich das **E-Prüfzeichen** bzw. die Papiere für die Betriebserlaubnis und kläre das Angebot.",
+     "nachfrage": "Was ist der rechtliche Unterschied zwischen einer ABE und einem Teilegutachten?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum verwendest du hier einen fahrzeugspezifischen Elektrosatz statt eines billigen Universal-Satzes mit Stromdieben?",
+     "stichworte": [
+      {
+       "text": "Saubere Einbindung in CAN-Bus und Lampenüberwachung",
+       "woerter": [
+        "can",
+        "bus",
+        "überwach",
+        "steuergerät",
+        "lamp"
+       ]
+      },
+      {
+       "text": "Abschaltung Einparkhilfe und Nebelschlussleuchte",
+       "woerter": [
+        "einpark",
+        "nebelschluss",
+        "esp",
+        "gespann"
+       ]
+      },
+      {
+       "text": "Keine Beschädigung von Originalleitungen (keine Stromdiebe)",
+       "woerter": [
+        "stromdieb",
+        "original",
+        "litze",
+        "korros",
+        "fehler"
+       ]
+      }
+     ],
+     "musterantwort": "Moderne Autos überwachen alle Lampen elektronisch und nutzen Einparkhilfe sowie ESP-Gespannstabilisierung. Ein **fahrzeugspezifischer Elektrosatz** bindet sich über ein Steuergerät sauber ins Bordnetz ein. Stromdiebe verletzen dagegen die Kupferlitzen, fördern Korrosion und verursachen Elektronikfehler.",
+     "nachfrage": "Welche wichtigen Funktionen schaltet das Fahrzeug automatisch ab, sobald ein Anhänger steckt?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Für den Dauerplus-Anschluss (Klemme 30) des Wohnwagens fließen bis zu 15 A. Der Kunde hat im Auto schon eine dünne 0,5-mm²-Leitung liegen und fragt, ob die reicht – dazu misst du nach dem Einbau im Schlafmodus 18 mA Ruhestrom. Wie beurteilst du beides?",
+     "stichworte": [
+      {
+       "text": "0,5 mm² viel zu dünn für 15 A (Überhitzung/Spannungsfall)",
+       "woerter": [
+        "dünn",
+        "querschnitt",
+        "überhitz",
+        "brand",
+        "spannungsfall"
+       ]
+      },
+      {
+       "text": "Querschnitt und Sicherung nach Herstellervorgabe auslegen",
+       "woerter": [
+        "hersteller",
+        "querschnitt",
+        "sicherung",
+        "nahe"
+       ]
+      },
+      {
+       "text": "18 mA Ruhestrom im Schlafmodus unauffällig (Soll prüfen)",
+       "woerter": [
+        "18",
+        "ruhestrom",
+        "in ordnung",
+        "busruhe"
+       ]
+      }
+     ],
+     "musterantwort": "0,5 mm² ist für 15 A viel zu dünn – die Leitung würde gefährlich heiß und der Spannungsfall wäre riesig. Ich verlege den Querschnitt exakt nach Herstellervorgabe mit eigener **Sicherung nahe an der Stromquelle**. Die **18 mA** Ruhestrom nach Busruhe sind dagegen gut (Sollwert nach Herstellervorgabe prüfen).",
+     "nachfrage": "Warum prüfen wir bei nachgerüsteten Dauerplus-Verbrauchern immer den Ruhestrom?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf achtest du bei Mechanik, Elektrik und Korrosionsschutz während der Montage?",
+     "stichworte": [
+      {
+       "text": "Batterie vor Elektroarbeiten abklemmen (erst Minus)",
+       "woerter": [
+        "batterie",
+        "abklemm",
+        "minus"
+       ]
+      },
+      {
+       "text": "Befestigungspunkte, Korrosionsschutz und Drehmoment nach Vorgabe",
+       "woerter": [
+        "drehmoment",
+        "korros",
+        "unterboden",
+        "hersteller"
+       ]
+      },
+      {
+       "text": "Kabel scheuerfrei verlegen und Durchführungen abdichten",
+       "woerter": [
+        "scheuer",
+        "tülle",
+        "abdicht",
+        "wasser"
+       ]
+      },
+      {
+       "text": "Niemals an Airbag- oder Sicherheitsleitungen abzweigen",
+       "woerter": [
+        "airbag",
+        "sicherheit",
+        "nie",
+        "abzweig"
+       ]
+      }
+     ],
+     "musterantwort": "Vor dem Verkabeln klemme ich die Batterie ab. An den Befestigungspunkten entferne ich laut Anleitung losen Unterbodenschutz, schütze gegen Rost und ziehe alle Schrauben mit **Drehmoment nach Herstellervorgabe** an. Kabel verlege ich scheuerfrei, dichte Durchführungen mit Gummitüllen ab und zweige nie an Sicherheitsleitungen ab.",
+     "nachfrage": "Was passiert, wenn du eine Kabeldurchführung im Kofferraumblech nicht sauber abdichtest?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Mechanisch und elektrisch ist alles fertig – trotzdem piept die Einparkhilfe beim Rückwärtsfahren mit Anhänger weiter. Warum?",
+     "stichworte": [
+      {
+       "text": "Anhängerfunktion muss per Diagnosetester codiert werden",
+       "woerter": [
+        "codier",
+        "freischalt",
+        "tester",
+        "anmeld"
+       ]
+      },
+      {
+       "text": "Gateway und betroffene Steuergeräte kennen sie noch nicht",
+       "woerter": [
+        "gateway",
+        "steuergerät",
+        "einpark",
+        "esp"
+       ]
+      },
+      {
+       "text": "Danach Fehlerspeicher lesen und mit Prüfadapter testen",
+       "woerter": [
+        "fehlerspeicher",
+        "prüfadapter",
+        "funktion",
+        "leucht"
+       ]
+      }
+     ],
+     "musterantwort": "Das neue Anhängersteuergerät muss erst per Diagnosetester im **Gateway** und den beteiligten Steuergeräten nach Herstellervorgabe **codiert** werden. Erst dann wissen Einparkhilfe, ESP und Lichtsteuerung vom Anhängerbetrieb. Danach teste ich alle Funktionen mit einem Prüfadapter und lese den Fehlerspeicher aus.",
+     "nachfrage": "Was ist der Unterschied zwischen Codieren und Flashen eines Steuergeräts?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Das Auto ist fertig geprüft. Was gehört unbedingt zur Übergabe an den Kunden dazu?",
+     "stichworte": [
+      {
+       "text": "Einweisung in Montage/Verriegelung des Kugelkopfs",
+       "woerter": [
+        "einweis",
+        "kugelkopf",
+        "abnehmbar",
+        "verriegel",
+        "bedien"
+       ]
+      },
+      {
+       "text": "Hinweis auf zulässige Stütz- und Anhängelast",
+       "woerter": [
+        "stützlast",
+        "anhängelast",
+        "gewicht"
+       ]
+      },
+      {
+       "text": "Papiere/Anleitung übergeben, Arbeiten dokumentieren",
+       "woerter": [
+        "papier",
+        "anleitung",
+        "abe",
+        "dokument"
+       ]
+      }
+     ],
+     "musterantwort": "Ich zeige dem Kunden direkt am Fahrzeug, wie der abnehmbare Kugelkopf sicher einrastet und abgeschlossen wird, und weise ihn auf die zulässige **Stütz- und Anhängelast** hin. Außerdem übergebe ich alle Papiere samt Bedienungsanleitung und dokumentiere Einbau und Codierung auf dem Auftrag.",
+     "nachfrage": "Muss eine Anhängevorrichtung mit gültigem E-Prüfzeichen in der Regel extra eingetragen werden?"
+    }
+   ],
+   "merksatz": "Nachrüsten heißt: erst Freigabe und Rechtliches prüfen, sauber nach Plan verkabeln, codieren, mit Prüfadapter testen und einweisen."
+  }
+ ]
+}

@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "An der Bremse gibt es kein „wird schon passen“: Jeder Messwert wird mit der Herstellerangabe verglichen."
         }
-      ]
+      ],
+      "einfach": "Die **Bremse** ist das wichtigste Sicherheitsteil am ganzen Auto.\nAuch in Prüfung Teil 1 musst du an der Bremsmechanik messen, prüfen und Teile tauschen.\nDu lernst hier, wie dein Fußdruck ein schweres Auto sicher stoppt.\nBei der Bremse schätzt du niemals: Vergleiche jeden Messwert mit den Herstellerdaten."
     },
     {
       "titel": "Hydraulik: Druck überträgt Kraft",
@@ -32,28 +33,82 @@
           "alt": "Hydraulikschema: Der kleine Kolben im Hauptbremszylinder erzeugt Druck in der Bremsflüssigkeit, der große Kolben im Radzylinder drückt mit viel größerer Kraft auf den Belag."
         },
         {
+          "typ": "simulation",
+          "modul": "bremshydraulik"
+        },
+        {
           "typ": "text",
           "text": "Der Kolben im **Hauptbremszylinder** drückt auf die Bremsflüssigkeit. Der Druck ist im ganzen System **überall gleich groß**. Am Rad wirkt er auf einen **größeren Kolben** – und erzeugt dort eine viel größere Kraft."
         },
         {
           "typ": "formel",
-          "formel": "p = F : A",
-          "legende": [
-            "p = Druck in N/mm² (1 N/mm² = 10 bar)",
-            "F = Kraft in N",
-            "A = Kolbenfläche in mm², A = π × d² : 4"
-          ]
+          "titel": "Hydraulischer Druck",
+          "formel": "p = F / A",
+          "umstellungen": [
+            "F = p · A",
+            "A = F / p"
+          ],
+          "groessen": [
+            {
+              "zeichen": "p",
+              "bedeutung": "Druck",
+              "einheit": "N/mm², bar"
+            },
+            {
+              "zeichen": "F",
+              "bedeutung": "Kraft",
+              "einheit": "N"
+            },
+            {
+              "zeichen": "A",
+              "bedeutung": "Kolbenfläche",
+              "einheit": "mm², cm²"
+            }
+          ],
+          "hinweis": "Kolbenfläche: {{A = π · d² / 4}} · Umrechnung: {{1 N/mm² = 10 bar = 100 N/cm²}}"
         },
         {
           "typ": "beispiel",
           "titel": "Rechenbeispiel",
           "schritte": [
-            "Kraft auf den Hauptbremszylinder-Kolben: F₁ = 500 N, Durchmesser d₁ = 20 mm.",
-            "Fläche: A₁ = π × 20² : 4 ≈ 314 mm².",
-            "Druck: p = 500 N : 314 mm² ≈ 1,59 N/mm² ≈ 15,9 bar.",
-            "Radkolben d₂ = 54 mm: A₂ = π × 54² : 4 ≈ 2290 mm².",
-            "Kraft am Rad: F₂ = p × A₂ ≈ 1,59 N/mm² × 2290 mm² ≈ 3645 N – über siebenmal so viel!"
+            "Kraft auf den Hauptbremszylinder-Kolben: {{F_1 = 500 N}}, Durchmesser {{d_1 = 20 mm}}.",
+            "Fläche: {{A_1 = π · (20 mm)² / 4 ≈ 314 mm²}}.",
+            "Druck: {{p = 500 N / 314 mm² ≈ 1,59 N/mm² ≈ 15,9 bar}}.",
+            "Radkolben {{d_2 = 54 mm}}: {{A_2 = π · (54 mm)² / 4 ≈ 2290 mm²}}.",
+            "Kraft am Rad: {{F_2 = p · A_2 ≈ 1,59 N/mm² · 2290 mm² ≈ 3645 N}} – über siebenmal so viel!"
           ]
+        },
+        {
+          "typ": "formel",
+          "titel": "Hydraulische Kraftübersetzung",
+          "formel": "F_2 = F_1 · A_2 / A_1",
+          "umstellungen": [
+            "F_1 = F_2 · A_1 / A_2",
+            "A_2 = A_1 · F_2 / F_1"
+          ],
+          "groessen": [
+            {
+              "zeichen": "F_1",
+              "bedeutung": "Kraft am Hauptbremszylinder",
+              "einheit": "N"
+            },
+            {
+              "zeichen": "F_2",
+              "bedeutung": "Kraft am Radbremskolben",
+              "einheit": "N"
+            },
+            {
+              "zeichen": "A_1",
+              "bedeutung": "Kolbenfläche Hauptbremszylinder",
+              "einheit": "mm²"
+            },
+            {
+              "zeichen": "A_2",
+              "bedeutung": "Kolbenfläche Radbremskolben",
+              "einheit": "mm²"
+            }
+          ],
+          "hinweis": "Über die Durchmesser gilt auch {{F_2 = F_1 · d_2² / d_1²}}."
         },
         {
           "typ": "vertiefung",
@@ -69,7 +124,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Die Bremse nutzt **Hydraulik** (Kraft über Flüssigkeit). Dein Fuß drückt im Hauptbremszylinder auf die Bremsflüssigkeit.\nDer Druck ist in der ganzen Leitung überall gleich groß: {{p = F / A}}.\nAm Rad sitzt ein viel größerer Kolben. Durch die größere Fläche wird die Kraft am Rad riesig: {{F_2 = F_1 · A_2 / A_1}}.\nIm Beispiel werden aus 500 N am Hauptbremszylinder-Kolben rund 3645 N am Radkolben.\nZusätzlich hilft der Bremskraftverstärker. Fällt er aus, musst du viel fester treten."
     },
     {
       "titel": "Die Scheibenbremse",
@@ -87,7 +143,8 @@
           "typ": "merksatz",
           "text": "Schwergängige Führungsbolzen sind ein typischer Fehler: Der äußere Belag liegt nicht richtig an und verschleißt anders als der innere."
         }
-      ]
+      ],
+      "einfach": "Die meisten Autos haben eine Scheibenbremse mit **Faustsattel**.\nDer Bremskolben sitzt hier nur auf der Innenseite und drückt den inneren Belag an die Scheibe.\nDer Sattel gleitet auf zwei Führungsbolzen. Dadurch zieht er gleichzeitig den äußeren Belag heran.\nKlemmen diese Bolzen durch Rost, liegt der äußere Belag schief an und nutzt sich anders ab."
     },
     {
       "titel": "Prüfen und messen",
@@ -125,7 +182,8 @@
           "typ": "merksatz",
           "text": "Messwerte immer dokumentieren und mit dem Sollwert vergleichen: „Scheibe vorne links 22,4 mm, Mindestdicke 22,0 mm – noch zulässig.“"
         }
-      ]
+      ],
+      "einfach": "Prüfe Scheiben, Beläge und Leitungen genau und schreibe alle Werte auf.\nMiss die **Bremsscheibe** an mehreren Stellen (Mindestdicke steht oft als „MIN TH“ drauf). Miss den Seitenschlag mit der Messuhr.\nKontrolliere Belagstärke innen und außen sowie Schläuche auf Risse und Rost.\nSicherheit: Erneuere Scheiben und Beläge immer auf beiden Seiten einer Achse.\nTritt nach dem Einbau das Pedal mehrmals, bis es hart ist. Bremse neue Beläge nach Herstellervorgabe ein."
     },
     {
       "titel": "Bremsflüssigkeit",
@@ -159,7 +217,8 @@
           "typ": "sicherheit",
           "text": "Bremsflüssigkeit ist **giftig** und greift Lack an. Schutzbrille und Handschuhe tragen, Spritzer sofort abwaschen, Altflüssigkeit als Sonderabfall entsorgen. Nur die vom Hersteller freigegebene Sorte einfüllen."
         }
-      ]
+      ],
+      "einfach": "**Bremsflüssigkeit** (z. B. DOT 4) ist hygroskopisch – sie zieht wie ein Schwamm Wasser aus der Luft an.\nDurch Wasser sinkt ihr Siedepunkt. Bei heißer Bremse kocht das Wasser und bildet Dampfblasen.\nDampf lässt sich zusammendrücken: Das Pedal fällt durch und das Auto bremst nicht mehr!\nPrüfe regelmäßig den Siedepunkt und wechsle nach Herstellervorgabe (oft alle 2 Jahre). Entlüfte nach Herstellervorgabe.\nSicherheit: Bremsflüssigkeit ist giftig und frisst Lack. Trage Brille und Handschuhe, wasche Spritzer ab und entsorge sie als Sonderabfall."
     },
     {
       "titel": "Das Wichtigste",
@@ -189,12 +248,13 @@
         "Weil die Bremsleitung dünner wird"
       ],
       "richtig": 0,
-      "erklaerung": "Der Druck ist im geschlossenen System überall gleich. F = p × A: Eine größere Fläche ergibt eine größere Kraft.",
+      "erklaerung": "Der Druck ist im geschlossenen System überall gleich. {{F = p · A}}: Eine größere Fläche ergibt eine größere Kraft.",
       "seite": 1,
-      "id": "LF02-02-F1"
+      "id": "LF02-02-F1",
+      "tipp": "Nutze {{F = p · A}}. Überlege: Welche der beiden Größen p oder A ist am Rad anders als am Hauptbremszylinder?"
     },
     {
-      "frage": "Am Hauptbremszylinder-Kolben (A = 314 mm²) wirken 628 N. Wie groß ist der Druck?",
+      "frage": "Am Hauptbremszylinder-Kolben ({{A = 314 mm²}}) wirken 628 N. Wie groß ist der Druck?",
       "optionen": [
         "2 N/mm² = 20 bar",
         "0,5 N/mm² = 5 bar",
@@ -202,9 +262,10 @@
         "197 000 bar"
       ],
       "richtig": 0,
-      "erklaerung": "p = F : A = 628 N : 314 mm² = 2 N/mm². 1 N/mm² = 10 bar, also 20 bar.",
+      "erklaerung": "{{p = F / A = 628 N / 314 mm² = 2 N/mm²}}. {{1 N/mm² = 10 bar}}, also 20 bar.",
       "seite": 1,
-      "id": "LF02-02-F2"
+      "id": "LF02-02-F2",
+      "tipp": "Rechne zuerst mit {{p = F / A}} in N/mm². Denk dann an die Umrechnung {{1 N/mm² = 10 bar}}."
     },
     {
       "frage": "Wo findest du die Mindestdicke einer Bremsscheibe?",
@@ -217,7 +278,8 @@
       "richtig": 0,
       "erklaerung": "Die Mindestdicke ist meist auf der Scheibe eingeprägt, zusätzlich in den Herstellerdaten angegeben.",
       "seite": 3,
-      "id": "LF02-02-F3"
+      "id": "LF02-02-F3",
+      "tipp": "Manchmal steht das Mindestmaß direkt auf dem Bauteil selbst (oft am Rand oder Topf) – und natürlich in den Unterlagen."
     },
     {
       "frage": "Womit misst du den Seitenschlag einer Bremsscheibe?",
@@ -230,7 +292,8 @@
       "richtig": 0,
       "erklaerung": "Die Messuhr zeigt die Auslenkung der Reibfläche während einer Umdrehung an.",
       "seite": 3,
-      "id": "LF02-02-F4"
+      "id": "LF02-02-F4",
+      "tipp": "Du willst ganz winzige Taumelbewegungen beim Drehen sichtbar machen. Welches Feinmessgerät hat dafür einen Taster und Zeiger?"
     },
     {
       "frage": "Warum muss Bremsflüssigkeit regelmäßig gewechselt werden?",
@@ -243,7 +306,8 @@
       "richtig": 0,
       "erklaerung": "Bremsflüssigkeit ist hygroskopisch. Wasser senkt den Siedepunkt – bei starkem Bremsen können sich Dampfblasen bilden.",
       "seite": 4,
-      "id": "LF02-02-F5"
+      "id": "LF02-02-F5",
+      "tipp": "Bremsflüssigkeit ist hygroskopisch – sie zieht mit der Zeit etwas aus der Luft an, das bei heißer Bremse kochen kann."
     },
     {
       "frage": "Bei einem Faustsattel ist der äußere Belag deutlich weniger abgenutzt als der innere. Was ist eine typische Ursache?",
@@ -256,7 +320,8 @@
       "richtig": 0,
       "erklaerung": "Kann der Sattel nicht frei gleiten, wird der äußere Belag nicht richtig angezogen und verschleißt weniger.",
       "seite": 2,
-      "id": "LF02-02-F6"
+      "id": "LF02-02-F6",
+      "tipp": "Ein Faustsattel hat nur innen einen Kolben. Damit der äußere Belag richtig mitdrückt, muss der ganze Sattel frei hin- und herrutschen können."
     }
   ]
 }

@@ -30,7 +30,8 @@
           "typ": "merksatz",
           "text": "Statt Zahnriemen gibt es auch Steuerketten. Sie halten meist länger, können aber ebenfalls längen und müssen dann erneuert werden."
         }
-      ]
+      ],
+      "einfach": "Im Motor treiben **Riemen** verschiedene Bauteile leise und ohne Öl an.\nDer Zahnriemen verbindet Kurbelwelle und Nockenwelle genau im Takt (Steuerzeiten). Oft treibt er auch die Wasserpumpe.\nDer Keilrippenriemen treibt Nebenaggregate an, wie Generator, Klimakompressor oder Servopumpe.\nManche Motoren haben statt Zahnriemen eine Steuerkette. Auch sie kann sich längen und muss dann neu."
     },
     {
       "titel": "Warum der Zahnriemenwechsel so wichtig ist",
@@ -52,7 +53,8 @@
           "typ": "merksatz",
           "text": "Wechselintervall nach Herstellervorgabe – nach Kilometern **oder** Zeit, je nachdem, was zuerst eintritt."
         }
-      ]
+      ],
+      "einfach": "In vielen Motoren bewegen sich Kolben und Ventile im selben Raum.\nDer **Zahnriemen** sorgt dafür, dass sie genau nacheinander dort sind und sich nie treffen.\nSicherheit: Reißt der Zahnriemen oder springt er über, knallen Kolben gegen Ventile. Das gibt meist einen teuren Motorschaden!\nHalte das Wechselintervall nach Herstellervorgabe genau ein – entweder nach Kilometern oder nach Jahren, was zuerst kommt."
     },
     {
       "titel": "Zahnriemenwechsel – die wichtigsten Punkte",
@@ -73,7 +75,8 @@
           "typ": "merksatz",
           "text": "Lässt sich der Motor beim Durchdrehen nicht frei drehen: sofort aufhören und Steuerzeiten prüfen!"
         }
-      ]
+      ],
+      "einfach": "So läuft ein **Zahnriemenwechsel** grundsätzlich ab (Details immer nach Herstellervorgabe):\n1. Drehe den Motor nur in Motordrehrichtung auf die Markierung (meist OT Zylinder 1).\n2. Blockiere Kurbel- und Nockenwelle mit dem richtigen Spezialwerkzeug.\n3. Erneuere Riemen, Spannrolle, Umlenkrollen und oft auch die zahnriemengetriebene Wasserpumpe.\n4. Lege den neuen Riemen richtig herum auf, stelle die Spannung ein und nimm die Werkzeuge ab.\n5. Drehe den Motor von Hand zwei Umdrehungen durch und prüfe die Markierungen. Klemmt etwas: sofort stoppen! Danach Wechsel dokumentieren."
     },
     {
       "titel": "Keilrippenriemen prüfen",
@@ -103,7 +106,8 @@
           "typ": "merksatz",
           "text": "Einen gerissenen Keilrippenriemen erkennst du oft an der Ladekontrollleuchte – und bei vom Riemen angetriebener Wasserpumpe an steigender Kühlmitteltemperatur."
         }
-      ]
+      ],
+      "einfach": "Prüfe den **Keilrippenriemen** bei jedem Service gründlich:\nSchau genau auf Risse, ausgefranste Ränder, fehlende Rippen oder glänzende Stellen.\nQuietscht es beim Kaltstart, rutscht der Riemen oft durch.\nPrüfe Spanner, Rollen und den Generator-Freilauf auf Spiel und Geräusche.\nReißt der Riemen, leuchtet oft die Batterielampe auf – und der Motor kann schnell überhitzen."
     }
   ],
   "fragen": [
@@ -118,7 +122,8 @@
       "richtig": 0,
       "erklaerung": "Die Nockenwelle bleibt stehen, Ventile bleiben offen, der Kolben läuft dagegen.",
       "seite": 1,
-      "id": "LF07-02-F1"
+      "id": "LF07-02-F1",
+      "tipp": "Der Zahnriemen hält Kolben und Ventile im Takt. Bleibt die Nockenwelle plötzlich stehen, bewegen sich die Kolben noch weiter."
     },
     {
       "frage": "In welche Richtung drehst du den Motor beim Zahnriemenwechsel?",
@@ -131,7 +136,8 @@
       "richtig": 0,
       "erklaerung": "Rückwärtsdrehen kann den Riemen an der Spannrolle entlasten und Steuerzeiten verfälschen.",
       "seite": 2,
-      "id": "LF07-02-F2"
+      "id": "LF07-02-F2",
+      "tipp": "Achte auf die Spannrolle: Wenn du gegen die normale Laufrichtung drehst, kann der Riemen auf der falschen Seite locker werden."
     },
     {
       "frage": "Was prüfst du nach dem Auflegen des neuen Zahnriemens und dem Entfernen der Arretierungen?",
@@ -144,7 +150,8 @@
       "richtig": 0,
       "erklaerung": "So stellst du sicher, dass die Steuerzeiten stimmen, bevor der Motor anspringt.",
       "seite": 2,
-      "id": "LF07-02-F3"
+      "id": "LF07-02-F3",
+      "tipp": "Bevor du den Anlasser drückst, willst du sicher sein, dass nichts anstößt und alle Markierungen nach einem Arbeitsspiel noch passen."
     },
     {
       "frage": "Welche Bauteile werden beim Zahnriemenwechsel üblicherweise mit erneuert?",
@@ -157,7 +164,8 @@
       "richtig": 0,
       "erklaerung": "Rollen und Pumpe haben ähnliche Lebensdauern. Fällt eines davon aus, ist der neue Riemen ebenfalls gefährdet.",
       "seite": 2,
-      "id": "LF07-02-F4"
+      "id": "LF07-02-F4",
+      "tipp": "Der neue Riemen läuft über mehrere Lager und oft über eine Pumpe. Was passiert, wenn ein altes Lager bald danach blockiert?"
     }
   ]
 }

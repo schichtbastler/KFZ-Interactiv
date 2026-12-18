@@ -25,7 +25,8 @@
           "typ": "sicherheit",
           "text": "Wichtig für dich und den Kunden: **Fahrerassistenzsysteme ersetzen niemals die Aufmerksamkeit und Verantwortung des Fahrers.** Sie sind nur eine Unterstützung und haben bei schlechtem Wetter oder unklaren Markierungen klare Grenzen."
         }
-      ]
+      ],
+      "einfach": "**Fahrerassistenzsysteme** (FAS) beobachten den Verkehr mit. Sie halten Abstand, bleiben in der Spur oder bremsen im Notfall.\nSchon alltägliche Arbeiten wie Scheibentausch, Achsvermessung oder Stoßfänger abbauen verändern die Lage der Sensoren.\nDreht sich ein Sensor nur winzig weg, schätzt das Auto Abstände sofort falsch ein.\nSicherheit: Sage jedem Kunden klar, dass Assistenzsysteme nur helfen. Verantwortlich und aufmerksam bleibt immer der Fahrer!"
     },
     {
       "titel": "Sensoren und Assistenzsysteme",
@@ -98,7 +99,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Autos nutzen vier **Umfeldsensoren**, oft kombiniert (Sensorfusion), um sicherer zu sehen:\n1. Frontkamera hinter der Scheibe: erkennt Linien (Spurhalteassistent), Schilder (Verkehrszeichenerkennung) und Personen.\n2. Radarsensor vorn oder hinten: misst Abstand und Tempo per Funkwellen (ACC, Notbremsassistent, Totwinkelwarner).\n3. Ultraschallsensoren im Stoßfänger: messen kurze Abstände beim Einparken.\n4. Lidar: tastet die Umgebung bei manchen Autos per Laser genau ab."
     },
     {
       "titel": "Wann muss kalibriert werden?",
@@ -136,7 +138,8 @@
           "typ": "sicherheit",
           "text": "Ein nicht oder falsch kalibriertes Assistenzsystem ist gefährlich: Der Notbremsassistent kann **zu spät reagieren** oder plötzlich ohne Hindernis eine **Fehlbremsung** auslösen. Prüfe deshalb bei jedem Auftrag die Herstellervorgaben zur Kalibrierung!"
         }
-      ]
+      ],
+      "einfach": "Beim **Kalibrieren** lernt das Steuergerät, genau geradeaus in Richtung Fahrachse zu schauen. Sonst „schielt“ der Sensor.\nKalibriere immer nach Herstellervorgabe nach diesen vier Arbeiten:\n1. Tausch einer Windschutzscheibe mit Frontkamera.\n2. Fahrwerksvermessung oder Spureinstellung.\n3. Aus- und Einbau von Stoßfänger, Grill oder Radarsensor.\n4. Nach Unfällen, Parkremplern oder neuen Steuergeräten.\nSicherheit: Ein schlecht kalibrierter Sensor ist gefährlich! Er kann zu spät bremsen oder plötzlich grundlos eine Notbremsung auslösen."
     },
     {
       "titel": "Statische und dynamische Kalibrierung",
@@ -183,7 +186,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Es gibt zwei Arten der **Kalibrierung** – welche nötig ist, steht in der Herstellervorgabe.\nBei der statischen Kalibrierung steht das Auto auf ebenem Boden bei gleichmäßigem Licht vor genauen Tafeln oder Spiegeln.\nBei der dynamischen Kalibrierung fährst du mit dem Diagnosetester eine festgelegte Strecke nach Herstellervorgabe.\nWichtige Vorbereitung vor jeder Kalibrierung: Fahrwerk vermessen, Luftdruck, Beladung und Tank nach Herstellervorgabe prüfen, Scheibe reinigen und Fehlerspeicher lesen.\nSteht das Auto durch Gepäck im Kofferraum schief, stimmt die gesamte Kalibrierung nicht."
     },
     {
       "titel": "Typische Fehler, Dokumentation und Kundenhinweis",
@@ -221,7 +225,8 @@
           "typ": "text",
           "text": "Gib dem Kunden bei der Fahrzeugübergabe immer einen kurzen **Kundenhinweis** mit: Sensoren sauber halten, keine Aufkleber ins Kamerasichtfeld kleben und daran denken, dass Assistenzsysteme nur helfen – verantwortlich bleibt immer der Fahrer."
         }
-      ]
+      ],
+      "einfach": "Fällt ein Assistenzsystem aus, schau bei der **Sichtprüfung** zuerst nach einfachen Fehlern:\n1. Schmutz, Schnee oder Eis auf der Kamera-Scheibe oder dem Radaremblem.\n2. Aufkleber, Vignetten oder Handyhalterungen im Sichtfeld der Frontkamera.\n3. Zu dicker Lack, Spachtel oder falscher Lack über Radarsensoren (immer Lackvorgaben des Herstellers beachten!).\n4. Eine falsche Zubehör-Windschutzscheibe.\nSpeichere oder drucke nach jeder Kalibrierung das Protokoll zum Auftrag. Erinnere den Kunden daran, Sensoren sauber zu halten und aufmerksam zu fahren."
     },
     {
       "titel": "Das Wichtigste",
@@ -253,7 +258,8 @@
       "richtig": 1,
       "erklaerung": "Ultraschallsensoren in den Stoßfängern messen kurze Abstände im Nahbereich sehr zuverlässig und sind deshalb Standard bei Einparkhilfen.",
       "seite": 1,
-      "id": "LF11-02-F1"
+      "id": "LF11-02-F1",
+      "tipp": "Beim Rangieren zählt der kurze Nahbereich direkt vor und hinter dem Auto. Wofür stehen die kleinen runden Knöpfe im Stoßfänger?"
     },
     {
       "frage": "Nach welcher Werkstattarbeit ist in der Regel eine Kalibrierung von Fahrerassistenzsystemen nach Herstellervorgabe erforderlich?",
@@ -266,7 +272,8 @@
       "richtig": 3,
       "erklaerung": "Beim Scheibentausch ändert sich die Lage der Kamera und bei einer Spureinstellung die Fahrachse. Deshalb muss danach nach Herstellervorgabe kalibriert werden.",
       "seite": 2,
-      "id": "LF11-02-F2"
+      "id": "LF11-02-F2",
+      "tipp": "Kalibrieren ist immer dann fällig, wenn sich die Blickrichtung eines Umfeldsensors oder die Fahrachse des Autos verändert hat."
     },
     {
       "frage": "Worin unterscheiden sich statische und dynamische Kalibrierung?",
@@ -279,7 +286,8 @@
       "richtig": 0,
       "erklaerung": "Statisch bedeutet im Stand in der Werkstatt mit Kalibriertafel oder Reflektor, dynamisch bedeutet während einer vorgeschriebenen Messfahrt mit dem Diagnosetester.",
       "seite": 3,
-      "id": "LF11-02-F3"
+      "id": "LF11-02-F3",
+      "tipp": "Achte auf die Wortbedeutung: statisch = ruhend, dynamisch = in Bewegung. Steht das Auto dabei oder fährt es?"
     },
     {
       "frage": "Welche Voraussetzungen müssen vor einer statischen Kamerakalibrierung unbedingt nach Herstellervorgabe geprüft werden?",
@@ -292,7 +300,8 @@
       "richtig": 2,
       "erklaerung": "Nur wenn Fahrwerk, Luftdruck, Beladung, Tankfüllung, Boden und Lichtverhältnisse stimmen, steht das Fahrzeug exakt in der vorgegebenen Lage zur Kalibriertafel.",
       "seite": 3,
-      "id": "LF11-02-F4"
+      "id": "LF11-02-F4",
+      "tipp": "Damit die Kamera nicht schief eingemessen wird, muss das ganze Auto exakt gerade und auf der richtigen Höhe stehen."
     },
     {
       "frage": "Nach einer Stoßfänger-Lackierung fällt der dahinter verbaute Totwinkelwarner (Radarsensor) immer wieder aus. Was ist eine typische Ursache?",
@@ -305,7 +314,8 @@
       "richtig": 1,
       "erklaerung": "Radarwellen müssen den Stoßfänger durchdringen. Zu dicker Lack, Spachtelmasse oder unzulässige Lacke (z. B. mit starkem Metallanteil) schwächen das Signal, sodass der Sensor Fehler meldet oder ausfällt.",
       "seite": 4,
-      "id": "LF11-02-F5"
+      "id": "LF11-02-F5",
+      "tipp": "Der Radarsensor schaut direkt durch den Kunststoff des Stoßfängers hindurch. Was kann seine Funkwellen nach dem Lackieren schwächen?"
     }
   ]
 }

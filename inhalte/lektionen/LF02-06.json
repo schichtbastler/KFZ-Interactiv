@@ -17,7 +17,8 @@
           "typ": "sicherheit",
           "text": "An der Bremse gibt es keine „kleinen“ Fehler. Nach jeder Arbeit: Druckpunkt prüfen, Dichtheit prüfen, Probefahrt."
         }
-      ]
+      ],
+      "einfach": "Zur **Bremsmechanik** in Teil 1 gehören nicht nur Scheiben und Beläge.\nDu wechselst auch Bremsflüssigkeit und entlüftest die Anlage.\nAußerdem prüfst du Trommelbremsen und stellst die Feststellbremse ein.\nSicherheit: An der Bremse gibt es keine kleinen Fehler.\nPrüfe nach jeder Arbeit Druckpunkt und Dichtheit. Mache danach eine Probefahrt."
     },
     {
       "titel": "Bremsflüssigkeit wechseln",
@@ -52,7 +53,8 @@
           "typ": "sicherheit",
           "text": "Bremsflüssigkeit ist gesundheitsschädlich und greift Lack an. Spritzer sofort mit Wasser abwaschen, Schutzbrille und Handschuhe tragen. Altflüssigkeit getrennt sammeln."
         }
-      ]
+      ],
+      "einfach": "Bremsflüssigkeit zieht Wasser an. Wechsle sie regelmäßig nach Herstellervorgabe.\n1. Nutze nur die vorgeschriebene **Bremsflüssigkeit** aus einer neuen Flasche.\n2. Schließe das Entlüftungsgerät an und öffne die Ventile in Herstellerreihenfolge.\n3. Lass Flüssigkeit ab, bis sie klar und ohne Luftblasen kommt. Bei ABS/ESP hilft oft das Diagnosegerät nach Herstellervorgabe.\n4. Stelle den Stand ein, ziehe Ventile mit Drehmoment fest und prüfe Pedal sowie Dichtheit.\nSicherheit: Bremsflüssigkeit ist giftig und greift Lack an. Trage Brille und Handschuhe, wasche Spritzer ab und sammle Altflüssigkeit getrennt."
     },
     {
       "titel": "Die Trommelbremse",
@@ -87,7 +89,8 @@
           "typ": "merksatz",
           "text": "Bei der Trommelbremse wird der Verschleiß nicht von außen sichtbar – Trommel abnehmen und Belag sowie Trommelinnendurchmesser prüfen."
         }
-      ]
+      ],
+      "einfach": "Die **Trommelbremse** sitzt oft an der Hinterachse kleiner Autos.\nDer Radbremszylinder drückt zwei Bremsbacken von innen gegen die Bremstrommel.\nNach dem Bremsen ziehen Rückholfedern die Backen wieder zurück.\nEin automatischer Nachsteller gleicht den Verschleiß aus. So bleibt der Pedalweg gleich.\nDen Verschleiß siehst du nicht von außen. Nimm immer die Trommel ab und prüfe Beläge sowie Innendurchmesser."
     },
     {
       "titel": "Trommelbremse prüfen",
@@ -117,7 +120,8 @@
           "typ": "sicherheit",
           "text": "Bremsstaub nicht mit Druckluft ausblasen – mit Bremsenreiniger nass reinigen und auffangen."
         }
-      ]
+      ],
+      "einfach": "Prüfe an der offenen **Trommelbremse** vier wichtige Punkte:\n1. Beläge: Prüfe die Dicke nach Herstellervorgabe. Sie dürfen nicht verölt sein.\n2. Trommel: Miss den Innendurchmesser gegen das Grenzmaß. Suche nach Riefen und Rissen.\n3. Radbremszylinder: Hebe die Gummimanschetten vorsichtig an. Ist es darunter feucht, ist er undicht.\n4. Federn und Nachsteller: Alles muss vollständig, straff und leichtgängig sein.\nSicherheit: Blase Bremsstaub nie mit Druckluft aus. Reinige nass mit Bremsenreiniger und fange alles auf."
     },
     {
       "titel": "Die Feststellbremse",
@@ -147,7 +151,8 @@
           "typ": "merksatz",
           "text": "Nach Arbeiten an der elektrischen Feststellbremse muss sie meist angelernt bzw. der Wartungsmodus beendet werden."
         }
-      ]
+      ],
+      "einfach": "Eine mechanische **Feststellbremse** zieht über Seilzüge die Hinterradbremse an.\nStelle erst die Bremse nach und dann den Seilzug nach Herstellervorgabe. Ein zu straffes Seil lässt die Bremse schleifen.\nPrüfe die Rasten nach Herstellervorgabe und die Wirkung auf dem Prüfstand. Beide Räder müssen frei lösen.\nEine elektrische Feststellbremse hat Motoren am Sattel. Stelle sie vor Reparaturen per Tester in den Wartungsmodus.\nDrücke den Kolben nie mit Gewalt zurück. Beende danach den Wartungsmodus und lerne sie an."
     },
     {
       "titel": "Das Wichtigste",
@@ -179,7 +184,8 @@
       "richtig": 0,
       "erklaerung": "Erst wenn keine Luftblasen mehr kommen und die neue Flüssigkeit klar austritt, ist der Strang entlüftet.",
       "seite": 1,
-      "id": "LF02-06-F1"
+      "id": "LF02-06-F1",
+      "tipp": "Das Ziel beim Entlüften ist, die gesamte Luft und alte Flüssigkeit aus der Leitung herauszubekommen. Woran siehst du das am Schlauch?"
     },
     {
       "frage": "Woher weißt du, in welcher Reihenfolge die Räder entlüftet werden?",
@@ -192,7 +198,8 @@
       "richtig": 0,
       "erklaerung": "Die Reihenfolge hängt von der Bremskreisaufteilung und dem ABS ab. Häufig beginnt man am entferntesten Rad.",
       "seite": 1,
-      "id": "LF02-06-F2"
+      "id": "LF02-06-F2",
+      "tipp": "Nicht jedes Auto hat dieselbe Bremskreisaufteilung oder dasselbe ABS-System. Wo schaust du deshalb immer nach?"
     },
     {
       "frage": "Welches Bauteil gleicht bei der Trommelbremse den Belagverschleiß aus?",
@@ -205,7 +212,8 @@
       "richtig": 0,
       "erklaerung": "Der automatische Nachsteller hält den Abstand zwischen Belag und Trommel klein.",
       "seite": 2,
-      "id": "LF02-06-F3"
+      "id": "LF02-06-F3",
+      "tipp": "Wenn die Beläge dünner werden, würde der Pedalweg immer länger. Welches kleine Bauteil stellt den Abstand automatisch nach?"
     },
     {
       "frage": "Du findest Feuchtigkeit unter der Manschette des Radbremszylinders. Was bedeutet das?",
@@ -218,7 +226,8 @@
       "richtig": 0,
       "erklaerung": "Austretende Bremsflüssigkeit verölt die Beläge und senkt die Bremswirkung. Sofort beheben.",
       "seite": 3,
-      "id": "LF02-06-F4"
+      "id": "LF02-06-F4",
+      "tipp": "Hinter der Gummimanschette sitzt die hydraulische Dichtung des Bremskolbens. Dort darf es von innen heraus niemals nass sein."
     },
     {
       "frage": "Was musst du vor dem Belagwechsel an einer Hinterachse mit elektrischer Feststellbremse tun?",
@@ -231,7 +240,8 @@
       "richtig": 0,
       "erklaerung": "Der Kolben wird von einem Stellmotor bewegt. Ohne Wartungsmodus kann er beschädigt werden.",
       "seite": 4,
-      "id": "LF02-06-F5"
+      "id": "LF02-06-F5",
+      "tipp": "Bei der elektrischen Feststellbremse drückt ein Elektromotor auf eine Spindel. Bevor du den Kolben bewegst, muss der Motor zurückfahren."
     }
   ]
 }

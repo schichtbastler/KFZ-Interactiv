@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Sicherheit geht vor Geschwindigkeit. Kein Auftrag ist so eilig, dass man dafür eine Verletzung riskiert."
         }
-      ]
+      ],
+      "einfach": "In der Werkstatt lauern viele Gefahren. Dazu gehören schwebende Autos, heiße Teile, Säuren, Abgase, Lärm und Strom.\nDein Betrieb prüft diese Gefahren in einer Gefährdungsbeurteilung und legt Schutzregeln fest.\nDu hältst dich an jede Regel und meldest defekte Geräte sofort.\nMerke dir: **Sicherheit** ist immer wichtiger als Tempo."
     },
     {
       "titel": "Unterweisung und Betriebsanweisung",
@@ -47,7 +48,8 @@
           "typ": "merksatz",
           "text": "Eine Maschine, in die du nicht unterwiesen bist, bedienst du nicht."
         }
-      ]
+      ],
+      "einfach": "Vor neuen Aufgaben bekommst du eine **Unterweisung**. Dort erklärt dir der Betrieb alle Gefahren und Schutzregeln.\nErwachsene erhalten sie mindestens einmal pro Jahr, Jugendliche jedes halbe Jahr. Du unterschreibst danach.\nAn Maschinen und für Gefahrstoffe hängt eine Betriebsanweisung. Sie zeigt kurz Gefahren, Schutz und Erste Hilfe.\nGenaue Infos zu Chemikalien stehen im Sicherheitsdatenblatt.\nOhne Unterweisung bedienst du keine Maschine."
     },
     {
       "titel": "Persönliche Schutzausrüstung (PSA)",
@@ -81,7 +83,8 @@
           "typ": "sicherheit",
           "text": "Druckluft nie zum Abblasen von Kleidung oder Haut verwenden: Sie kann Schmutzpartikel in die Haut und Luft in die Blutbahn drücken."
         }
-      ]
+      ],
+      "einfach": "Deine **Schutzausrüstung** (PSA) schützt dich bei jeder Arbeit.\nSicherheitsschuhe trägst du in der Werkstatt immer. Die Schutzbrille schützt beim Schleifen, unter dem Auto und bei Chemie.\nTrage passende Handschuhe bei Öl, Säure oder Blech. An drehenden Maschinen wie der Bohrmaschine sind Handschuhe verboten (Einzugsgefahr!).\nBei Lärm schützt Gehörschutz. An Hochvolt arbeiten nur geschulte Fachkräfte mit besonderer PSA.\nBlase niemals Kleidung oder Haut mit Druckluft ab. Das ist lebensgefährlich."
     },
     {
       "titel": "Sicherheitszeichen",
@@ -119,7 +122,8 @@
           "typ": "merksatz",
           "text": "Bremsenreiniger ist leicht entzündlich: Nicht in der Nähe von Funken, Schweißarbeiten oder heißen Teilen verwenden."
         }
-      ]
+      ],
+      "einfach": "**Sicherheitszeichen** erkennst du sofort an Farbe und Form.\nRot und rund mit Strich heißt Verbot. Gelb und dreieckig warnt vor Gefahr.\nBlau und rund ist ein Gebot, zum Beispiel Schutzbrille tragen. Grün und rechteckig zeigt Rettung, Rot und rechteckig Brandschutz.\nAuf Chemikalien stehen rote Rauten (GHS-Zeichen), etwa für Flamme oder Ätzwirkung.\nAchtung bei Bremsenreiniger: Er brennt extrem leicht, also weg von Funken und Hitze!"
     },
     {
       "titel": "Typische Gefahren in der Kfz-Werkstatt",
@@ -152,8 +156,13 @@
               "erklaerung": "Orange Leitungen und Bauteile nicht berühren, wenn du nicht qualifiziert bist und das System nicht spannungsfrei geschaltet ist."
             }
           ]
+        },
+        {
+          "typ": "fehlerbild",
+          "szene": "werkstatt-sicherheit"
         }
-      ]
+      ],
+      "einfach": "Kenne die wichtigsten **Gefahren** am Auto.\nAuf der Hebebühne prüfst du die Aufnahmepunkte nach Hersteller und testest kurz den Sitz.\nLass Motoren in der Halle nur mit Abgasabsaugung laufen. Kohlenmonoxid ist unsichtbar und tödlich.\nÖffne den Kühlerdeckel nie bei heißem Motor. Elektrische Lüfter können plötzlich anlaufen.\nBeachte bei Airbag und Gurtstraffer die Herstellervorgabe. Fasse orange Hochvolt-Teile ohne Qualifikation niemals an."
     },
     {
       "titel": "Wenn doch etwas passiert",
@@ -173,7 +182,8 @@
           "typ": "sicherheit",
           "text": "Augen nach Kontakt mit Batteriesäure sofort mindestens 10 Minuten mit viel Wasser spülen (Augendusche) und zum Arzt."
         }
-      ]
+      ],
+      "einfach": "Wenn ein **Unfall** passiert, gehst du Schritt für Schritt vor:\n1. Bleibe ruhig und sichere zuerst dich selbst und die Unfallstelle.\n2. Leiste Erste Hilfe und hole einen Ersthelfer.\n3. Wähle bei Notfällen 112 und nenne Wo, Was, Wie viele und Welche Verletzungen.\n4. Trage auch kleine Schnitte ins Verbandbuch ein.\nKommt Batteriesäure ins Auge, spüle es sofort mindestens 10 Minuten mit Wasser und gehe zum Arzt."
     }
   ],
   "fragen": [
@@ -188,7 +198,8 @@
       "richtig": 0,
       "erklaerung": "Blau und rund = Gebot, z. B. „Gehörschutz benutzen“.",
       "seite": 3,
-      "id": "BB02-01-F1"
+      "id": "BB02-01-F1",
+      "tipp": "Denk an Schilder wie „Gehörschutz tragen“ oder „Schutzbrille tragen“ in der Werkstatt. Welche Farbe und Form haben sie?"
     },
     {
       "frage": "Warum darf der Motor in der Halle nur mit Abgasabsaugung laufen?",
@@ -201,7 +212,8 @@
       "richtig": 0,
       "erklaerung": "CO ist farb- und geruchlos und kann tödlich sein.",
       "seite": 4,
-      "id": "BB02-01-F2"
+      "id": "BB02-01-F2",
+      "tipp": "In Abgasen steckt ein gefährliches Gas, das man weder sehen noch riechen kann. Genau davor schützt die Absaugung."
     },
     {
       "frage": "Du hast dir beim Arbeiten leicht in die Hand geschnitten. Was tust du außer der Erstversorgung?",
@@ -214,7 +226,8 @@
       "richtig": 0,
       "erklaerung": "Der Eintrag ins Verbandbuch sichert dich ab, falls später Folgen auftreten.",
       "seite": 5,
-      "id": "BB02-01-F3"
+      "id": "BB02-01-F3",
+      "tipp": "Auch eine kleine Wunde kann sich später entzünden. Wie sicherst du ab, dass es als Arbeitsunfall anerkannt wird?"
     },
     {
       "frage": "Wann trägst du keine Handschuhe?",
@@ -227,7 +240,8 @@
       "richtig": 0,
       "erklaerung": "Handschuhe können von drehenden Teilen erfasst werden und die Hand hineinziehen.",
       "seite": 2,
-      "id": "BB02-01-F4"
+      "id": "BB02-01-F4",
+      "tipp": "Manchmal sind Handschuhe gefährlicher als nackte Hände: Überlege, wo sich Stoff oder Gummi blitzschnell verfangen könnte."
     }
   ]
 }

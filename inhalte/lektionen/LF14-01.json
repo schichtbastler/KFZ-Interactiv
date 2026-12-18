@@ -25,7 +25,8 @@
           "typ": "text",
           "text": "In dieser Lektion lernst du, wie du Nachrüstaufträge sauber vorbereitest, Leitungen sicher verlegst und das Fahrzeug vollständig geprüft an den Kunden übergibst."
         }
-      ]
+      ],
+      "einfach": "Kunden möchten oft Zubehör **nachrüsten**, zum Beispiel eine Anhängevorrichtung, Rückfahrkamera, Standheizung oder neues Radio.\nDu darfst Teile nicht einfach anschrauben und Strom von irgendeinem Kabel abgreifen.\nUmbauten betreffen heute direkt Sicherheit, Elektronik und die Zulassung des Fahrzeugs.\nDeshalb klärst du vor dem ersten Handgriff immer: Kundenwunsch, Machbarkeit, Rechtliches und ein klares Angebot."
     },
     {
       "titel": "Auftrag klären und Rechtliches prüfen",
@@ -65,7 +66,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Gehe vor jedem **Nachrüstauftrag** genau in vier Schritten vor:\n1. Kundenwunsch klären: Was genau soll das Teil können?\n2. Machbarkeit und Herstellerfreigabe prüfen (z. B. Anhängelast in den Fahrzeugdaten).\n3. Rechtliches prüfen: Bleibt die Betriebserlaubnis erhalten? Gibt es E-Zeichen, ABE (mitführen, Auflagen beachten) oder Teilegutachten (Prüfstelle muss abnehmen)?\n4. Angebot mit allen Kosten erstellen und vom Kunden freigeben lassen.\nBaue mitgebrachte Kundenteile niemals ohne vorherige Prüfung ein!"
     },
     {
       "titel": "Typische Nachrüstungen in der Werkstatt",
@@ -109,7 +111,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Arbeite bei jeder Nachrüstung exakt nach **Herstellervorgabe** (Auto- und Zubehörhersteller).\nBei Kameras und Einparkhilfen setzt du Sensoren nach Schablone ein und dichtest Kabel sauber ab.\nFür Anhängevorrichtungen nutzt du fahrzeugspezifische Elektrosätze. Sie vermeiden Fehlermeldungen und schützen originale Kabel.\nBei Infotainment nimmst du passende Adapter und achtest auf Airbag-Bereiche.\nSicherheit bei Standheizungen: Die Abgasleitung muss absolut dicht sein und weg von Innenraum, Kraftstoff und Kabeln liegen! Betreibe sie niemals in geschlossenen Garagen – akute Vergiftungsgefahr!"
     },
     {
       "titel": "Elektrik sauber verlegen und absichern",
@@ -153,7 +156,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Unsaubere **Elektrik** führt zu Störungen, Wasser im Auto oder sogar Kabelbrand. Lies immer zuerst den Stromlaufplan!\nWähle den passenden Kabelquerschnitt (nach Herstellervorgabe) und baue die Sicherung so nah wie möglich an der Stromquelle ein.\nVerlege Kabel scheuerfrei weg von Auspuff und Pedalen. Setze bei Blechdurchgängen Gummitüllen ein und dichte sie gegen Regen ab.\nSicherheit: Zweige niemals Strom an Airbag-, ABS-, ESP- oder Hochvoltleitungen ab! Nutze auch keine „Stromdiebe“ an fremden Kabeln."
     },
     {
       "titel": "Codieren, prüfen und an den Kunden übergeben",
@@ -177,7 +181,8 @@
           "typ": "text",
           "text": "Typischer Azubi-Fehler bei der Übergabe: Dem Kunden nur den Schlüssel in die Hand drücken, ohne ihm kurz zu zeigen, wie die neue Rückfahrkamera, Standheizung oder abnehmbare Anhängevorrichtung bedient wird. Eine kurze **Kundeneinweisung** verhindert Fehlbedienungen und unnötige Reklamationen."
         }
-      ]
+      ],
+      "einfach": "Nach dem Einbau machst du fünf wichtige **Abschlussarbeiten**:\n1. Codieren: Melde neue Systeme nach Herstellervorgabe per Diagnosetester im Fahrzeug an.\n2. Funktionsprüfung: Teste das neue Zubehör und alle Nachbarfunktionen (z. B. mit Anhänger-Prüfadapter).\n3. Fehlerspeicher: Lies alle Steuergeräte aus und behebe eventuelle Fehler.\n4. Ruhestrom: Prüfe bei Dauerplus-Geräten nach der Einschlafzeit den Ruhestrom nach Herstellervorgabe.\n5. Übergabe: Dokumentiere alles, gib ABE oder Anleitung mit und erkläre dem Kunden kurz die Bedienung."
     },
     {
       "titel": "Das Wichtigste",
@@ -209,7 +214,8 @@
       "richtig": 1,
       "erklaerung": "Vor jeder Nachrüstung müssen Kundenwunsch, technische Machbarkeit, Herstellerfreigabe (z. B. zulässige Anhängelast), Rechtliches (ABE/Teilegutachten/E-Zeichen) und der Kostenrahmen geklärt sein.",
       "seite": 1,
-      "id": "LF14-01-F1"
+      "id": "LF14-01-F1",
+      "tipp": "Bevor du schraubst, musst du klären, ob das Teil überhaupt an dieses Auto darf, welche Papiere dabei sind und was der Einbau kostet."
     },
     {
       "frage": "Worauf musst du beim Einbau und Betrieb einer nachgerüsteten Standheizung besonders achten?",
@@ -222,7 +228,8 @@
       "richtig": 3,
       "erklaerung": "Standheizungen erzeugen giftige Abgase. Deshalb sind ein fachgerechter Einbau mit dichter Abgasführung weg vom Innenraum und das Betriebsverbot in geschlossenen Räumen zwingend einzuhalten.",
       "seite": 2,
-      "id": "LF14-01-F2"
+      "id": "LF14-01-F2",
+      "tipp": "Eine Standheizung verbrennt Kraftstoff und erzeugt giftige Abgase. Überlege, was deshalb für die Abgasleitung und den Einsatzort gilt."
     },
     {
       "frage": "Welche Regel gilt für den fachgerechten elektrischen Anschluss eines nachgerüsteten Verbrauchers?",
@@ -235,7 +242,8 @@
       "richtig": 0,
       "erklaerung": "Nur mit passendem Querschnitt, Absicherung nahe der Stromquelle, scheuerfreier Verlegung, abgedichteten Durchführungen und ohne Abzweigungen an fremden oder sicherheitsrelevanten Leitungen bleibt das Bordnetz sicher.",
       "seite": 3,
-      "id": "LF14-01-F3"
+      "id": "LF14-01-F3",
+      "tipp": "Gute Elektrik vermeidet Kabelbrand und Störungen: richtiger Querschnitt, Sicherung ganz am Anfang und Finger weg von Airbag-Leitungen."
     },
     {
       "frage": "Nach dem Einbau einer Anhängevorrichtung mit fahrzeugspezifischem Elektrosatz funktioniert das Rücklicht am Anhänger nicht richtig und die Einparkhilfe piept beim Rückwärtsfahren dauerhaft. Was wurde wahrscheinlich noch nicht erledigt?",
@@ -248,7 +256,8 @@
       "richtig": 2,
       "erklaerung": "Viele Nachrüstsysteme werden erst erkannt, wenn sie nach Herstellervorgabe per Diagnosetester im Fahrzeug codiert bzw. freigeschaltet wurden.",
       "seite": 4,
-      "id": "LF14-01-F4"
+      "id": "LF14-01-F4",
+      "tipp": "Mechanisch und elektrisch sitzt alles – aber das Fahrzeugnetzwerk weiß noch gar nicht, dass jetzt ein Anhängersteuergerät da ist."
     },
     {
       "frage": "Warum solltest du nach dem Nachrüsten eines Zubehörs mit Dauerplus-Anschluss (Klemme 30) den Ruhestrom prüfen?",
@@ -261,7 +270,8 @@
       "richtig": 1,
       "erklaerung": "Ein falsch angeschlossener oder nicht abschaltender Dauerplus-Verbraucher zieht dauerhaft Strom oder verhindert die Busruhe, sodass die Starterbatterie schnell leer ist.",
       "seite": 4,
-      "id": "LF14-01-F5"
+      "id": "LF14-01-F5",
+      "tipp": "Klemme 30 hat auch bei abgestelltem Auto Spannung. Woran merkst du, ob ein Gerät die Batterie über Nacht leer zieht?"
     }
   ]
 }

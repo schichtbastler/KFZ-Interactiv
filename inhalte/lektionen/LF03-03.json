@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Eine Sicherung ist nie die Ursache, sondern immer der **Hinweis** auf eine Ursache."
         }
-      ]
+      ],
+      "einfach": "Die Hupe geht nicht. Du tauschst die kaputte **Sicherung**, aber die neue brennt sofort wieder durch.\nJetzt hilft kein Raten, sondern Wissen über Sicherungen und Relais.\nDiese Bauteile sitzen in fast jedem Stromkreis im Auto.\nMerke dir: Eine Sicherung ist nie der Fehler selbst. Sie zeigt dir nur, dass im Stromkreis etwas nicht stimmt."
     },
     {
       "titel": "Wozu Sicherungen?",
@@ -43,7 +44,8 @@
           "typ": "sicherheit",
           "text": "Nie eine Sicherung mit **höherem** Nennstrom einsetzen und nie überbrücken! Dann brennt im Fehlerfall nicht die Sicherung durch, sondern die Leitung – Brandgefahr."
         }
-      ]
+      ],
+      "einfach": "Bei einem Kurzschluss fließt plötzlich riesiger Strom. Ohne Schutz würden Kabel glühen und brennen.\nEine **Sicherung** ist eine gewollte Sollbruchstelle. Ihr dünner Draht schmilzt vorher durch und stoppt den Strom.\nSie schützt also das Kabel, nicht das Gerät.\nSicherheit: Setze nie eine stärkere Sicherung ein und überbrücke sie niemals! Sonst brennt dein Kabelbaum ab."
     },
     {
       "titel": "Sicherung brennt wieder durch",
@@ -73,7 +75,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "So gehst du bei einer kaputten **Sicherung** vor:\n1. Schalte Zündung und Verbraucher aus und suche die Sicherung im Plan.\n2. Prüfe den Draht oder miss bei eingeschaltetem Kreis beide Kontakte oben: 12 V und 0 V heißt kaputt.\n3. Setze eine neue Sicherung mit genau demselben Wert ein.\n4. Brennt sie sofort wieder durch, hast du einen Kurzschluss (meist Kabel an Masse). Brennt sie erst später, ist es eine Überlast.\n5. Stecke Verbraucher nacheinander ab und suche Scheuerstellen am Kabel."
     },
     {
       "titel": "Das Relais: kleiner Strom schaltet großen Strom",
@@ -117,7 +120,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Starke Verbraucher wie Lüfter ziehen viel Strom. Ein kleiner Schalter am Lenkrad würde dabei verbrennen.\nDeshalb steuert der Schalter nur ein **Relais**. Das Relais ist ein elektrischer Fernschalter.\nEin kleiner Strom durch die Spule (Klemme 86 zu 85) macht einen Magneten an.\nDer Magnet schließt den starken Arbeitskontakt (Klemme 30 zu 87). Jetzt bekommt der Verbraucher vollen Strom.\nKlemme 87a ist der Öffner: Er leitet nur, wenn das Relais aus ist."
     },
     {
       "titel": "Relais prüfen",
@@ -161,7 +165,8 @@
           "typ": "sicherheit",
           "text": "Relais nur bei ausgeschaltetem Verbraucher ziehen und stecken. Beim Überbrücken von 30 und 87 zum Testen muss die Sicherung im Stromkreis bleiben!"
         }
-      ]
+      ],
+      "einfach": "So prüfst du ein **Relais** schnell in der Werkstatt:\n1. Schalte ein und höre: Klickt das Relais? Kein Klick heißt Steuerstrom fehlt oder Spule kaputt.\n2. Miss die Steuerseite zwischen 86 und 85. Kommt dort Bordspannung an?\n3. Miss die Lastseite: Liegt Spannung an 30 und kommt sie beim Klicken an 87 raus?\n4. Tausche zum Test gegen ein genau gleiches Relais. Bei Relais mit Schutzdiode darfst du Plus und Minus nicht vertauschen.\nSicherheit: Ziehe Relais nur bei ausgeschaltetem Verbraucher. Beim Test-Überbrücken von 30 und 87 muss die Sicherung drin bleiben!"
     },
     {
       "titel": "Das Wichtigste",
@@ -193,7 +198,8 @@
       "richtig": 0,
       "erklaerung": "Immer den gleichen Nennstrom verwenden. Höhere Werte schützen die Leitung nicht mehr – Brandgefahr.",
       "seite": 1,
-      "id": "LF03-03-F1"
+      "id": "LF03-03-F1",
+      "tipp": "Eine Sicherung ist genau auf die Dicke der Leitung abgestimmt. Was passiert, wenn du einen größeren Wert einsetzt oder überbrückst?"
     },
     {
       "frage": "Was schützt eine Sicherung in erster Linie?",
@@ -206,7 +212,8 @@
       "richtig": 0,
       "erklaerung": "Die Sicherung ist auf die Leitung abgestimmt. Sie soll verhindern, dass die Leitung bei zu hohem Strom überhitzt und brennt.",
       "seite": 1,
-      "id": "LF03-03-F2"
+      "id": "LF03-03-F2",
+      "tipp": "Wenn im Stromkreis viel zu viel Strom fließt, wird ein bestimmtes Bauteil glühend heiß und kann einen Brand auslösen. Welches?"
     },
     {
       "frage": "Die neue Sicherung brennt beim Einschalten sofort wieder durch. Was liegt vor?",
@@ -219,7 +226,8 @@
       "richtig": 0,
       "erklaerung": "Sofortiges Durchbrennen bedeutet: extrem hoher Strom – also ein Kurzschluss, meist eine Scheuerstelle mit Kontakt zur Karosserie.",
       "seite": 2,
-      "id": "LF03-03-F3"
+      "id": "LF03-03-F3",
+      "tipp": "Sofortiges Auslösen bedeutet extrem hohen Strom – der Strom nimmt eine direkte Abkürzung ohne den eigentlichen Verbraucher."
     },
     {
       "frage": "An welchen Klemmen eines Relais liegt die Spule?",
@@ -232,7 +240,8 @@
       "richtig": 0,
       "erklaerung": "85 und 86 sind die Spulenanschlüsse (Steuerkreis). 30 und 87 sind der Arbeitskontakt (Lastkreis).",
       "seite": 3,
-      "id": "LF03-03-F4"
+      "id": "LF03-03-F4",
+      "tipp": "Trenne im Kopf Steuerkreis (kleiner Strom für den Magneten) und Lastkreis (großer Strom von 30 nach 87)."
     },
     {
       "frage": "Das Relais klickt, aber der Lüfter läuft nicht. An Klemme 30 liegen 12,5 V, an 87 bei angezogenem Relais 0 V. Wo ist der Fehler?",
@@ -245,7 +254,8 @@
       "richtig": 0,
       "erklaerung": "Das Klicken zeigt: Die Spule arbeitet, der Steuerkreis ist in Ordnung. Spannung kommt an 30 an, aber nicht an 87 – also schließt der Kontakt nicht richtig.",
       "seite": 4,
-      "id": "LF03-03-F5"
+      "id": "LF03-03-F5",
+      "tipp": "Das Klicken verrät dir, dass der Elektromagnet anzieht. Vor dem Schalter (30) ist Spannung da, dahinter (87) nicht – wo hakt es?"
     },
     {
       "frage": "Wozu dient Klemme 87a?",
@@ -258,7 +268,8 @@
       "richtig": 0,
       "erklaerung": "Bei Wechselrelais ist 87a mit 30 verbunden, solange die Spule stromlos ist. Zieht das Relais an, wechselt der Kontakt auf 87.",
       "seite": 3,
-      "id": "LF03-03-F6"
+      "id": "LF03-03-F6",
+      "tipp": "Bei einem Wechselrelais gibt es zwei Ausgänge: einen für den angezogenen Zustand (87) und einen für den Ruhezustand."
     }
   ]
 }

@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Ein Sensor wird erst getauscht, wenn Versorgung, Masse und Leitungen in Ordnung sind."
         }
-      ]
+      ],
+      "einfach": "Im Fehlerspeicher steht oft ein Fehler zu einem **Sensor**, zum Beispiel „Signal zu niedrig“.\nDas bedeutet aber noch lange nicht, dass der Sensor wirklich kaputt ist.\nGenauso oft ist ein Kabel gebrochen, ein Stecker rostig oder die Stromversorgung fehlt.\nDeshalb gilt: Tausche einen Sensor erst, wenn Versorgung, Masse und Leitungen sicher gut sind."
     },
     {
       "titel": "Sensorarten",
@@ -51,7 +52,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Im Motor triffst du auf fünf wichtige **Sensoren**:\n1. Temperatursensor (NTC): Wird es wärmer, sinkt sein Widerstand (meist mit 5 V versorgt).\n2. Induktivgeber: Erzeugt beim Drehen selbst Wechselspannung – im Stand misst du nichts.\n3. Hallgeber: Braucht Strom und liefert ein klares Rechtecksignal, auch ganz langsam.\n4. Lambdasonde: Misst Sauerstoff im Abgas (Sprungsonde: 0,1 V mager, 0,9 V fett).\n5. Potentiometer: Ändert seine Spannung mit der Stellung, zum Beispiel am Gaspedal."
     },
     {
       "titel": "Typische Signale",
@@ -62,6 +64,19 @@
           "alt": "Induktivgeber: Wechselspannung, deren Höhe und Frequenz mit der Drehzahl steigt. Hallgeber: Rechtecksignal. Sprung-Lambdasonde: springt zwischen ca. 0,1 V und 0,9 V."
         },
         {
+          "typ": "simulation",
+          "modul": "oszilloskop",
+          "einstellungen": {
+            "modus": "frei",
+            "signale": [
+              "rdz-passiv-ok",
+              "rdz-aktiv-ok",
+              "kw-geber-ok",
+              "lambda-ok"
+            ]
+          }
+        },
+        {
           "typ": "text",
           "text": "Mit dem **Oszilloskop** siehst du die Signalform über die Zeit. Ein Multimeter zeigt nur einen Mittelwert – kurze Aussetzer oder ein fehlender Zahn bleiben unsichtbar."
         },
@@ -69,7 +84,8 @@
           "typ": "merksatz",
           "text": "Signalform beurteilen: Ist sie gleichmäßig? Fehlen Impulse? Stimmt die Höhe?"
         }
-      ]
+      ],
+      "einfach": "Mit einem **Oszilloskop** siehst du die genaue Form eines Signals als Kurve über der Zeit.\nEin normales Multimeter zeigt bei schnellen Impulsen nur einen groben Durchschnitt.\nKurze Aussetzer oder ein kaputter Zahn am Geberrad bleiben am Multimeter unsichtbar.\nSchaue auf dem Oszilloskop immer: Ist das Bild gleichmäßig, fehlen Impulse und stimmt die Höhe?"
     },
     {
       "titel": "Systematisch prüfen",
@@ -98,8 +114,24 @@
               "text": "**Kurzschluss gegen Masse:** Die Spannung fällt auf ca. 0 V → „Signal zu niedrig“, das Steuergerät sieht „extrem heiß“ und schaltet z. B. den Lüfter dauerhaft ein."
             }
           ]
+        },
+        {
+          "typ": "simulation",
+          "modul": "oszilloskop",
+          "einstellungen": {
+            "modus": "aufgabe",
+            "signale": [
+              "rdz-passiv-luftspalt",
+              "rdz-passiv-impulsrad",
+              "rdz-aktiv-unterbrechung",
+              "lambda-traege",
+              "lambda-mager",
+              "lambda-fett"
+            ]
+          }
         }
-      ]
+      ],
+      "einfach": "So prüfst du einen **Temperatursensor** (NTC) Schritt für Schritt:\n1. Lies Fehlerspeicher und Istwert aus. Passt der Wert zur echten Motortemperatur?\n2. Ziehe den Stecker ab und miss am Kabel die Versorgung (meist ca. 5 V) gegen Masse.\n3. Miss den Widerstand des Sensors und vergleiche ihn mit der Herstellerkennlinie.\n4. Prüfe die Kabel zum Steuergerät auf Unterbrechung oder Kurzschluss.\nMerke dir: Kabel ab ergibt volle 5 V („zu hoch“ = eiskalt). Kurzschluss gegen Masse ergibt 0 V („zu niedrig“ = extrem heiß)."
     },
     {
       "titel": "Das Wichtigste",
@@ -131,7 +163,8 @@
       "richtig": 0,
       "erklaerung": "NTC = Heißleiter: mit steigender Temperatur sinkt der Widerstand.",
       "seite": 1,
-      "id": "LF08-02-F1"
+      "id": "LF08-02-F1",
+      "tipp": "Das „N“ in NTC steht für negativ (Heißleiter): Geht die Temperatur nach oben, geht der Widerstand genau in die andere Richtung."
     },
     {
       "frage": "Welcher Sensor liefert ohne eigene Spannungsversorgung ein Signal?",
@@ -144,7 +177,8 @@
       "richtig": 0,
       "erklaerung": "Der Induktivgeber erzeugt seine Spannung selbst durch Induktion.",
       "seite": 1,
-      "id": "LF08-02-F2"
+      "id": "LF08-02-F2",
+      "tipp": "Ein Magnet und eine Spule erzeugen beim Vorbeilaufen von Metallzähnen von selbst eine kleine Wechselspannung. Welcher Geber ist das?"
     },
     {
       "frage": "Warum ist für die Prüfung eines Kurbelwellensensors ein Oszilloskop besser als ein Multimeter?",
@@ -157,7 +191,8 @@
       "richtig": 0,
       "erklaerung": "Das Multimeter mittelt. Fehlende Impulse sieht man nur im Signalverlauf.",
       "seite": 2,
-      "id": "LF08-02-F3"
+      "id": "LF08-02-F3",
+      "tipp": "Ein Multimeter zeigt bei schnellen Impulsen nur einen Durchschnitt. Was siehst du dagegen auf dem Bildschirm eines Oszilloskops?"
     },
     {
       "frage": "Der Fehlerspeicher meldet beim Kühlmitteltemperatursensor „Signal zu hoch“. Was ist eine typische Ursache?",
@@ -170,7 +205,8 @@
       "richtig": 0,
       "erklaerung": "Bei Unterbrechung liegt am Steuergerät die volle Referenzspannung an.",
       "seite": 3,
-      "id": "LF08-02-F4"
+      "id": "LF08-02-F4",
+      "tipp": "Wenn der Widerstand gegen unendlich geht und kein Strom fließt, bleibt die volle 5-V-Versorgungsspannung am Eingang stehen."
     }
   ]
 }

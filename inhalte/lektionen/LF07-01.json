@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Die Kupplung ist ein Verschleißteil. Ihre Lebensdauer hängt stark von der Fahrweise ab."
         }
-      ]
+      ],
+      "einfach": "Die **Kupplung** verbindet Motor und Getriebe – und trennt sie beim Anfahren, Schalten und Anhalten.\nAutos mit Schaltgetriebe haben meistens eine Einscheiben-Trockenkupplung.\nSie arbeitet durch Reibung: Eine Scheibe wird fest zwischen Schwungrad und Druckplatte eingeklemmt.\nDie Kupplung ist ein normales Verschleißteil. Wie lange sie hält, hängt stark vom Fahrstil ab."
     },
     {
       "titel": "So funktioniert sie",
@@ -41,6 +42,10 @@
           ]
         },
         {
+          "typ": "simulation",
+          "modul": "kupplung"
+        },
+        {
           "typ": "begriffe",
           "eintraege": [
             {
@@ -53,7 +58,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "So arbeitet die **Kupplung** im Betrieb:\nEingekuppelt: Die Tellerfeder presst die Druckplatte gegen die Kupplungsscheibe und das Schwungrad. Die Kraft geht ins Getriebe.\nAusgekuppelt: Du trittst das Pedal. Das Ausrücklager drückt auf die Tellerfeder, die Platte hebt ab und die Scheibe dreht frei.\nFedern in der Scheibe oder ein Zweimassenschwungrad dämpfen harte Motorschwingungen.\nPrüfe beim Kupplungswechsel auch immer das Zweimassenschwungrad."
     },
     {
       "titel": "Fehlerbilder",
@@ -83,7 +89,8 @@
           "typ": "sicherheit",
           "text": "Kupplungsstaub nicht mit Druckluft abblasen: Bremsenreiniger bzw. feuchte Reinigung und Absaugung verwenden."
         }
-      ]
+      ],
+      "einfach": "Vier typische **Fehler** zeigen dir eine kranke Kupplung:\n1. Sie rutscht (Motor heult auf, Auto wird kaum schneller, Brandgeruch): Belag abgenutzt oder verölt.\n2. Sie rupft (Ruckeln beim Anfahren): Öl auf dem Belag oder kaputte Lager.\n3. Sie trennt nicht (Gänge kratzen): Luft in der Hydraulik oder klemmende Scheibe.\n4. Geräusche beim Treten: Ausrücklager kaputt.\nSicherheit: Blase Kupplungsstaub nie mit Druckluft weg. Reinige feucht oder sauge ihn ab."
     },
     {
       "titel": "Prüfen und wechseln",
@@ -121,7 +128,8 @@
           "typ": "merksatz",
           "text": "Ein verölter Belag kommt wieder, wenn die Undichtigkeit nicht beseitigt wird."
         }
-      ]
+      ],
+      "einfach": "Eine rutschende **Kupplung** testest du auf der Probefahrt: Fahre im hohen Gang langsam und gib Vollgas.\nSteigt die Drehzahl stark, aber das Tempo kaum, rutscht sie durch.\nBeim Tausch erneuerst du Scheibe, Druckplatte und Ausrücklager meist komplett als Satz.\nRichte die Scheibe mit dem Zentrierdorn aus und ziehe die Druckplatte über Kreuz mit Drehmoment fest.\nWar der Belag verölt, repariere unbedingt auch die undichte Dichtung – sonst verölt die neue Kupplung sofort wieder."
     }
   ],
   "fragen": [
@@ -136,7 +144,8 @@
       "richtig": 0,
       "erklaerung": "Die Tellerfeder in der Druckplatte erzeugt die Anpresskraft. Das Ausrücklager wird nur zum Auskuppeln betätigt.",
       "seite": 1,
-      "id": "LF07-01-F1"
+      "id": "LF07-01-F1",
+      "tipp": "Wenn dein Fuß nicht auf dem Pedal steht, muss ein federndes Bauteil die Scheibe dauerhaft fest gegen das Schwungrad drücken."
     },
     {
       "frage": "Ein Kunde berichtet: Drehzahl steigt beim Beschleunigen, das Auto wird kaum schneller. Was ist wahrscheinlich?",
@@ -149,7 +158,8 @@
       "richtig": 0,
       "erklaerung": "Typisches Bild einer rutschenden Kupplung, oft mit Brandgeruch.",
       "seite": 2,
-      "id": "LF07-01-F2"
+      "id": "LF07-01-F2",
+      "tipp": "Der Motor dreht hoch, aber die Kraft kommt nicht an den Rädern an. Welches Wort beschreibt fehlenden Kraftschluss an der Kupplung?"
     },
     {
       "frage": "Die Gänge lassen sich nur mit Kratzen einlegen. Was prüfst du zuerst?",
@@ -162,7 +172,8 @@
       "richtig": 0,
       "erklaerung": "Trennt die Kupplung nicht vollständig, dreht die Getriebewelle weiter. Häufig ist Luft in der Hydraulik.",
       "seite": 2,
-      "id": "LF07-01-F3"
+      "id": "LF07-01-F3",
+      "tipp": "Wenn es beim Einlegen kracht, trennt die Kupplung nicht sauber. Was verhindert bei hydraulischer Betätigung den vollen Ausrückweg?"
     },
     {
       "frage": "Warum musst du beim Kupplungswechsel wegen eines verölten Belags auch nach der Undichtigkeit suchen?",
@@ -175,7 +186,8 @@
       "richtig": 0,
       "erklaerung": "Ursache beseitigen, sonst kommt der Kunde mit demselben Fehler wieder.",
       "seite": 3,
-      "id": "LF07-01-F4"
+      "id": "LF07-01-F4",
+      "tipp": "Das Öl auf der alten Scheibe kam ja irgendwoher (z. B. Simmerring). Was passiert mit der nagelneuen Kupplung, wenn das Leck bleibt?"
     }
   ]
 }

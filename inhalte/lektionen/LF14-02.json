@@ -17,7 +17,8 @@
           "typ": "merksatz",
           "text": "Moderne Fahrzeuge funktionieren nur, wenn Hardware **und** Software zusammenpassen."
         }
-      ]
+      ],
+      "einfach": "Manchmal sitzt ein neues Teil mechanisch perfekt – und funktioniert trotzdem nicht.\nOder ein neues Steuergerät startet den Motor nicht, oder ein Rückruf braucht ein Update.\nHier hilft kein Schraubenschlüssel mehr, sondern nur der **Diagnosetester**.\nMerke dir: Moderne Autos laufen nur, wenn Hardware und Software genau zusammenpassen."
     },
     {
       "titel": "Codieren, Anlernen, Programmieren",
@@ -51,7 +52,8 @@
           "typ": "merksatz",
           "text": "Neues Steuergerät eingebaut = fast immer codieren, anlernen oder programmieren nach Herstellervorgabe."
         }
-      ]
+      ],
+      "einfach": "Mit dem Tester machst du drei verschiedene **Aufgaben**:\n1. Codieren: Du stellst im Steuergerät ein, welche Ausstattung da ist (z. B. Anhängerkupplung).\n2. Anlernen / Anpassen: Das Steuergerät lernt Werte oder Bauteile neu (z. B. Fensterheber, Lenkwinkelsensor, Schlüssel).\n3. Programmieren (Flashen): Du spielst eine komplett neue Software auf das Steuergerät.\nOft brauchst du dafür eine Online-Verbindung zum Hersteller. Gebrauchte Steuergeräte laufen wegen Komponentenschutz oft nicht ohne Freischaltung.\nNach einem Steuergerätetausch musst du fast immer nach Herstellervorgabe codieren, anlernen oder programmieren."
     },
     {
       "titel": "Voraussetzungen für ein Software-Update",
@@ -81,7 +83,8 @@
           "typ": "sicherheit",
           "text": "Bricht ein Programmiervorgang ab (Spannungseinbruch, Kabel gelöst), kann das Steuergerät **unbrauchbar** werden. Darum immer Stützgerät, nie während des Vorgangs abklemmen."
         }
-      ]
+      ],
+      "einfach": "Für ein **Software-Update** gelten strenge Regeln, damit nichts schiefgeht:\n1. Schließe ein starkes Batterieladegerät mit Stützfunktion an (ein kleines Ladegerät reicht nicht!).\n2. Schalte alle unnötigen Verbraucher wie Licht, Radio und Gebläse aus.\n3. Sorge für ein festes Diagnosekabel, Strom am Tester und stabiles Internet.\n4. Plane genug Zeit ein und brich niemals ab, auch wenn der Balken kurz steht.\nSicherheit: Bricht die Spannung oder das Kabel beim Programmieren ab, kann das Steuergerät komplett zerstört sein!"
     },
     {
       "titel": "Ablauf in der Werkstatt",
@@ -103,7 +106,8 @@
           "typ": "merksatz",
           "text": "Vorher und nachher Fehlerspeicher lesen – so kannst du beweisen, was du verändert hast."
         }
-      ]
+      ],
+      "einfach": "So läuft ein **Software-Update** oder eine Codierung sauber ab:\n1. Prüfe den Auftrag und informiere den Kunden, dass sich Anzeigen ändern können.\n2. Lies den Fehlerspeicher aller Steuergeräte aus und speichere das Vorher-Protokoll.\n3. Schließe das Stützgerät an, schalte Verbraucher aus und führe den Vorgang nach Testerführung durch.\n4. Lies den Fehlerspeicher erneut aus und lösche Vorgangs-Einträge nach Vorgabe.\n5. Mache nötige Grundeinstellungen (z. B. Fensterheber, Lenkwinkel), prüfe die Funktion und lege das Protokoll zum Auftrag."
     },
     {
       "titel": "Was nicht erlaubt ist",
@@ -133,7 +137,8 @@
           "typ": "merksatz",
           "text": "Unzulässige Änderungen lehnt die Werkstatt ab – auch wenn der Kunde zahlt."
         }
-      ]
+      ],
+      "einfach": "Nicht alles, was per Software möglich ist, ist auch **erlaubt**.\nSoftware-Tuning ohne Gutachten und Abnahme lässt die Betriebserlaubnis erlöschen.\nAbgasreinigung (wie AGR, Partikelfilter, SCR oder Lambdasonde) per Software abzuschalten, ist streng verboten – auch wenn der Kunde es will!\nSicherheitsfunktionen wie Airbag, Gurtwarner oder Assistenzsysteme dürfen nicht unerlaubt deaktiviert werden.\nSchütze immer Kundendaten im Navi oder Telefonbuch. Unzulässige Wünsche lehnt die Werkstatt klar ab."
     },
     {
       "titel": "Das Wichtigste",
@@ -165,7 +170,8 @@
       "richtig": 0,
       "erklaerung": "Beim Codieren wird im Steuergerät eingestellt, welche Ausstattung verbaut und welche Funktion aktiv ist.",
       "seite": 1,
-      "id": "LF14-02-F1"
+      "id": "LF14-02-F1",
+      "tipp": "Es kommt keine komplett neue Software drauf – du teilst dem Steuergerät nur mit, welche neue Ausstattung jetzt verbaut ist."
     },
     {
       "frage": "Warum muss beim Programmieren ein Ladegerät mit Stützfunktion angeschlossen sein?",
@@ -178,7 +184,8 @@
       "richtig": 0,
       "erklaerung": "Programmieren braucht eine stabile Spannung über die ganze Dauer. Bricht sie ein, kann das Steuergerät unbrauchbar werden.",
       "seite": 2,
-      "id": "LF14-02-F2"
+      "id": "LF14-02-F2",
+      "tipp": "Das Aufspielen neuer Software dauert oft lange. Überlege, was passiert, wenn dabei plötzlich die Spannung zusammenbricht."
     },
     {
       "frage": "Ein Kunde möchte den Partikelfilter per Software abschalten lassen. Wie reagiert die Werkstatt?",
@@ -191,7 +198,8 @@
       "richtig": 0,
       "erklaerung": "Das Abschalten von Abgasreinigungssystemen ist unzulässig – unabhängig vom Kundenwunsch.",
       "seite": 4,
-      "id": "LF14-02-F3"
+      "id": "LF14-02-F3",
+      "tipp": "Die Abgasreinigung ist gesetzlich vorgeschrieben. Darf eine Werkstatt sie abschalten, selbst wenn der Kunde es ausdrücklich wünscht?"
     },
     {
       "frage": "Warum liest du vor einem Software-Update den Fehlerspeicher aller Steuergeräte aus und speicherst das Protokoll?",
@@ -204,7 +212,8 @@
       "richtig": 0,
       "erklaerung": "Mit dem Vorher-Protokoll kannst du nachweisen, welche Fehler schon da waren und was durch den Vorgang entstanden ist.",
       "seite": 3,
-      "id": "LF14-02-F4"
+      "id": "LF14-02-F4",
+      "tipp": "Stell dir vor, nach dem Update leuchtet eine Warnlampe. Wie beweist du, ob der Fehler schon vorher da war oder neu entstanden ist?"
     }
   ]
 }

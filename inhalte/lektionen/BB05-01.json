@@ -17,7 +17,8 @@
           "typ": "text",
           "text": "Diese Themen sind fester Bestandteil der Prüfung **Wirtschafts- und Sozialkunde** in Teil 2."
         }
-      ]
+      ],
+      "einfach": "Nach der Ausbildung bekommst du deinen ersten **Arbeitsvertrag**.\nSchon jetzt in der Ausbildung bist du automatisch sozialversichert.\nAuf der Lohnabrechnung siehst du verschiedene Abzüge für Steuern und Versicherungen.\nDieses Wissen brauchst du im Leben und für Wirtschafts- und Sozialkunde in Prüfung Teil 2."
     },
     {
       "titel": "Die fünf Säulen der Sozialversicherung",
@@ -51,7 +52,8 @@
           "typ": "merksatz",
           "text": "Die Beiträge zu Kranken-, Pflege-, Renten- und Arbeitslosenversicherung teilen sich Arbeitgeber und Arbeitnehmer im Wesentlichen. Die Unfallversicherung zahlt der Arbeitgeber allein."
         }
-      ]
+      ],
+      "einfach": "Die **Sozialversicherung** in Deutschland hat fünf feste Säulen:\n1. Krankenversicherung (Krankenkasse) zahlt Arzt und Medikamente.\n2. Pflegeversicherung (Pflegekasse) hilft bei Pflegebedarf.\n3. Rentenversicherung zahlt im Alter oder bei Erwerbsminderung.\n4. Arbeitslosenversicherung (Agentur für Arbeit) hilft bei Jobverlust.\n5. Unfallversicherung (Berufsgenossenschaft) schützt bei Arbeits- und Wegeunfällen. Nur diese fünfte zahlt der Arbeitgeber allein."
     },
     {
       "titel": "Von Brutto zu Netto",
@@ -85,7 +87,8 @@
           "typ": "merksatz",
           "text": "Wegeunfall: Auch der direkte Weg zur Arbeit und zur Berufsschule ist über die Berufsgenossenschaft versichert."
         }
-      ]
+      ],
+      "einfach": "Dein Lohn im Vertrag ist der **Bruttolohn**. Davon gehen Abzüge weg.\nAbgezogen werden Lohnsteuer (bei Azubis oft 0 €), eventuell Kirchensteuer und deine Beiträge zur Sozialversicherung.\nWas am Ende auf deinem Konto landet, ist der Nettolohn.\nDie genauen Sätze siehst du immer auf deiner aktuellen Abrechnung.\nWichtig: Auch der direkte Weg zur Arbeit und Berufsschule ist als Wegeunfall versichert."
     },
     {
       "titel": "Tarifvertrag und Mitbestimmung",
@@ -111,7 +114,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Arbeitnehmer haben starke Rechte zur **Mitbestimmung**.\nGewerkschaft und Arbeitgeberverband schließen Tarifverträge über Lohn, Urlaub und Arbeitszeit.\nAb fünf wahlberechtigten Mitarbeitern darf ein Betriebsrat gewählt werden. Er redet bei Arbeitszeiten und Kündigungen mit.\nGibt es einen Betriebsrat und mindestens fünf Jugendliche oder Azubis unter 25, können diese eine JAV wählen.\nBei Streit helfen der Schlichtungsausschuss der Kammer oder das Arbeitsgericht."
     },
     {
       "titel": "Arbeitszeit und Urlaub",
@@ -133,7 +137,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Gesetze regeln deine **Arbeitszeit** und deinen Urlaub.\nErwachsene arbeiten meist höchstens 8 Stunden am Tag, mit Ausgleich kurzzeitig bis 10 Stunden.\nZwischen zwei Arbeitstagen brauchst du mindestens 11 Stunden Pause.\nDas Gesetz gibt mindestens 24 Werktage Urlaub im Jahr. Bei einer 5-Tage-Woche sind das 20 Arbeitstage.\nBist du krank, melde dich sofort im Betrieb. Spätestens ab dem 4. Tag brauchst du eine ärztliche Bescheinigung."
     }
   ],
   "fragen": [
@@ -148,7 +153,8 @@
       "richtig": 0,
       "erklaerung": "Die Berufsgenossenschaft ist für Arbeits- und Wegeunfälle zuständig.",
       "seite": 1,
-      "id": "BB05-01-F1"
+      "id": "BB05-01-F1",
+      "tipp": "Für Arbeits- und Wegeunfälle gibt es in jedem Berufszweig einen eigenen Versicherungsträger. Wie heißt er?"
     },
     {
       "frage": "Wer zahlt die Beiträge zur Unfallversicherung?",
@@ -161,7 +167,8 @@
       "richtig": 0,
       "erklaerung": "Die Unfallversicherung ist die einzige Säule, die der Arbeitgeber allein trägt.",
       "seite": 1,
-      "id": "BB05-01-F2"
+      "id": "BB05-01-F2",
+      "tipp": "Bei den meisten Sozialversicherungen wird geteilt – bei der Unfallversicherung gibt es eine wichtige Ausnahme. Wer trägt sie?"
     },
     {
       "frage": "Wer schließt einen Tarifvertrag?",
@@ -174,7 +181,8 @@
       "richtig": 0,
       "erklaerung": "Tarifparteien sind Gewerkschaften und Arbeitgeber bzw. ihre Verbände.",
       "seite": 3,
-      "id": "BB05-01-F3"
+      "id": "BB05-01-F3",
+      "tipp": "Ein Tarifvertrag gilt meist für eine ganze Branche, nicht nur für einen einzelnen Betrieb. Wer sind die beiden großen Verhandlungspartner?"
     },
     {
       "frage": "Wie viele Werktage Urlaub hat ein Erwachsener mindestens nach dem Bundesurlaubsgesetz?",
@@ -187,7 +195,8 @@
       "richtig": 0,
       "erklaerung": "24 Werktage (Mo–Sa) entsprechen bei einer Fünf-Tage-Woche 20 Arbeitstagen.",
       "seite": 4,
-      "id": "BB05-01-F4"
+      "id": "BB05-01-F4",
+      "tipp": "Das Gesetz zählt Werktage (Montag bis Samstag) und garantiert 4 Wochen Mindesturlaub. Rechne das in Werktage um."
     }
   ]
 }

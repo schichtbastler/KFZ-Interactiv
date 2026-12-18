@@ -34,7 +34,8 @@
           "typ": "merksatz",
           "text": "Erst Elektrik und Einspritzung ausschließen, dann die Mechanik prüfen – und immer alle Zylinder vergleichen."
         }
-      ]
+      ],
+      "einfach": "Läuft ein Motor unrund, obwohl Zündkerze, Spule und Einspritzventil gut sind? Dann liegt es oft an der **Mechanik**.\nDu prüfst dann, ob jeder Zylinder den Druck sauber hält.\nDie Kompressionsprüfung zeigt den Druck jedes Zylinders im Vergleich. Der Druckverlusttest zeigt mit Druckluft, wo genau es zischt.\nAuch Rauchfarbe, Kühlmittelverlust oder Öl im Kühlwasser geben klare Hinweise.\nPrüfe erst Elektrik und Einspritzung, danach immer alle Zylinder im Vergleich."
     },
     {
       "titel": "Kompressionsprüfung",
@@ -59,7 +60,8 @@
           "typ": "sicherheit",
           "text": "Ohne deaktivierte Einspritzung spritzt Kraftstoff in die Zylinder und tritt an den Kerzenbohrungen aus: Brandgefahr und Ölverdünnung."
         }
-      ]
+      ],
+      "einfach": "So machst du eine **Kompressionsprüfung** am Ottomotor:\n1. Motor auf Betriebstemperatur bringen und prüfen, ob die Batterie gut voll ist.\n2. Zündung und Einspritzung nach Herstellervorgabe abschalten.\n3. Alle Zündkerzen ausbauen und den Prüfer dicht am Zylinder ansetzen.\n4. Gaspedal voll durchtreten und mit dem Anlasser drehen, bis der Druck nicht mehr steigt. Alle Zylinder notieren.\n5. Kerzen mit Drehmoment einbauen, Stecker dran und Fehlerspeicher löschen (Diesel: nach Herstellervorgabe über Glühkerzen/Injektoren).\nSicherheit: Schalte die Einspritzung unbedingt ab! Sonst spritzt Benzin raus – Brandgefahr und Ölverdünnung."
     },
     {
       "titel": "Messwerte auswerten",
@@ -99,7 +101,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Wichtig bei der **Auswertung** ist vor allem der Unterschied zwischen den Zylindern (Grenzwert laut Hersteller).\nSind alle Werte gleich und im Soll, ist die Mechanik gut.\nIst ein Zylinder deutlich schwächer, sind oft Ventil, Kolbenringe oder Dichtung undicht. Zwei schwache Nachbarzylinder zeigen meist eine durchgebrannte Zylinderkopfdichtung dazwischen.\nÖlprobe: Gib etwas Öl in den schwachen Zylinder und miss nochmal. Steigt der Druck, sind die Kolbenringe verschlissen – bleibt er niedrig, eher Ventil oder Dichtung.\nTester können über den Starterstrom grob zeigen, welcher Zylinder schwach ist, aber genaue Werte liefert nur die echte Messung."
     },
     {
       "titel": "Druckverlusttest",
@@ -144,7 +147,8 @@
           "typ": "sicherheit",
           "text": "Steht der Kolben nicht genau im OT, kann die Druckluft die Kurbelwelle **schlagartig verdrehen**. Hände weg von Riemen und Lüfter, Kurbelwelle sichern, Druck langsam aufbauen."
         }
-      ]
+      ],
+      "einfach": "Der **Druckverlusttest** zeigt genau, wo ein Zylinder Druck verliert:\n1. Motor warm, Zündkerze raus, Kolben genau auf Zünd-OT stellen (beide Ventile zu).\n2. Kurbelwelle nach Vorgabe gegen Drehen sichern, Druckluft einleiten und hören, wo es zischt:\nAnsaugtrakt = Einlassventil. Auspuff = Auslassventil. Öleinfüllstutzen = Kolbenringe.\nBlasen im Kühlmittelbehälter oder Zischen im Nachbarzylinder = Zylinderkopfdichtung oder Kopf undicht.\nSicherheit: Steht der Kolben nicht genau im OT, dreht die Druckluft den Motor ruckartig weiter! Hände weg von Riemen und Lüfter, Druck langsam erhöhen."
     },
     {
       "titel": "Rauch, Kühlmittel und Steuerzeiten",
@@ -191,7 +195,8 @@
           "typ": "sicherheit",
           "text": "Kühlsystem bei heißem Motor **nie öffnen**: Verbrühungsgefahr durch Überdruck."
         }
-      ]
+      ],
+      "einfach": "Die Farbe des **Auspuffrauchs** hilft dir bei der Fehlersuche:\nBlau bedeutet verbranntes Öl (Ringe, Schaftdichtungen, Turbo). Weiß-süßlich bei warmem Motor heißt Kühlmittel im Brennraum. Schwarz heißt zu viel Sprit.\nKurzer weißer Dampf beim Kaltstart ist nur normales Wasser. Heller Schlamm am Öldeckel entsteht oft auch durch Kurzstrecke.\nKühlmittelverlust, Blasen oder CO₂ im Kühlwasser weisen auf die Zylinderkopfdichtung hin. Steuerzeiten prüfst du mit Absteckwerkzeug nach Herstellervorgabe.\nSicherheit: Öffne das Kühlsystem niemals bei heißem Motor – schwere Verbrühungsgefahr durch Druck!"
     },
     {
       "titel": "Das Wichtigste",
@@ -223,7 +228,8 @@
       "richtig": 0,
       "erklaerung": "Eine durchgebrannte Dichtung zwischen zwei Zylindern lässt in beiden den Druck entweichen.",
       "seite": 2,
-      "id": "LF13-01-F1"
+      "id": "LF13-01-F1",
+      "tipp": "Zwei Zylinder liegen direkt nebeneinander, nur getrennt von einem schmalen Steg. Wo kann der Druck von einem in den anderen entweichen?"
     },
     {
       "frage": "Nach Zugabe von etwas Öl in den schwachen Zylinder steigt der Kompressionsdruck deutlich. Was ist die Ursache?",
@@ -236,7 +242,8 @@
       "richtig": 0,
       "erklaerung": "Das Öl dichtet vorübergehend den Spalt zwischen Kolben und Zylinder ab. Steigt der Druck, lag der Verlust an den Ringen.",
       "seite": 2,
-      "id": "LF13-01-F2"
+      "id": "LF13-01-F2",
+      "tipp": "Das eingefüllte Öl läuft nach unten an den Rand des Kolbens und dichtet dort kurzzeitig ab. Was sitzt genau an dieser Stelle?"
     },
     {
       "frage": "Beim Druckverlusttest zischt es hörbar am Auspuff. Welches Bauteil ist undicht?",
@@ -249,7 +256,8 @@
       "richtig": 0,
       "erklaerung": "Entweicht die Luft in den Auspuff, ist das Auslassventil nicht dicht.",
       "seite": 3,
-      "id": "LF13-01-F3"
+      "id": "LF13-01-F3",
+      "tipp": "Verfolge den Weg der Luft: Sie strömt aus dem Brennraum direkt hinaus in Richtung Abgasanlage. Welches Bauteil sollte diesen Weg eigentlich sperren?"
     },
     {
       "frage": "Warum muss die Kurbelwelle beim Druckverlusttest gegen Verdrehen gesichert sein?",
@@ -262,7 +270,8 @@
       "richtig": 0,
       "erklaerung": "Steht der Kolben nicht genau im OT, wird er von der Druckluft weggedrückt. Riemen und Lüfter drehen dann unerwartet mit.",
       "seite": 3,
-      "id": "LF13-01-F4"
+      "id": "LF13-01-F4",
+      "tipp": "Du gibst Druckluft oben auf den Kolben. Steht er nicht exakt im Totpunkt, wirkt die Luft wie beim Arbeitstakt und bewegt ihn."
     },
     {
       "frage": "Ein warmer Motor stößt dauerhaft weißen, süßlich riechenden Rauch aus. Worauf deutet das hin?",
@@ -275,7 +284,8 @@
       "richtig": 0,
       "erklaerung": "Dauerhafter weißer, süßlicher Rauch bei warmem Motor ist ein typisches Zeichen für verbrennendes Kühlmittel.",
       "seite": 4,
-      "id": "LF13-01-F5"
+      "id": "LF13-01-F5",
+      "tipp": "Weißer Rauch bei warmem Motor ist kein Kondenswasser mehr. Welche Betriebsflüssigkeit riecht süßlich?"
     }
   ]
 }

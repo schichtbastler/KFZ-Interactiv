@@ -15,14 +15,68 @@
         },
         {
           "typ": "text",
-          "text": "Das Verhältnis zwischen der **Antriebsdrehzahl** (Eingangswelle) und der **Abtriebsdrehzahl** (Ausgangswelle) heißt **Übersetzung i**. Die einfache Formel lautet: **i = Drehzahl Antrieb : Drehzahl Abtrieb**."
+          "text": "Das Verhältnis zwischen der **Antriebsdrehzahl** {{n_1}} (Eingangswelle) und der **Abtriebsdrehzahl** {{n_2}} (Ausgangswelle) heißt **Übersetzung** {{i}}. Die einfache Formel lautet: {{i = n_1 / n_2}}."
+        },
+        {
+          "typ": "formel",
+          "titel": "Übersetzungsverhältnis im Getriebe",
+          "formel": "i = n_1 / n_2",
+          "umstellungen": [
+            "i = z_2 / z_1",
+            "n_2 = n_1 / i",
+            "M_2 = M_1 · i · η"
+          ],
+          "groessen": [
+            {
+              "zeichen": "i",
+              "bedeutung": "Übersetzung",
+              "einheit": "–"
+            },
+            {
+              "zeichen": "n_1",
+              "bedeutung": "Antriebsdrehzahl (Eingang)",
+              "einheit": "1/min"
+            },
+            {
+              "zeichen": "n_2",
+              "bedeutung": "Abtriebsdrehzahl (Ausgang)",
+              "einheit": "1/min"
+            },
+            {
+              "zeichen": "z_1",
+              "bedeutung": "Zähnezahl treibendes Rad",
+              "einheit": "–"
+            },
+            {
+              "zeichen": "z_2",
+              "bedeutung": "Zähnezahl getriebenes Rad",
+              "einheit": "–"
+            },
+            {
+              "zeichen": "M_1",
+              "bedeutung": "Antriebsdrehmoment",
+              "einheit": "Nm"
+            },
+            {
+              "zeichen": "M_2",
+              "bedeutung": "Abtriebsdrehmoment",
+              "einheit": "Nm"
+            },
+            {
+              "zeichen": "η",
+              "bedeutung": "Wirkungsgrad",
+              "einheit": "–"
+            }
+          ],
+          "hinweis": "Ist {{i > 1}}, sinkt die Drehzahl und das Drehmoment steigt (Übersetzung ins Langsame).",
+          "umstellungenTitel": "Weitere Formeln:"
         },
         {
           "typ": "beispiel",
           "titel": "Einfaches Rechenbeispiel zur Übersetzung",
           "schritte": [
             "**Gegeben:** Die Getriebeeingangswelle dreht mit 3000 1/min, die Ausgangswelle im gewählten Gang mit 1000 1/min.",
-            "**Rechnung:** i = 3000 1/min : 1000 1/min = **3 : 1** (oft kurz als i = 3 geschrieben).",
+            "**Rechnung:** {{i = 3000 1/min / 1000 1/min = 3}} (also 3 : 1, oft kurz als {{i = 3}} geschrieben).",
             "**Bedeutung:** Die Drehzahl wird auf ein Drittel verringert (**Übersetzung ins Langsame**). Dafür steigt das Drehmoment am Ausgang auf etwa das Dreifache (ohne Berücksichtigung der Reibungsverluste) – ideal zum Anfahren oder am Berg."
           ]
         },
@@ -30,7 +84,8 @@
           "typ": "merksatz",
           "text": "Das Getriebe wandelt **Drehmoment und Drehzahl**. Ist **i größer als 1**, sinkt die Drehzahl und die Zugkraft steigt. Ist **i kleiner als 1** (z. B. im höchsten Gang), dreht der Ausgang schneller als der Eingang – der Motor läuft sparsamer."
         }
-      ]
+      ],
+      "einfach": "Das **Getriebe** wandelt Drehzahl und Drehmoment (Zugkraft) passend zur Fahrt um – viel Kraft zum Anfahren, wenig Drehzahl auf der Autobahn.\nDas Verhältnis von Eingangsdrehzahl {{n_1}} zu Ausgangsdrehzahl {{n_2}} heißt Übersetzung: {{i = n_1 / n_2}}.\nBeispiel: Bei 3000 1/min rein und 1000 1/min raus gilt {{i = 3000 1/min / 1000 1/min = 3}} (3 : 1).\nIst i größer als 1, sinkt die Drehzahl und die Zugkraft steigt stark an.\nIst i kleiner als 1, dreht der Ausgang schneller und der Motor spart Kraftstoff."
     },
     {
       "titel": "Schaltgetriebe und Synchronisierung",
@@ -61,6 +116,10 @@
           ]
         },
         {
+          "typ": "simulation",
+          "modul": "labor-uebersetzung"
+        },
+        {
           "typ": "vertiefung",
           "titel": "Typischer Azubi-Fehler bei Schaltproblemen",
           "bloecke": [
@@ -70,7 +129,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Im **Schaltgetriebe** verhindert die Synchronisierung lautes Krachen beim Gangwechsel.\nDer Synchronring bremst oder beschleunigt das Zahnrad sanft auf genau dieselbe Drehzahl, bevor die Schiebemuffe einrastet.\nKratzt es beim Schalten, sind oft Synchronringe abgenutzt, das Öl falsch oder die Kupplung trennt nicht sauber.\nSpringt ein Gang raus, sind meist Schaltmuffen, Arretierungen, Schaltseile oder Lager verschlissen.\nPrüfe bei schwerem Schalten immer zuerst die einfachen Dinge außen: Kupplung, Ölstand und Schaltseile."
     },
     {
       "titel": "Automatische Getriebe und Getriebeöl",
@@ -108,7 +168,8 @@
           "typ": "sicherheit",
           "text": "Achte beim Ablassen auf **heißes Getriebeöl** (Verbrühungsgefahr – Schutzhandschuhe und Schutzbrille tragen) und fange Altöl sauber auf. Muss ein Getriebe aus- oder eingebaut werden, nutze immer einen geeigneten **Getriebeheber** – niemals allein von Hand abfangen!"
         }
-      ]
+      ],
+      "einfach": "Ohne Kupplungspedal gibt es drei wichtige **Automatikgetriebe**:\n1. Wandlerautomat: überträgt Kraft weich über Öl im Drehmomentwandler.\n2. Doppelkupplungsgetriebe (DKG/DSG): zwei Kupplungen schalten fast ohne Zugkraftpause.\n3. Stufenloses Getriebe (CVT): verändert die Übersetzung stufenlos ohne feste Gänge.\nHalte dich bei Ölwechsel und Ölstand immer exakt an die Herstellervorgabe (Ölsorte, Temperatur per Tester). Falsches Öl zerstört das Getriebe!\nSicherheit: Achtung vor heißem Getriebeöl (Brille und Handschuhe tragen). Hebe Getriebe immer mit einem Getriebeheber, nie von Hand!"
     },
     {
       "titel": "Achsantrieb und Ausgleichsgetriebe",
@@ -125,6 +186,10 @@
           "typ": "grafik",
           "datei": "differenzial.svg",
           "alt": "Schematische Draufsicht auf ein Ausgleichsgetriebe: Das Antriebskegelrad (Ritzel) treibt das große Tellerrad an. Am Tellerrad sitzt das Ausgleichsgehäuse mit zwei Ausgleichskegelrädern, die in das linke und rechte Achswellenkegelrad greifen. Daneben zeigen zwei Skizzen die Geradeausfahrt (beide Räder drehen gleich schnell, Ausgleichsräder stehen im Gehäuse still) und die Kurvenfahrt (das äußere Rad dreht schneller, die Ausgleichsräder drehen sich um ihre eigene Achse)."
+        },
+        {
+          "typ": "simulation",
+          "modul": "differenzial"
         },
         {
           "typ": "begriffe",
@@ -147,7 +212,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Hinter dem Getriebe sitzen der Achsantrieb (Ritzel und Tellerrad) und das **Ausgleichsgetriebe** (Differenzial).\nIn einer Kurve fährt das äußere Rad einen längeren Weg als das innere – es muss also schneller drehen.\nOhne Differenzial würden die Reifen auf der Straße radieren und der Antrieb würde sich verspannen.\nBei Geradeausfahrt stehen die kleinen Ausgleichskegelräder still und nehmen beide Räder gleich schnell mit.\nIn Kurven drehen sie sich um sich selbst und gleichen den Drehzahlunterschied sauber aus."
     },
     {
       "titel": "Antriebswellen, Gleichlaufgelenke und Allrad",
@@ -182,14 +248,15 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "**Antriebswellen** bringen die Kraft vom Differenzial zu den Rädern. Bewegliche Gleichlaufgelenke gleichen Lenken und Federn aus.\nGummimanschetten (Achsmanschetten) halten das Fett drinnen und Schmutz draußen. Drücke Falten beim Prüfen leicht auseinander, um Risse zu finden.\nReißt eine Manschette, geht das Gelenk schnell kaputt – du hörst dann ein deutliches Knacken in engen Kurven.\nBei Allradautos brauchen alle vier Reifen fast denselben Abrollumfang (nach Herstellervorgabe), sonst überhitzt der Allradantrieb.\nSicherheit: Sichere das Auto gegen Wegrollen. Erneuere Einmalschrauben und ziehe alles nach Herstellervorgabe fest."
     },
     {
       "titel": "Das Wichtigste",
       "bloecke": [
         {
           "typ": "merksatz",
-          "text": "Das Getriebe wandelt **Drehmoment und Drehzahl** (i = Drehzahl Antrieb : Drehzahl Abtrieb). Getriebeölwechsel und Ölstandsprüfung erfolgen immer exakt **nach Herstellervorgabe** (Ölsorte, Temperatur, ggf. Diagnosetester)."
+          "text": "Das Getriebe wandelt **Drehmoment und Drehzahl** ({{i = n_1 / n_2}}). Getriebeölwechsel und Ölstandsprüfung erfolgen immer exakt **nach Herstellervorgabe** (Ölsorte, Temperatur, ggf. Diagnosetester)."
         },
         {
           "typ": "merksatz",
@@ -212,9 +279,10 @@
         "i = 1 : 3 – der Motor läuft dreimal langsamer als die Räder."
       ],
       "richtig": 2,
-      "erklaerung": "Mit i = Drehzahl Antrieb : Drehzahl Abtrieb gilt 3600 : 1200 = 3 : 1. Bei einer Übersetzung größer 1 sinkt die Drehzahl und das Drehmoment steigt (Übersetzung ins Langsame).",
+      "erklaerung": "Mit {{i = n_1 / n_2}} gilt {{i = 3600 1/min / 1200 1/min = 3}} (also 3 : 1). Bei einer Übersetzung größer 1 sinkt die Drehzahl und das Drehmoment steigt (Übersetzung ins Langsame).",
       "seite": 0,
-      "id": "LF13-02-F1"
+      "id": "LF13-02-F1",
+      "tipp": "Nutze {{i = n_1 / n_2}}. Teile die höhere Eingangsdrehzahl durch die kleinere Ausgangsdrehzahl – was passiert dabei mit der Zugkraft?"
     },
     {
       "frage": "Beim Hochschalten vom 2. in den 3. Gang kracht es im Schaltgetriebe deutlich. Welche Ursache passt am ehesten zu diesem Fehlerbild?",
@@ -227,7 +295,8 @@
       "richtig": 0,
       "erklaerung": "Die Synchronisierung gleicht vor dem Einlegen des Gangs die Drehzahlen an. Ist der Synchronring verschlissen oder trennt die Kupplung nicht sauber, entstehen typische Schaltgeräusche.",
       "seite": 1,
-      "id": "LF13-02-F2"
+      "id": "LF13-02-F2",
+      "tipp": "Beim Schalten müssen zwei unterschiedlich schnelle Zahnräder erst auf dieselbe Drehzahl gebracht werden. Was übernimmt das im Getriebe?"
     },
     {
       "frage": "Worauf musst du beim Ölwechsel und bei der Ölstandsprüfung eines Automatik- oder Doppelkupplungsgetriebes unbedingt achten?",
@@ -240,7 +309,8 @@
       "richtig": 3,
       "erklaerung": "Bei modernen Getrieben verändert sich das Ölvolumen stark mit der Temperatur, und schon kleine Abweichungen oder die falsche Ölsorte können Kupplungen, Ventile oder Synchronringe beschädigen.",
       "seite": 2,
-      "id": "LF13-02-F3"
+      "id": "LF13-02-F3",
+      "tipp": "Automatikgetriebe sind extrem empfindlich: Öl dehnt sich bei Wärme aus, und die falsche Sorte schadet Kupplungen und Ventilen sofort."
     },
     {
       "frage": "Welche Hauptaufgabe hat das Ausgleichsgetriebe (Differenzial) im Achsantrieb?",
@@ -253,7 +323,8 @@
       "richtig": 1,
       "erklaerung": "In einer Kurve legt das äußere Rad einen größeren Weg zurück als das innere. Die Ausgleichskegelräder im Differenzial lassen beide Räder unterschiedlich schnell drehen, ohne dass sich der Antrieb verspannt.",
       "seite": 3,
-      "id": "LF13-02-F4"
+      "id": "LF13-02-F4",
+      "tipp": "Stell dir eine enge Kurve vor: Das äußere Rad hat den weiteren Weg als das innere. Wofür sorgt also das Ausgleichsgetriebe?"
     },
     {
       "frage": "Ein Kunde meldet ein deutliches Knacken an der Vorderachse beim Anfahren mit stark eingeschlagener Lenkung. Auf der Bühne siehst du Fett an der Felgeninnenseite. Was ist die wahrscheinlichste Ursache?",
@@ -266,7 +337,8 @@
       "richtig": 2,
       "erklaerung": "Durch die gerissene Manschette ist das Schmierfett ausgetreten und Schmutz sowie Feuchtigkeit sind eingedrungen. Das verschlissene äußere Gleichlaufgelenk knackt typischerweise bei starkem Lenkeinschlag.",
       "seite": 4,
-      "id": "LF13-02-F5"
+      "id": "LF13-02-F5",
+      "tipp": "Fett innen an der Felge zeigt eine gerissene Gummihülle. Welches bewegliche Gelenk dahinter läuft dann trocken und knackt beim Lenken?"
     }
   ]
 }

@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Läuft der Motor, versorgt der Generator das Bordnetz und lädt die Batterie."
         }
-      ]
+      ],
+      "einfach": "Während der Fahrt geht plötzlich die rote Batterielampe an. Kurz danach fällt alles aus.\nDer **Generator** (die Lichtmaschine) erzeugt dann keinen Strom mehr.\nDas Auto läuft nur noch auf Batterie, bis sie komplett leer ist.\nBei laufendem Motor versorgt eigentlich der Generator das ganze Auto und lädt die Batterie nach."
     },
     {
       "titel": "So arbeitet die Ladeanlage",
@@ -52,7 +53,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Die **Ladeanlage** besteht aus drei Teilen und einer Kontrolllampe:\n1. Der Generator dreht über den Keilrippenriemen und erzeugt Drehstrom (Wechselstrom).\n2. Der Gleichrichter macht mit Dioden daraus Gleichstrom fürs Auto.\n3. Der Regler hält die Spannung immer gleich hoch, egal wie schnell der Motor läuft.\nDie Ladekontrollleuchte brennt bei Zündung an und muss sofort ausgehen, wenn der Motor läuft."
     },
     {
       "titel": "Ladespannung messen",
@@ -69,6 +71,17 @@
           ]
         },
         {
+          "typ": "simulation",
+          "modul": "oszilloskop",
+          "einstellungen": {
+            "modus": "aufgabe",
+            "signale": [
+              "generator-ok",
+              "generator-diode"
+            ]
+          }
+        },
+        {
           "typ": "vertiefung",
           "titel": "Intelligentes Generatormanagement",
           "bloecke": [
@@ -82,7 +95,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "So prüfst du die **Ladespannung** mit dem Multimeter:\n1. Prüfe zuerst die Batterie. Eine kaputte Batterie verfälscht deine Messung.\n2. Starte den Motor bei etwa 2000 1/min und miss direkt an der Batterie.\n3. Normal sind etwa 13,8 V bis 14,8 V (Herstellerangabe beachten) – auch mit eingeschaltetem Licht und Gebläse.\n4. Unter 13 V lädt er zu schwach. Über 15 V ist meist der Regler kaputt und gefährdet die Elektronik.\nAchtung: Moderne Autos mit intelligentem Management regeln die Spannung beim Fahren teils höher oder tiefer – immer Herstellerdaten prüfen."
     },
     {
       "titel": "Typische Fehler",
@@ -112,7 +126,8 @@
           "typ": "sicherheit",
           "text": "Arbeiten am Generator nur bei abgeklemmter Batterie: An B+ liegt Dauerplus mit sehr hoher Strombelastbarkeit. Bei laufendem Motor nicht in den Bereich von Riemen und Lüfter greifen!"
         }
-      ]
+      ],
+      "einfach": "Wenn der Generator nicht richtig lädt, prüfe diese vier **Fehlerquellen**:\n1. Keilrippenriemen: Ist er gerissen, rissig oder rutscht er durch?\n2. Defekter Regler oder abgenutzte Kohlebürsten: Die Spannung ist zu hoch oder zu niedrig.\n3. Kaputte Diode im Gleichrichter: Siehst du als Lücke im Oszilloskop.\n4. Schlechte Plus- oder Massekabel: Prüfe sie per Spannungsfallmessung.\nSicherheit: Klemme vor Arbeiten am Generator die Batterie ab (an B+ liegt starkes Dauerplus). Greife nie in laufende Riemen oder Lüfter!"
     },
     {
       "titel": "Das Wichtigste",
@@ -144,7 +159,8 @@
       "richtig": 0,
       "erklaerung": "Der Generator erzeugt Drehstrom. Die Dioden im Gleichrichter machen daraus Gleichstrom fürs Bordnetz.",
       "seite": 1,
-      "id": "LF06-02-F1"
+      "id": "LF06-02-F1",
+      "tipp": "Das Bordnetz braucht Gleichstrom, der Generator erzeugt innen aber Drehstrom. Schau dir den Namen des Bauteils genau an."
     },
     {
       "frage": "Welche Ladespannung misst du typischerweise an der Batterie bei laufendem Motor und erhöhter Leerlaufdrehzahl?",
@@ -157,7 +173,8 @@
       "richtig": 0,
       "erklaerung": "Der Regler hält die Bordnetzspannung bei laufendem Motor über der Batteriespannung, typisch etwa 13,8–14,8 V.",
       "seite": 2,
-      "id": "LF06-02-F2"
+      "id": "LF06-02-F2",
+      "tipp": "Um eine 12-V-Batterie überhaupt laden zu können, muss die Ladespannung spürbar über 12,7 V liegen – aber nicht zu hoch!"
     },
     {
       "frage": "Die Ladekontrollleuchte bleibt bei laufendem Motor an. Was bedeutet das?",
@@ -170,7 +187,8 @@
       "richtig": 0,
       "erklaerung": "Die Leuchte muss erlöschen, wenn der Generator Spannung liefert. Bleibt sie an, fehlt die Ladung – z. B. durch Riemen, Regler oder Generator.",
       "seite": 1,
-      "id": "LF06-02-F3"
+      "id": "LF06-02-F3",
+      "tipp": "Nach dem Motorstart muss diese rote Batterielampe ausgehen. Bleibt sie an, funktioniert die Stromerzeugung während der Fahrt nicht."
     },
     {
       "frage": "Bei laufendem Motor misst du 15,9 V an der Batterie (kein Fahrzeug mit Rekuperation). Was ist wahrscheinlich defekt?",
@@ -183,7 +201,8 @@
       "richtig": 0,
       "erklaerung": "Eine zu hohe Spannung bedeutet: Der Regler begrenzt nicht mehr. Das schädigt Batterie und Elektronik.",
       "seite": 2,
-      "id": "LF06-02-F4"
+      "id": "LF06-02-F4",
+      "tipp": "Knapp 16 V sind deutlich zu viel! Welches Bauteil am Generator ist eigentlich dafür zuständig, die Spannung sauber zu begrenzen?"
     },
     {
       "frage": "Warum prüfst du zuerst die Batterie, bevor du den Generator beurteilst?",
@@ -196,7 +215,8 @@
       "richtig": 0,
       "erklaerung": "Eine kaputte Batterie kann die Ladespannung stark verändern. Erst mit einer guten Batterie ist die Generatormessung aussagekräftig.",
       "seite": 2,
-      "id": "LF06-02-F5"
+      "id": "LF06-02-F5",
+      "tipp": "Batterie und Generator hängen direkt zusammen. Wenn der Stromspeicher kaputt ist, stimmen die gemessenen Ladewerte oft nicht."
     }
   ]
 }

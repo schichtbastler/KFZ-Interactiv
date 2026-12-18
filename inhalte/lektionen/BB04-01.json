@@ -17,7 +17,8 @@
           "typ": "text",
           "text": "Auch in der Prüfung zählt das: Im **Fachgespräch** und beim **Kundenauftrag** in Teil 2 musst du dein Vorgehen erklären und dokumentieren."
         }
-      ]
+      ],
+      "einfach": "Kunden bringen nicht nur ihr Auto, sondern auch ihr **Vertrauen**.\nSaubere Arbeit allein reicht deshalb nicht aus.\nDer Kunde muss verstehen, was du repariert hast und warum.\nAuch in der Prüfung musst du deine Arbeit klar erklären und genau aufschreiben."
     },
     {
       "titel": "Der Weg eines Auftrags",
@@ -38,7 +39,8 @@
           "typ": "merksatz",
           "text": "Zusatzarbeiten nur nach Rücksprache mit dem Kunden – sonst muss er sie unter Umständen nicht bezahlen."
         }
-      ]
+      ],
+      "einfach": "Ein **Werkstattauftrag** läuft immer in festen Schritten ab:\n1. Problem am Auto mit dem Kunden klären und Vorschäden notieren.\n2. Schriftlichen Auftrag mit allen Daten und Unterschrift anlegen.\n3. Nach Herstellervorgaben arbeiten und Messwerte aufschreiben.\n4. Findest du neue Schäden, rufe den Kunden vor weiteren Arbeiten an.\n5. Endkontrolle, Probefahrt, Schutzbezüge abnehmen, Rechnung schreiben und alles sauber erklären."
     },
     {
       "titel": "Rechtliche Grundlagen",
@@ -68,7 +70,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Bei einer Reparatur entsteht meist ein **Werkvertrag**. Die Werkstatt schuldet eine funktionierende Reparatur.\nWird ein Kostenvoranschlag deutlich zu hoch, informiert die Werkstatt den Kunden sofort.\nAuf die Reparatur hat der Kunde meist 2 Jahre Gewährleistung. Bei Mängeln darf die Werkstatt zuerst nachbessern.\nZahlt der Kunde nicht, darf die Werkstatt das Auto vorerst behalten (Pfandrecht).\nKundendaten und Fahrzeugdaten bleiben geheim (Datenschutz)."
     },
     {
       "titel": "Mit Kunden sprechen",
@@ -98,7 +101,8 @@
           "typ": "merksatz",
           "text": "Der Kunde bewertet die Werkstatt auch daran, ob sein Auto sauber zurückkommt."
         }
-      ]
+      ],
+      "einfach": "Gute **Kommunikation** mit Kunden ist ganz einfach.\nLass den Kunden ausreden und frage genau nach, wann der Fehler auftritt.\nÜbersetze Fachwörter in Alltagssprache, zum Beispiel „verrostete Verbindung“ statt „Übergangswiderstand“.\nVersprich nichts Unsicheres und bleibe bei Beschwerden ruhig und freundlich.\nGib das Auto immer sauber zurück."
     },
     {
       "titel": "Qualität sichern",
@@ -124,7 +128,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Gute **Qualität** entsteht nicht durch Zufall.\nSchlage Anzugsmomente und Füllmengen immer in den Herstellervorgaben nach. Schätze niemals.\nSchreibe jeden Messwert zusammen mit dem Sollwert auf.\nWichtige Sicherheitsarbeiten an Bremse, Lenkung und Rädern prüft eine zweite Person mit.\nMessgeräte wie Drehmomentschlüssel werden regelmäßig geprüft und kalibriert."
     }
   ],
   "fragen": [
@@ -139,7 +144,8 @@
       "richtig": 0,
       "erklaerung": "Beim Werkvertrag schuldet die Werkstatt den Erfolg der Arbeit.",
       "seite": 2,
-      "id": "BB04-01-F1"
+      "id": "BB04-01-F1",
+      "tipp": "Bei einer Reparatur erwartet der Kunde ein konkretes Ergebnis – das Auto soll danach repariert sein. Wie heißt diese Vertragsart?"
     },
     {
       "frage": "Bei der Inspektion findest du verschlissene Bremsbeläge, die nicht im Auftrag stehen. Was tust du?",
@@ -152,7 +158,8 @@
       "richtig": 0,
       "erklaerung": "Zusatzarbeiten immer erst nach Rücksprache. Den Mangel trotzdem dokumentieren und auf die Gefahr hinweisen.",
       "seite": 1,
-      "id": "BB04-01-F2"
+      "id": "BB04-01-F2",
+      "tipp": "Denk an zwei Dinge gleichzeitig: Der Kunde entscheidet über sein Geld, und du musst auf die Sicherheit hinweisen."
     },
     {
       "frage": "Wie erklärst du einem Kunden am besten einen Massefehler?",
@@ -165,7 +172,8 @@
       "richtig": 0,
       "erklaerung": "Fachlich richtig und verständlich – das schafft Vertrauen.",
       "seite": 3,
-      "id": "BB04-01-F3"
+      "id": "BB04-01-F3",
+      "tipp": "Versetz dich in den Kunden: Er ist kein Mechaniker. Wie verstehst du selbst ein Problem am schnellsten?"
     },
     {
       "frage": "Warum werden Messwerte auf dem Auftrag dokumentiert?",
@@ -178,7 +186,8 @@
       "richtig": 0,
       "erklaerung": "Dokumentation ist Teil der Qualitätssicherung – auch in der Prüfung.",
       "seite": 4,
-      "id": "BB04-01-F4"
+      "id": "BB04-01-F4",
+      "tipp": "Stell dir vor, nach zwei Wochen gibt es eine Rückfrage zur Reparatur. Wobei helfen dir die aufgeschriebenen Zahlen?"
     }
   ]
 }

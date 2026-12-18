@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Eine neue Batterie einzubauen, ohne die Ursache zu kennen, ist keine Reparatur."
         }
-      ]
+      ],
+      "einfach": "Ein Auto springt morgens nicht an, weil die **Batterie** leer ist.\nDu musst immer die echte Ursache finden: Ist die Batterie alt, lädt der Generator nicht oder zieht etwas im Stand Strom?\nDas klärst du mit drei Prüfungen: Ladezustand, Startfähigkeit und Ruhestrom.\nEinfach blind eine neue Batterie einzubauen ist keine gute Reparatur."
     },
     {
       "titel": "Sicher an der Batterie arbeiten",
@@ -51,7 +52,8 @@
           "typ": "merksatz",
           "text": "Abklemmen: Minus zuerst. Anklemmen: Minus zuletzt."
         }
-      ]
+      ],
+      "einfach": "Sicherheit an der **Batterie** ist extrem wichtig: Sie enthält ätzende Schwefelsäure und bildet explosives Knallgas.\nTrage Schutzbrille und Handschuhe. Halte Feuer und Funken fern und lüfte gut.\nBeim Abklemmen löst du immer erst Minus, dann Plus. So funkt es beim Abrutschen am Pluspol nicht gegen Blech.\nBeim Anklemmen machst du es umgekehrt: erst Plus, dann Minus.\nBeachte vorher Herstellervorgaben (z. B. Radiocode, Fensterheber) und nutze bei Bedarf ein Erhaltungsgerät."
     },
     {
       "titel": "Ladezustand über die Ruhespannung",
@@ -83,7 +85,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Den Ladezustand prüfst du über die **Ruhespannung** direkt an den Batteriepolen.\nWarte nach einer Fahrt erst einige Stunden. Sonst verfälscht die Oberflächenladung den Wert nach oben.\nUnter etwa 12,4 V musst du die Batterie erst aufladen, bevor du weiter prüfst.\nWichtig: Auch eine alte, schwache Batterie kann in Ruhe 12,6 V zeigen und beim Starten einbrechen.\nPrüfe die Startfähigkeit deshalb immer zusätzlich mit einem Batterietester."
     },
     {
       "titel": "Batterietest und Batterietypen",
@@ -117,7 +120,8 @@
           "typ": "merksatz",
           "text": "Start-Stopp-Fahrzeug: AGM nur durch AGM ersetzen und die Batterie im Steuergerät anlernen."
         }
-      ]
+      ],
+      "einfach": "Der **Batterietester** prüft den Kälteprüfstrom (z. B. 680 A EN) und zeigt dir klar, ob du laden oder tauschen musst.\nBeim Starten darf die Spannung nicht unter etwa 9,6 V fallen (Richtwert bei Raumtemperatur).\nAutos mit Start-Stopp brauchen besondere EFB- oder AGM-Batterien.\nErsetze eine AGM-Batterie immer wieder durch eine gleichwertige AGM-Batterie.\nMelde die neue Batterie wegen des Batteriesensors am Minuspol per Diagnosegerät an."
     },
     {
       "titel": "Ruhestrom messen",
@@ -151,7 +155,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Wird eine gute Batterie im Stand immer leer, ist der **Ruhestrom** zu hoch. So misst du ihn:\n1. Schließe das Auto ab und überbrücke offene Tür- oder Haubenkontakte nach Vorgabe.\n2. Warte Minuten bis über eine halbe Stunde, bis alle Steuergeräte schlafen.\n3. Miss mit einer Strommesszange an der Minusleitung (oder mit Amperemeter in Reihe – klemme es an, ohne den Stromkreis zu unterbrechen!).\n4. Vergleiche den Wert (meist wenige zehn mA) mit der Herstellervorgabe.\nIst der Strom zu hoch, miss am besten den Spannungsfall über jede Sicherung, ohne sie zu ziehen."
     },
     {
       "titel": "Laden und Fremdstarten",
@@ -177,7 +182,8 @@
           "typ": "sicherheit",
           "text": "Den letzten Anschluss nie direkt am Minuspol der leeren Batterie machen: Dort kann sich Knallgas sammeln, und beim Anklemmen entsteht ein Funke."
         }
-      ]
+      ],
+      "einfach": "Wähle beim Laden das passende Programm für den Batterietyp (Nass, EFB, AGM). Erst anklemmen, dann einschalten.\nSo machst du **Fremdstarten** sicher:\n1. Rotes Kabel an Plus leer.\n2. Rotes Kabel an Plus voll.\n3. Schwarzes Kabel an Minus voll.\n4. Schwarzes Kabel an einen blanken Massepunkt am Pannenauto – weit weg von der Batterie!\nSicherheit: Nie direkt an den leeren Minuspol klemmen, weil Funken dort Knallgas entzünden können. Abklemmen genau rückwärts."
     },
     {
       "titel": "Das Wichtigste",
@@ -209,7 +215,8 @@
       "richtig": 0,
       "erklaerung": "Erst Minus: Rutscht das Werkzeug danach am Pluspol gegen die Karosserie, entsteht kein Kurzschluss mehr.",
       "seite": 1,
-      "id": "LF06-01-F1"
+      "id": "LF06-01-F1",
+      "tipp": "Überlege: Welcher Pol verbindet die gesamte Blechkarosserie mit der Batterie? Den trennst du zuerst, um Kurzschlüsse zu verhindern."
     },
     {
       "frage": "Eine ausgeruhte Batterie zeigt 12,3 V. Wie ist ihr Ladezustand ungefähr?",
@@ -222,7 +229,8 @@
       "richtig": 0,
       "erklaerung": "Nach der Richtwerttabelle entsprechen 12,3 V etwa 50 % Ladung. Die Batterie sollte vor weiteren Prüfungen geladen werden.",
       "seite": 2,
-      "id": "LF06-01-F2"
+      "id": "LF06-01-F2",
+      "tipp": "Voll geladen liegt eine 12-V-Batterie bei ca. 12,7 V, leer bei etwa 11,8 V. Wo liegt 12,3 V ungefähr dazwischen?"
     },
     {
       "frage": "Warum misst du die Ruhespannung nicht direkt nach einer Fahrt?",
@@ -235,7 +243,8 @@
       "richtig": 0,
       "erklaerung": "Nach dem Laden durch den Generator ist die Spannung kurzzeitig erhöht. Erst nach einigen Stunden Ruhe zeigt sie den echten Ladezustand.",
       "seite": 2,
-      "id": "LF06-01-F3"
+      "id": "LF06-01-F3",
+      "tipp": "Direkt nach dem Laden hängt noch kurzzeitig eine höhere Spannung an den Platten, die erst nach einigen Stunden verschwindet."
     },
     {
       "frage": "Ein Fahrzeug hat ständig eine leere Batterie, der Batterietest ist aber „gut“. Was prüfst du als Nächstes?",
@@ -248,7 +257,8 @@
       "richtig": 0,
       "erklaerung": "Eine gute Batterie, die trotzdem leer wird, deutet auf einen Verbraucher hin, der im Ruhezustand Strom zieht.",
       "seite": 4,
-      "id": "LF06-01-F4"
+      "id": "LF06-01-F4",
+      "tipp": "Wenn die Batterie selbst gesund ist, aber im Stand immer wieder leer wird, muss etwas heimlich Strom ziehen."
     },
     {
       "frage": "Wann darfst du den Ruhestrom ablesen?",
@@ -261,7 +271,8 @@
       "richtig": 0,
       "erklaerung": "Steuergeräte laufen nach dem Abstellen noch nach. Erst im Schlafmodus zeigt die Messung den echten Ruhestrom.",
       "seite": 4,
-      "id": "LF06-01-F5"
+      "id": "LF06-01-F5",
+      "tipp": "Nach dem Abschließen arbeiten viele Steuergeräte noch minutenlang weiter. Wann misst du erst den echten Stand-by-Verbrauch?"
     },
     {
       "frage": "Wo schließt du beim Fremdstarten das letzte (schwarze) Kabel an?",
@@ -274,7 +285,8 @@
       "richtig": 0,
       "erklaerung": "An der Batterie kann sich Knallgas sammeln. Der Funke beim letzten Anklemmen soll weit entfernt entstehen.",
       "seite": 5,
-      "id": "LF06-01-F6"
+      "id": "LF06-01-F6",
+      "tipp": "Beim letzten Anklemmen entsteht leicht ein Funke. Warum sollte dieser Funke möglichst weit weg von der Batterie entstehen?"
     }
   ]
 }

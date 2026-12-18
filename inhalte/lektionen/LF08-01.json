@@ -17,7 +17,8 @@
           "typ": "merksatz",
           "text": "Ein Arbeitsspiel des Viertaktmotors dauert **zwei Kurbelwellenumdrehungen**. Die Nockenwelle dreht dabei nur **einmal**."
         }
-      ]
+      ],
+      "einfach": "Für eine gute **Motordiagnose** musst du verstehen, was im Inneren des Motors passiert.\nDu musst wissen, wann Luft angesaugt, wann gezündet und wie der Kraftstoff berechnet wird.\nMerke dir als Basis: Ein ganzes Arbeitsspiel eines Viertaktmotors dauert zwei volle Umdrehungen der Kurbelwelle.\nDie Nockenwelle dreht sich in derselben Zeit genau einmal."
     },
     {
       "titel": "Die vier Takte",
@@ -45,6 +46,10 @@
           ]
         },
         {
+          "typ": "simulation",
+          "modul": "viertakt"
+        },
+        {
           "typ": "begriffe",
           "eintraege": [
             {
@@ -61,7 +66,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Der **Viertaktmotor** arbeitet immer in vier festen Schritten:\n1. Ansaugen: Einlassventil offen, Kolben geht runter und saugt Luft oder Gemisch an.\n2. Verdichten: Beide Ventile zu, Kolben geht hoch und drückt alles stark zusammen.\n3. Arbeiten: Zündung kurz vor oben, der Druck schiebt den Kolben kräftig nach unten.\n4. Ausstoßen: Auslassventil offen, Kolben geht hoch und schiebt das Abgas raus.\nOT ist ganz oben, UT ganz unten. Der Weg dazwischen heißt Hub."
     },
     {
       "titel": "Otto- und Dieselmotor",
@@ -71,7 +77,7 @@
           "eintraege": [
             {
               "begriff": "Ottomotor",
-              "erklaerung": "Fremdzündung durch die **Zündkerze**. Gemisch meist um λ = 1, damit der Dreiwegekatalysator arbeiten kann. Verdichtung ca. 9 : 1 bis 13 : 1."
+              "erklaerung": "Fremdzündung durch die **Zündkerze**. Gemisch meist um {{λ = 1}}, damit der Dreiwegekatalysator arbeiten kann. Verdichtung ca. 9 : 1 bis 13 : 1."
             },
             {
               "begriff": "Dieselmotor",
@@ -84,10 +90,74 @@
           ]
         },
         {
+          "typ": "formel",
+          "titel": "Hubraum eines Motors",
+          "formel": "V_h = π · d² · s / 4",
+          "umstellungen": [
+            "V_H = V_h · z"
+          ],
+          "groessen": [
+            {
+              "zeichen": "V_h",
+              "bedeutung": "Hubraum eines Zylinders",
+              "einheit": "cm³"
+            },
+            {
+              "zeichen": "V_H",
+              "bedeutung": "Gesamthubraum",
+              "einheit": "cm³, l"
+            },
+            {
+              "zeichen": "d",
+              "bedeutung": "Zylinderbohrung (Durchmesser)",
+              "einheit": "cm"
+            },
+            {
+              "zeichen": "s",
+              "bedeutung": "Kolbenhub",
+              "einheit": "cm"
+            },
+            {
+              "zeichen": "z",
+              "bedeutung": "Zylinderzahl",
+              "einheit": "–"
+            }
+          ],
+          "hinweis": "Umrechnung: {{1 l = 1000 cm³}} und {{1 cm³ = 1000 mm³}}",
+          "umstellungenTitel": "Weitere Formeln:"
+        },
+        {
+          "typ": "formel",
+          "titel": "Verdichtungsverhältnis",
+          "formel": "ε = (V_h + V_c) / V_c",
+          "umstellungen": [
+            "V_c = V_h / (ε − 1)"
+          ],
+          "groessen": [
+            {
+              "zeichen": "ε",
+              "bedeutung": "Verdichtungsverhältnis",
+              "einheit": "–"
+            },
+            {
+              "zeichen": "V_h",
+              "bedeutung": "Hubraum eines Zylinders",
+              "einheit": "cm³"
+            },
+            {
+              "zeichen": "V_c",
+              "bedeutung": "Verdichtungsraum",
+              "einheit": "cm³"
+            }
+          ],
+          "hinweis": "Angabe meist als Verhältnis, z. B. {{ε = 10}} bedeutet 10 : 1."
+        },
+        {
           "typ": "merksatz",
           "text": "Diesel hat keine Zündkerze – er zündet durch die Verdichtungswärme."
         }
-      ]
+      ],
+      "einfach": "Otto- und **Dieselmotor** zünden ganz verschieden.\nDer Ottomotor nutzt eine Zündkerze (Fremdzündung), eine Drosselklappe und meist {{λ = 1}} für den Katalysator.\nDer Diesel hat keine Zündkerze. Er presst Luft so stark zusammen, dass der eingespritzte Diesel von selbst zündet (Glühkerzen helfen nur kalt).\nWichtige Formeln sind der Hubraum {{V_h = π · d² · s / 4}} und die Verdichtung {{ε = (V_h + V_c) / V_c}}."
     },
     {
       "titel": "Das EVA-Prinzip",
@@ -128,7 +198,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Die Motorsteuerung arbeitet nach dem **EVA-Prinzip** (Eingabe – Verarbeitung – Ausgabe).\nEingabe: Sensoren messen Drehzahl, Luftmasse, Temperatur, Abgas oder Gaspedal.\nVerarbeitung: Das Steuergerät vergleicht alle Werte mit gespeicherten Tabellen (Kennfeldern).\nAusgabe: Aktoren wie Einspritzventile, Zündspulen oder Lüfter führen die Befehle aus.\nFällt der Kurbelwellensensor aus, geht der Motor meist aus. Bei einem Temperatursensor läuft er oft im Notlauf weiter."
     },
     {
       "titel": "Das Wichtigste",
@@ -160,7 +231,8 @@
       "richtig": 0,
       "erklaerung": "Beim Verdichten sind beide Ventile zu. Beim Arbeiten sind sie auch zu, aber der Kolben geht nach unten.",
       "seite": 1,
-      "id": "LF08-01-F1"
+      "id": "LF08-01-F1",
+      "tipp": "Überlege, in welche Richtung sich der Kolben bewegt: Nach oben bei geschlossenen Ventilen drückt er das Gemisch eng zusammen."
     },
     {
       "frage": "Wie viele Kurbelwellenumdrehungen braucht ein Arbeitsspiel des Viertaktmotors?",
@@ -173,7 +245,8 @@
       "richtig": 0,
       "erklaerung": "Vier Takte, jeder ein halber Umlauf: zwei Umdrehungen.",
       "seite": 1,
-      "id": "LF08-01-F2"
+      "id": "LF08-01-F2",
+      "tipp": "Jeder Takt ist ein Kolbenweg nach oben oder unten – also eine halbe Kurbelwellenumdrehung. Wie viele Takte hat ein Arbeitsspiel?"
     },
     {
       "frage": "Wie zündet der Dieselmotor?",
@@ -186,7 +259,8 @@
       "richtig": 0,
       "erklaerung": "Glühkerzen unterstützen nur den Kaltstart.",
       "seite": 2,
-      "id": "LF08-01-F3"
+      "id": "LF08-01-F3",
+      "tipp": "Ein Diesel hat keine Zündkerzen, und die Glühkerzen helfen nur beim Kaltstart. Warum entzündet sich der eingespritzte Diesel trotzdem?"
     },
     {
       "frage": "Welches Bauteil ist ein Aktor?",
@@ -199,7 +273,8 @@
       "richtig": 0,
       "erklaerung": "Aktoren setzen Befehle des Steuergeräts um. Die anderen sind Sensoren.",
       "seite": 3,
-      "id": "LF08-01-F4"
+      "id": "LF08-01-F4",
+      "tipp": "Sensoren messen etwas für das Steuergerät, Aktoren führen Befehle aktiv aus. Welches dieser vier Teile bewegt oder öffnet sich aktiv?"
     }
   ]
 }

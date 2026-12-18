@@ -34,7 +34,8 @@
           "typ": "merksatz",
           "text": "Gut vorbereitet heißt: Der Prüfer findet nichts, was die Werkstatt vorher hätte sehen können."
         }
-      ]
+      ],
+      "einfach": "Die **Hauptuntersuchung** (HU) prüft, ob ein Auto sicher und umweltfreundlich fährt.\nNur amtliche Prüfer wie TÜV, DEKRA, GTÜ oder KÜS dürfen sie durchführen.\nDie Werkstatt bereitet das Auto vor und behebt Mängel nach Rücksprache mit dem Kunden.\nEin neuer Pkw muss nach 36 Monaten zur ersten HU, danach alle 24 Monate.\nAuf der Plakette am hinteren Kennzeichen zeigt die Zahl oben den Monat und die Mitte das Jahr."
     },
     {
       "titel": "Was der Prüfer ansieht",
@@ -76,7 +77,8 @@
           "typ": "merksatz",
           "text": "Warnleuchte an = Mangel. Vor der HU immer Fehlerspeicher lesen."
         }
-      ]
+      ],
+      "einfach": "Bei der HU prüft der **Prüfer** alle wichtigen Sicherheits- und Umweltbereiche:\nBremsen (Prüfstand, Leitungen, Flüssigkeit), Lenkung, Achsen, Federn und Stoßdämpfer.\nReifen (mindestens 1,6 mm Profil, keine Schäden, richtige Größe), alle Lichter und die Scheinwerfereinstellung.\nKarosserie (Rost an tragenden Teilen), Sicht (Scheibe, Wischer), Ölverlust und dichte Abgasanlage.\nAußerdem liest er über OBD die Elektronik aus. Leuchtet eine Warnlampe (wie ABS oder Airbag), gibt es keine Plakette!"
     },
     {
       "titel": "Checkliste für die Vorbereitung",
@@ -99,7 +101,8 @@
           "typ": "sicherheit",
           "text": "Bei der Sichtprüfung unter dem Fahrzeug: Hebebühne korrekt angesetzt und gesichert. Heiße Abgasanlage nicht anfassen."
         }
-      ]
+      ],
+      "einfach": "Prüfe das Auto beim **HU-Vorabcheck** Punkt für Punkt:\n1. Papiere, Gutachten, ABE und Reifengrößen vergleichen.\n2. Alle Lichter prüfen, Scheinwerfer einstellen und Fehlerspeicher auslesen.\n3. Bremsen, Leitungen, Flüssigkeit und Handbremse kontrollieren.\n4. Auf der Bühne Spiel an Lenkung/Gelenken, Manschetten, Rost, Auspuff und Lecks prüfen.\n5. Reifen, Scheibe, Wischer, Spiegel, Hupe und Gurte checken. Mängel notieren und vor Reparatur den Kunden fragen.\nSicherheit: Hebebühne richtig ansetzen und sichern. Fasse niemals den heißen Auspuff an!"
     },
     {
       "titel": "Die Mängelklassen",
@@ -139,7 +142,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Der Prüfer stuft gefundene Fehler in fünf **Mängelklassen** ein:\nOhne Mängel (OM): Alles gut, Plakette erteilt.\nGeringe Mängel (GM): Plakette gibt es, Mangel aber trotzdem beheben.\nErhebliche Mängel (EM): Keine Plakette! Reparieren und innerhalb eines Monats zur Nachprüfung.\nGefährliche Mängel: Keine Plakette, direkte Gefahr – sofort reparieren und nachprüfen.\nVerkehrsunsicher (VU): Alte Plakette kommt ab, das Auto darf gar nicht mehr fahren."
     },
     {
       "titel": "Kunde und Auftrag",
@@ -169,7 +173,8 @@
           "typ": "merksatz",
           "text": "Mängel melden, nicht verschweigen – und nicht ohne Auftrag reparieren."
         }
-      ]
+      ],
+      "einfach": "Findest du beim Vorabcheck mehr kaputte Teile als erwartet, repariere sie nicht einfach los.\n1. Schreibe jeden **Mangel** mit Ort und genauem Messwert auf (zum Beispiel Scheibe 21,4 mm statt 22,0 mm).\n2. Informiere den Meister oder Serviceberater, damit der Kunde ein Angebot bekommt.\n3. Warte unbedingt auf die schriftlich festgehaltene Freigabe des Kunden.\nMerke dir: Mängel immer melden, aber niemals ohne Auftrag reparieren."
     },
     {
       "titel": "Das Wichtigste",
@@ -201,7 +206,8 @@
       "richtig": 0,
       "erklaerung": "Beim Pkw ist die erste HU 36 Monate nach Erstzulassung fällig.",
       "seite": 0,
-      "id": "LF12-01-F1"
+      "id": "LF12-01-F1",
+      "tipp": "Ein neuer Pkw hat bis zur ersten HU länger Zeit als bei den folgenden Terminen. Wie viele Jahre sind es beim ersten Mal?"
     },
     {
       "frage": "Bei der HU leuchtet die Airbag-Warnleuchte dauerhaft. Was folgt daraus?",
@@ -214,7 +220,8 @@
       "richtig": 0,
       "erklaerung": "Leuchtende Warnleuchten sicherheitsrelevanter Systeme sind Mängel.",
       "seite": 1,
-      "id": "LF12-01-F2"
+      "id": "LF12-01-F2",
+      "tipp": "Airbag ist ein sicherheitsrelevantes System. Wenn seine Warnlampe leuchtet, lässt der Prüfer das Fahrzeug so nicht bestehen."
     },
     {
       "frage": "Was bedeutet „erhebliche Mängel“?",
@@ -227,7 +234,8 @@
       "richtig": 0,
       "erklaerung": "Bei erheblichen Mängeln gibt es keine Plakette. Das Fahrzeug muss innerhalb eines Monats zur Nachprüfung.",
       "seite": 3,
-      "id": "LF12-01-F3"
+      "id": "LF12-01-F3",
+      "tipp": "Bei einem erheblichen Mangel ist die Prüfung nicht bestanden, aber das Auto wird nicht sofort stillgelegt. Wie lange hast du Zeit zur Nachprüfung?"
     },
     {
       "frage": "Beim HU-Vorabcheck findest du abgefahrene Bremsbeläge. Was tust du?",
@@ -240,7 +248,8 @@
       "richtig": 0,
       "erklaerung": "Zusätzliche Arbeiten nur mit Zustimmung des Kunden. Der Mangel wird dokumentiert und gemeldet.",
       "seite": 4,
-      "id": "LF12-01-F4"
+      "id": "LF12-01-F4",
+      "tipp": "Wie bei der Inspektion gilt: Sicherheitsmängel sauber melden und notieren, aber Zusatzarbeiten erst nach Zustimmung ausführen."
     }
   ]
 }

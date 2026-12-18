@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Ein Übergangswiderstand „frisst“ Spannung, die dem Verbraucher dann fehlt."
         }
-      ]
+      ],
+      "einfach": "Ein Scheinwerfer leuchtet viel dunkler als der andere. Lampe und Batterie sind aber gut.\nMeist steckt ein **Übergangswiderstand** dahinter. Das ist ein schlechter Kontakt, zum Beispiel durch Rost oder eine lose Klemme.\nDer Strom muss sich dort durchzwängen – wie Wasser durch ein verstopftes Sieb.\nDieser schlechte Kontakt klaut Spannung. Deshalb bleibt für die Lampe zu wenig übrig."
     },
     {
       "titel": "Wo kommen Übergangswiderstände her?",
@@ -51,7 +52,8 @@
           "typ": "text",
           "text": "Im Schaltplan sieht man diese Stellen nicht. Man findet sie nur durch **Messen unter Last**."
         }
-      ]
+      ],
+      "einfach": "Ein **Übergangswiderstand** entsteht an vier typischen Stellen:\n1. Rost oder grüne Oxidschicht an feuchten Steckern.\n2. Lockere Schrauben, Klemmen oder Kabelschuhe.\n3. Geknickte oder angescheuerte Kabel mit gebrochenen Kupferdrähten.\n4. Lack, Rost oder Dreck zwischen Massekabel und Karosserie.\nIm Schaltplan stehen diese Fehler nicht. Du findest sie nur durch Messen unter Last."
     },
     {
       "titel": "Was passiert elektrisch?",
@@ -62,10 +64,63 @@
         },
         {
           "typ": "formel",
-          "formel": "U(Batterie) = U(Leitungen) + U(Verbraucher)",
-          "legende": [
-            "Die Spannungsfälle in einem Reihenstromkreis ergeben zusammen die Quellenspannung"
-          ]
+          "titel": "Spannungsteilung im Reihenstromkreis",
+          "formel": "U_Batt = U_L + U_V",
+          "umstellungen": [
+            "U_V = U_Batt − U_L",
+            "U_L = U_Batt − U_V"
+          ],
+          "groessen": [
+            {
+              "zeichen": "U_Batt",
+              "bedeutung": "Batteriespannung (Quellenspannung)",
+              "einheit": "V"
+            },
+            {
+              "zeichen": "U_L",
+              "bedeutung": "Spannungsfall an Leitungen und Kontakten",
+              "einheit": "V"
+            },
+            {
+              "zeichen": "U_V",
+              "bedeutung": "Spannung am Verbraucher",
+              "einheit": "V"
+            }
+          ],
+          "hinweis": "Alle Spannungsfälle im Reihenstromkreis ergeben zusammen die Quellenspannung."
+        },
+        {
+          "typ": "formel",
+          "titel": "Reihenschaltung von Widerständen",
+          "formel": "R_ges = R_1 + R_2",
+          "umstellungen": [
+            "I = U_Batt / R_ges",
+            "U_1 = I · R_1"
+          ],
+          "groessen": [
+            {
+              "zeichen": "R_ges",
+              "bedeutung": "Gesamtwiderstand im Stromkreis",
+              "einheit": "Ω"
+            },
+            {
+              "zeichen": "R_1",
+              "bedeutung": "Einzelwiderstand (z. B. Verbraucher)",
+              "einheit": "Ω"
+            },
+            {
+              "zeichen": "R_2",
+              "bedeutung": "weiterer Widerstand (z. B. Übergangswiderstand)",
+              "einheit": "Ω"
+            },
+            {
+              "zeichen": "I",
+              "bedeutung": "Stromstärke (überall gleich)",
+              "einheit": "A"
+            }
+          ],
+          "hinweis": "In einer Reihenschaltung fließt durch jedes Bauteil derselbe Strom.",
+          "umstellungenTitel": "Weitere Formeln:"
         },
         {
           "typ": "beispiel",
@@ -73,16 +128,21 @@
           "schritte": [
             "Ohne Fehler: Strom 1,80 A, an der Lampe liegen 12,37 V, Leistung ca. 22 W.",
             "Mit gut 3 Ω (genau 3,05 Ω) Übergangswiderstand an der Masse steigt der Gesamtwiderstand von ca. 7 Ω auf ca. 10 Ω.",
-            "Der Strom sinkt auf 12,6 V : 9,985 Ω ≈ 1,26 A.",
-            "Am Übergangswiderstand fallen 1,26 A × 3,05 Ω ≈ 3,85 V ab.",
+            "Der Strom sinkt auf {{I = 12,6 V / 9,985 Ω ≈ 1,26 A}}.",
+            "Am Übergangswiderstand fallen {{U_ü = 1,26 A · 3,05 Ω ≈ 3,85 V}} ab.",
             "Für die Lampe bleiben nur 8,66 V – sie leuchtet mit ca. 11 W nur noch halb so hell."
           ]
+        },
+        {
+          "typ": "simulation",
+          "modul": "labor-spannungsfall"
         },
         {
           "typ": "merksatz",
           "text": "Weniger Spannung am Verbraucher → weniger Strom → viel weniger Leistung. Die Leistung sinkt quadratisch!"
         }
-      ]
+      ],
+      "einfach": "Der Übergangswiderstand liegt in Reihe zur Lampe. Die Widerstände zählen zusammen: {{R_ges = R_1 + R_2}}.\nAuch die **Spannung** teilt sich auf: {{U_Batt = U_L + U_V}}.\nIm Beispiel mit 3,05 Ω Rost an der Masse sinkt der Strom auf {{I = 12,6 V / 9,985 Ω ≈ 1,26 A}}.\nAm Rost gehen {{U_ü = 1,26 A · 3,05 Ω ≈ 3,85 V}} verloren.\nAn der Lampe bleiben nur 8,66 V. Sie leuchtet nur noch halb so hell."
     },
     {
       "titel": "Die Spannungsfall-Messung",
@@ -122,7 +182,7 @@
           "bloecke": [
             {
               "typ": "text",
-              "text": "Ohne Strom fällt an keinem Widerstand Spannung ab (U = R × I mit I = 0). Deshalb zeigt das Multimeter am abgeklemmten Stecker oft volle 12 V – obwohl der Stecker innen völlig korrodiert ist."
+              "text": "Ohne Strom fällt an keinem Widerstand Spannung ab ({{U = R · I}} mit {{I = 0}}). Deshalb zeigt das Multimeter am abgeklemmten Stecker oft volle 12 V – obwohl der Stecker innen völlig korrodiert ist."
             },
             {
               "typ": "text",
@@ -130,7 +190,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "So misst du den **Spannungsfall** richtig:\n1. Schalte den Verbraucher ein (Messung unter Last). Ohne Strom ({{I = 0}}) zeigt das Gerät gar nichts an.\n2. Plusseite: Halte Rot an Batterie-Plus und Schwarz an Verbraucher-Plus.\n3. Masseseite: Halte Rot an Verbraucher-Minus und Schwarz an Batterie-Minus.\n4. Gute Leitungen verlieren höchstens ein paar Zehntel Volt.\nMisst du mehrere Volt, miss Stück für Stück weiter. So findest du den schlechten Kontakt genau."
     },
     {
       "titel": "Fehlersuche: Übergangswiderstand finden",
@@ -155,7 +216,8 @@
           "typ": "merksatz",
           "text": "Tipp: Miss M3 → M4 (Plusleitung mit Stecker) und M5 → M6 (Masseleitung). Wo mehr als ein paar Zehntel Volt abfallen, sitzt der Fehler."
         }
-      ]
+      ],
+      "einfach": "Im Simulator wartet ein versteckter **Übergangswiderstand** auf dich. Er sitzt am Stecker oder an der Masse.\nMiss die Spannungsfälle unter Last und grenze ihn ein.\nTipp: Miss von M3 nach M4 (Plusseite) und von M5 nach M6 (Masseseite).\nWo mehr als ein paar Zehntel Volt abfallen, liegt der Fehler."
     },
     {
       "titel": "Reparieren und vorbeugen",
@@ -185,7 +247,8 @@
           "typ": "merksatz",
           "text": "Nach jeder Reparatur: **erneut unter Last messen** und den Wert dokumentieren. So beweist du, dass der Fehler behoben ist."
         }
-      ]
+      ],
+      "einfach": "Hast du den Fehler gefunden, behebst du ihn sauber:\nReinige oder tausche schlechte Stecker. Schleife rostige Massepunkte blank, schraube sie fest und schütze sie gegen Rost.\nRepariere kaputte Kabel nach Herstellervorgabe mit gleichem Querschnitt.\nSicherheit: Beachte an Airbag-Systemen immer die Herstellervorgabe. Klemme die Batterie erst an Minus, dann an Plus ab.\nMiss nach der **Reparatur** erneut unter Last und schreibe den Messwert auf."
     }
   ],
   "fragen": [
@@ -198,9 +261,10 @@
         "Nur im Widerstandsmessbereich"
       ],
       "richtig": 0,
-      "erklaerung": "Ohne Stromfluss gibt es keinen Spannungsfall (U = R × I). Deshalb muss der Verbraucher laufen.",
+      "erklaerung": "Ohne Stromfluss gibt es keinen Spannungsfall ({{U = R · I}}). Deshalb muss der Verbraucher laufen.",
       "seite": 3,
-      "id": "LF03-02-F1"
+      "id": "LF03-02-F1",
+      "tipp": "Schau auf {{U = R · I}}: Wenn kein Strom I fließt, ist das Ergebnis immer 0 V. Was muss also beim Messen aktiv sein?"
     },
     {
       "frage": "Über der Masseleitung einer Lampe misst du unter Last 2,5 V. Was bedeutet das?",
@@ -213,7 +277,8 @@
       "richtig": 0,
       "erklaerung": "Über einer intakten Masseleitung fallen nur Hundertstel Volt ab. 2,5 V zeigen einen schlechten Kontakt in diesem Stück.",
       "seite": 3,
-      "id": "LF03-02-F2"
+      "id": "LF03-02-F2",
+      "tipp": "Eine intakte Leitung verliert fast keine Spannung. Mehrere Volt Verlust über ein kurzes Kabelstück sind ein klares Alarmsignal."
     },
     {
       "frage": "Warum leuchtet eine Lampe mit Übergangswiderstand im Stromkreis schwächer?",
@@ -226,7 +291,8 @@
       "richtig": 0,
       "erklaerung": "Der Übergangswiderstand liegt in Reihe. Die Spannung teilt sich auf – für die Lampe bleibt weniger, und die Leistung sinkt stark.",
       "seite": 2,
-      "id": "LF03-02-F3"
+      "id": "LF03-02-F3",
+      "tipp": "Im Reihenstromkreis teilen sich alle Widerstände die Batteriespannung. Was bleibt für die Lampe übrig, wenn ein Stecker Spannung schluckt?"
     },
     {
       "frage": "Am abgezogenen Stecker misst du ohne Last 12,6 V. Ist der Stecker damit sicher in Ordnung?",
@@ -239,7 +305,8 @@
       "richtig": 0,
       "erklaerung": "Ohne Strom fällt am Übergangswiderstand nichts ab. Erst unter Last sieht man ihn. Und: Widerstand nie messen, während Strom fließt.",
       "seite": 3,
-      "id": "LF03-02-F4"
+      "id": "LF03-02-F4",
+      "tipp": "Denk an {{U = R · I}}: Ohne angeschlossenen Verbraucher fließt kein Strom – selbst durch einen fast durchgerosteten Kontakt misst du voll."
     },
     {
       "frage": "Ein Verbraucher bekommt durch einen Übergangswiderstand nur noch 8,66 V statt 12,37 V. Wie ändert sich ungefähr seine Leistung?",
@@ -250,9 +317,10 @@
         "Sie steigt"
       ],
       "richtig": 0,
-      "erklaerung": "Bei gleichem Widerstand gilt P = U² : R. (8,66 : 12,37)² ≈ 0,49 – also etwa die Hälfte.",
+      "erklaerung": "Bei gleichem Widerstand gilt {{P = U² / R}}. {{(8,66 / 12,37)² ≈ 0,49}} – also etwa die Hälfte.",
       "seite": 2,
-      "id": "LF03-02-F5"
+      "id": "LF03-02-F5",
+      "tipp": "Für die Leistung am selben Widerstand gilt {{P = U² / R}}. Weil die Spannung quadriert wird, bricht die Leistung viel stärker ein als U."
     }
   ]
 }

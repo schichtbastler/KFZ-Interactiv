@@ -1,0 +1,276 @@
+{
+ "signale": [
+  {
+   "id": "rdz-passiv-ok",
+   "titel": "Induktiver Raddrehzahlsensor – in Ordnung",
+   "messaufbau": "Kanal A an die Signalleitung des Sensors und Masse an die zweite Sensorleitung anschließen. Das angehobene Rad gleichmäßig von Hand drehen.",
+   "beschreibung": "Auf dem Bildschirm siehst du eine saubere, gleichmäßige Sinuswelle ohne Aussetzer. Ein passiver Induktivgeber erzeugt seine Wechselspannung selbst, sobald die Zähne des Impulsrads an ihm vorbeilaufen. Drehst du das Rad schneller, steigen sowohl die Höhe der Welle (Amplitude) als auch die Frequenz.",
+   "aufgabe": {
+    "frage": "Du prüfst einen induktiven Raddrehzahlsensor beim Drehen des Rades und siehst dieses Signal. Wie bewertest du das Bild?",
+    "optionen": [
+     "Der Sensor ist defekt, weil die Spannung nicht konstant bei 12 V liegt.",
+     "Das Signal ist in Ordnung: Eine gleichmäßige Sinuswelle, deren Höhe und Frequenz mit der Drehzahl steigen, ist typisch für einen intakten Induktivgeber.",
+     "Das Impulsrad ist gebrochen, weil das Signal abwechselnd positiv und negativ wird.",
+     "Es liegt ein Kurzschluss nach Masse vor, weil die Kurve die Nulllinie schneidet."
+    ],
+    "richtig": 1,
+    "erklaerung": "Ein induktiver Sensor erzeugt eine sinusförmige Wechselspannung um die Nulllinie. Solange alle Wellen gleichmäßig sind und mit der Raddrehzahl größer und schneller werden, arbeitet der Sensor einwandfrei."
+   }
+  },
+  {
+   "id": "rdz-passiv-luftspalt",
+   "titel": "Induktiver Raddrehzahlsensor – zu kleine Amplitude",
+   "messaufbau": "Kanal A an die Signalleitung des Sensors und Masse an die zweite Sensorleitung anschließen. Das Rad gleichmäßig mit normaler Geschwindigkeit von Hand drehen.",
+   "beschreibung": "Du siehst zwar eine regelmäßige Sinuswelle, aber sie ist deutlich zu flach (sehr kleine Amplitude). Bei niedrigen Geschwindigkeiten kann das ABS-Steuergerät ein so schwaches Signal nicht mehr sicher erkennen. Häufige Ursache ist ein zu großer Luftspalt zwischen Sensor und Impulsrad, etwa durch Rost unter der Sensorauflage oder einen nicht ganz eingesteckten Sensor.",
+   "aufgabe": {
+    "frage": "Am Raddrehzahlsensor vorn rechts misst du beim Drehen des Rades diese sehr flache Sinuswelle. Was ist die wahrscheinlichste Ursache?",
+    "optionen": [
+     "Die Starterbatterie ist überladen.",
+     "Ein einzelner Zahn am Impulsrad fehlt komplett.",
+     "Der Luftspalt zwischen Sensor und Impulsrad ist zu groß, zum Beispiel durch Rost unter dem Sensor oder einen schlecht sitzenden Sensor.",
+     "Das Signal ist völlig normal, weil Induktivgeber immer extrem flache Linien zeigen."
+    ],
+    "richtig": 2,
+    "erklaerung": "Je weiter der Induktivgeber vom Impulsrad entfernt ist, desto schwächer wird die induzierte Spannung. Prüfe den Sitz des Sensors, reinige die Auflagefläche von Rost und kontrolliere den Luftspalt nach Herstellervorgabe."
+   }
+  },
+  {
+   "id": "rdz-passiv-impulsrad",
+   "titel": "Induktiver Raddrehzahlsensor – Fehler am Impulsrad",
+   "messaufbau": "Kanal A an die Signalleitung und Masse an die zweite Sensorleitung anschließen. Das angehobene Rad mehrere volle Umdrehungen gleichmäßig von Hand drehen.",
+   "beschreibung": "Die Sinuswelle sieht fast überall gut aus, aber in festem Abstand fehlt eine Halbwelle oder fällt deutlich kleiner aus. Der zeitliche Abstand zwischen diesen Störungen entspricht genau einer vollen Radumdrehung. Das zeigt klar, dass der Sensor selbst funktioniert, aber das Impulsrad an einer Stelle beschädigt oder stark verschmutzt ist.",
+   "aufgabe": {
+    "frage": "Bei einer langsamen Probefahrt greift das ABS manchmal ohne Grund ein. Auf dem Oszilloskop siehst du einmal pro Radumdrehung diese Lücke in der Sinuswelle. Wo liegt der Fehler?",
+    "optionen": [
+     "Ein Zahn am Impulsrad ist beschädigt, abgebrochen oder stark mit Metallspänen verschmutzt.",
+     "Die Zuleitung zum ABS-Steuergerät ist komplett durchtrennt.",
+     "Das ist die normale Bezugsmarke, die jeder Raddrehzahlsensor haben muss.",
+     "Die Bremsflüssigkeit hat zu viel Wasser gezogen."
+    ],
+    "richtig": 0,
+    "erklaerung": "Eine Störung, die exakt einmal pro Radumdrehung wiederkehrt, deutet direkt auf das rotierende Impulsrad hin. Anders als beim Kurbelwellengeber gibt es beim Raddrehzahlsensor keine gewollte Zahnlücke."
+   }
+  },
+  {
+   "id": "rdz-aktiv-ok",
+   "titel": "Aktiver Raddrehzahlsensor – in Ordnung",
+   "messaufbau": "Zündung einschalten und mit einer geeigneten Strommesszange an einer Sensorleitung oder als Spannung über einen Messwiderstand messen. Das angehobene Rad langsam von Hand drehen.",
+   "beschreibung": "Auf dem Bildschirm erscheint ein sauberes, gleichmäßiges Rechtecksignal. Ein aktiver Sensor (Hall- oder magnetoresistiver Sensor) schaltet das Stromsignal zwischen etwa 7 mA und 14 mA hin und her. Die Höhe der Rechtecke bleibt bei jeder Geschwindigkeit gleich – drehst du schneller, rücken die Impulse nur enger zusammen (höhere Frequenz).",
+   "aufgabe": {
+    "frage": "Du misst an einem aktiven Raddrehzahlsensor beim Drehen des Rades dieses gleichmäßige Rechtecksignal. Welche Aussage dazu stimmt?",
+    "optionen": [
+     "Der Sensor ist defekt, weil ein Raddrehzahlsensor immer eine Sinuswelle zeigen muss.",
+     "Die Höhe des Rechtecksignals müsste bei schnellerem Drehen doppelt so groß werden.",
+     "Das Impulsrad sitzt verkehrt herum, weil keine negativen Spannungswerte sichtbar sind.",
+     "Das Signal ist in Ordnung: Ein aktiver Sensor liefert ein gleichmäßiges Rechtecksignal mit konstanter Höhe, bei dem nur die Frequenz mit der Drehzahl steigt."
+    ],
+    "richtig": 3,
+    "erklaerung": "Aktive Raddrehzahlsensoren werden vom Steuergerät mit Spannung versorgt und liefern bereits ab sehr kleinen Geschwindigkeiten ein klares Rechtecksignal mit konstanter Signalhöhe."
+   }
+  },
+  {
+   "id": "rdz-aktiv-unterbrechung",
+   "titel": "Aktiver Raddrehzahlsensor – kein Signal",
+   "messaufbau": "Zündung einschalten und mit Strommesszange oder über Messwiderstand an der Sensorleitung messen. Das angehobene Rad gleichmäßig von Hand drehen.",
+   "beschreibung": "Auf dem Bildschirm bleibt eine glatte, gerade Linie genau auf 0, obwohl sich das Rad dreht. Bei einem intakten aktiven Sensor müsste selbst im Stillstand zumindest der Grundstrom von etwa 7 mA fließen. Da überhaupt kein Strom und kein Signal ankommen, fehlt die Stromversorgung oder der Stromkreis ist unterbrochen.",
+   "aufgabe": {
+    "frage": "Die ABS-Warnleuchte ist an. Beim Drehen des Hinterrads zeigt der aktive Raddrehzahlsensor diese flache Linie bei 0. Was prüfst du als Nächstes?",
+    "optionen": [
+     "Du reinigst das Impulsrad, weil ein verschmutzter Zahn immer genau 0 mA erzeugt.",
+     "Du prüfst Spannungsversorgung, Steckverbindungen und Leitungen auf Unterbrechung sowie anschließend den Sensor selbst.",
+     "Du füllst Bremsflüssigkeit nach, weil zu wenig Flüssigkeit das Signal abschaltet.",
+     "Du entlüftest die Bremsanlage, damit der Sensor wieder Impulse erzeugt."
+    ],
+    "richtig": 1,
+    "erklaerung": "Bleibt das Signal dauerhaft bei 0, fließt überhaupt kein Sensorstrom. Häufig sind ein gebrochenes Sensorkabel am Federbein, ein korrodierter Stecker, eine fehlende Versorgung vom Steuergerät oder ein intern unterbrochener Sensor die Ursache."
+   }
+  },
+  {
+   "id": "kw-geber-ok",
+   "titel": "Induktiver Kurbelwellengeber – in Ordnung",
+   "messaufbau": "Kanal A an die Signalleitung und Masse an die Sensormasse anschließen. Den Motor im Leerlauf laufen lassen oder mit dem Anlasser durchdrehen.",
+   "beschreibung": "Das Signal zeigt eine gleichmäßige Sinuswelle, die einmal pro Kurbelwellenumdrehung von einer breiteren Lücke mit etwas größerer Schwingung unterbrochen wird. Das ist kein Fehler, sondern vollkommen normal! An dieser Stelle fehlen am Impulsrad bewusst Zähne (Bezugsmarke), damit das Motorsteuergerät genau weiß, wann der erste Zylinder in Richtung OT steht.",
+   "aufgabe": {
+    "frage": "Ein Azubi misst am induktiven Kurbelwellensensor und erschrickt über diese regelmäßig wiederkehrende Zahnlücke im Signal. Was erklärst du ihm?",
+    "optionen": [
+     "Sofort den Motor abstellen, weil zwei Zähne vom Schwungrad abgebrochen sind.",
+     "Der Kurbelwellensensor hat einen Wackelkontakt im Stecker.",
+     "Das Signal ist völlig in Ordnung: Die Lücke ist die gewollte Bezugsmarke auf dem Impulsrad zur Erkennung der Kurbelwellenstellung.",
+     "Der Zahnriemen ist um zwei Zähne übergesprungen."
+    ],
+    "richtig": 2,
+    "erklaerung": "Jedes Kurbelwellen-Impulsrad hat eine definierte Bezugsmarke (z. B. fehlende Zähne). Nur so kann das Motorsteuergerät neben der Drehzahl auch die genaue Winkelstellung für Einspritzung und Zündung bestimmen."
+   }
+  },
+  {
+   "id": "lambda-ok",
+   "titel": "Lambdasonde (Sprungsonde) – in Ordnung",
+   "messaufbau": "Kanal A an die Signalleitung der Regelsonde vor dem Katalysator, Masse an Motormasse oder Sensormasse anschließen. Motor betriebswarm im Leerlauf laufen lassen.",
+   "beschreibung": "Die Spannung pendelt sauber und zügig zwischen etwa 0,1 V (mager) und etwa 0,9 V (fett) hin und her – ungefähr ein- bis zweimal pro Sekunde. Die ansteigenden und abfallenden Flanken sind steil und klar erkennbar. Das zeigt, dass die Sonde arbeitet und das Motorsteuergerät das Gemisch fein um Lambda 1 herum regelt.",
+   "aufgabe": {
+    "frage": "Du misst bei betriebswarmem Motor im Leerlauf an der Sprungsonde vor dem Katalysator dieses Signal. Wie beurteilst du die Lambdaregelung?",
+    "optionen": [
+     "Das Signal ist in Ordnung: Das schnelle, regelmäßige Pendeln zwischen ca. 0,1 V und 0,9 V zeigt eine aktive, gesunde Lambdaregelung.",
+     "Die Sonde ist defekt, weil die Spannung nicht still bei genau 0,5 V stehen bleibt.",
+     "Der Motor läuft dauerhaft viel zu fett und droht abzusaufen.",
+     "Die Sondenheizung hat einen Kurzschluss gegen die Starterbatterie."
+    ],
+    "richtig": 0,
+    "erklaerung": "Eine funktionierende Sprungsonde schaltet im geschlossenen Regelkreis ständig zwischen mager (ca. 0,1 V) und fett (ca. 0,9 V) um. Nur so kann der Drei-Wege-Katalysator alle Schadstoffe optimal umwandeln."
+   }
+  },
+  {
+   "id": "lambda-traege",
+   "titel": "Lambdasonde (Sprungsonde) – gealtert und träge",
+   "messaufbau": "Kanal A an die Signalleitung der Regelsonde vor dem Katalysator, Masse an Motormasse anschließen. Motor betriebswarm im Leerlauf laufen lassen.",
+   "beschreibung": "Die Spannung wechselt zwar noch zwischen niedrig und hoch, aber viel zu langsam – deutlich seltener als einmal pro Sekunde. Außerdem steigen und fallen die Flanken sehr flach an, und die vollen Werte von 0,1 V und 0,9 V werden kaum noch sauber erreicht. Eine solche träge Sonde ist meist stark gealtert oder durch Ablagerungen vergiftet.",
+   "aufgabe": {
+    "frage": "Die Motorkontrollleuchte ist an und die Abgaswerte bei der AU stimmen nicht. Auf dem Oszilloskop pendelt die Regelsonde nur noch sehr träge mit flachen Flanken. Was ist die wahrscheinlichste Ursache?",
+    "optionen": [
+     "Der Luftdruck in den Vorderrädern ist zu niedrig.",
+     "Die Signalleitung der Lambdasonde ist komplett unterbrochen.",
+     "Die Starterbatterie liefert eine zu hohe Ladespannung.",
+     "Die Lambdasonde ist gealtert oder verunreinigt und reagiert zu träge auf Gemischänderungen."
+    ],
+    "richtig": 3,
+    "erklaerung": "Mit zunehmendem Alter oder durch Öl- und Kraftstoffrückstände wird die Keramik der Sonde langsamer. Das Steuergerät regelt dann zu spät nach, was Verbrauch und Abgaswerte verschlechtert."
+   }
+  },
+  {
+   "id": "lambda-mager",
+   "titel": "Lambdasonde – dauerhaft mager (ca. 0,1 V)",
+   "messaufbau": "Kanal A an die Signalleitung der Regelsonde vor dem Katalysator, Masse an Motormasse anschließen. Motor betriebswarm im Leerlauf laufen lassen.",
+   "beschreibung": "Die Sondenspannung bleibt dauerhaft flach im unteren Bereich bei etwa 0,1 V hängen und pendelt nicht mehr nach oben. Ein Wert um 0,1 V meldet dem Steuergerät viel Restsauerstoff im Abgas, also ein zu mageres Gemisch. Typische Ursachen sind Falschluft im Ansaugtrakt, eine Undichtigkeit am Auspuff vor der Sonde oder zu wenig Kraftstoff.",
+   "aufgabe": {
+    "frage": "Bei betriebswarmem Motor im Leerlauf bleibt das Signal der Sprungsonde dauerhaft bei etwa 0,1 V stehen. Welche Ursache passt am ehesten zu diesem Bild?",
+    "optionen": [
+     "Ein Einspritzventil schließt nicht mehr und tropft dauerhaft Kraftstoff in den Zylinder.",
+     "Der Kraftstoffdruck ist deutlich zu hoch.",
+     "Der Motor läuft zu mager, zum Beispiel wegen Falschluft im Ansaugtrakt, einer undichten Abgasanlage vor der Sonde oder Kraftstoffmangel.",
+     "Die Lambdaregelung arbeitet perfekt und besonders sparsam."
+    ],
+    "richtig": 2,
+    "erklaerung": "Etwa 0,1 V bedeutet viel Restsauerstoff (mageres Gemisch). Prüfe zuerst Ansaugtrakt und Abgaskrümmer auf Falschluft sowie Kraftstoffdruck und Einspritzung nach Herstellervorgabe, bevor du die Sonde tauschst."
+   }
+  },
+  {
+   "id": "lambda-fett",
+   "titel": "Lambdasonde – dauerhaft fett (ca. 0,8 bis 0,9 V)",
+   "messaufbau": "Kanal A an die Signalleitung der Regelsonde vor dem Katalysator, Masse an Motormasse anschließen. Motor betriebswarm im Leerlauf laufen lassen.",
+   "beschreibung": "Die Sondenspannung klebt dauerhaft oben bei etwa 0,8 V bis 0,9 V und fällt nicht mehr in den mageren Bereich ab. Eine hohe Spannung zeigt kaum Restsauerstoff im Abgas an – der Motor läuft deutlich zu fett. Mögliche Ursachen sind ein undichtes Einspritzventil, ein zu hoher Kraftstoffdruck oder ein fehlerhafter Temperatursensor, der dem Steuergerät einen eiskalten Motor vorgaukelt.",
+   "aufgabe": {
+    "frage": "Der Kunde klagt über hohen Kraftstoffverbrauch und unrunden Leerlauf. Die Sprungsonde zeigt dauerhaft 0,8 V bis 0,9 V. Was zeigt dieser Messwert an?",
+    "optionen": [
+     "Der Motor zieht starke Falschluft hinter dem Luftmassenmesser.",
+     "Der Motor läuft dauerhaft zu fett, zum Beispiel durch ein undichtes Einspritzventil oder zu hohen Kraftstoffdruck.",
+     "Die Kraftstoffpumpe fördert überhaupt keinen Kraftstoff mehr.",
+     "Der Auspuff ist direkt vor der Lambdasonde durchgerostet."
+    ],
+    "richtig": 1,
+    "erklaerung": "Dauerhaft 0,8 V bis 0,9 V meldet ein dauerhaft fettes Gemisch (wenig Restsauerstoff). Prüfe unter anderem Kraftstoffdruck, Einspritzventile, Tankentlüftungsventil und Kühlmitteltemperatursensor nach Herstellervorgabe."
+   }
+  },
+  {
+   "id": "can-ok",
+   "titel": "High-Speed-CAN – in Ordnung",
+   "messaufbau": "Zweikanal-Messung bei eingeschalteter Zündung: Kanal A an CAN-High, Kanal B an CAN-Low, gemeinsame Masse an Fahrzeugmasse anschließen.",
+   "beschreibung": "Im Ruhezustand (rezessiv) liegen beide Leitungen sauber auf etwa 2,5 V. Sobald Daten gesendet werden (dominant), springt CAN-High auf etwa 3,5 V nach oben und CAN-Low gleichzeitig auf etwa 1,5 V nach unten. Beide Rechtecksignale laufen exakt spiegelbildlich zueinander und zeigen steile, saubere Kanten ohne Störungen.",
+   "aufgabe": {
+    "frage": "Du misst mit zwei Kanälen am High-Speed-CAN und siehst dieses spiegelbildliche Signal um 2,5 V (dominant 3,5 V und 1,5 V). Wie bewertest du das Oszillogramm?",
+    "optionen": [
+     "Der CAN-Bus arbeitet einwandfrei: Pegel und spiegelbildlicher Verlauf entsprechen einem intakten High-Speed-CAN.",
+     "Es liegt ein Kurzschluss zwischen CAN-High und CAN-Low vor.",
+     "CAN-Low ist gegen Batterie-Plus kurzgeschlossen.",
+     "Mindestens ein Abschlusswiderstand fehlt komplett, weil beide Leitungen bei 2,5 V ruhen."
+    ],
+    "richtig": 0,
+    "erklaerung": "Ein intakter High-Speed-CAN überträgt ein spiegelbildliches Differenzsignal um die Ruhelage von ca. 2,5 V. Die Spannungshübe auf ca. 3,5 V (High) und ca. 1,5 V (Low) sind genau richtig."
+   }
+  },
+  {
+   "id": "can-h-masse",
+   "titel": "High-Speed-CAN – Kurzschluss CAN-High gegen Masse",
+   "messaufbau": "Zweikanal-Messung bei eingeschalteter Zündung: Kanal A an CAN-High, Kanal B an CAN-Low, Masse an Fahrzeugmasse anschließen.",
+   "beschreibung": "Die Linie von CAN-High (Kanal A) liegt wie festgenagelt flach auf 0 V statt bei 2,5 V bis 3,5 V. Dadurch ist kein gültiges Differenzsignal mehr möglich und die Kommunikation auf dem gesamten Bus bricht zusammen. Ursache ist ein Kurzschluss der CAN-High-Leitung gegen Fahrzeugmasse oder ein defekter Bustreiber in einem Steuergerät.",
+   "aufgabe": {
+    "frage": "Mehrere Steuergeräte sind nicht erreichbar. Auf dem Oszilloskop liegt CAN-High dauerhaft flach auf 0 V. Welche Störung hast du gefunden?",
+    "optionen": [
+     "Der Bus befindet sich in der ganz normalen Busruhe bei laufendem Motor.",
+     "CAN-Low hat einen Kurzschluss gegen 12 V Batteriespannung.",
+     "Beide 120 Ω Abschlusswiderstände sind in Reihe geschaltet.",
+     "CAN-High hat einen Kurzschluss gegen Fahrzeugmasse (Klemme 31)."
+    ],
+    "richtig": 3,
+    "erklaerung": "Eine dauerhafte Spannung von 0 V auf CAN-High bei eingeschalteter Zündung deutet eindeutig auf einen Masseschluss hin. Prüfe den Kabelbaum auf durchgescheuerte Stellen und trenne zur Eingrenzung die Steuergeräte nacheinander nach Herstellervorgabe."
+   }
+  },
+  {
+   "id": "can-h-l-kurzschluss",
+   "titel": "High-Speed-CAN – Kurzschluss CAN-High gegen CAN-Low",
+   "messaufbau": "Zweikanal-Messung bei eingeschalteter Zündung: Kanal A an CAN-High, Kanal B an CAN-Low, Masse an Fahrzeugmasse anschließen.",
+   "beschreibung": "Beide Kanäle zeigen trotz eingeschalteter Zündung nur eine gemeinsame flache Linie bei etwa 2,5 V – es sind keine Bits und keine spiegelbildlichen Sprünge mehr sichtbar. Weil CAN-High und CAN-Low direkt miteinander verbunden sind, heben sich ihre Signale gegenseitig auf und die Spannungsdifferenz bleibt dauerhaft 0 V.",
+   "aufgabe": {
+    "frage": "Im Fehlerspeicher melden mehrere Steuergeräte Kommunikationsausfall. Auf dem Bildschirm liegen CAN-High und CAN-Low beide flach bei etwa 2,5 V ohne Datenbits. Was ist die wahrscheinlichste Ursache?",
+    "optionen": [
+     "Ein Kurzschluss von CAN-High direkt gegen Fahrzeugmasse.",
+     "Ein Kurzschluss zwischen CAN-High und CAN-Low (z. B. eingeklemmter Kabelbaum oder feuchter Stecker).",
+     "Eine zu hohe Batteriespannung von über 15 V.",
+     "Ein völlig intakter Bus im normalen Sendebetrieb."
+    ],
+    "richtig": 1,
+    "erklaerung": "Liegen beide Leitungen dauerhaft auf exakt demselben Pegel von etwa 2,5 V ohne Bits, sind CAN-High und CAN-Low miteinander kurzgeschlossen. Eine Widerstandsmessung am spannungsfreien Bus würde dann nahe 0 Ω statt ca. 60 Ω zeigen."
+   }
+  },
+  {
+   "id": "can-l-plus",
+   "titel": "High-Speed-CAN – Kurzschluss CAN-Low gegen Plus",
+   "messaufbau": "Zweikanal-Messung bei eingeschalteter Zündung: Kanal A an CAN-High, Kanal B an CAN-Low, Masse an Fahrzeugmasse anschließen.",
+   "beschreibung": "Die Linie von CAN-Low (Kanal B) liegt weit oben dauerhaft auf voller Batteriespannung von etwa 12 V statt bei 1,5 V bis 2,5 V. Auf dem Bus können keine gültigen Botschaften mehr übertragen werden. Ursache ist ein Kurzschluss der CAN-Low-Leitung gegen eine spannungsführende Plusleitung (Klemme 30 oder Klemme 15), etwa durch einen gequetschten Kabelstrang oder Feuchtigkeit im Stecker.",
+   "aufgabe": {
+    "frage": "Auf dem Oszilloskop siehst du, dass CAN-Low dauerhaft auf etwa 12 V liegt. Welcher Fehler liegt hier vor?",
+    "optionen": [
+     "Der Abschlusswiderstand im Gateway ist durchgebrannt.",
+     "Die Starterbatterie ist tiefentladen.",
+     "CAN-Low hat einen Kurzschluss gegen Plus (Batteriespannung).",
+     "CAN-High ist gegen Fahrzeugmasse kurzgeschlossen."
+    ],
+    "richtig": 2,
+    "erklaerung": "Auf einem High-Speed-CAN liegen normale Pegel zwischen etwa 1,5 V und 3,5 V. Zeigt CAN-Low dauerhaft etwa 12 V, hat die Leitung direkten Kontakt zu einer Plusleitung."
+   }
+  },
+  {
+   "id": "generator-ok",
+   "titel": "Generator-Ladespannung – in Ordnung",
+   "messaufbau": "Kanal A direkt an Batterie-Plus (Klemme 30) und Masse an Batterie-Minus (Klemme 31) anschließen. Motor im leicht erhöhten Leerlauf mit eingeschalteten Verbrauchern (z. B. Abblendlicht) laufen lassen.",
+   "beschreibung": "Die Ladespannung liegt stabil bei etwa 14 V (genauen Sollwert nach Herstellervorgabe prüfen). Wenn du genau hinschaust, erkennst du oben eine sehr kleine, völlig gleichmäßige Welligkeit. Diese geringe Restwelligkeit ist völlig normal, weil der Gleichrichter den dreiphasigen Drehstrom des Generators in Gleichstrom umwandelt.",
+   "aufgabe": {
+    "frage": "Du prüfst das Ladestromsystem mit dem Oszilloskop und siehst eine Ladespannung von etwa 14 V mit kleiner, gleichmäßiger Restwelligkeit. Wie lautet deine Diagnose?",
+    "optionen": [
+     "Mindestens eine Diode im Gleichrichter ist durchgebrannt.",
+     "Der Generator lädt überhaupt nicht; das Auto läuft nur auf Batterie.",
+     "Der Keilrippenriemen ist gerissen.",
+     "Das Signal ist in Ordnung: Eine gleichmäßige, kleine Restwelligkeit bei ca. 14 V ist für einen intakten Generator normal."
+    ],
+    "richtig": 3,
+    "erklaerung": "Durch die Gleichrichtung der drei Phasen des Generators entsteht immer eine kleine, gleichmäßige Restwelligkeit. Solange die Spannung im Sollbereich nach Herstellervorgabe liegt und keine tiefen Aussetzer auftreten, ist der Gleichrichter in Ordnung."
+   }
+  },
+  {
+   "id": "generator-diode",
+   "titel": "Generator-Ladespannung – defekte Gleichrichterdiode",
+   "messaufbau": "Kanal A an Batterie-Plus (Klemme 30) und Masse an Batterie-Minus (Klemme 31) anschließen. Motor mit mittlerer Last (z. B. Abblendlicht und Heckscheibenheizung eingeschaltet) laufen lassen.",
+   "beschreibung": "Statt der kleinen, gleichmäßigen Restwelligkeit zeigt die Ladespannung regelmäßig wiederkehrende, tiefe Spannungseinbrüche nach unten. Die mittlere Ladespannung sinkt oft ab und die Batterie wird unter Last nicht mehr richtig voll. Das ist das typische Oszilloskopbild für eine defekte Diode im Gleichrichter des Generators, weil eine Halbwelle einer Phase fehlt.",
+   "aufgabe": {
+    "frage": "Ein Kunde klagt über eine schwach geladene Batterie und leicht flackerndes Licht. Das Oszilloskop zeigt regelmäßig tiefe Einbrüche in der Generator-Restwelligkeit. Was ist die wahrscheinlichste Ursache?",
+    "optionen": [
+     "Eine Diode im Gleichrichter des Generators ist defekt.",
+     "Die Batterie hat zu viel destilliertes Wasser.",
+     "Das Abblendlicht ist falsch eingestellt.",
+     "Der CAN-Bus befindet sich im dominanten Zustand."
+    ],
+    "richtig": 0,
+    "erklaerung": "Fällt eine Gleichrichterdiode aus, fehlt in jedem Zyklus ein Teil des gleichgerichteten Drehstroms. Das siehst du im Oszilloskop sofort an den periodisch tiefen Einbrüchen – der Generator bzw. Gleichrichter muss instand gesetzt oder erneuert werden."
+   }
+  }
+ ]
+}

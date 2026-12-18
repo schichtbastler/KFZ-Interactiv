@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Der Starter ist der größte Stromverbraucher im Auto: beim Starten fließen je nach Motor weit über hundert Ampere."
         }
-      ]
+      ],
+      "einfach": "Du drehst den Schlüssel und hörst nur ein Klacken – oder gar nichts.\nManchmal dreht der **Starter** (Anlasser) auch viel zu langsam.\nJedes Geräusch zeigt dir eine andere Ursache.\nDer Starter ist der stärkste Verbraucher im Auto. Beim Starten fließen oft weit über hundert Ampere."
     },
     {
       "titel": "Der Startvorgang",
@@ -58,7 +59,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "So startet der **Starter** den Motor in drei Schritten:\n1. Schlüssel auf Start: Über Klemme 50 bekommt der Magnetschalter Strom. Einzugs- und Haltewicklung ziehen kräftig an.\n2. Der Hebel schiebt das kleine Ritzel in den Zahnkranz. Gleichzeitig schließt der Hauptkontakt von Klemme 30 zum Motor.\n3. Jetzt fließt der riesige Startstrom und der Motor dreht.\nSpringt der Motor an, trennt ein Freilauf wie beim Fahrrad. So überdreht der Starter nicht."
     },
     {
       "titel": "Fehlerbilder deuten",
@@ -88,7 +90,8 @@
           "typ": "merksatz",
           "text": "Erst immer die **Batterie** prüfen. Eine schwache Batterie erzeugt fast jedes Fehlerbild im Startsystem."
         }
-      ]
+      ],
+      "einfach": "Höre beim Starten genau hin, um den **Fehler** einzugrenzen:\nKein Geräusch: Meist fehlt Strom an Klemme 50 (Schloss, Schalter, Relais) oder die Batterie ist tot.\nNur ein Klacken: Magnetschalter geht, aber der Hauptstrom fehlt (schwache Batterie, schlechtes Kabel oder verbrannter Kontakt).\nDreht zu langsam: Batterie schwach, Spannungsfall in Leitungen oder Starter verschlissen.\nStarter heult, Motor dreht nicht: Ritzel spurt nicht ein oder Freilauf rutscht.\nPrüfe bei jedem Startfehler immer zuerst die Batterie!"
     },
     {
       "titel": "Messen am Startsystem",
@@ -112,7 +115,8 @@
           "typ": "sicherheit",
           "text": "Beim Starten dreht der Motor: nicht in Riemen, Lüfter oder bewegliche Teile greifen. Messleitungen so verlegen, dass sie nicht in drehende Teile geraten. Bei Automatik Wählhebel auf P, Handbremse an."
         }
-      ]
+      ],
+      "einfach": "So prüfst du die dicken **Hauptleitungen** am Starter:\n1. Verhindere nach Herstellervorgabe, dass der Motor anspringt.\n2. Miss beim Starten den Spannungsfall auf Plus (Batterie-Plus zu Klemme 30) und auf Masse (Gehäuse zu Batterie-Minus).\n3. Pro Seite sind meist höchstens etwa 0,5 V erlaubt (Herstellerwert prüfen). Sonst Klemmen und Massebänder reinigen.\n4. Miss auch die Batteriespannung beim Starten (nicht unter ca. 9,6 V).\nSicherheit: Halte Hände und Messkabel fern von Riemen und Lüftern. Handbremse anziehen, Automatik auf P!"
     },
     {
       "titel": "Das Wichtigste",
@@ -144,7 +148,8 @@
       "richtig": 0,
       "erklaerung": "Klemme 50 ist die Starteransteuerung vom Zündschloss bzw. Startrelais.",
       "seite": 1,
-      "id": "LF06-03-F1"
+      "id": "LF06-03-F1",
+      "tipp": "30 ist Dauerplus, 15 ist Zündung, 31 ist Masse. Welche Klemme bekommt nur beim Drehen auf „Start“ kurz Spannung?"
     },
     {
       "frage": "Was passiert, wenn der Magnetschalter anzieht?",
@@ -157,7 +162,8 @@
       "richtig": 0,
       "erklaerung": "Der Magnetschalter schiebt über den Einrückhebel das Ritzel in den Zahnkranz und schließt den Hauptkontakt zum Startermotor.",
       "seite": 1,
-      "id": "LF06-03-F2"
+      "id": "LF06-03-F2",
+      "tipp": "Der Magnetschalter macht zwei Dinge gleichzeitig: mechanisch ein Zahnrad vorschieben und elektrisch den dicken Starterstrom einschalten."
     },
     {
       "frage": "Beim Starten hört man nur ein Klacken, der Motor dreht nicht. Die Batterie ist voll. Was prüfst du?",
@@ -170,7 +176,8 @@
       "richtig": 0,
       "erklaerung": "Das Klacken zeigt: Klemme 50 und Magnetschalter arbeiten. Der Hauptstrom kommt nicht an – typische Stellen sind Kabelverbindungen, Masseband und verbrannte Hauptkontakte.",
       "seite": 2,
-      "id": "LF06-03-F3"
+      "id": "LF06-03-F3",
+      "tipp": "Das Klacken zeigt, dass der Magnetschalter schaltet. Es kommt aber nicht genug Kraft am Startermotor an – wo geht Spannung verloren?"
     },
     {
       "frage": "Wie misst du den Spannungsfall an der Masseseite des Starters?",
@@ -183,7 +190,8 @@
       "richtig": 0,
       "erklaerung": "Spannungsfall immer unter Last: während des Startvorgangs zwischen den beiden Enden der Masseverbindung messen.",
       "seite": 3,
-      "id": "LF06-03-F4"
+      "id": "LF06-03-F4",
+      "tipp": "Spannungsfall misst man immer unter Last zwischen Anfang und Ende der Leitung – also vom Startergehäuse bis Batterie-Minus beim Starten."
     },
     {
       "frage": "Wofür sorgt der Freilauf im Ritzel?",
@@ -196,7 +204,8 @@
       "richtig": 0,
       "erklaerung": "Springt der Motor an, dreht der Zahnkranz schneller. Der Freilauf trennt dann, damit der Startermotor nicht überdreht wird.",
       "seite": 1,
-      "id": "LF06-03-F5"
+      "id": "LF06-03-F5",
+      "tipp": "Denk an den Freilauf am Fahrrad: In welche Richtung überträgt er Kraft – und wann dreht er einfach leer mit?"
     }
   ]
 }

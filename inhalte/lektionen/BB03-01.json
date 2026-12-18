@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Vermeiden vor Verwerten vor Beseitigen."
         }
-      ]
+      ],
+      "einfach": "Werkstattstoffe schaden der **Umwelt** sehr stark. Schon ein Liter Altöl verdirbt rund eine Million Liter Trinkwasser.\nGesetze wie das Kreislaufwirtschaftsgesetz und das Wasserhaushaltsgesetz regeln den Umgang damit.\nWer dagegen verstößt, zahlt hohe Bußgelder.\nDie wichtigste Regel lautet: Erst Abfall vermeiden, dann verwerten, erst zuletzt beseitigen."
     },
     {
       "titel": "Abfälle richtig trennen",
@@ -59,7 +60,8 @@
           "typ": "merksatz",
           "text": "Gefährliche Abfälle gehen nur an zugelassene Entsorgungsfachbetriebe. Die Werkstatt muss die Entsorgung nachweisen können."
         }
-      ]
+      ],
+      "einfach": "In der Werkstatt musst du Abfälle streng **trennen**.\nSammle Altöl immer allein. Mische niemals Bremsflüssigkeit, Kraftstoff oder Kühlmittel hinein.\nÖlfilter, Öllappen und Bindemittel sind gefährlicher Abfall und haben eigene Behälter.\nAuch Bremsflüssigkeit, Kühlmittel, Batterien, Reifen und Altteile kommen getrennt weg.\nGefährliche Abfälle holen nur zugelassene Fachbetriebe mit Nachweis ab."
     },
     {
       "titel": "Boden und Wasser schützen",
@@ -89,7 +91,8 @@
           "typ": "sicherheit",
           "text": "Kraftstoffe und ihre Dämpfe sind hochentzündlich. Ausgelaufenen Kraftstoff sofort binden und für Lüftung sorgen."
         }
-      ]
+      ],
+      "einfach": "Schütze **Boden** und Grundwasser vor jeder Flüssigkeit.\nStelle beim Ablassen und unter undichten Autos immer eine Auffangwanne bereit.\nAusgelaufenes Öl streust du sofort mit Ölbindemittel ab. Spüle es niemals mit Wasser weg.\nWerkstattabläufe haben einen Leichtflüssigkeitsabscheider. Er fängt Öl und Benzin vor dem Kanal auf.\nIn den Gully gehört nur Regenwasser. Ausgelaufener Kraftstoff brennt leicht – sofort binden und gut lüften!"
     },
     {
       "titel": "Luft und Klima",
@@ -111,7 +114,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Auch **Luft** und Klima brauchen Schutz in der Werkstatt.\nKältemittel aus Klimaanlagen darf niemals in die Luft entweichen. Absaugen und Befüllen darfst du nur mit Sachkundenachweis und Servicegerät.\nDie Abgasuntersuchung sorgt dafür, dass Autos sauber bleiben.\nSpare im Alltag Energie: Repariere undichte Druckluftleitungen und schließe die Hallentore."
     },
     {
       "titel": "Das Wichtigste",
@@ -143,7 +147,8 @@
       "richtig": 0,
       "erklaerung": "Reines Altöl kann aufbereitet werden. Fremdstoffe machen das unmöglich.",
       "seite": 1,
-      "id": "BB03-01-F1"
+      "id": "BB03-01-F1",
+      "tipp": "Reines Altöl lässt sich wiederverwerten. Überlege, was passiert, wenn fremde Flüssigkeiten hineingeraten."
     },
     {
       "frage": "Wohin gehören ölverschmierte Putzlappen?",
@@ -156,7 +161,8 @@
       "richtig": 0,
       "erklaerung": "Ölverschmierte Lappen sind gefährlicher Abfall und werden getrennt gesammelt.",
       "seite": 1,
-      "id": "BB03-01-F2"
+      "id": "BB03-01-F2",
+      "tipp": "Öl ist umweltgefährdend und ölgetränkte Lappen können sogar brennen. In welchen Sammelbehälter gehören solche Betriebsmittel?"
     },
     {
       "frage": "Wozu dient der Leichtflüssigkeitsabscheider?",
@@ -169,7 +175,8 @@
       "richtig": 0,
       "erklaerung": "Er sitzt zwischen Werkstatt- bzw. Waschplatzablauf und Kanal.",
       "seite": 2,
-      "id": "BB03-01-F3"
+      "id": "BB03-01-F3",
+      "tipp": "Schau dir das Wort genau an: „Leichtflüssigkeiten“ schwimmen oben auf Wasser. Wovor schützt dieses Bauteil den Abwasserkanal?"
     },
     {
       "frage": "Wer darf das Kältemittel einer Fahrzeugklimaanlage absaugen?",
@@ -182,7 +189,8 @@
       "richtig": 0,
       "erklaerung": "Kältemittel darf nicht in die Atmosphäre gelangen. Dafür ist ein Sachkundenachweis vorgeschrieben.",
       "seite": 3,
-      "id": "BB03-01-F4"
+      "id": "BB03-01-F4",
+      "tipp": "Kältemittel schadet dem Klima und darf nicht entweichen. Dafür braucht man eine besondere Schulung und das richtige Gerät."
     }
   ]
 }

@@ -30,7 +30,8 @@
           "typ": "merksatz",
           "text": "Je genauer das Messgerät, desto sorgfältiger musst du messen: sauber, gerade, mit gleichem Messdruck."
         }
-      ]
+      ],
+      "einfach": "Für Bremsscheiben, Kolben oder Lager ist ein Messschieber mit 0,1 mm oft zu ungenau. Hier brauchst du **Hundertstel** (0,01 mm).\nDie Bügelmessschraube misst Außenmaße auf 0,01 mm genau.\nDie Messuhr misst kleinste Bewegungen wie Spiel oder Seitenschlag auf 0,01 mm.\nArbeite damit besonders sauber, gerade und ohne Gewalt."
     },
     {
       "titel": "Die Bügelmessschraube ablesen",
@@ -47,7 +48,7 @@
             "**Hülse oben:** volle Millimeter bis zur Trommelkante ablesen (hier 7 mm).",
             "**Hülse unten:** Ist danach noch ein halber Millimeterstrich sichtbar? Dann 0,5 mm dazu (hier 7,5 mm).",
             "**Trommel:** Welcher Strich steht auf der Bezugslinie? Jeder Strich = 0,01 mm (hier 0,23 mm).",
-            "**Zusammenzählen:** 7,5 mm + 0,23 mm = **7,73 mm**."
+            "**Zusammenzählen:** {{7,5 mm + 0,23 mm = 7,73 mm}}."
           ]
         },
         {
@@ -56,11 +57,12 @@
           "bloecke": [
             {
               "typ": "text",
-              "text": "Die Spindel hat eine Steigung von 0,5 mm: Eine Umdrehung der Trommel bewegt sie um einen halben Millimeter. Die Trommel ist in 50 Teile geteilt – 0,5 mm : 50 = 0,01 mm pro Strich."
+              "text": "Die Spindel hat eine Steigung von 0,5 mm: Eine Umdrehung der Trommel bewegt sie um einen halben Millimeter. Die Trommel ist in 50 Teile geteilt – {{0,5 mm / 50 = 0,01 mm}} pro Strich."
             }
           ]
         }
-      ]
+      ],
+      "einfach": "So liest du die **Bügelmessschraube** in vier Schritten ab:\n1. Lies oben auf der Hülse die ganzen Millimeter ab (Beispiel: 7 mm).\n2. Ist unten dahinter noch ein halber Strich zu sehen? Dann zähle 0,5 mm dazu (7,5 mm).\n3. Lies auf der Trommel die Hundertstel an der Linie ab (jeder Strich ist 0,01 mm, hier 0,23 mm).\n4. Zähle alles zusammen: {{7,5 mm + 0,23 mm = 7,73 mm}}.\nEine Trommelumdrehung bewegt die Spindel um 0,5 mm. Durch 50 Striche ergibt das {{0,5 mm / 50 = 0,01 mm}}."
     },
     {
       "titel": "Richtig messen",
@@ -90,7 +92,8 @@
           "typ": "sicherheit",
           "text": "Die Bügelmessschraube nie als Klemme oder Hammer benutzen und nicht fallen lassen – schon ein verbogener Bügel macht alle Messungen falsch."
         }
-      ]
+      ],
+      "einfach": "So misst du mit der Bügelmessschraube genau:\nReinige zuerst die Messflächen und prüfe im geschlossenen Zustand die 0.\nDrehe am Ende nur an der **Ratsche**, bis sie 2 bis 3 Mal klickt. So drückt jeder genau gleich fest.\nSetze das Werkzeug gerade an. Miss Bremsscheiben an mehreren Stellen und nimm den kleinsten Wert.\nSicherheit: Lass die Messschraube nie fallen und benutze sie nie als Klemme oder Hammer."
     },
     {
       "titel": "Seitenschlag mit der Messuhr",
@@ -124,7 +127,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "So misst du den **Seitenschlag** einer Bremsscheibe mit der Messuhr:\n1. Scheibe reinigen und mit Radschrauben fest an die Nabe drücken. Vorher Radlagerspiel ausschließen!\n2. Messuhr per Magnetstativ befestigen und Taster senkrecht nahe dem Rand aufsetzen.\n3. Taster etwa eine Umdrehung eindrücken (Vorspannung) und Skala auf 0 stellen.\n4. Scheibe einmal ganz drehen und größten sowie kleinsten Wert merken.\nRechne größter minus kleinster Wert und vergleiche mit dem Herstellerwert."
     },
     {
       "titel": "Das Wichtigste",
@@ -154,9 +158,10 @@
         "38,12 mm"
       ],
       "richtig": 0,
-      "erklaerung": "12 mm (kein halber Strich) + 0,38 mm = 12,38 mm.",
+      "erklaerung": "{{12 mm + 0,38 mm = 12,38 mm}} (kein halber Strich).",
       "seite": 1,
-      "id": "LF02-04-F1"
+      "id": "LF02-04-F1",
+      "tipp": "Jeder Strich auf der Trommel entspricht 0,01 mm. Zähle die ganzen Millimeter von der Hülse und den Trommelwert einfach zusammen."
     },
     {
       "frage": "Wozu dient die Ratsche an der Bügelmessschraube?",
@@ -169,7 +174,8 @@
       "richtig": 0,
       "erklaerung": "Die Ratsche rutscht bei einem bestimmten Drehmoment durch. So drückt jeder gleich fest.",
       "seite": 2,
-      "id": "LF02-04-F2"
+      "id": "LF02-04-F2",
+      "tipp": "Wenn du die Schraube von Hand zu fest zudrehst, verbiegst du leicht den Bügel und misst falsch. Was verhindert die Ratsche?"
     },
     {
       "frage": "Die Messuhr zeigt bei einer Umdrehung der Bremsscheibe Werte zwischen −0,02 mm und +0,04 mm. Wie groß ist der Seitenschlag?",
@@ -180,9 +186,10 @@
         "0,08 mm"
       ],
       "richtig": 0,
-      "erklaerung": "Größter minus kleinster Wert: 0,04 mm − (−0,02 mm) = 0,06 mm.",
+      "erklaerung": "Größter minus kleinster Wert: {{0,04 mm − (−0,02 mm) = 0,06 mm}}.",
       "seite": 3,
-      "id": "LF02-04-F3"
+      "id": "LF02-04-F3",
+      "tipp": "Der Seitenschlag ist der gesamte Weg vom kleinsten bis zum größten Ausschlag. Achte auf das Minuszeichen bei der Differenz!"
     },
     {
       "frage": "Was musst du vor der Seitenschlagmessung ausschließen?",
@@ -195,7 +202,8 @@
       "richtig": 0,
       "erklaerung": "Lagerspiel würde als Seitenschlag mitgemessen.",
       "seite": 3,
-      "id": "LF02-04-F4"
+      "id": "LF02-04-F4",
+      "tipp": "Die Bremsscheibe sitzt direkt auf der Radnabe. Wenn diese ganze Einheit wackelt, bewegt sich der Zeiger der Messuhr ebenfalls mit."
     }
   ]
 }

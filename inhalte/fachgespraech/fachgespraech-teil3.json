@@ -1,0 +1,1495 @@
+{
+ "szenarien": [
+  {
+   "id": "FG-13",
+   "titel": "Kupplung rutscht – Diagnose und Erneuerung",
+   "lernfeld": "LF07",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Wenn ich auf der Landstraße im 4. Gang überhole, heult der Motor plötzlich auf, aber das Auto wird kaum schneller. Manchmal riecht es auch verschmort.“ Kombi, Diesel, 6-Gang-Schaltgetriebe, 165 000 km.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Wie prüfst du bei einer Probefahrt schnell und eindeutig, ob die Kupplung wirklich rutscht?",
+     "stichworte": [
+      {
+       "text": "Im hohen Gang bei niedriger Drehzahl fahren",
+       "woerter": [
+        "gang",
+        "niedrig",
+        "drehzahl"
+       ]
+      },
+      {
+       "text": "Kräftig Gas geben / Vollgas unter Last",
+       "woerter": [
+        "vollgas",
+        "gas",
+        "beschleun",
+        "last"
+       ]
+      },
+      {
+       "text": "Drehzahl steigt stark, Tempo aber kaum",
+       "woerter": [
+        "drehzahl",
+        "steig",
+        "schneller",
+        "rutsch"
+       ]
+      },
+      {
+       "text": "Auffälligen Brandgeruch und Pedalgefühl beachten",
+       "woerter": [
+        "geruch",
+        "brand",
+        "pedal",
+        "druckpunkt"
+       ]
+      }
+     ],
+     "musterantwort": "Auf einer sicheren Strecke fahre ich im hohen Gang bei niedriger Drehzahl und gebe kräftig Gas. Wenn die Motordrehzahl sofort nach oben schießt, das Fahrzeug aber kaum schneller wird, **rutscht die Kupplung** eindeutig durch. Gleichzeitig achte ich auf das Pedalgefühl und möglichen Brandgeruch.",
+     "nachfrage": "Was wäre dagegen die Ursache, wenn Gänge beim Einlegen laut kratzen?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Wie funktioniert eigentlich eine Einscheiben-Trockenkupplung beim Ein- und Auskuppeln?",
+     "stichworte": [
+      {
+       "text": "Eingekuppelt: Tellerfeder/Druckplatte pressen Scheibe an",
+       "woerter": [
+        "tellerfeder",
+        "druckplatte",
+        "press",
+        "schwungrad"
+       ]
+      },
+      {
+       "text": "Mitnehmerscheibe überträgt Kraft auf Getriebewelle",
+       "woerter": [
+        "mitnehmer",
+        "kupplungsscheib",
+        "getriebe",
+        "kraft"
+       ]
+      },
+      {
+       "text": "Auskuppeln: Ausrücklager drückt auf Tellerfeder",
+       "woerter": [
+        "ausrücklager",
+        "pedal",
+        "hebt",
+        "trenn"
+       ]
+      }
+     ],
+     "musterantwort": "Im eingekuppelten Zustand presst die **Tellerfeder** über die Druckplatte die **Mitnehmerscheibe** fest gegen das Schwungrad – so geht die Kraft ins Getriebe. Trete ich das Pedal, drückt das **Ausrücklager** auf die Tellerfeder, die Druckplatte hebt ab und der Kraftfluss ist unterbrochen.",
+     "nachfrage": "Woran hörst du ein verschlissenes Ausrücklager?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Beim Ausbau siehst du, dass die Kupplungsscheibe stark verölt ist. Warum reicht es nicht, einfach nur einen neuen Kupplungssatz einzubauen?",
+     "stichworte": [
+      {
+       "text": "Undichtigkeit suchen (z. B. Kurbelwellen-Simmerring)",
+       "woerter": [
+        "undicht",
+        "simmerring",
+        "wellendicht",
+        "getriebe"
+       ]
+      },
+      {
+       "text": "Sonst verölt auch die neue Kupplung sofort wieder",
+       "woerter": [
+        "veröl",
+        "rutsch"
+       ]
+      },
+      {
+       "text": "Scheibe, Druckplatte und Ausrücklager im Satz tauschen",
+       "woerter": [
+        "satz",
+        "komplett",
+        "ausrücklager",
+        "druckplatte"
+       ]
+      }
+     ],
+     "musterantwort": "Das Öl kommt ja irgendwoher – meist vom **Kurbelwellen-Wellendichtring** oder vom Getriebeeingang bzw. einem undichten Zentralausrücker. Behebe ich dieses Leck nicht sofort mit, ist die neue Kupplungsscheibe nach wenigen Wochen wieder verölt und der Kunde reklamiert zu Recht.",
+     "nachfrage": "Wofür brauchst du beim Einbau der neuen Kupplung einen Zentrierdorn?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Das Auto hat ein Zweimassenschwungrad (ZMS). Beim Prüfen misst du 8 Zähne Freiwinkel und siehst bläuliche Hitzespuren sowie Fettaustritt. Was sagt dir das?",
+     "stichworte": [
+      {
+       "text": "Messwert mit Herstellervorgabe vergleichen (über Grenze)",
+       "woerter": [
+        "hersteller",
+        "grenz",
+        "freiwinkel"
+       ]
+      },
+      {
+       "text": "Fettaustritt und Hitzespuren = ZMS defekt",
+       "woerter": [
+        "fett",
+        "hitze",
+        "blau",
+        "defekt",
+        "verschliss"
+       ]
+      },
+      {
+       "text": "ZMS nach Rücksprache mit Kunden mit erneuern",
+       "woerter": [
+        "erneuer",
+        "tausch",
+        "kunde",
+        "rücksprache"
+       ]
+      }
+     ],
+     "musterantwort": "Ich vergleiche den Freiwinkel mit der **Herstellervorgabe** – 8 Zähne zusammen mit Fettaustritt und blauen Hitzespuren zeigen eindeutig ein verschlissenes **Zweimassenschwungrad**. Das darf nicht wieder eingebaut werden; nach Rücksprache mit dem Kunden erneuere ich es direkt mit neuen Dehnschrauben.",
+     "nachfrage": "Welche Aufgabe hat das Zweimassenschwungrad im Antriebsstrang überhaupt?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Welche Sicherheitsregeln beachtest du beim Getriebeausbau und beim Reinigen der Kupplungsglocke?",
+     "stichworte": [
+      {
+       "text": "Getriebe nur mit geeignetem Getriebeheber abstützen",
+       "woerter": [
+        "getriebeheber",
+        "heber",
+        "schwer",
+        "abstütz"
+       ]
+      },
+      {
+       "text": "Kupplungsstaub nie mit Druckluft ausblasen",
+       "woerter": [
+        "staub",
+        "druckluft",
+        "nass",
+        "reiniger",
+        "absaug"
+       ]
+      },
+      {
+       "text": "Fahrzeug sicher auf Bühne, Motor abfangen",
+       "woerter": [
+        "bühne",
+        "motorbrücke",
+        "abfang"
+       ]
+      },
+      {
+       "text": "Dehnschrauben neu, Drehmoment nach Herstellervorgabe",
+       "woerter": [
+        "dehnschraub",
+        "drehmoment",
+        "hersteller"
+       ]
+      }
+     ],
+     "musterantwort": "Den Kupplungsstaub blase ich **niemals mit Druckluft** aus, sondern reinige feucht mit geeignetem Reiniger und Auffangwanne. Für das schwere Getriebe nutze ich immer einen **Getriebeheber** und fange den Motor sicher ab. Alle Einmalschrauben erneuere ich und ziehe sie über Kreuz nach Herstellervorgabe an.",
+     "nachfrage": "Was machst du nach dem Einbau bei einer hydraulischen Kupplung noch?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde erschrickt, weil das Zweimassenschwungrad zusätzlich Geld kostet. Wie erklärst du ihm ehrlich, warum sich der Mitwechsel jetzt lohnt?",
+     "stichworte": [
+      {
+       "text": "Schaden einfach erklären (Federn/Dämpfung verschlissen)",
+       "woerter": [
+        "dämpf",
+        "feder",
+        "verschliss",
+        "hitze",
+        "fett"
+       ]
+      },
+      {
+       "text": "Getriebe ist jetzt schon ausgebaut (spart doppelte Arbeit)",
+       "woerter": [
+        "getriebe",
+        "ausgebaut",
+        "doppelt",
+        "arbeitszeit",
+        "spar"
+       ]
+      },
+      {
+       "text": "Defektes ZMS schädigt neue Kupplung und Getriebe",
+       "woerter": [
+        "schäd",
+        "rupf",
+        "klapper"
+       ]
+      }
+     ],
+     "musterantwort": "Ich erkläre es ihm offen: „Das Zweimassenschwungrad dämpft die Motorschwingungen, aber es verliert bereits Fett und ist stark überhitzt. Weil das Getriebe jetzt ohnehin ausgebaut ist, sparen Sie sich den kompletten doppelten Arbeitslohn – sonst drohen bald Rupfen, Klappern und erneuter Schaden.“",
+     "nachfrage": "Was gehört nach dem Zusammenbau zum Abschluss des Auftrags?"
+    }
+   ],
+   "merksatz": "Kupplung im Satz prüfen, ZMS und Wellendichtringe kontrollieren, Staub nie ausblasen und Getriebeheber nutzen."
+  },
+  {
+   "id": "FG-14",
+   "titel": "Zahnriemenwechsel mit Wasserpumpe",
+   "lernfeld": "LF07",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Der Zahnriemen ist laut Serviceheft nach 10 Jahren fällig, obwohl ich erst 95 000 km gefahren bin. Muss die Wasserpumpe wirklich mit neu?“ Kompaktwagen, Benziner, 10 Jahre alt.",
+   "fragen": [
+    {
+     "art": "begruenden",
+     "frage": "Warum muss der Zahnriemen überhaupt gewechselt werden, obwohl das Auto die Kilometer-Grenze noch gar nicht erreicht hat?",
+     "stichworte": [
+      {
+       "text": "Intervall gilt nach Kilometern ODER Zeit (was zuerst kommt)",
+       "woerter": [
+        "zeit",
+        "jahr",
+        "kilometer",
+        "zuerst",
+        "hersteller"
+       ]
+      },
+      {
+       "text": "Gummi altert, wird spröde und rissig",
+       "woerter": [
+        "gummi",
+        "alter",
+        "spröd",
+        "riss"
+       ]
+      },
+      {
+       "text": "Bei Riss stoßen Kolben und Ventile zusammen (Motorschaden)",
+       "woerter": [
+        "motorschad",
+        "kolben",
+        "ventil",
+        "zusammen"
+       ]
+      }
+     ],
+     "musterantwort": "Das Wechselintervall nach **Herstellervorgabe** gilt nach Kilometern oder Jahren – je nachdem, was zuerst eintritt. Auch bei wenig Fahrt altert der Gummi, wird spröde und kann reißen. Dann bleiben die Ventile offen stehen, die Kolben schlagen dagegen und es droht ein kapitaler **Motorschaden**.",
+     "nachfrage": "Welche Bauteile treibt der Zahnriemen hier genau synchron an?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Nenne mir die wichtigsten Schritte beim Zahnriemenwechsel von der Demontage bis zum ersten Motorstart.",
+     "stichworte": [
+      {
+       "text": "Motor nur in Motordrehrichtung auf OT-Markierung drehen",
+       "woerter": [
+        "drehrichtung",
+        "ot",
+        "markier"
+       ]
+      },
+      {
+       "text": "Kurbel- und Nockenwelle mit Spezialwerkzeug abstecken",
+       "woerter": [
+        "absteck",
+        "arretier",
+        "spezialwerkzeug",
+        "fixier"
+       ]
+      },
+      {
+       "text": "Riemen, Spannrolle, Umlenkrollen und Wasserpumpe erneuern",
+       "woerter": [
+        "spannrolle",
+        "umlenk",
+        "wasserpumpe",
+        "erneuer"
+       ]
+      },
+      {
+       "text": "Riemen spannen, Werkzeuge raus, 2 Umdrehungen von Hand",
+       "woerter": [
+        "spann",
+        "hand",
+        "zwei",
+        "umdrehung"
+       ]
+      },
+      {
+       "text": "Steuerzeiten prüfen, Kühlsystem entlüften, dokumentieren",
+       "woerter": [
+        "steuerzeit",
+        "entlüft",
+        "aufkleb",
+        "dokument"
+       ]
+      }
+     ],
+     "musterantwort": "Ich drehe den Motor **nur in Drehrichtung** auf OT und stecke Kurbel- und Nockenwelle mit dem Spezialwerkzeug ab. Dann erneuere ich Riemen, Spann- und Umlenkrollen sowie die Wasserpumpe und spanne exakt nach Herstellervorgabe. Nach dem Entfernen der Werkzeuge drehe ich **zwei Umdrehungen von Hand** durch und prüfe die Markierungen erneut.",
+     "nachfrage": "Warum darfst du den Motor beim Einstellen nicht einfach rückwärts zurückdrehen?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Warum drehst du den Motor nach dem Auflegen genau zwei volle Kurbelwellenumdrehungen von Hand durch und nicht nur eine?",
+     "stichworte": [
+      {
+       "text": "Viertaktmotor: 1 Arbeitsspiel = 2 KW-Umdrehungen",
+       "woerter": [
+        "viertakt",
+        "arbeitsspiel",
+        "zwei"
+       ]
+      },
+      {
+       "text": "Nockenwelle dreht halb so schnell (Übersetzung 2 : 1)",
+       "woerter": [
+        "nockenwelle",
+        "halb",
+        "einmal",
+        "2 : 1",
+        "übersetz"
+       ]
+      },
+      {
+       "text": "Erst nach 2 KW-Umdrehungen stehen alle Markierungen wieder",
+       "woerter": [
+        "markier",
+        "ot",
+        "absteck"
+       ]
+      }
+     ],
+     "musterantwort": "Beim Viertaktmotor dreht die Nockenwelle genau halb so schnell wie die Kurbelwelle (Übersetzung 2 : 1). Erst nach **zwei Kurbelwellenumdrehungen** hat die Nockenwelle eine volle Umdrehung geschafft, alle Markierungen passen wieder und ich merke sicher, dass kein Ventil anstößt.",
+     "nachfrage": "Wie setzt sich die Spannung des neuen Riemens beim Durchdrehen von Hand?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Nach dem Auflegen drehst du den Motor von Hand durch: Nach einer knappen halben Umdrehung spürst du plötzlich einen harten, metallischen Widerstand. Wie reagierst du?",
+     "stichworte": [
+      {
+       "text": "Sofort stoppen – niemals mit Gewalt weiterdrehen",
+       "woerter": [
+        "stopp",
+        "aufhör",
+        "gewalt",
+        "nicht weiter"
+       ]
+      },
+      {
+       "text": "Niemals den Anlasser betätigen",
+       "woerter": [
+        "anlasser",
+        "start"
+       ]
+      },
+      {
+       "text": "Kolben berührt wahrscheinlich ein Ventil (Steuerzeit falsch)",
+       "woerter": [
+        "kolben",
+        "ventil",
+        "steuerzeit",
+        "versetzt"
+       ]
+      },
+      {
+       "text": "Zurück auf Markierung prüfen und Riemen neu auflegen",
+       "woerter": [
+        "markier",
+        "absteck"
+       ]
+      }
+     ],
+     "musterantwort": "Ich **stoppe sofort** und drücke auf keinen Fall mit Gewalt weiter oder starte gar den Motor! Ein harter Widerstand heißt, dass wahrscheinlich ein Kolben an ein geöffnetes Ventil stößt oder noch ein Absteckwerkzeug steckt. Ich kontrolliere sofort alle Werkzeuge und Steuerzeiten komplett neu.",
+     "nachfrage": "Was passiert mit einem Ventil, wenn du den Widerstand mit der Ratsche einfach überwindest?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf achtest du bei Arbeitssicherheit, Schrauben und Umweltschutz beim Zahnriemen- und Wasserpumpenwechsel?",
+     "stichworte": [
+      {
+       "text": "Batterie abklemmen (Motor darf nicht ungewollt starten)",
+       "woerter": [
+        "batterie",
+        "abklemm",
+        "minus"
+       ]
+      },
+      {
+       "text": "Kühlsystem nur kalt öffnen, Kühlmittel auffangen/entsorgen",
+       "woerter": [
+        "kalt",
+        "verbrüh",
+        "kühlmittel",
+        "auffang",
+        "sonderabfall"
+       ]
+      },
+      {
+       "text": "Dehnschrauben erneuern (z. B. Motorlager/Riemenscheibe)",
+       "woerter": [
+        "dehnschraub",
+        "drehmoment",
+        "hersteller"
+       ]
+      },
+      {
+       "text": "Riemen trocken/ölfrei halten, nicht knicken",
+       "woerter": [
+        "ölfrei",
+        "trocken",
+        "knick",
+        "sauber"
+       ]
+      }
+     ],
+     "musterantwort": "Ich klemme die Batterie ab und öffne das Kühlsystem nur im kalten Zustand. Das alte Kühlmittel fange ich komplett auf und entsorge es getrennt. Dehnschrauben – etwa am Motorlager oder der Kurbelwellenscheibe – erneuere ich nach Herstellervorgabe, und der neue Riemen darf weder geknickt noch mit Öl benetzt werden.",
+     "nachfrage": "Worauf achtest du beim Befüllen und Entlüften des Kühlsystems danach?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde fragt noch einmal nach: „Die Wasserpumpe war doch noch dicht – warum soll ich die gleich mitbezahlen?“ Wie antwortest du ihm?",
+     "stichworte": [
+      {
+       "text": "Wasserpumpe wird vom Zahnriemen angetrieben",
+       "woerter": [
+        "zahnriemen",
+        "angetrieb",
+        "läuft"
+       ]
+      },
+      {
+       "text": "Altes Lager kann durch neuen Riemen undicht/fest werden",
+       "woerter": [
+        "lager",
+        "undicht",
+        "fest",
+        "spann",
+        "verschleiß"
+       ]
+      },
+      {
+       "text": "Spart später den kompletten zweiten Ausbau und Motorschaden",
+       "woerter": [
+        "doppelt",
+        "kost",
+        "arbeit",
+        "motorschad"
+       ]
+      }
+     ],
+     "musterantwort": "Ich erkläre ihm ruhig: „Die Wasserpumpe läuft direkt über den Zahnriemen und hat das gleiche Alter. Wenn das alte Pumpenlager durch die frische Riemenspannung bald undicht wird oder frisst, muss der ganze Zahnriemen noch einmal runter – oder reißt sogar. Zusammen tauschen ist viel sicherer und günstiger.“",
+     "nachfrage": "Wie dokumentierst du den Wechsel im Fahrzeug für die nächste Werkstatt?"
+    }
+   ],
+   "merksatz": "Zahnriemen nach Herstellervorgabe samt Rollen und Pumpe tauschen, nur in Drehrichtung und 2× von Hand durchdrehen."
+  },
+  {
+   "id": "FG-15",
+   "titel": "Motorkontrollleuchte – Fehler Kühlmitteltemperatursensor",
+   "lernfeld": "LF08",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Die gelbe Motorlampe brennt, der Motor startet warm schlecht und der Kühlerlüfter läuft manchmal dauerhaft.“ Kompaktwagen, Benziner, 6 Jahre alt. Fehlerspeicher: „Kühlmitteltemperatursensor – Signal zu hoch“.",
+   "fragen": [
+    {
+     "art": "wissen",
+     "frage": "Wie funktioniert ein typischer NTC-Kühlmitteltemperatursensor im Motor?",
+     "stichworte": [
+      {
+       "text": "NTC = Heißleiter (negativer Temperaturkoeffizient)",
+       "woerter": [
+        "heißleiter",
+        "ntc",
+        "negativ"
+       ]
+      },
+      {
+       "text": "Wird Motor wärmer, sinkt der elektrische Widerstand",
+       "woerter": [
+        "wärmer",
+        "widerstand",
+        "sink",
+        "klein"
+       ]
+      },
+      {
+       "text": "Steuergerät misst Spannung über 5-V-Spannungsteiler",
+       "woerter": [
+        "5",
+        "spannung",
+        "teiler",
+        "referenz",
+        "steuergerät"
+       ]
+      }
+     ],
+     "musterantwort": "Der Kühlmitteltemperatursensor ist meist ein **NTC** (Heißleiter): Je wärmer das Kühlmittel wird, desto kleiner wird sein Widerstand. Das Steuergerät legt über einen Vorwiderstand meist **5 V Referenzspannung** an und erkennt an der fallenden Signalspannung die Motortemperatur.",
+     "nachfrage": "Welche Motorfunktionen steuert das Motorsteuergerät mithilfe dieser Temperatur?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Der Fehlerspeicher nennt direkt den Temperatursensor. Warum baust du ihn nicht einfach sofort aus, und wie prüfst du systematisch?",
+     "stichworte": [
+      {
+       "text": "Fehlerspeicher ist nur Hinweis (oft Stecker/Kabel)",
+       "woerter": [
+        "hinweis",
+        "kabel",
+        "stecker",
+        "nicht blind"
+       ]
+      },
+      {
+       "text": "Istwert im Tester prüfen (kalt ≈ Umgebungstemperatur)",
+       "woerter": [
+        "istwert",
+        "tester",
+        "plausib",
+        "umgebung"
+       ]
+      },
+      {
+       "text": "Am abgezogenen Stecker 5 V Versorgung und Masse messen",
+       "woerter": [
+        "5",
+        "versorg",
+        "masse",
+        "stecker"
+       ]
+      },
+      {
+       "text": "Sensorwiderstand gegen Herstellerkennlinie prüfen",
+       "woerter": [
+        "widerstand",
+        "kennlinie",
+        "hersteller"
+       ]
+      },
+      {
+       "text": "Leitungen zum Steuergerät auf Unterbrechung/Kurzschluss",
+       "woerter": [
+        "leitung",
+        "durchgang",
+        "unterbrech",
+        "kurzschluss"
+       ]
+      }
+     ],
+     "musterantwort": "Ein Fehlerspeichereintrag ist nur ein Hinweis – oft ist nur ein Kabel angefressen oder ein Stecker korrodiert. Ich schaue zuerst den **Istwert** im Tester an, ziehe dann den Stecker ab und messe die **5-V-Referenzspannung** und Sensormasse. Erst wenn Versorgung und Leitungen gut sind, prüfe ich den Sensorwiderstand gegen die Herstellerkennlinie.",
+     "nachfrage": "Woher weißt du bei einem warmen Motor, ob der Istwert im Tester plausibel ist?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Im Tester steht konstant −40 °C, obwohl der Motor lauwarm ist. Am abgezogenen Stecker misst du 5,0 V gegen Sensormasse, aber am Sensor selbst zeigt dein Ohmmeter „OL“ (unendlich). Was ist defekt?",
+     "stichworte": [
+      {
+       "text": "5,0 V am Stecker = Versorgung und Leitungen in Ordnung",
+       "woerter": [
+        "5",
+        "versorg",
+        "leitung",
+        "in ordnung"
+       ]
+      },
+      {
+       "text": "OL am Sensor = interne Unterbrechung im NTC-Sensor",
+       "woerter": [
+        "ol",
+        "unendlich",
+        "unterbrech",
+        "sensor",
+        "defekt"
+       ]
+      },
+      {
+       "text": "Volle 5 V bedeuten für das Steuergerät „eiskalt“ (−40 °C)",
+       "woerter": [
+        "eiskalt",
+        "-40",
+        "−40",
+        "signal zu hoch"
+       ]
+      },
+      {
+       "text": "Sensor nach Herstellervorgabe ersetzen und prüfen",
+       "woerter": [
+        "ersetz",
+        "tausch",
+        "erneuer",
+        "fehlerspeicher"
+       ]
+      }
+     ],
+     "musterantwort": "Weil am Kabelbaumstecker saubere **5,0 V** anliegen, sind Steuergerät, Versorgung und Leitungen in Ordnung. **OL** direkt am Sensor beweist eine interne Unterbrechung im NTC-Sensor – deshalb lagen die vollen 5 V an („Signal zu hoch“ = −40 °C). Jetzt tausche ich den Sensor sicher begründet aus.",
+     "nachfrage": "Was würde der Tester dagegen anzeigen, wenn die Signalleitung einen Kurzschluss gegen Masse hätte?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum lief der Kühlerlüfter manchmal dauerhaft und warum sprang der warme Motor schlecht an?",
+     "stichworte": [
+      {
+       "text": "Steuergerät nutzt Notlauf / Schutzfunktion für den Lüfter",
+       "woerter": [
+        "notlauf",
+        "schutz",
+        "lüfter",
+        "überhitz"
+       ]
+      },
+      {
+       "text": "Bei falschem Kalt-Wert spritzt es viel zu fett ein",
+       "woerter": [
+        "fett",
+        "einspritz",
+        "kalt",
+        "viel kraftstoff"
+       ]
+      },
+      {
+       "text": "Warmer Motor säuft beim Starten fast ab",
+       "woerter": [
+        "warm",
+        "absauf",
+        "schlecht",
+        "start"
+       ]
+      }
+     ],
+     "musterantwort": "Wenn das Steuergerät einen unplausiblen Wert von −40 °C sieht, geht es in den **Notlauf** und schaltet zur Sicherheit den Kühlerlüfter voll an, damit der Motor nicht überhitzt. Gleichzeitig spritzt es für einen „eiskalten“ Motor viel zu viel Kraftstoff ein, sodass der warme Motor kaum anspringt.",
+     "nachfrage": "Was machst du nach dem Einbau des neuen Sensors mit dem Fehlerspeicher?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf achtest du beim Messen an Sensorleitungen und beim Ausbau des Temperatursensors am Kühlsystem?",
+     "stichworte": [
+      {
+       "text": "Kühlsystem nur im kalten Zustand öffnen (Verbrühung!)",
+       "woerter": [
+        "kalt",
+        "verbrüh",
+        "druck",
+        "heiß"
+       ]
+      },
+      {
+       "text": "Keine Prüflampe an Steuergeräteleitungen nutzen",
+       "woerter": [
+        "prüflampe",
+        "multimeter",
+        "hochohmig",
+        "steuergerät"
+       ]
+      },
+      {
+       "text": "Austretendes Kühlmittel auffangen, getrennt entsorgen",
+       "woerter": [
+        "auffang",
+        "kühlmittel",
+        "entsorg",
+        "umwelt"
+       ]
+      },
+      {
+       "text": "Dichtring neu, richtiges Kühlmittel auffüllen, entlüften",
+       "woerter": [
+        "dichtring",
+        "entlüft",
+        "hersteller",
+        "dicht"
+       ]
+      }
+     ],
+     "musterantwort": "An Sensorleitungen messe ich nur mit einem hochohmigen Multimeter, niemals mit einer Prüflampe, um das Steuergerät nicht zu zerstören. Den Sensor baue ich nur bei **kaltem, drucklosem Kühlsystem** aus (Verbrühungsgefahr!), fange Kühlmittel auf, nutze einen neuen Dichtring und entlüfte nach Herstellervorgabe.",
+     "nachfrage": "Warum ist eine normale Glühlampen-Prüflampe an einer 5-V-Steuergeräteleitung so gefährlich?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde fragt, ob durch die Fahrt zur Werkstatt etwas am Motor kaputtgegangen ist. Was sagst du ihm?",
+     "stichworte": [
+      {
+       "text": "Defekten Sensor und Notlauf einfach erklären",
+       "woerter": [
+        "sensor",
+        "temperatur",
+        "notlauf",
+        "eiskalt"
+       ]
+      },
+      {
+       "text": "Notlauf und Lüfter haben den Motor vor Schäden geschützt",
+       "woerter": [
+        "schutz",
+        "lüfter",
+        "geschützt"
+       ]
+      },
+      {
+       "text": "Probelauf, Istwert und Fehlerspeicher wieder in Ordnung",
+       "woerter": [
+        "geprüft",
+        "probefahrt",
+        "in ordnung",
+        "gelöscht"
+       ]
+      }
+     ],
+     "musterantwort": "Ich beruhige ihn: „Der Temperatursensor war innerlich unterbrochen und hat dem Motor dauerhaft minus 40 Grad gemeldet. Das Steuergerät hat deshalb zur Sicherheit den Lüfter eingeschaltet. Mit dem neuen Sensor stimmen die Werte wieder, der Fehlerspeicher ist leer und die Probefahrt war einwandfrei.“",
+     "nachfrage": "Welche Kontrolle machst du nach der Probefahrt am Ausgleichsbehälter?"
+    }
+   ],
+   "merksatz": "Erst Istwert, 5-V-Versorgung, Masse und Kabel prüfen – niemals blind nach dem Fehlerspeicher Sensoren tauschen."
+  },
+  {
+   "id": "FG-16",
+   "titel": "Ruckeln und Zündaussetzer an Zylinder 3",
+   "lernfeld": "LF08/LF13",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Der Motor ruckelt stark im Leerlauf und hat keine Leistung mehr. Auf den letzten Kilometern hat die gelbe Motorlampe sogar geblinkt.“ Kompaktwagen, 4-Zylinder-Benziner mit Einzelzündspulen. Fehlerspeicher: „Verbrennungsaussetzer Zylinder 3 erkannt“.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Wie grenzt du Verbrennungsaussetzer an Zylinder 3 systematisch ein, ohne blind Teile zu tauschen?",
+     "stichworte": [
+      {
+       "text": "Fehlerspeicher und Umgebungsbedingungen auslesen",
+       "woerter": [
+        "fehlerspeicher",
+        "freeze",
+        "umgebung",
+        "ausles"
+       ]
+      },
+      {
+       "text": "Zündkerze und Einzelzündspule prüfen (Sicht/Quertausch)",
+       "woerter": [
+        "kerze",
+        "spule",
+        "quertausch",
+        "tausch"
+       ]
+      },
+      {
+       "text": "Ansteuerung, Versorgung und Einspritzventil Zyl. 3 prüfen",
+       "woerter": [
+        "einspritz",
+        "ansteuer",
+        "versorg",
+        "kabel"
+       ]
+      },
+      {
+       "text": "Bleibt es auf Zyl. 3: Mechanik/Kompression prüfen",
+       "woerter": [
+        "mechanik",
+        "kompression",
+        "druckverlust"
+       ]
+      }
+     ],
+     "musterantwort": "Ich lese Fehlerspeicher und Freeze Frame aus. Dann prüfe ich Zündkerze und Einzelzündspule von Zylinder 3 und mache einen **Quertausch** der Zündspule auf einen anderen Zylinder. Wandert der Fehler nicht mit, prüfe ich Spannungsversorgung, Ansteuerung, das Einspritzventil und zuletzt die Motormechanik.",
+     "nachfrage": "Worauf achtest du beim Ausbauen der Zündkerze genau?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum ist der Quertausch der Einzelzündspule von Zylinder 3 auf Zylinder 1 so ein guter Diagnoseschritt?",
+     "stichworte": [
+      {
+       "text": "Schneller, kostenloser Test ohne Neuteil",
+       "woerter": [
+        "schnell",
+        "ohne neuteil",
+        "kostenlos"
+       ]
+      },
+      {
+       "text": "Wandert Fehler auf Zyl. 1 = Zündspule defekt",
+       "woerter": [
+        "wandert",
+        "spule",
+        "defekt"
+       ]
+      },
+      {
+       "text": "Bleibt Fehler auf Zyl. 3 = Spule gut, weiter suchen",
+       "woerter": [
+        "bleibt",
+        "in ordnung",
+        "weiter"
+       ]
+      }
+     ],
+     "musterantwort": "Mit dem **Quertausch** prüfe ich die Zündspule sofort ohne Neuteil. Wandert der Aussetzer danach im Tester mit auf Zylinder 1, ist die Spule eindeutig kaputt. Bleibt der Fehler auf Zylinder 3, weiß ich sicher, dass die Spule gut ist und suche an Kerze, Kabel, Einspritzung oder Mechanik weiter.",
+     "nachfrage": "Wichtig dabei: Darfst du beim Quertausch Spule UND Kerze gleichzeitig auf denselben Zylinder tauschen?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Nach dem Quertausch bleibt der Fehler auf Zylinder 3. Du misst die Spulenwiderstände der Einspritzventile: Zyl. 1, 2 und 4 haben je 12,4 Ω, Zylinder 3 zeigt „OL“ (unendlich). Was hast du gefunden?",
+     "stichworte": [
+      {
+       "text": "Sollwert nach Herstellervorgabe und Vergleich prüfen",
+       "woerter": [
+        "hersteller",
+        "vergleich",
+        "12,4"
+       ]
+      },
+      {
+       "text": "OL = Wicklung im Einspritzventil Zyl. 3 unterbrochen",
+       "woerter": [
+        "ol",
+        "unendlich",
+        "wicklung",
+        "unterbrech",
+        "einspritzventil"
+       ]
+      },
+      {
+       "text": "Ventil öffnet nicht mehr, Zylinder 3 bekommt keinen Sprit",
+       "woerter": [
+        "öffnet nicht",
+        "kein kraftstoff",
+        "sprit",
+        "aussetzer"
+       ]
+      },
+      {
+       "text": "Trotzdem Ansteuerung/Leitung zum Ventil kurz gegenprüfen",
+       "woerter": [
+        "ansteuer",
+        "leitung",
+        "erneuer"
+       ]
+      }
+     ],
+     "musterantwort": "Im Vergleich zu den intakten Zylindern (je 12,4 Ω, Sollwert prüfe ich nach Herstellervorgabe) zeigt **OL** eindeutig eine interne **Unterbrechung in der Magnetspule des Einspritzventils** von Zylinder 3. Es öffnet gar nicht mehr. Ich prüfe kurz die Ansteuerung am Stecker und erneuere das Ventil nach Vorgabe.",
+     "nachfrage": "Wie prüfst du am sichersten, ob vom Motorsteuergerät überhaupt ein Ansteuersignal am Ventil ankommt?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Warum hat die Motorkontrollleuchte beim Kunden sogar geblinkt, statt nur dauerhaft zu leuchten?",
+     "stichworte": [
+      {
+       "text": "Blinken = akute Gefahr von Katalysatorschaden",
+       "woerter": [
+        "blink",
+        "kat",
+        "katalysator",
+        "schad",
+        "gefahr"
+       ]
+      },
+      {
+       "text": "Bei Zündaussetzern gelangt unverbrannter Sprit in den Kat",
+       "woerter": [
+        "unverbrannt",
+        "kraftstoff",
+        "sprit",
+        "auspuff"
+       ]
+      },
+      {
+       "text": "Nachverbrennung im Kat überhitzt und schmilzt ihn",
+       "woerter": [
+        "überhitz",
+        "schmelz",
+        "nachverbrenn",
+        "heiß"
+       ]
+      }
+     ],
+     "musterantwort": "Eine **blinkende Motorkontrollleuchte** warnt vor akuter **Katalysatorgefahr**. Bei Zündaussetzern strömt unverbrannter Kraftstoff in den heißen Katalysator und verbrennt dort unkontrolliert – dadurch kann der Kat schmelzen. Manche Steuergeräte schalten den betroffenen Zylinder deshalb ab.",
+     "nachfrage": "Wie heißt das Bauteil, das den Kat-Zustand hinter dem Katalysator überwacht?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf achtest du bei Sicherheit und Brandschutz, wenn du an Zündanlage und Einspritzsystem arbeitest?",
+     "stichworte": [
+      {
+       "text": "Zündanlage führt Hochspannung (nie im Lauf anfassen)",
+       "woerter": [
+        "hochspannung",
+        "zündspannung",
+        "stromschlag",
+        "aus"
+       ]
+      },
+      {
+       "text": "Kraftstoffsystem steht unter Druck – Druck nach Vorgabe abbauen",
+       "woerter": [
+        "kraftstoff",
+        "druck",
+        "abbau",
+        "hersteller",
+        "lappen"
+       ]
+      },
+      {
+       "text": "Brandgefahr: keine Funken/Hitze, Schutzbrille, lüften",
+       "woerter": [
+        "brand",
+        "funken",
+        "brille",
+        "handschuh",
+        "feuer"
+       ]
+      },
+      {
+       "text": "Abgasabsaugung bei jedem Probelauf in der Halle",
+       "woerter": [
+        "abgas",
+        "absaug",
+        "co"
+       ]
+      }
+     ],
+     "musterantwort": "Bei laufendem Motor fasse ich keine Zündspulen oder Kabel an (Hochspannung!). Vor dem Öffnen der Kraftstoffleitung baue ich den Druck nach **Herstellervorgabe** ab, trage Schutzbrille und Handschuhe, fange Sprit mit Lappen auf und halte Funken fern. Nach dem Einbau prüfe ich im Probelauf mit Abgasabsaugung alles auf Dichtheit.",
+     "nachfrage": "Worauf musst du bei den kleinen O-Ringen am neuen Einspritzventil achten?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Welchen wichtigen Rat gibst du dem Kunden mit, falls die gelbe Motorkontrollleuchte irgendwann wieder blinkt?",
+     "stichworte": [
+      {
+       "text": "Bei blinkender Lampe sofort Gas wegnehmen / anhalten",
+       "woerter": [
+        "blink",
+        "anhalten",
+        "sofort",
+        "nicht weiter"
+       ]
+      },
+      {
+       "text": "Nicht weiterfahren, sonst droht teurer Katalysatorschaden",
+       "woerter": [
+        "kat",
+        "teuer",
+        "schad",
+        "abschlepp"
+       ]
+      },
+      {
+       "text": "Unterschied zu dauerhaftem Leuchten kurz erklären",
+       "woerter": [
+        "dauerhaft",
+        "vorsichtig",
+        "werkstatt"
+       ]
+      }
+     ],
+     "musterantwort": "Ich erkläre ihm klar: „Wenn die gelbe Motorlampe dauerhaft leuchtet, sollten Sie bald in die Werkstatt kommen. Wenn sie aber **blinkt**, bitte sofort anhalten und nicht weiterfahren – sonst kann unverbrannter Kraftstoff den teuren Katalysator zerstören.“",
+     "nachfrage": "Was gehört nach dem Tausch des Einspritzventils noch zum Abschluss?"
+    }
+   ],
+   "merksatz": "Bei Aussetzern systematisch eingrenzen (Quertausch, Messung, Mechanik) – blinkende MKL bedeutet akute Katalysatorgefahr."
+  },
+  {
+   "id": "FG-17",
+   "titel": "Klimaanlage kühlt nicht – Klimaservice und Lecksuche",
+   "lernfeld": "LF09",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Die Klimaanlage bläst seit zwei Wochen nur noch warme Luft, dabei wurde sie vor einem Jahr erst befüllt.“ Kompaktwagen, 5 Jahre alt, Kältemittel R1234yf. Auftrag: Prüfen und Ursache feststellen.",
+   "fragen": [
+    {
+     "art": "wissen",
+     "frage": "Erkläre mir kurz den Weg des Kältemittels durch die wichtigsten Bauteile der Klimaanlage.",
+     "stichworte": [
+      {
+       "text": "Kompressor verdichtet Gas auf Hochdruck (heiß)",
+       "woerter": [
+        "kompressor",
+        "verdicht",
+        "hochdruck",
+        "gas"
+       ]
+      },
+      {
+       "text": "Kondensator vorn gibt Wärme ab → wird flüssig",
+       "woerter": [
+        "kondensator",
+        "wärme",
+        "flüssig",
+        "außen"
+       ]
+      },
+      {
+       "text": "Trockner filtert Schmutz und bindet Feuchtigkeit",
+       "woerter": [
+        "trockner",
+        "sammler",
+        "wasser",
+        "feucht"
+       ]
+      },
+      {
+       "text": "Expansionsventil senkt Druck auf Niederdruck",
+       "woerter": [
+        "expansionsventil",
+        "drossel",
+        "druck",
+        "niederdruck"
+       ]
+      },
+      {
+       "text": "Verdampfer: flüssig → gasförmig, nimmt Innenraumwärme auf",
+       "woerter": [
+        "verdampfer",
+        "verdampf",
+        "innenraum",
+        "wärme"
+       ]
+      }
+     ],
+     "musterantwort": "Der **Kompressor** verdichtet kaltes Gas auf Hochdruck. Im **Kondensator** vorn gibt es Wärme ab und wird flüssig, danach filtert der **Trockner** Feuchtigkeit heraus. Am **Expansionsventil** fällt der Druck stark ab, und im **Verdampfer** verdampft das Kältemittel und entzieht der Innenraumluft die Wärme.",
+     "nachfrage": "Warum darf niemals flüssiges Kältemittel in den Kompressor gelangen?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Auf dem Typschild stehen 460 g R1234yf. Beim Absaugen holt dein Klimaservicegerät nur noch 80 g aus der Anlage. Wie gehst du jetzt vor?",
+     "stichworte": [
+      {
+       "text": "Starker Kältemittelverlust (rund 380 g fehlen)",
+       "woerter": [
+        "verlust",
+        "leck",
+        "undicht",
+        "fehlt",
+        "viel"
+       ]
+      },
+      {
+       "text": "Anlage darf NICHT einfach neu befüllt werden",
+       "woerter": [
+        "nicht befüll",
+        "verboten",
+        "erst",
+        "reparier"
+       ]
+      },
+      {
+       "text": "Dichtheitsprüfung / Lecksuche durchführen und beheben",
+       "woerter": [
+        "dichtheit",
+        "lecksuche",
+        "formiergas",
+        "instand"
+       ]
+      }
+     ],
+     "musterantwort": "Es fehlen **380 g** nach nur einem Jahr – das ist niemals normaler Verlust, sondern ein deutliches **Leck**. Ich darf die Anlage auf keinen Fall einfach wieder mit Kältemittel befüllen! Zuerst suche ich gezielt die undichte Stelle, repariere sie nach Kundenfreigabe und befülle erst danach neu.",
+     "nachfrage": "Wo am Fahrzeug tritt im Werkstattalltag besonders oft ein Leck auf?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Die Anlage ist jetzt leer. Wie findest du die undichte Stelle in der Werkstatt zuverlässig?",
+     "stichworte": [
+      {
+       "text": "Sichtkontrolle auf dunkle, staubige Ölspuren (Kondensator!)",
+       "woerter": [
+        "sicht",
+        "öl",
+        "kondensator",
+        "steinschlag",
+        "spur"
+       ]
+      },
+      {
+       "text": "Leere Anlage mit Formiergas nach Vorgabe abdrücken",
+       "woerter": [
+        "formiergas",
+        "überdruck",
+        "stickstoff",
+        "abdrück"
+       ]
+      },
+      {
+       "text": "Mit elektronischem Gasspürer alle Stellen absuchen",
+       "woerter": [
+        "spür",
+        "schnüffl",
+        "elektron",
+        "sensor"
+       ]
+      },
+      {
+       "text": "Ggf. UV-Lampe nutzen, falls Kontrastmittel drin ist",
+       "woerter": [
+        "uv",
+        "kontrast",
+        "lampe"
+       ]
+      }
+     ],
+     "musterantwort": "Zuerst mache ich eine gründliche **Sichtprüfung** auf dunkle Ölspuren, besonders am Kondensator vorn wegen Steinschlag sowie an Dichtringen und Schläuchen. Dann drücke ich die leere Anlage nach Herstellervorgabe mit **Formiergas** unter Überdruck ab und suche mit dem elektronischen Gasspürer genau das Leck.",
+     "nachfrage": "Woran erkennst du mit der UV-Lampe ein Leck, wenn vorher Kontrastmittel im System war?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum reicht der Vakuumtest im Klimaservicegerät allein oft nicht aus – und warum darfst du auf keinen Fall Werkstatt-Druckluft zum Abdrücken nehmen?",
+     "stichworte": [
+      {
+       "text": "Dichtungen können sich bei Vakuum kurz zuziehen",
+       "woerter": [
+        "vakuum",
+        "unterdruck",
+        "zuzieh",
+        "überdruck"
+       ]
+      },
+      {
+       "text": "Druckluft enthält Feuchtigkeit (schädigt Trockner/Öl)",
+       "woerter": [
+        "druckluft",
+        "feucht",
+        "wasser",
+        "trockner"
+       ]
+      },
+      {
+       "text": "Sauerstoff in Druckluft + Öl unter Druck ist gefährlich",
+       "woerter": [
+        "sauerstoff",
+        "öl",
+        "gefährlich",
+        "reaktion"
+       ]
+      }
+     ],
+     "musterantwort": "Bei Unterdruck ziehen sich manche Gummidichtungen kurz dicht und lecken erst wieder unter **Überdruck** im Betrieb. Normale **Druckluft** ist streng verboten, weil sie Feuchtigkeit und Sauerstoff enthält – sie zerstört Trockner und Öl und kann unter Druck mit Öl gefährlich reagieren.",
+     "nachfrage": "Was musst du nach dem Tausch eines undichten Kondensators oft zusätzlich an Öl und Bauteilen beachten?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Welche Sicherheits-, Umwelt- und Qualifikationsregeln gelten bei dieser Arbeit mit R1234yf?",
+     "stichworte": [
+      {
+       "text": "Sachkundenachweis erforderlich, nichts in Umwelt ablassen",
+       "woerter": [
+        "sachkunde",
+        "umwelt",
+        "nicht ablass"
+       ]
+      },
+      {
+       "text": "Schutzbrille und Schutzhandschuhe (Kälteverbrennung)",
+       "woerter": [
+        "brille",
+        "handschuh",
+        "kälte",
+        "verbrenn"
+       ]
+      },
+      {
+       "text": "Passendes R1234yf-Gerät, nie mit R134a mischen",
+       "woerter": [
+        "r1234yf",
+        "gerät",
+        "nicht misch"
+       ]
+      },
+      {
+       "text": "Keine Flammen/Funken (brennbar), nie in Gruben/Kellern",
+       "woerter": [
+        "flamme",
+        "funken",
+        "brennbar",
+        "grube",
+        "keller"
+       ]
+      }
+     ],
+     "musterantwort": "Für Arbeiten am Kältemittelkreislauf ist der **Sachkundenachweis** Pflicht, und es darf kein Kältemittel entweichen. Ich trage Schutzbrille und Handschuhe gegen **Kälteverbrennungen**, nutze nur das R1234yf-Gerät, vermeide Funken und offene Flammen und setze niemals etwas in Gruben oder Kellern frei.",
+     "nachfrage": "Worauf musst du beim Kältemittelöl besonders achten, wenn das Auto ein Hybrid- oder Elektrofahrzeug ist?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde sagt: „Füllt doch einfach nochmal nach, für diesen Sommer reicht es mir!“ Wie reagierst du?",
+     "stichworte": [
+      {
+       "text": "Höflich aber klar ablehnen (gesetzlich unzulässig)",
+       "woerter": [
+        "ablehn",
+        "nicht erlaubt",
+        "verboten",
+        "gesetz",
+        "umwelt"
+       ]
+      },
+      {
+       "text": "Erklären: Kältemittel schadet Umwelt und entweicht schnell",
+       "woerter": [
+        "umwelt",
+        "entweich",
+        "wieder leer"
+       ]
+      },
+      {
+       "text": "Kompressor leidet ohne genug Kältemittel/Öl (Folgeschaden)",
+       "woerter": [
+        "kompressor",
+        "schmier",
+        "teuer",
+        "schad"
+       ]
+      }
+     ],
+     "musterantwort": "Ich bleibe freundlich, aber bestimmt: „Eine undichte Klimaanlage einfach nachzufüllen ist aus Umweltschutzgründen nicht erlaubt. Außerdem wäre sie bald wieder leer, und ohne genug Kältemittel und Öl droht ein sehr teurer Kompressorschaden. Besser wir suchen und beheben das Leck sauber.“",
+     "nachfrage": "Welche kleine Kappe vergessen Azubis nach dem Befüllen am Serviceanschluss manchmal?"
+    }
+   ],
+   "merksatz": "Undichte Klimaanlagen nie einfach befüllen – erst Leck mit Formiergas finden, immer PSA tragen, R1234yf nicht mischen."
+  },
+  {
+   "id": "FG-18",
+   "titel": "Airbag-Warnleuchte leuchtet (Stecker unter dem Sitz)",
+   "lernfeld": "LF09",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Seit meine Frau gestern den Fahrersitz ganz nach vorn geschoben hat, bleibt die rote Airbag-Lampe im Tacho an.“ Limousine, 7 Jahre alt. Auftrag: Ursache prüfen und Fehler beheben.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Die rote Airbag-Warnleuchte brennt dauerhaft. Was ist dein allererster Diagnoseschritt?",
+     "stichworte": [
+      {
+       "text": "Fehlerspeicher mit Diagnosetester auslesen",
+       "woerter": [
+        "tester",
+        "fehlerspeicher",
+        "ausles"
+       ]
+      },
+      {
+       "text": "Messwertblöcke / Istwerte im Tester prüfen",
+       "woerter": [
+        "istwert",
+        "messwert",
+        "widerstand"
+       ]
+      },
+      {
+       "text": "Reparaturleitfaden des Herstellers aufrufen",
+       "woerter": [
+        "hersteller",
+        "leitfaden",
+        "vorgab"
+       ]
+      },
+      {
+       "text": "Niemals einfach am gelben Stecker wackeln oder messen",
+       "woerter": [
+        "multimeter",
+        "gelb"
+       ]
+      }
+     ],
+     "musterantwort": "Als Erstes lese ich das Airbag-Steuergerät mit dem **Diagnosetester** aus und prüfe die Istwerte der Zündkreise. Gleichzeitig schaue ich in den Reparaturleitfaden nach **Herstellervorgabe**. Ich fasse bei angeklemmter Batterie keine gelben Stecker an und messe niemals mit dem Multimeter am Zündkreis.",
+     "nachfrage": "Was prüft das Airbag-Steuergerät eigentlich bei jedem Einschalten der Zündung?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Der Tester meldet „Zünder Seitenairbag Fahrerseite – Widerstand zu groß“ und zeigt im Istwert 7,4 Ω an, während die Beifahrerseite bei 2,3 Ω liegt. Wie deutest du das?",
+     "stichworte": [
+      {
+       "text": "Übergangswiderstand im Zündkreis Fahrerseite",
+       "woerter": [
+        "übergang",
+        "widerstand",
+        "größer"
+       ]
+      },
+      {
+       "text": "Passt zur Kundenaussage (Stecker unter dem Fahrersitz)",
+       "woerter": [
+        "sitz",
+        "stecker",
+        "schieb",
+        "kontakt"
+       ]
+      },
+      {
+       "text": "Sollwert nach Herstellervorgabe prüfen",
+       "woerter": [
+        "hersteller",
+        "vorgab"
+       ]
+      },
+      {
+       "text": "Steckverbindung nach Herstellervorgabe instand setzen",
+       "woerter": [
+        "instand",
+        "reparier",
+        "stecker",
+        "hersteller"
+       ]
+      }
+     ],
+     "musterantwort": "Die **7,4 Ω** auf der Fahrerseite sind im Vergleich zu 2,3 Ω rechts deutlich zu hoch (Sollwert prüfe ich nach Herstellervorgabe). Das passt perfekt zum Verschieben des Sitzes: Vermutlich hat die **Steckverbindung unter dem Fahrersitz** einen Übergangswiderstand. Ich setze sie streng nach Herstellervorgabe instand.",
+     "nachfrage": "Darfst du einen defekten Airbag-Stecker einfach abschneiden und mit beliebigen Quetschverbindern zusammenflicken?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Nenne mir die genaue Sicherheitsreihenfolge, bevor du überhaupt den gelben Stecker unter dem Sitz anfasst.",
+     "stichworte": [
+      {
+       "text": "Nur unterwiesene bzw. fachkundige Person darf arbeiten",
+       "woerter": [
+        "fachkund",
+        "unterwies",
+        "qualifik"
+       ]
+      },
+      {
+       "text": "Zündung aus, Schlüssel ab, Batterie-Minus abklemmen",
+       "woerter": [
+        "zündung",
+        "batterie",
+        "minus",
+        "abklemm"
+       ]
+      },
+      {
+       "text": "Wartezeit nach Herstellervorgabe abwarten",
+       "woerter": [
+        "wartezeit",
+        "hersteller",
+        "abwart"
+       ]
+      },
+      {
+       "text": "Statisch entladen (blankes Karosseriemetall anfassen)",
+       "woerter": [
+        "statisch",
+        "entlad",
+        "metall",
+        "karosserie"
+       ]
+      },
+      {
+       "text": "Niemals mit Multimeter am Zündkreis messen",
+       "woerter": [
+        "multimeter",
+        "ohm",
+        "nicht mess"
+       ]
+      }
+     ],
+     "musterantwort": "Arbeiten an Airbag-Systemen darf nur eine **unterwiesene bzw. fachkundige Person**. Ich schalte die Zündung aus, klemme den **Minuspol der Batterie** ab und halte die **Wartezeit nach Herstellervorgabe** ein. Dann entlade ich mich statisch an blankem Metall – und messe niemals mit dem Multimeter am Zündkreis.",
+     "nachfrage": "Worauf achtest du, wenn du die Batterie nach der Reparatur wieder anklemmst?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum ist die Wartezeit nach dem Abklemmen der Batterie so wichtig, und warum ist das Multimeter am Zündkreis verboten?",
+     "stichworte": [
+      {
+       "text": "Im Steuergerät sitzt ein Kondensator (Energiespeicher)",
+       "woerter": [
+        "kondensator",
+        "speicher",
+        "energie",
+        "rest"
+       ]
+      },
+      {
+       "text": "Hält System nach Unfall/Batterieabriss kurz scharf",
+       "woerter": [
+        "unfall",
+        "scharf",
+        "entlad",
+        "kurz"
+       ]
+      },
+      {
+       "text": "Messstrom des Multimeters kann Zündpille auslösen",
+       "woerter": [
+        "messstrom",
+        "prüfstrom",
+        "zünd",
+        "auslös",
+        "verletz"
+       ]
+      }
+     ],
+     "musterantwort": "Im Airbag-Steuergerät sitzt ein **Kondensator** als Notstromspeicher, damit die Airbags auch zünden, wenn bei einem Unfall die Batterie abreißt. Die Wartezeit baut diese Restenergie sicher ab. Ein Multimeter schickt einen eigenen Prüfstrom – schon der kann die pyrotechnische Zündpille auslösen!",
+     "nachfrage": "Warum musst du dich vor dem Anfassen der Stecker statisch entladen?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Angenommen, du müsstest für eine Reparatur das Lenkrad-Airbagmodul ausbauen. Wie legst du es richtig ab und wie lagerst du es?",
+     "stichworte": [
+      {
+       "text": "Immer mit der Prallseite nach oben ablegen",
+       "woerter": [
+        "prallseite",
+        "oben",
+        "polster"
+       ]
+      },
+      {
+       "text": "Vom Körper weghalten, nie auf Personen richten",
+       "woerter": [
+        "körper",
+        "weg",
+        "richt",
+        "trag"
+       ]
+      },
+      {
+       "text": "Nicht öffnen, vor Hitze/Funken/Fett schützen",
+       "woerter": [
+        "öffn",
+        "hitze",
+        "funken",
+        "fett"
+       ]
+      },
+      {
+       "text": "Nicht unbeaufsichtigt lassen, Entsorgung nach Vorgabe",
+       "woerter": [
+        "aufsicht",
+        "entsorg",
+        "hersteller",
+        "lager"
+       ]
+      }
+     ],
+     "musterantwort": "Ein ausgebautes Modul lege ich **immer mit der Prallseite nach oben** ab – sonst schießt es bei einer Fehlauslösung wie ein Geschoss hoch. Ich trage es vom Körper weg, öffne es niemals, halte es fern von Hitze und Funken und lasse es nicht unbeaufsichtigt liegen.",
+     "nachfrage": "Was muss nach einem Unfall mit ausgelösten Airbags oft zusätzlich zum Modul neu?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde fragt, ob er mit der brennenden Airbag-Lampe hätte weiterfahren dürfen und ob jetzt wieder alles sicher ist.",
+     "stichworte": [
+      {
+       "text": "Bei leuchtender Lampe kann System im Unfall ausfallen",
+       "woerter": [
+        "ausfall",
+        "unfall",
+        "nicht auslös"
+       ]
+      },
+      {
+       "text": "Außerdem besteht man damit keine Hauptuntersuchung",
+       "woerter": [
+        "hu",
+        "hauptuntersuch",
+        "mangel"
+       ]
+      },
+      {
+       "text": "Stecker nach Vorgabe repariert, Selbsttest/Speicher i. O.",
+       "woerter": [
+        "reparier",
+        "selbsttest",
+        "gelöscht",
+        "lampe aus"
+       ]
+      }
+     ],
+     "musterantwort": "Ich erkläre ihm, dass bei brennender Warnleuchte das Rückhaltesystem bei einem Unfall ganz oder teilweise ausfallen kann – es war also richtig, sofort herzukommen. Wir haben die Steckverbindung unter dem Sitz nach Herstellervorgabe instand gesetzt, den Fehlerspeicher gelöscht und den Selbsttest geprüft: Die Lampe bleibt jetzt aus.",
+     "nachfrage": "Was gilt übrigens, wenn jemand vorn einen rückwärtsgerichteten Kindersitz einbaut?"
+    }
+   ],
+   "merksatz": "Airbag: nur fachkundig, Zündung aus, Minus ab, Wartezeit, statisch entladen, nie Ohmmeter, Prallseite immer nach oben."
+  }
+ ]
+}

@@ -34,7 +34,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Deine Ausbildung ist **dual**. Du lernst im Betrieb, in der Berufsschule und in Kursen der Handwerkskammer.\nFür dich ist die Handwerkskammer Halle (Saale) zuständig. Sie hilft bei Problemen und organisiert deine Prüfung.\nWichtige Regeln stehen im Berufsbildungsgesetz (BBiG), in der Handwerksordnung und in deinem Vertrag.\nDer Ausbildungsrahmenplan zeigt, was du im Betrieb lernst. Der Rahmenlehrplan regelt die Berufsschule."
     },
     {
       "titel": "Der Ausbildungsvertrag",
@@ -64,7 +65,8 @@
           "typ": "merksatz",
           "text": "Kündigung in der Ausbildung immer schriftlich – eine Nachricht per Messenger reicht nicht."
         }
-      ]
+      ],
+      "einfach": "Du unterschreibst den Ausbildungsvertrag vor Beginn der Ausbildung. Unter 18 unterschreiben auch deine Eltern.\nDie **Probezeit** dauert mindestens 1 und höchstens 4 Monate. In dieser Zeit können beide Seiten sofort kündigen.\nNach der Probezeit kündigt der Betrieb nur aus wichtigem Grund. Du kannst mit 4 Wochen Frist kündigen, wenn du den Beruf wechselst oder aufhörst.\nJede Kündigung muss auf Papier und unterschrieben sein. Eine Nachricht am Handy reicht nicht."
     },
     {
       "titel": "Pflichten des Betriebs",
@@ -98,7 +100,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Dein Betrieb hat klare **Pflichten**. Er muss dir alles für den Beruf planmäßig beibringen.\nWerkzeug, Material und Fachbücher für Ausbildung und Prüfung bekommst du kostenlos.\nFür Berufsschule, Lehrgänge und Prüfungen stellt dich der Betrieb frei.\nDu machst nur Aufgaben, die zu deiner Ausbildung passen. Dauerhaft nur Autos waschen ist nicht erlaubt.\nDeine Vergütung steigt jedes Jahr und kommt pünktlich am Monatsende. Am Ende bekommst du ein Zeugnis."
     },
     {
       "titel": "Deine Pflichten",
@@ -136,7 +139,8 @@
           "typ": "merksatz",
           "text": "Das Berichtsheft darfst du während der Arbeitszeit schreiben. Der Ausbilder muss es regelmäßig ansehen und abzeichnen."
         }
-      ]
+      ],
+      "einfach": "Auch du hast wichtige **Pflichten**. Du bemühst dich beim Lernen und gehst zur Berufsschule.\nDu befolgst Anweisungen deines Ausbilders und gehst sorgfältig mit Werkzeug um.\nÜber Kundendaten und Preise darfst du mit niemandem reden. Das nennt man Schweigepflicht.\nDein Berichtsheft (Ausbildungsnachweis) schreibst du regelmäßig während der Arbeitszeit. Ohne Berichtsheft darfst du nicht zur Gesellenprüfung."
     },
     {
       "titel": "Jugendarbeitsschutz",
@@ -166,7 +170,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Unter 18 schützt dich das **Jugendarbeitsschutzgesetz** besonders.\nDu darfst höchstens 8 Stunden am Tag und 40 Stunden pro Woche arbeiten.\nEinmal pro Woche gilt: Nach mehr als 5 Stunden Berufsschule hast du frei.\nDein Mindesturlaub hängt vom Alter ab: 30, 27 oder 25 Werktage.\nAb 4,5 Stunden Arbeit stehen dir 30 Minuten Pause zu. Ab 6 Stunden sind es 60 Minuten."
     },
     {
       "titel": "Die Gesellenprüfung",
@@ -200,7 +205,8 @@
           "typ": "merksatz",
           "text": "Probleme in der Ausbildung? Erster Ansprechpartner ist dein Ausbilder. Hilft das nicht: der Ausbildungsberater der Handwerkskammer."
         }
-      ]
+      ],
+      "einfach": "Deine **Gesellenprüfung** hat zwei Teile. Beide Teile zählen für die Endnote.\nTeil 1 kommt vor Ende des 2. Lehrjahrs und zählt 35 %. Teil 2 am Ende zählt 65 %.\nBestehst du nicht, darfst du die Prüfung zweimal wiederholen. Auf deinen Wunsch verlängert sich deine Ausbildung um bis zu ein Jahr.\nBestehst du früher, endet die Ausbildung mit dem Ergebnis.\nBei Problemen sprichst du zuerst mit deinem Ausbilder oder der Handwerkskammer."
     }
   ],
   "fragen": [
@@ -215,7 +221,8 @@
       "richtig": 0,
       "erklaerung": "§ 20 BBiG: mindestens 1, höchstens 4 Monate.",
       "seite": 1,
-      "id": "BB01-01-F1"
+      "id": "BB01-01-F1",
+      "tipp": "Denk an § 20 BBiG: In der Ausbildung ist die Probezeit kürzer als oft in normalen Arbeitsverträgen. Sie liegt zwischen 1 und einem festen Höchstwert."
     },
     {
       "frage": "Wer bezahlt Werkzeug und Fachbücher, die du für die Ausbildung brauchst?",
@@ -228,7 +235,8 @@
       "richtig": 0,
       "erklaerung": "Ausbildungsmittel stellt der Betrieb kostenlos (§ 14 BBiG).",
       "seite": 2,
-      "id": "BB01-01-F2"
+      "id": "BB01-01-F2",
+      "tipp": "Überlege, wer laut Berufsbildungsgesetz die nötigen Ausbildungsmittel kostenlos bereitstellen muss, damit du lernen kannst."
     },
     {
       "frage": "Warum ist das Berichtsheft so wichtig?",
@@ -241,7 +249,8 @@
       "richtig": 0,
       "erklaerung": "Der Ausbildungsnachweis ist Zulassungsvoraussetzung.",
       "seite": 3,
-      "id": "BB01-01-F3"
+      "id": "BB01-01-F3",
+      "tipp": "Denk an das Ende deiner Ausbildung: Was prüft die Handwerkskammer, bevor du überhaupt zur Prüfung antreten darfst?"
     },
     {
       "frage": "Du bist 17 und hast heute 6 Stunden Berufsschule. Musst du danach noch in den Betrieb?",
@@ -254,7 +263,8 @@
       "richtig": 0,
       "erklaerung": "So regelt es das Jugendarbeitsschutzgesetz für Minderjährige.",
       "seite": 4,
-      "id": "BB01-01-F4"
+      "id": "BB01-01-F4",
+      "tipp": "Für Minderjährige gibt es im Jugendarbeitsschutzgesetz eine besondere Regel für einen langen Berufsschultag pro Woche."
     }
   ]
 }

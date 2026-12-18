@@ -1,0 +1,1517 @@
+{
+ "szenarien": [
+  {
+   "id": "FG-19",
+   "titel": "Fahrzeug zieht nach rechts – Achsvermessung",
+   "lernfeld": "LF10",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Seit ich letzte Woche etwas unsanft über einen Bordstein gerutscht bin, steht das Lenkrad schief und das Auto zieht nach rechts.“ Limousine mit Frontkamera und Spurhalteassistent, 3 Jahre alt.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Das Auto steht auf dem Achsmessplatz. Was prüfst und bereitest du vor, bevor die eigentliche Messung startet?",
+     "stichworte": [
+      {
+       "text": "Reifengröße, Profil und Luftdruck nach Vorgabe prüfen",
+       "woerter": [
+        "reifen",
+        "druck",
+        "luftdruck",
+        "profil"
+       ]
+      },
+      {
+       "text": "Spiel an Spurstangen, Gelenken und Radlagern prüfen",
+       "woerter": [
+        "spiel",
+        "spurstang",
+        "gelenk",
+        "radlager",
+        "querlenk"
+       ]
+      },
+      {
+       "text": "Beladung, Tankfüllung und Fahrhöhe nach Herstellervorgabe",
+       "woerter": [
+        "belad",
+        "tank",
+        "höhe",
+        "hersteller",
+        "konstruktion"
+       ]
+      },
+      {
+       "text": "Felgenschlag kompensieren, Bremspedalfeststeller setzen",
+       "woerter": [
+        "felgenschlag",
+        "kompensier",
+        "bremspedal",
+        "drehteller"
+       ]
+      }
+     ],
+     "musterantwort": "Zuerst prüfe ich Reifen und stelle den Luftdruck nach Vorgabe ein. Dann kontrolliere ich **alle Gelenke, Spurstangenköpfe, Querlenker und Radlager auf Spiel** – mit ausgeschlagenen Teilen vermesse ich nicht. Danach stelle ich Beladung und Tank nach Herstellervorgabe her, entriegele Drehteller/Schiebeplatten und führe den Felgenschlagausgleich durch.",
+     "nachfrage": "Welche anderen Ursachen außer einer verstellten Achse können dazu führen, dass ein Auto nach rechts zieht?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "In welcher Reihenfolge stellst du die Achswinkel ein – und warum genau in dieser Reihenfolge?",
+     "stichworte": [
+      {
+       "text": "Zuerst Hinterachse (bestimmt die geometrische Fahrachse)",
+       "woerter": [
+        "hinterachse",
+        "zuerst",
+        "fahrachse"
+       ]
+      },
+      {
+       "text": "Dann vorn Sturz und Nachlauf (falls einstellbar)",
+       "woerter": [
+        "sturz",
+        "nachlauf",
+        "vorne",
+        "vorderachse"
+       ]
+      },
+      {
+       "text": "Spur vorn ganz zuletzt, weil Sturz/Nachlauf sie ändern",
+       "woerter": [
+        "spur",
+        "zuletzt",
+        "veränder",
+        "lenkradwaage"
+       ]
+      }
+     ],
+     "musterantwort": "Ich stelle immer **zuerst die Hinterachse** ein (falls einstellbar), weil sie die geometrische Fahrachse vorgibt. An der Vorderachse kommen zuerst **Sturz und Nachlauf**, da beide die Spur mitverändern. Ganz zum Schluss stelle ich das Lenkrad mit der Lenkradwaage gerade und justiere die **Spur** links und rechts.",
+     "nachfrage": "Was deutet es an, wenn die Spreizung auf der rechten Seite deutlich vom Soll abweicht?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Auf dem Eingangsprotokoll steht vorn: Einzelspur links +0,24 °, Einzelspur rechts −0,08 ° (Gesamtspur +0,16 ° liegt im Soll). Was liest du daraus ab?",
+     "stichworte": [
+      {
+       "text": "Gesamtspur stimmt zwar ({{+0,24 − 0,08 = +0,16 °}})",
+       "woerter": [
+        "gesamtspur",
+        "0,16",
+        "stimmt"
+       ]
+      },
+      {
+       "text": "Einzelspuren links und rechts sind stark ungleich",
+       "woerter": [
+        "einzelspur",
+        "ungleich",
+        "schief",
+        "lenkrad"
+       ]
+      },
+      {
+       "text": "Erklärt das schief stehende Lenkrad bei Geradeausfahrt",
+       "woerter": [
+        "lenkrad",
+        "schief",
+        "geradeaus"
+       ]
+      },
+      {
+       "text": "Beide Spurstangen bei geradem Lenkrad neu einstellen",
+       "woerter": [
+        "spurstang",
+        "einstell",
+        "gleich",
+        "gerade"
+       ]
+      }
+     ],
+     "musterantwort": "Die Gesamtspur von **+0,16 °** liegt zwar im Soll, aber die **Einzelspuren** sind links (+0,24 °) und rechts (−0,08 °) völlig ungleich verteilt. Genau deshalb steht das **Lenkrad schief** beim Geradeausfahren. Ich stelle das Lenkrad mit der Waage gerade und verteile beide Einzelspuren symmetrisch nach Herstellervorgabe.",
+     "nachfrage": "An welcher Reifenschulter radiert ein Reifen ab, wenn insgesamt viel zu viel Vorspur eingestellt ist?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Wofür ist der Nachlauf zuständig – und was merkst du beim Fahren, wenn der Nachlauf rechts deutlich kleiner ist als links?",
+     "stichworte": [
+      {
+       "text": "Neigung der Lenkachse von der Seite betrachtet",
+       "woerter": [
+        "seite",
+        "lenkachse",
+        "neigung"
+       ]
+      },
+      {
+       "text": "Sorgt für stabilen Geradeauslauf und Rückstellung",
+       "woerter": [
+        "geradeaus",
+        "rückstell",
+        "einkaufswagen"
+       ]
+      },
+      {
+       "text": "Auto zieht zur Seite mit dem kleineren Nachlauf",
+       "woerter": [
+        "zieht",
+        "klein",
+        "rechts"
+       ]
+      }
+     ],
+     "musterantwort": "Der **Nachlauf** ist die Neigung der Lenkdrehachse von der Seite gesehen. Er sorgt wie bei einem Einkaufswagenrad für ruhigen Geradeauslauf und dafür, dass sich das Lenkrad nach Kurven zurückstellt. Ist er rechts kleiner als links, zieht das Auto nach rechts.",
+     "nachfrage": "Was ist im Vergleich dazu der Sturz?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf musst du nach dem Einstellen an den Spurstangen und bei den elektronischen Systemen dieses Fahrzeugs achten?",
+     "stichworte": [
+      {
+       "text": "Kontermuttern mit Drehmoment nach Herstellervorgabe",
+       "woerter": [
+        "konter",
+        "drehmoment",
+        "hersteller",
+        "fest"
+       ]
+      },
+      {
+       "text": "Lenkmanschetten/Faltenbälge nicht verdreht",
+       "woerter": [
+        "manschett",
+        "faltenbalg",
+        "verdreh"
+       ]
+      },
+      {
+       "text": "Lenkwinkelsensor abgleichen (für ESP)",
+       "woerter": [
+        "lenkwinkel",
+        "esp",
+        "abgleich",
+        "nullpunkt"
+       ]
+      },
+      {
+       "text": "Frontkamera/Assistenzsysteme nach Vorgabe kalibrieren",
+       "woerter": [
+        "kamera",
+        "kalibrier",
+        "assistenz",
+        "radar"
+       ]
+      },
+      {
+       "text": "Drehteller erst bei gesichertem Auto, Protokoll & Probefahrt",
+       "woerter": [
+        "protokoll",
+        "probefahrt"
+       ]
+      }
+     ],
+     "musterantwort": "Ich ziehe alle Kontermuttern mit **Drehmoment nach Herstellervorgabe** an und prüfe, dass keine Lenkmanschette verdreht ist. Ganz wichtig bei diesem Fahrzeug: Danach gleiche ich den **Lenkwinkelsensor** für das ESP ab und **kalibriere die Frontkamera** nach Herstellervorgabe. Zum Schluss folgen Protokoll und Probefahrt.",
+     "nachfrage": "Was passiert beim ESP, wenn du den Lenkwinkelsensor nach der Vermessung nicht abgleichst?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde wundert sich, warum nach einer Spureinstellung noch die Kamera kalibriert werden soll. Wie erklärst du es ihm?",
+     "stichworte": [
+      {
+       "text": "Fahrachse des Fahrzeugs wurde wieder richtig eingestellt",
+       "woerter": [
+        "fahrachse",
+        "spur",
+        "eingestell",
+        "gerade"
+       ]
+      },
+      {
+       "text": "Kamera muss genau auf diese neue Fahrachse schauen",
+       "woerter": [
+        "kamera",
+        "schau",
+        "ausricht",
+        "schief"
+       ]
+      },
+      {
+       "text": "Wichtig für sicheren Spurhalte- und Notbremsassistent",
+       "woerter": [
+        "spurhalt",
+        "notbrems",
+        "fehleingriff"
+       ]
+      }
+     ],
+     "musterantwort": "Ich erkläre es ihm anschaulich: „Wir haben Ihre Achsen wieder exakt gerade eingestellt. Ihre Frontkamera hinter der Scheibe orientiert sich an dieser Fahrachse. Ohne kurze Kalibrierung schaut sie leicht schief und Spurhalte- oder Notbremsassistent könnten falsch reagieren.“",
+     "nachfrage": "Was gibst du dem Kunden aus der Achsvermessung als Nachweis mit?"
+    }
+   ],
+   "merksatz": "Vor dem Vermessen Spiel prüfen – einstellen von hinten nach vorn, Spur zuletzt, dann Lenkwinkelsensor und FAS abgleichen."
+  },
+  {
+   "id": "FG-20",
+   "titel": "ABS-Leuchte – Raddrehzahlsensor hinten links",
+   "lernfeld": "LF10",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Heute Morgen gingen plötzlich die ABS- und ESP-Warnleuchten an, aber normal bremsen tut der Wagen noch.“ Kompaktwagen, 6 Jahre alt, aktive Raddrehzahlsensoren. Fehlerspeicher: „Raddrehzahlsensor hinten links – elektrischer Fehler im Stromkreis“.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Wie gehst du jetzt systematisch vor, um herauszufinden, ob Sensor, Impulsrad oder Leitung defekt sind?",
+     "stichworte": [
+      {
+       "text": "Fehlerspeicher und Umgebungsbedingungen prüfen",
+       "woerter": [
+        "fehlerspeicher",
+        "freeze",
+        "umgebung"
+       ]
+      },
+      {
+       "text": "Istwerte aller vier Raddrehzahlen beim Drehen vergleichen",
+       "woerter": [
+        "istwert",
+        "tester",
+        "vier",
+        "dreh",
+        "vergleich"
+       ]
+      },
+      {
+       "text": "Sichtprüfung Leitung, Stecker, Sensor und Impulsrad",
+       "woerter": [
+        "sicht",
+        "kabel",
+        "stecker",
+        "impulsrad",
+        "rost"
+       ]
+      },
+      {
+       "text": "Signal mit Oszilloskop und Versorgung nach Schaltplan",
+       "woerter": [
+        "oszilloskop",
+        "versorg",
+        "schaltplan",
+        "leitung"
+       ]
+      }
+     ],
+     "musterantwort": "Ich prüfe im Diagnosetester zuerst die **Istwerte** aller vier Raddrehzahlen, während ich die Räder drehe. Danach mache ich eine Sichtprüfung an Kabel, Stecker, Sensor und Magnetring hinten links. Anschließend prüfe ich das Signal mit dem **Oszilloskop** sowie Versorgung und Leitung zum ABS-Steuergerät nach Stromlaufplan.",
+     "nachfrage": "Warum bringt eine einfache Widerstandsmessung mit dem Ohmmeter bei einem aktiven Sensor kaum etwas?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Worin unterscheidet sich ein aktiver Raddrehzahlsensor von einem älteren passiven Induktivsensor?",
+     "stichworte": [
+      {
+       "text": "Aktiv braucht Versorgungsspannung vom Steuergerät",
+       "woerter": [
+        "versorg",
+        "spannung",
+        "steuergerät"
+       ]
+      },
+      {
+       "text": "Aktiv liefert Rechtecksignal (ca. 7 mA / 14 mA) ab fast 0 km/h",
+       "woerter": [
+        "rechteck",
+        "0",
+        "stillstand",
+        "7",
+        "14",
+        "hall"
+       ]
+      },
+      {
+       "text": "Passiv erzeugt selbst Sinus-Wechselspannung (drehzahlabhängig)",
+       "woerter": [
+        "passiv",
+        "induktiv",
+        "sinus",
+        "wechsel",
+        "selbst"
+       ]
+      }
+     ],
+     "musterantwort": "Ein **aktiver Sensor** (Hall oder magnetoresistiv) wird vom Steuergerät mit Spannung versorgt und liefert ein sauberes **Rechtecksignal** (meist als Stromsignal ca. 7 mA / 14 mA) schon ab fast 0 km/h. Ein passiver Induktivsensor erzeugt selbst eine Sinus-Wechselspannung und hat im Schritttempo kaum Signal.",
+     "nachfrage": "Welche Funktion nutzt das Signal schon bei ganz langsamer Fahrt?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Auf dem Oszilloskop (Strommesszange an der Sensorleitung bei Zündung ein) bleibt die Linie beim Drehen des Rades glatt auf 0 mA. Was bedeutet das und was prüfst du als Nächstes?",
+     "stichworte": [
+      {
+       "text": "Kein Stromfluss (auch kein Grundstrom von ca. 7 mA)",
+       "woerter": [
+        "0",
+        "kein strom",
+        "grundstrom",
+        "7"
+       ]
+      },
+      {
+       "text": "Ursache: Leitungsunterbrechung, fehlende Versorgung oder Sensor",
+       "woerter": [
+        "unterbrech",
+        "versorg",
+        "kabel",
+        "stecker",
+        "sensor"
+       ]
+      },
+      {
+       "text": "Versorgungsspannung am abgezogenen Stecker messen",
+       "woerter": [
+        "stecker",
+        "spannung",
+        "schaltplan"
+       ]
+      }
+     ],
+     "musterantwort": "Bei einem gesunden aktiven Sensor müsste selbst im Stand der Grundstrom von etwa 7 mA fließen. Glatte **0 mA** zeigen eine **Unterbrechung** oder fehlende Versorgung. Als Nächstes ziehe ich den Sensorstecker ab und messe bei eingeschalteter Zündung nach Schaltplan, ob die Versorgungsspannung vom ABS-Steuergerät ankommt.",
+     "nachfrage": "Was ist dagegen wahrscheinlich defekt, wenn die 12 V bzw. Versorgung am Stecker sauber anliegt?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Nehmen wir an, vor zwei Wochen wurde hinten links das Radlager erneuert und seitdem spinnt der Sensor. Woran denkst du sofort?",
+     "stichworte": [
+      {
+       "text": "Magnetring/Impulsrad ist oft im Radlager integriert",
+       "woerter": [
+        "magnetring",
+        "radlager",
+        "impulsrad",
+        "integrier"
+       ]
+      },
+      {
+       "text": "Radlager möglicherweise falsch herum eingepresst",
+       "woerter": [
+        "falsch herum",
+        "verkehrt",
+        "eingepress",
+        "seite"
+       ]
+      },
+      {
+       "text": "Oder Magnetring beschädigt / Luftspalt durch Rost zu groß",
+       "woerter": [
+        "beschäd",
+        "luftspalt",
+        "rost",
+        "schmutz"
+       ]
+      }
+     ],
+     "musterantwort": "Bei vielen Fahrzeugen sitzt der **Magnetring** direkt in einer Dichtlippe des Radlagers. Wurde das Lager beim Einpressen **verkehrt herum** eingebaut oder der Magnetring beschädigt, bekommt der Sensor kein Signal. Auch Rost unter der Sensorauflage kann den Luftspalt zu groß machen.",
+     "nachfrage": "Womit kannst du vor dem Einpressen eines Radlagers prüfen, auf welcher Seite der Magnetring sitzt?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf achtest du beim Einbau des neuen Sensors, bei der Sicherheit und nach Abschluss der Reparatur?",
+     "stichworte": [
+      {
+       "text": "Sensoraufnahme sauber reinigen (richtiger Luftspalt)",
+       "woerter": [
+        "reinig",
+        "rost",
+        "luftspalt",
+        "sitz"
+       ]
+      },
+      {
+       "text": "Kabel spannungsfrei und scheuerfrei in Clips verlegen",
+       "woerter": [
+        "kabel",
+        "scheuer",
+        "clip",
+        "feder"
+       ]
+      },
+      {
+       "text": "Fehlerspeicher löschen, Istwerte und Probefahrt prüfen",
+       "woerter": [
+        "fehlerspeicher",
+        "istwert",
+        "probefahrt",
+        "warnleucht"
+       ]
+      },
+      {
+       "text": "Fahrzeug auf Bühne sicher abstützen",
+       "woerter": [
+        "bühne",
+        "abstütz"
+       ]
+      }
+     ],
+     "musterantwort": "Ich reinige die Sensorbohrung sauber von Rost, damit der Sensor plan sitzt und der **Luftspalt** stimmt. Das Kabel verlege ich scheuerfrei und mit genug Spiel fürs Einfedern in den originalen Haltern. Danach lösche ich den Fehlerspeicher, prüfe alle vier Istwerte und mache eine sichere Probefahrt.",
+     "nachfrage": "Warum muss die Leitung am Federbein bzw. Achsschenkel in alle originalen Halterungen?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde fragt: „Warum gingen ABS und ESP gleichzeitig an – und hätte ich bei Regen normal bremsen können?“ Wie erklärst du es ihm?",
+     "stichworte": [
+      {
+       "text": "ESP nutzt dieselben Raddrehzahlsensoren wie ABS",
+       "woerter": [
+        "esp",
+        "gleich",
+        "sensor",
+        "drehzahl"
+       ]
+      },
+      {
+       "text": "Normale Betriebsbremse geht weiter, aber ohne Regelung",
+       "woerter": [
+        "normal",
+        "bremse",
+        "ohne",
+        "blockier"
+       ]
+      },
+      {
+       "text": "Bei Nässe/Vollbremsung schlechter lenkbar und Schleudergefahr",
+       "woerter": [
+        "lenkbar",
+        "nässe",
+        "schleuder"
+       ]
+      }
+     ],
+     "musterantwort": "Ich erkläre es ihm einfach: „Beide Systeme brauchen die Drehzahl jedes Rades – fällt ein Sensor aus, schalten sich ABS und ESP gemeinsam ab. Ihre normale Bremse funktioniert zwar weiter, aber bei einer Vollbremsung im Regen blockieren die Räder und das Auto bleibt nicht lenkbar. Jetzt ist wieder alles sicher.“",
+     "nachfrage": "Was ist zusätzlich los, wenn neben der ABS-Leuchte auch noch die rote Bremswarnleuchte brennt?"
+    }
+   ],
+   "merksatz": "Raddrehzahlsensoren über Tester-Istwerte, Sichtprüfung, Oszilloskop und Schaltplan prüfen – nie blind Teile tauschen."
+  },
+  {
+   "id": "FG-21",
+   "titel": "Kommunikationsfehler im CAN-Bus-Netzwerk",
+   "lernfeld": "LF11",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Im Tacho leuchten plötzlich mehrere Warnlampen gleichzeitig und der Tempomat geht nicht mehr.“ Limousine, 5 Jahre alt. Im Fehlerspeicher melden mehrere Steuergeräte „Keine Botschaft vom Abstandsradar / CAN-Bus gestört“.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Gleich fünf Steuergeräte melden Kommunikationsfehler. Wie gehst du systematisch vor, damit du nicht im Nebel stocherst?",
+     "stichworte": [
+      {
+       "text": "Gesamtfehlerspeicher aller Steuergeräte auslesen",
+       "woerter": [
+        "gesamt",
+        "fehlerspeicher",
+        "ausles"
+       ]
+      },
+      {
+       "text": "Netzwerktopologie / Schaltplan prüfen (ein Gerät oder ganzer Bus?)",
+       "woerter": [
+        "topologie",
+        "schaltplan",
+        "bus"
+       ]
+      },
+      {
+       "text": "Versorgung und Masse fehlender Steuergeräte prüfen",
+       "woerter": [
+        "versorg",
+        "masse",
+        "spannung",
+        "stecker"
+       ]
+      },
+      {
+       "text": "CAN-Signale mit Oszilloskop prüfen, dann spannungsfrei Ohm",
+       "woerter": [
+        "oszilloskop",
+        "widerstand",
+        "ohm",
+        "spannungsfrei"
+       ]
+      }
+     ],
+     "musterantwort": "Ich lese zuerst **alle Steuergeräte** aus und schaue in den Vernetzungsplan. Vermissen alle genau ein Steuergerät, prüfe ich dort zuerst Spannungsversorgung, Masse und Stecker. Ist ein ganzer Bus betroffen, messe ich mit dem **Oszilloskop** die Signale und danach am spannungsfreien Bus den Abschlusswiderstand sowie Kurzschlüsse.",
+     "nachfrage": "Welche zentrale Rolle spielt dabei das Gateway im Fahrzeug?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Wie funktioniert ein High-Speed-CAN-Bus elektrisch – warum sind die Leitungen verdrillt und welche Pegel sind normal?",
+     "stichworte": [
+      {
+       "text": "Zwei verdrillte Leitungen (CAN-High und CAN-Low)",
+       "woerter": [
+        "verdrill",
+        "high",
+        "low",
+        "zwei"
+       ]
+      },
+      {
+       "text": "Verdrillung + Differenzsignal schützen vor Störungen",
+       "woerter": [
+        "störung",
+        "differenz",
+        "unterschied",
+        "aufheb"
+       ]
+      },
+      {
+       "text": "Rezessiv: beide ca. 2,5 V",
+       "woerter": [
+        "rezessiv",
+        "2,5",
+        "ruhe"
+       ]
+      },
+      {
+       "text": "Dominant: CAN-High ca. 3,5 V, CAN-Low ca. 1,5 V (spiegelbildlich)",
+       "woerter": [
+        "dominant",
+        "3,5",
+        "1,5",
+        "spiegel"
+       ]
+      }
+     ],
+     "musterantwort": "Der High-Speed-CAN besteht aus zwei verdrillten Leitungen (**CAN-High** und **CAN-Low**) und nutzt ein **Differenzsignal**, damit äußere Störungen sich gegenseitig aufheben. In Ruhe (rezessiv) liegen beide bei etwa **2,5 V**, beim Senden (dominant) springt High auf ca. **3,5 V** und Low spiegelbildlich auf ca. **1,5 V**.",
+     "nachfrage": "Wie hoch ist die Spannungsdifferenz im dominanten Zustand also ungefähr?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Du hast die Batterie abgeklemmt und wartest, bis der Bus sicher spannungsfrei ist. Zwischen CAN-High und CAN-Low misst du genau 120 Ω statt 60 Ω. Was sagt dir das?",
+     "stichworte": [
+      {
+       "text": "Normal sind zwei 120-Ω-Abschlusswiderstände parallel = 60 Ω",
+       "woerter": [
+        "60",
+        "parallel",
+        "zwei",
+        "120",
+        "abschluss"
+       ]
+      },
+      {
+       "text": "Formel {{R_ges = (R_1 · R_2) / (R_1 + R_2)}}",
+       "woerter": [
+        "formel",
+        "halb",
+        "parallel",
+        "r_ges"
+       ]
+      },
+      {
+       "text": "120 Ω = ein Abschlusswiderstand fehlt (Unterbrechung/Stecker)",
+       "woerter": [
+        "fehlt",
+        "unterbrech",
+        "stecker",
+        "end-steuergerät"
+       ]
+      },
+      {
+       "text": "Leitungsweg zum zweiten End-Steuergerät absuchen",
+       "woerter": [
+        "leitung",
+        "such",
+        "end",
+        "stecker",
+        "korros"
+       ]
+      }
+     ],
+     "musterantwort": "Im intakten High-Speed-CAN liegen zwei **120-Ω-Abschlusswiderstände** parallel – nach {{R_ges = (R_1 · R_2) / (R_1 + R_2)}} messe ich normal etwa **60 Ω** (Sollwert nach Herstellervorgabe prüfen). **120 Ω** zeigen, dass genau einer fehlt: Entweder ist eine Busleitung unterbrochen oder ein End-Steuergerät ist korrodiert bzw. abgesteckt.",
+     "nachfrage": "Welchen Widerstand würdest du dagegen bei einem Kurzschluss zwischen CAN-High und CAN-Low messen?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Warum reicht für die Signalprüfung am aktiven CAN-Bus ein normales Multimeter nicht aus, sondern du brauchst das Oszilloskop?",
+     "stichworte": [
+      {
+       "text": "CAN-Signale schalten extrem schnell",
+       "woerter": [
+        "schnell",
+        "bit",
+        "frequenz",
+        "zeit"
+       ]
+      },
+      {
+       "text": "Multimeter zeigt nur groben Durchschnitt (ca. 2,5 V)",
+       "woerter": [
+        "mittelwert",
+        "durchschnitt",
+        "multimeter",
+        "träg"
+       ]
+      },
+      {
+       "text": "Oszilloskop zeigt Spiegelbild, Pegel und Störungen",
+       "woerter": [
+        "oszilloskop",
+        "spiegel",
+        "kurve",
+        "störung",
+        "kurzschluss"
+       ]
+      }
+     ],
+     "musterantwort": "Die Datenbits auf dem CAN-Bus schalten extrem schnell. Ein Multimeter bildet daraus nur einen groben Mittelwert um 2,5 V – man sieht keinen Kurzschluss zwischen High und Low und keine Störspitzen. Nur mit dem **Oszilloskop** erkenne ich die sauberen, spiegelbildlichen Rechtecksignale.",
+     "nachfrage": "Was siehst du auf dem Oszilloskop bei einem Kurzschluss von CAN-High gegen Masse?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf musst du bei der Arbeitssicherheit und beim Messen am Datenbus besonders achten?",
+     "stichworte": [
+      {
+       "text": "Widerstandsmessung nur am spannungsfreien Bus (Batterie ab)",
+       "woerter": [
+        "spannungsfrei",
+        "batterie",
+        "abklemm",
+        "busruhe"
+       ]
+      },
+      {
+       "text": "Steckerkontakte nicht aufbiegen (geeignete Messadapter)",
+       "woerter": [
+        "adapter",
+        "kontakt",
+        "aufbieg",
+        "pin"
+       ]
+      },
+      {
+       "text": "Bei Reparatur Verdrillung und Herstellervorgabe einhalten",
+       "woerter": [
+        "verdrill",
+        "hersteller",
+        "reparatur",
+        "dicht"
+       ]
+      },
+      {
+       "text": "Falls Hybrid/E-Auto: keine Arbeiten am HV-System ohne Qualifikation",
+       "woerter": [
+        "hv",
+        "hochvolt",
+        "qualifik"
+       ]
+      }
+     ],
+     "musterantwort": "Eine Widerstandsmessung mache ich **niemals am aktiven Bus**, sondern nur bei abgeklemmter Batterie bzw. voller Spannungsfreiheit. Ich benutze passende Messadapter, um keine feinen Kontakte aufzubiegen. Repariere ich eine CAN-Leitung, halte ich die **Verdrillung** nach Herstellervorgabe ein – und an Hochvoltsystemen arbeiten nur HV-Fachkräfte.",
+     "nachfrage": "Was kann passieren, wenn du eine reparierte CAN-Leitung über ein langes Stück gar nicht verdrillst?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde hat Angst vor einer riesigen Rechnung, weil auf dem Diagnoseausdruck so viele Steuergeräte Fehler hatten. Wie erklärst du es ihm?",
+     "stichworte": [
+      {
+       "text": "Beruhigen: das sind meist Folgefehler im Netzwerk",
+       "woerter": [
+        "folge",
+        "netzwerk",
+        "nicht alle",
+        "beruhig"
+       ]
+      },
+      {
+       "text": "Die Geräte reden über gemeinsame Datenleitungen",
+       "woerter": [
+        "daten",
+        "leitung",
+        "austausch",
+        "verbund"
+       ]
+      },
+      {
+       "text": "Ursache war nur ein feuchter Stecker / beschädigtes Kabel",
+       "woerter": [
+        "stecker",
+        "kabel",
+        "ursach",
+        "eine stelle"
+       ]
+      }
+     ],
+     "musterantwort": "Ich beruhige ihn sofort: „Keine Sorge, es sind nicht fünf Steuergeräte kaputt. Die Systeme im Auto tauschen ihre Daten über gemeinsame Leitungen aus. Weil ein einziger Stecker vorn feucht und korrodiert war, haben alle anderen das Signal vermisst und einen Folgefehler gemeldet.“",
+     "nachfrage": "Was gehört nach der Reparatur einer Datenbus-Leitung unbedingt noch dazu?"
+    }
+   ],
+   "merksatz": "Bei Busfehlern nie blind Steuergeräte tauschen – erst Topologie, Versorgung, Oszilloskop und spannungsfrei ca. 60 Ω prüfen."
+  },
+  {
+   "id": "FG-22",
+   "titel": "Frontkamera kalibrieren nach Scheibentausch",
+   "lernfeld": "LF11",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Nach einem Steinschlag wurde eine neue Windschutzscheibe eingebaut. Bitte die Frontkamera für Spurhalte- und Notbremsassistent jetzt nach Herstellervorgabe kalibrieren.“ SUV, 2 Jahre alt.",
+   "fragen": [
+    {
+     "art": "begruenden",
+     "frage": "Die Kamera wurde doch nur aus der alten Scheibe ausgeclipst und wieder in die Halterung der neuen Scheibe gesetzt. Warum muss sie trotzdem kalibriert werden?",
+     "stichworte": [
+      {
+       "text": "Neue Scheibe und Halterung haben leichte Lagetoleranzen",
+       "woerter": [
+        "halter",
+        "toleranz",
+        "lage"
+       ]
+      },
+      {
+       "text": "Winziger Winkelversatz wirkt auf große Entfernung stark",
+       "woerter": [
+        "winkel",
+        "entfern",
+        "schielt",
+        "nachbarspur"
+       ]
+      },
+      {
+       "text": "System muss genau auf Fahrachse eingemessen werden",
+       "woerter": [
+        "fahrachse",
+        "ausricht",
+        "hersteller"
+       ]
+      },
+      {
+       "text": "Sonst falsche Spur- oder Notbremsreaktionen",
+       "woerter": [
+        "falsch",
+        "notbrems",
+        "spur",
+        "gefahr"
+       ]
+      }
+     ],
+     "musterantwort": "Jede Windschutzscheibe und Kamerahalterung hat minimale Fertigungstoleranzen. Schon ein winziger Winkelversatz sorgt auf 50 bis 100 Meter Entfernung dafür, dass die Kamera „schielt“ und Linien oder Fahrzeuge falsch einordnet. Deshalb ist das **Kalibrieren nach Herstellervorgabe** zwingend nötig.",
+     "nachfrage": "Nach welchen anderen Werkstattarbeiten muss oft ebenfalls kalibriert werden?"
+    },
+    {
+     "art": "vorgehen",
+     "frage": "Welche Voraussetzungen musst du am Fahrzeug und am Arbeitsplatz prüfen, bevor du die statische Kamerakalibrierung startest?",
+     "stichworte": [
+      {
+       "text": "Fehlerspeicher lesen, Scheibe und Kameralinse sauber",
+       "woerter": [
+        "fehlerspeicher",
+        "sauber",
+        "scheibe",
+        "linse"
+       ]
+      },
+      {
+       "text": "Fahrwerk in Ordnung/vermessen, Reifendruck nach Vorgabe",
+       "woerter": [
+        "fahrwerk",
+        "reifen",
+        "druck",
+        "vermess"
+       ]
+      },
+      {
+       "text": "Beladung, Tankfüllung und Fahrhöhe nach Herstellervorgabe",
+       "woerter": [
+        "belad",
+        "tank",
+        "höhe",
+        "hersteller",
+        "kofferraum"
+       ]
+      },
+      {
+       "text": "Ebener Boden, gleichmäßiges Licht ohne Spiegelung",
+       "woerter": [
+        "eben",
+        "boden",
+        "licht",
+        "spiegel",
+        "sonne"
+       ]
+      },
+      {
+       "text": "Kalibriertafel exakt zur Fahrzeugachse ausrichten",
+       "woerter": [
+        "tafel",
+        "rahmen",
+        "abstand",
+        "ausricht"
+       ]
+      }
+     ],
+     "musterantwort": "Ich lese den Fehlerspeicher aus, reinige die Scheibe und prüfe **Reifendruck, Beladung, Tankfüllung und Fahrwerksstand nach Herstellervorgabe**. Der Arbeitsplatz muss völlig eben und gleichmäßig beleuchtet sein, ohne grelle Sonne oder Gegenstände vor der Kalibriertafel. Erst dann richte ich den Rahmen exakt zur Fahrzeugachse aus.",
+     "nachfrage": "Warum schadet grelles Sonnenlicht oder ein unruhiger Hintergrund neben der Kalibriertafel?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Was ist der Unterschied zwischen einer statischen und einer dynamischen Kalibrierung?",
+     "stichworte": [
+      {
+       "text": "Statisch: stehend in Werkstatt vor Kalibriertafel/Spiegel",
+       "woerter": [
+        "statisch",
+        "stand",
+        "werkstatt",
+        "tafel",
+        "spiegel"
+       ]
+      },
+      {
+       "text": "Dynamisch: Messfahrt nach Vorgabe mit Diagnosetester",
+       "woerter": [
+        "dynamisch",
+        "fahrt",
+        "messfahrt",
+        "straße",
+        "markier"
+       ]
+      },
+      {
+       "text": "Welches Verfahren gilt, legt der Hersteller fest",
+       "woerter": [
+        "hersteller",
+        "vorgab",
+        "beide",
+        "kombin"
+       ]
+      }
+     ],
+     "musterantwort": "Bei der **statischen Kalibrierung** steht das Fahrzeug in der Werkstatt genau ausgerichtet vor einer speziellen Kalibriertafel (oder einem Spiegel für Radar). Bei der **dynamischen Kalibrierung** starte ich den Vorgang per Tester und fahre eine vorgeschriebene Strecke mit klaren Fahrbahnmarkierungen. Welches Verfahren gilt, bestimmt immer die Herstellervorgabe.",
+     "nachfrage": "Welche Sensoren neben der Frontkamera gehören noch zu modernen Fahrerassistenzsystemen?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Der Tester bricht die Kalibrierung ab. Beim Nachmessen findest du hinten links nur 1,6 bar statt 2,4 bar und im Kofferraum liegen 70 kg Fliesen. Wie hängt das zusammen?",
+     "stichworte": [
+      {
+       "text": "Fahrzeug steht hinten tiefer und schief",
+       "woerter": [
+        "schief",
+        "tief",
+        "neigung",
+        "höhe"
+       ]
+      },
+      {
+       "text": "Kamerawinkel liegt außerhalb des Toleranzbereichs",
+       "woerter": [
+        "winkel",
+        "toleranz",
+        "bereich",
+        "abbruch"
+       ]
+      },
+      {
+       "text": "Erst Gepäck raus und Luftdruck nach Vorgabe einstellen",
+       "woerter": [
+        "gepäck",
+        "raus",
+        "luftdruck",
+        "korrigier",
+        "hersteller"
+       ]
+      }
+     ],
+     "musterantwort": "Durch das schwere Gepäck und den zu niedrigen Luftdruck hinten links steht das ganze Auto hinten tiefer und leicht schief. Dadurch liegt der Neigungswinkel der Kamera außerhalb der zulässigen Toleranz und die Kalibrierung bricht ab – oder würde falsch abspeichern. Ich lade nach Vorgabe aus, stelle 2,4 bar ein und starte neu.",
+     "nachfrage": "Was prüfst du außerdem, wenn die neue Windschutzscheibe aus dem Zubehör stammt und die Kamera das Bild nicht scharf erkennt?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Welche Sicherheitsrisiken entstehen bei einer vergessenen oder schlampigen Kalibrierung – und wie weist die Werkstatt ihre Arbeit nach?",
+     "stichworte": [
+      {
+       "text": "Notbremsassistent bremst zu spät oder grundlos (Fehlbremsung)",
+       "woerter": [
+        "notbrems",
+        "spät",
+        "fehlbrems",
+        "grundlos"
+       ]
+      },
+      {
+       "text": "Spurhalteassistent lenkt falsch oder fällt aus",
+       "woerter": [
+        "spur",
+        "lenk",
+        "ausfall",
+        "gefahr"
+       ]
+      },
+      {
+       "text": "Kalibrierprotokoll speichern/ausdrucken zum Auftrag",
+       "woerter": [
+        "protokoll",
+        "dokument",
+        "nachweis",
+        "auftrag"
+       ]
+      }
+     ],
+     "musterantwort": "Eine falsch kalibrierte Kamera ist extrem gefährlich: Der **Notbremsassistent** kann zu spät eingreifen oder plötzlich ohne Hindernis eine **Fehlbremsung** auslösen, und der Spurhalteassistent lenkt ungenau. Deshalb speichere bzw. drucke ich nach jedem erfolgreichen Abschluss das **Kalibrierprotokoll** als Nachweis zum Auftrag.",
+     "nachfrage": "Was prüfst du ganz am Ende nach der Kalibrierung noch mit dem Diagnosetester?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Welche wichtigen Hinweise gibst du dem Kunden bei der Übergabe zu seiner Frontkamera und den Assistenzsystemen mit?",
+     "stichworte": [
+      {
+       "text": "Scheibe im Kamerabereich sauber halten (Schnee, Schmutz)",
+       "woerter": [
+        "sauber",
+        "schmutz",
+        "schnee",
+        "eis"
+       ]
+      },
+      {
+       "text": "Keine Aufkleber, Vignetten oder Halterungen ins Sichtfeld",
+       "woerter": [
+        "aufkleb",
+        "vignett",
+        "halter",
+        "sichtfeld"
+       ]
+      },
+      {
+       "text": "Systeme helfen nur – Fahrer bleibt immer voll verantwortlich",
+       "woerter": [
+        "helfen",
+        "unterstütz",
+        "verantwort",
+        "aufmerksam",
+        "fahrer"
+       ]
+      }
+     ],
+     "musterantwort": "Ich sage dem Kunden: „Halten Sie die Scheibe oben vor der Kamera bitte sauber und kleben Sie keine Vignetten oder Handyhalterungen in dieses Sichtfeld. Und bitte denken Sie immer daran: Assistenzsysteme unterstützen nur, die volle Aufmerksamkeit und Verantwortung bleiben immer beim Fahrer.“",
+     "nachfrage": "Was ist bei einer späteren Lackreparatur an Stoßfängern mit Radarsensoren dahinter zu beachten?"
+    }
+   ],
+   "merksatz": "Kalibrieren nur nach sauberer Vorbereitung (Fahrwerk, Druck, Beladung, Licht) nach Herstellervorgabe – Protokoll immer sichern."
+  },
+  {
+   "id": "FG-23",
+   "titel": "HU/AU-Vorbereitung und Mängel einstufen",
+   "lernfeld": "LF12",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Morgen kommt der Prüfer für HU und AU zu euch. Schaut bitte vorher einmal drüber und ruft an, falls etwas gemacht werden muss.“ Kleinwagen, Benziner, 9 Jahre alt.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Wie gehst du beim HU-Vorabcheck systematisch vor, damit der Prüfer morgen nichts findet, was du übersehen hast?",
+     "stichworte": [
+      {
+       "text": "Papiere/ABE/Reifengrößen und Beleuchtung rundum prüfen",
+       "woerter": [
+        "papier",
+        "abe",
+        "licht",
+        "beleucht",
+        "scheinwerfer"
+       ]
+      },
+      {
+       "text": "Fehlerspeicher lesen und Warnleuchten nach Start prüfen",
+       "woerter": [
+        "fehlerspeicher",
+        "warnleucht",
+        "obd",
+        "tacho"
+       ]
+      },
+      {
+       "text": "Bremsen, Leitungen, Bremsflüssigkeit und Feststellbremse",
+       "woerter": [
+        "bremse",
+        "leitung",
+        "flüssig",
+        "handbremse"
+       ]
+      },
+      {
+       "text": "Auf Bühne: Lenkung, Gelenke, Rost, Auspuff, Ölverlust",
+       "woerter": [
+        "lenkung",
+        "spiel",
+        "rost",
+        "auspuff",
+        "öl",
+        "manschett"
+       ]
+      },
+      {
+       "text": "Reifen (Profil/Schäden), Scheibe, Wischer, Gurte, Hupe",
+       "woerter": [
+        "reifen",
+        "profil",
+        "scheibe",
+        "wischer",
+        "gurt"
+       ]
+      }
+     ],
+     "musterantwort": "Ich arbeite unsere Checkliste ab: erst Fahrzeugpapiere, Licht rundum samt Scheinwerfereinstellung sowie **Fehlerspeicher und Warnleuchten**. Dann prüfe ich Bremsen und Reifen, und auf der Bühne kontrolliere ich Spiel an Lenkung und Achsen, Manschetten, tragende Teile auf Rost, dichte Abgasanlage und Ölverlust.",
+     "nachfrage": "In welchen Abständen muss ein normaler Pkw überhaupt zur Hauptuntersuchung?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Nenne mir die vier Mängelklassen bei der Hauptuntersuchung und was sie für die Plakette bedeuten.",
+     "stichworte": [
+      {
+       "text": "Geringer Mangel: Plakette erteilt, trotzdem beheben",
+       "woerter": [
+        "gering",
+        "plakette",
+        "trotzdem",
+        "beheb"
+       ]
+      },
+      {
+       "text": "Erheblicher Mangel: keine Plakette, Nachprüfung (1 Monat)",
+       "woerter": [
+        "erheblich",
+        "keine",
+        "nachprüf",
+        "monat"
+       ]
+      },
+      {
+       "text": "Gefährlicher Mangel: keine Plakette, direkte Gefahr/sofort",
+       "woerter": [
+        "gefährlich",
+        "direkt",
+        "sofort",
+        "gefahr"
+       ]
+      },
+      {
+       "text": "Verkehrsunsicher: Plakette ab, Fahrzeug darf nicht fahren",
+       "woerter": [
+        "verkehrsunsicher",
+        "ab",
+        "stillleg",
+        "nicht mehr fahr"
+       ]
+      }
+     ],
+     "musterantwort": "Bei **geringen Mängeln** gibt es die Plakette, der Fehler muss aber behoben werden. Bei **erheblichen Mängeln** gibt es keine Plakette und man muss innerhalb eines Monats zur Nachprüfung. **Gefährliche Mängel** bedeuten unmittelbare Gefahr ohne Plakette, und bei **verkehrsunsicher** entfernt der Prüfer die Plakette – das Auto darf gar nicht mehr fahren.",
+     "nachfrage": "Was zeigt auf der HU-Plakette am hinteren Kennzeichen die Zahl ganz oben an?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Bei deinem Vorabcheck stellst du fest: 1. Reifen vorn links hat 1,3 mm Profil, 2. die ABS-Warnleuchte bleibt an, 3. eine Kennzeichenleuchte ist aus. Besteht das Auto so die HU?",
+     "stichworte": [
+      {
+       "text": "Nein, mindestens zwei erhebliche Mängel (keine Plakette)",
+       "woerter": [
+        "nein",
+        "erheblich",
+        "keine plakette"
+       ]
+      },
+      {
+       "text": "1,3 mm liegt unter gesetzlicher Mindestprofiltiefe 1,6 mm",
+       "woerter": [
+        "1,3",
+        "1,6",
+        "profil"
+       ]
+      },
+      {
+       "text": "Leuchtende ABS-Warnleuchte verhindert HU ebenfalls",
+       "woerter": [
+        "abs",
+        "warnleucht",
+        "sicherheit"
+       ]
+      },
+      {
+       "text": "Auch Kennzeichenleuchte instand setzen nach Freigabe",
+       "woerter": [
+        "kennzeichen",
+        "leuchte",
+        "freigabe",
+        "beheb"
+       ]
+      }
+     ],
+     "musterantwort": "Auf keinen Fall – damit fällt das Fahrzeug sicher durch. **1,3 mm** liegen unter dem gesetzlichen Minimum von **1,6 mm**, und eine brennende **ABS-Warnleuchte** ist ebenfalls ein erheblicher Mangel. Ich dokumentiere alle drei Punkte mit Messwerten und hole vor der Reparatur die Kundenfreigabe ein.",
+     "nachfrage": "Worauf achtest du beim Erneuern des abgefahrenen Reifens vorn links?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Im Motorsteuergerät steht ein Abgasfehler. Ein Kollege meint: „Lösch den einfach schnell vor der AU, dann ist die Lampe aus.“ Warum machst du das nicht?",
+     "stichworte": [
+      {
+       "text": "Readiness-Codes (Bereitschaftscodes) werden gelöscht",
+       "woerter": [
+        "readiness",
+        "bereitschaft",
+        "code",
+        "zurück"
+       ]
+      },
+      {
+       "text": "OBD-Prüfung bei der AU scheitert trotzdem",
+       "woerter": [
+        "obd",
+        "au",
+        "scheitert",
+        "durchfall"
+       ]
+      },
+      {
+       "text": "Eigentliche Ursache ist nicht behoben, Endrohrmessung folgt",
+       "woerter": [
+        "ursach",
+        "nicht behob",
+        "endrohr",
+        "fehler"
+       ]
+      }
+     ],
+     "musterantwort": "Das lehne ich ab. Durch das Löschen werden auch die **Bereitschaftscodes (Readiness)** zurückgesetzt – das AU-Gerät erkennt das sofort und die OBD-Prüfung fällt trotzdem durch. Außerdem ist der echte Fehler nicht repariert und würde spätestens bei der **Endrohrmessung** auffallen.",
+     "nachfrage": "Welcher Wert wird seit Juli 2023 bei modernen Euro-6-Dieseln bei der AU zusätzlich am Endrohr gemessen?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Worauf achtest du bei Sicherheit und Ablauf, wenn du danach die Abgasuntersuchung (AU) in der Halle vorbereitest?",
+     "stichworte": [
+      {
+       "text": "Immer Abgasabsaugung anschließen (giftiges CO)",
+       "woerter": [
+        "abgas",
+        "absaug",
+        "co",
+        "kohlenmonoxid"
+       ]
+      },
+      {
+       "text": "Abgasanlage dicht, Motor auf Betriebstemperatur",
+       "woerter": [
+        "dicht",
+        "betriebstemperatur",
+        "warm",
+        "falschluft"
+       ]
+      },
+      {
+       "text": "Hände weg von drehenden Teilen und heißem Auspuff",
+       "woerter": [
+        "heiß",
+        "auspuff",
+        "riemen",
+        "lüfter"
+       ]
+      },
+      {
+       "text": "Bei Diesel vor freier Beschleunigung Öl/Zahnriemen prüfen",
+       "woerter": [
+        "diesel",
+        "ölstand",
+        "zahnriemen",
+        "geräusch"
+       ]
+      }
+     ],
+     "musterantwort": "In der Halle darf der Motor **nur mit angeschlossener Abgasabsaugung** laufen, weil Abgase tödliches, geruchloses Kohlenmonoxid enthalten. Ich prüfe, ob die Abgasanlage dicht und der Motor betriebswarm ist, halte Abstand zum heißen Auspuff und prüfe bei Dieseln vor hoher Drehzahl immer Ölstand und Zahnriemenintervall.",
+     "nachfrage": "Warum verfälscht ein kleines Loch vor der Lambdasonde das Messergebnis beim Ottomotor?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Wie gehst du mit dem Kunden um, wenn beim HU-Vorabcheck mehrere kostenpflichtige Mängel aufgetaucht sind?",
+     "stichworte": [
+      {
+       "text": "Alle Mängel mit Messwerten sauber dokumentieren",
+       "woerter": [
+        "dokument",
+        "messwert",
+        "notier"
+       ]
+      },
+      {
+       "text": "Kunden vorab anrufen und Kosten transparent nennen",
+       "woerter": [
+        "anruf",
+        "informier",
+        "kost",
+        "vorab",
+        "angebot"
+       ]
+      },
+      {
+       "text": "Erst nach schriftlich/dokumentierter Freigabe reparieren",
+       "woerter": [
+        "freigabe",
+        "zustimm",
+        "auftrag"
+       ]
+      }
+     ],
+     "musterantwort": "Ich repariere niemals einfach drauf los. Ich dokumentiere jeden Mangel mit genauem Messwert – zum Beispiel 1,3 mm Profil –, informiere Serviceberater oder Meister, damit der Kunde vorab ein klares Angebot bekommt, und beginne erst nach seiner dokumentierten **Freigabe**.",
+     "nachfrage": "Wie lange darf eine vorab in der Werkstatt gemachte AU höchstens vor der HU zurückliegen?"
+    }
+   ],
+   "merksatz": "HU-Vorabcheck mit Checkliste, Fehler nie blind vor der AU löschen, Abgasabsaugung nutzen und Zusatzarbeiten freigeben lassen."
+  },
+  {
+   "id": "FG-24",
+   "titel": "Kompressionsprüfung – ein Zylinder zu niedrig",
+   "lernfeld": "LF13",
+   "teil": "Teil 2",
+   "auftrag": "Kunde: „Der Motor läuft im Leerlauf wie auf drei Zylindern und zieht schlecht.“ Limousine, 4-Zylinder-Benziner, 185 000 km. Zündkerzen, Zündspulen und Einspritzventile wurden bereits als in Ordnung geprüft.",
+   "fragen": [
+    {
+     "art": "vorgehen",
+     "frage": "Elektrik und Einspritzung sind in Ordnung – jetzt willst du eine Kompressionsdruckprüfung am Ottomotor machen. Wie gehst du Schritt für Schritt vor?",
+     "stichworte": [
+      {
+       "text": "Motor betriebswarm, Batterie gut geladen",
+       "woerter": [
+        "warm",
+        "betriebstemperatur",
+        "batterie"
+       ]
+      },
+      {
+       "text": "Zündung und Einspritzung nach Vorgabe deaktivieren",
+       "woerter": [
+        "zündung",
+        "einspritz",
+        "deaktiv",
+        "abschalt",
+        "stecker"
+       ]
+      },
+      {
+       "text": "Alle Zündkerzen ausbauen (gleichmäßiges Durchdrehen)",
+       "woerter": [
+        "zündkerz",
+        "ausbau"
+       ]
+      },
+      {
+       "text": "Gaspedal voll durchtreten (Drosselklappe ganz offen)",
+       "woerter": [
+        "vollgas",
+        "gaspedal",
+        "drosselklappe",
+        "offen"
+       ]
+      },
+      {
+       "text": "Alle Zylinder messen und Werte mit Herstellervorgabe vergleichen",
+       "woerter": [
+        "alle zylinder",
+        "vergleich",
+        "hersteller",
+        "notier"
+       ]
+      }
+     ],
+     "musterantwort": "Bei **betriebswarmem Motor** und voller Batterie deaktiviere ich nach Herstellervorgabe Zündung und Einspritzung und baue **alle Zündkerzen** aus. Dann setze ich den Prüfer dicht an, trete das Gaspedal voll durch und drehe mit dem Anlasser, bis der Druck nicht mehr steigt. Ich messe alle vier Zylinder und vergleiche sie mit der Herstellervorgabe.",
+     "nachfrage": "Warum baust du vor der Messung alle vier Zündkerzen aus und nicht nur die eine von dem Zylinder, den du gerade misst?"
+    },
+    {
+     "art": "messwert",
+     "frage": "Deine Messung ergibt: Zylinder 1 = 12,2 bar, Zylinder 2 = 12,0 bar, Zylinder 3 = 8,4 bar, Zylinder 4 = 12,1 bar. Wie bewertest du dieses Ergebnis und wie geht es weiter?",
+     "stichworte": [
+      {
+       "text": "Zylinder 3 deutlich zu niedrig (Abweichung über 30 %)",
+       "woerter": [
+        "niedrig",
+        "abweich",
+        "3,8",
+        "30"
+       ]
+      },
+      {
+       "text": "Sollwert und max. Unterschied nach Herstellervorgabe prüfen",
+       "woerter": [
+        "hersteller",
+        "unterschied",
+        "grenz"
+       ]
+      },
+      {
+       "text": "Mechanische Undichtigkeit im Brennraum Zylinder 3",
+       "woerter": [
+        "undicht",
+        "ventil",
+        "kolbenring",
+        "dichtung"
+       ]
+      },
+      {
+       "text": "Nächster Schritt: Ölprobe oder Druckverlusttest",
+       "woerter": [
+        "ölprobe",
+        "druckverlust",
+        "eingrenz"
+       ]
+      }
+     ],
+     "musterantwort": "Zylinder 1, 2 und 4 sind sehr gleichmäßig, aber **Zylinder 3** liegt mit **8,4 bar** fast 3,8 bar – also über 30 % – darunter. Das liegt sicher außerhalb der zulässigen Abweichung nach **Herstellervorgabe**. Um herauszufinden, ob Ventile, Kolbenringe oder Zylinderkopfdichtung undicht sind, mache ich jetzt eine Ölprobe bzw. einen **Druckverlusttest**.",
+     "nachfrage": "Auf welchen typischen Schaden deutet es dagegen hin, wenn zwei benachbarte Zylinder beide sehr niedrig sind?"
+    },
+    {
+     "art": "begruenden",
+     "frage": "Du machst zuerst die Ölprobe an Zylinder 3. Was tust du dabei genau und wie wertest du das Ergebnis aus?",
+     "stichworte": [
+      {
+       "text": "Etwas Motoröl in den schwachen Zylinder geben und neu messen",
+       "woerter": [
+        "öl",
+        "zylinder",
+        "erneut"
+       ]
+      },
+      {
+       "text": "Steigt der Druck deutlich = Kolbenringe/Zylinderwand",
+       "woerter": [
+        "steig",
+        "kolbenring",
+        "zylinderwand",
+        "abdicht"
+       ]
+      },
+      {
+       "text": "Bleibt der Druck niedrig = eher Ventil oder Kopfdichtung",
+       "woerter": [
+        "bleibt",
+        "niedrig",
+        "ventil",
+        "dichtung"
+       ]
+      }
+     ],
+     "musterantwort": "Ich gebe ein wenig Motoröl durch die Kerzenbohrung in Zylinder 3 und messe sofort noch einmal. **Steigt der Druck** deutlich an, dichtet das Öl kurzzeitig den Spalt ab – dann sind **Kolbenringe** oder Zylinderwand verschlissen. **Bleibt der Druck niedrig**, entweicht er oben über ein Ventil oder die Zylinderkopfdichtung.",
+     "nachfrage": "Warum darfst du bei der Ölprobe nicht zu viel Öl in den Zylinder schütten?"
+    },
+    {
+     "art": "wissen",
+     "frage": "Du machst jetzt zur genauen Eingrenzung den Druckverlusttest an Zylinder 3 im Zünd-OT. Woran erkennst du die vier wichtigsten Leckstellen?",
+     "stichworte": [
+      {
+       "text": "Zischen im Ansaugtrakt = Einlassventil undicht",
+       "woerter": [
+        "ansaug",
+        "einlassventil",
+        "drossel"
+       ]
+      },
+      {
+       "text": "Zischen am Auspuff = Auslassventil undicht",
+       "woerter": [
+        "auspuff",
+        "endrohr",
+        "auslassventil"
+       ]
+      },
+      {
+       "text": "Zischen am Öleinfüllstutzen = Kolbenringe/Zylinder",
+       "woerter": [
+        "öl",
+        "stutzen",
+        "peilstab",
+        "kolbenring"
+       ]
+      },
+      {
+       "text": "Blasen im Kühlmittelbehälter = Zylinderkopfdichtung/Kopf",
+       "woerter": [
+        "blasen",
+        "kühl",
+        "kopfdichtung",
+        "kopf"
+       ]
+      }
+     ],
+     "musterantwort": "Ich höre genau hin, wo die Druckluft entweicht: Zischt es im **Ansaugtrakt**, ist das Einlassventil undicht; am **Auspuff** ist es das Auslassventil. Zischt es aus dem **Öleinfüllstutzen**, sind es die Kolbenringe. Steigen **Blasen im Kühlmittelbehälter** auf, ist die Zylinderkopfdichtung oder der Zylinderkopf undicht.",
+     "nachfrage": "Warum muss der Kolben beim Druckverlusttest unbedingt im Zünd-OT stehen und nicht im Überschneidungs-OT?"
+    },
+    {
+     "art": "sicherheit",
+     "frage": "Welche wichtigen Sicherheitsregeln musst du bei Kompressionsprüfung und Druckverlusttest einhalten?",
+     "stichworte": [
+      {
+       "text": "Einspritzung und Zündung abschalten (Brandgefahr/Ölfilm)",
+       "woerter": [
+        "einspritz",
+        "zündung",
+        "brand",
+        "ölfilm"
+       ]
+      },
+      {
+       "text": "Beim Druckverlusttest Kurbelwelle gegen Verdrehen sichern",
+       "woerter": [
+        "kurbelwelle",
+        "verdreh",
+        "gang"
+       ]
+      },
+      {
+       "text": "Hände weg von Riemen/Lüfter, Druck langsam aufbauen",
+       "woerter": [
+        "riemen",
+        "lüfter",
+        "hände",
+        "langsam"
+       ]
+      },
+      {
+       "text": "Kühlsystem nie heiß öffnen (Verbrühungsgefahr)",
+       "woerter": [
+        "heiß",
+        "kühl",
+        "verbrüh",
+        "druck"
+       ]
+      }
+     ],
+     "musterantwort": "Bei der Kompressionsprüfung schalte ich unbedingt Einspritzung und Zündung ab – sonst spritzt Kraftstoff aus den Kerzenlöchern (Brandgefahr) und wäscht den Ölfilm ab. Beim **Druckverlusttest** sichere ich die **Kurbelwelle gegen Verdrehen**, baue den Druck langsam auf und halte Hände weg von Riemen und Lüftern. Das Kühlsystem öffne ich nur kalt.",
+     "nachfrage": "Was passiert, wenn der Kolben nicht ganz genau im OT steht und du schlagartig Druckluft draufgibst?"
+    },
+    {
+     "art": "kunde",
+     "frage": "Der Kunde hatte gehofft, es sei nur eine günstige Zündkerze. Wie erklärst du ihm jetzt ehrlich den Befund und das weitere Vorgehen?",
+     "stichworte": [
+      {
+       "text": "Zündung und Einspritzung sind gut, mechanischer Fehler",
+       "woerter": [
+        "zündung",
+        "mechan",
+        "zylinder 3"
+       ]
+      },
+      {
+       "text": "Zylinder 3 baut deutlich zu wenig Druck auf",
+       "woerter": [
+        "druck",
+        "kompression",
+        "wenig",
+        "verlier"
+       ]
+      },
+      {
+       "text": "Erst genaue Leckstelle klären, dann Kostenvoranschlag",
+       "woerter": [
+        "druckverlust",
+        "genau",
+        "kostenvoranschlag",
+        "rücksprache"
+       ]
+      }
+     ],
+     "musterantwort": "Ich bleibe ehrlich und verständlich: „Zündung und Einspritzung sind leider nicht die Ursache – wir haben gemessen, dass der dritte Zylinder deutlich zu wenig Druck aufbaut. Bevor wir den Motor öffnen, grenzen wir mit dem Druckverlusttest genau ein, ob ein Ventil oder die Dichtung undicht ist, und erstellen Ihnen dann einen genauen Kostenvoranschlag.“",
+     "nachfrage": "Was machst du am Ende der Prüfung nach dem Wiedereinbau der Zündkerzen unbedingt noch im Steuergerät?"
+    }
+   ],
+   "merksatz": "Kompression warm, ohne Einspritzung und mit Vollgas messen – bei Abweichung mit Ölprobe und gesichertem Druckverlusttest eingrenzen."
+  }
+ ]
+}

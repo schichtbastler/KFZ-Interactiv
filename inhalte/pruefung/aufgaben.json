@@ -1,72 +1,25 @@
 {
  "version": "0.6",
  "notenschluessel": [
-  {
-   "ab": 92,
-   "note": 1,
-   "text": "sehr gut"
-  },
-  {
-   "ab": 81,
-   "note": 2,
-   "text": "gut"
-  },
-  {
-   "ab": 67,
-   "note": 3,
-   "text": "befriedigend"
-  },
-  {
-   "ab": 50,
-   "note": 4,
-   "text": "ausreichend"
-  },
-  {
-   "ab": 30,
-   "note": 5,
-   "text": "mangelhaft"
-  },
-  {
-   "ab": 0,
-   "note": 6,
-   "text": "ungenügend"
-  }
+  {"ab": 92, "note": 1, "text": "sehr gut"},
+  {"ab": 81, "note": 2, "text": "gut"},
+  {"ab": 67, "note": 3, "text": "befriedigend"},
+  {"ab": 50, "note": 4, "text": "ausreichend"},
+  {"ab": 30, "note": 5, "text": "mangelhaft"},
+  {"ab": 0, "note": 6, "text": "ungenügend"}
  ],
  "bereiche": [
-  {
-   "id": "teil1",
-   "titel": "Teil 1 – Serviceauftrag (schriftlich)",
-   "dauerMin": 120,
-   "aufgabenProDurchgang": 20,
-   "beschreibung": "Bordnetz, Beleuchtung, Ladestrom, Start, Bremsmechanik, Messen und Prüfen."
-  },
-  {
-   "id": "kit",
-   "titel": "Teil 2 – Kfz- und Instandhaltungstechnik",
-   "dauerMin": 120,
-   "aufgabenProDurchgang": 20,
-   "beschreibung": "Systeme, Instandsetzung, Arbeits- und Umweltschutz, Hochvolt."
-  },
-  {
-   "id": "diagnose",
-   "titel": "Teil 2 – Diagnosetechnik",
-   "dauerMin": 120,
-   "aufgabenProDurchgang": 20,
-   "beschreibung": "Schaltpläne, Fehlereingrenzung, Messwerte bewerten, Vernetzung."
-  },
-  {
-   "id": "wiso",
-   "titel": "Teil 2 – Wirtschafts- und Sozialkunde",
-   "dauerMin": 60,
-   "aufgabenProDurchgang": 20,
-   "beschreibung": "Ausbildung, Arbeitsrecht, Sozialversicherung, Betrieb und Wirtschaft."
-  }
+  {"id": "teil1", "titel": "Teil 1 – Serviceauftrag (schriftlich)", "dauerMin": 120, "aufgabenProDurchgang": 20, "beschreibung": "Bordnetz, Beleuchtung, Ladestrom, Start, Bremsmechanik, Messen und Prüfen."},
+  {"id": "kit", "titel": "Teil 2 – Kfz- und Instandhaltungstechnik", "dauerMin": 120, "aufgabenProDurchgang": 20, "beschreibung": "Systeme, Instandsetzung, Arbeits- und Umweltschutz, Hochvolt."},
+  {"id": "diagnose", "titel": "Teil 2 – Diagnosetechnik", "dauerMin": 120, "aufgabenProDurchgang": 20, "beschreibung": "Schaltpläne, Fehlereingrenzung, Messwerte bewerten, Vernetzung."},
+  {"id": "wiso", "titel": "Teil 2 – Wirtschafts- und Sozialkunde", "dauerMin": 60, "aufgabenProDurchgang": 20, "beschreibung": "Ausbildung, Arbeitsrecht, Sozialversicherung, Betrieb und Wirtschaft."}
  ],
  "aufgaben": [],
  "teile": [
   "aufgaben-teil1.json",
   "aufgaben-teil2.json",
   "aufgaben-teil3.json",
-  "aufgaben-teil4.json"
+  "aufgaben-teil4.json",
+  "aufgaben-teil5.json"
  ]
 }

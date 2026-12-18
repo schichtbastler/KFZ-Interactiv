@@ -21,7 +21,8 @@
           "typ": "merksatz",
           "text": "Ein Schaltplan zeigt, **wie** etwas verbunden ist – nicht, **wo** es im Auto liegt."
         }
-      ]
+      ],
+      "einfach": "In Prüfung Teil 1 bekommst du einen **Schaltplan** für deine Fehlersuche.\nOhne Plan stocherst du nur blind im Auto herum.\nAlle Schaltpläne folgen denselben einfachen Grundregeln.\nWichtig: Ein Schaltplan zeigt dir, wie Teile elektrisch verbunden sind. Er zeigt nicht, an welchem Ort sie im Auto sitzen."
     },
     {
       "titel": "Die wichtigsten Klemmen",
@@ -71,7 +72,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Alle Anschlüsse im Auto haben feste Nummern (DIN 72552). Lerne diese **Klemmen** auswendig:\nKlemme 30 ist Dauerplus von der Batterie. Klemme 15 ist Plus bei Zündung an.\nKlemme 31 ist immer Masse. Klemme 50 startet den Anlasser.\n56a ist Fernlicht, 56b Abblendlicht, 58 Stand- und Schlusslicht, 54 Bremslicht.\n61 (D+) geht zur Ladekontrolle. 85, 86, 87 und 87a gehören zum Relais."
     },
     {
       "titel": "Aufbau eines Stromlaufplans",
@@ -93,7 +95,8 @@
           "typ": "merksatz",
           "text": "Lies einen Strompfad immer von Plus nach Masse und frage bei jedem Bauteil: Kommt hier Spannung an? Geht sie weiter?"
         }
-      ]
+      ],
+      "einfach": "Ein **Stromlaufplan** ist aufgebaut wie ein Wasserfall.\nGanz oben laufen die Plusleitungen (30 und 15). Ganz unten liegt die Masse (31).\nDazwischen stehen die Bauteile in senkrechten Spalten (Strompfade) mit Nummern unten.\nLies jeden Strompfad immer von oben (Plus) nach unten (Masse).\nFrage bei jedem Teil: Kommt Spannung an und geht sie weiter?"
     },
     {
       "titel": "Zusatzangaben im Plan",
@@ -133,7 +136,8 @@
             }
           ]
         }
-      ]
+      ],
+      "einfach": "Kleine **Zeichen** neben den Kabeln helfen dir beim Messen im Auto:\nBuchstaben zeigen die Kabelfarbe: rt ist rot, sw schwarz, br braun, gn grün, ws weiß. rt/ws heißt rot mit weißem Streifen.\nEine Zahl wie 1,5 zeigt den Kabelquerschnitt in mm². Dickere Kabel tragen mehr Strom.\nT4/2 bedeutet: Stecker mit 4 Kontakten, dort Pin 2.\nKästchen mit Zahlen zeigen, in welcher Spalte ein Kabel weiterläuft. Lies immer zuerst die Legende des Herstellers."
     },
     {
       "titel": "Mit dem Plan messen",
@@ -153,7 +157,8 @@
           "typ": "merksatz",
           "text": "Vergleich links/rechts spart Zeit: Was auf der funktionierenden Seite gemeinsam genutzt wird, ist in Ordnung."
         }
-      ]
+      ],
+      "einfach": "Beispiel: Das **Fernlicht** links geht nicht, aber rechts leuchtet es.\n1. Suche die linke Lampe im Plan und verfolge ihren Pfad nach oben.\n2. Schau, welche Teile nur links versorgen. Alles Gemeinsame ist gut, weil rechts ja geht!\n3. Schalte Fernlicht an und miss am linken Lampenstecker gegen Masse.\n4. Hast du 12 V, prüfe Lampe oder Masse. Hast du 0 V, miss rückwärts zur Sicherung.\nSchreibe am Ende alle Messwerte sauber auf."
     },
     {
       "titel": "Das Wichtigste",
@@ -185,7 +190,8 @@
       "richtig": 0,
       "erklaerung": "Klemme 30 kommt direkt von der Batterie. 15 ist nur bei Zündung ein aktiv, 31 ist Masse, 50 steuert den Starter.",
       "seite": 1,
-      "id": "LF03-04-F1"
+      "id": "LF03-04-F1",
+      "tipp": "Überlege, welche Klemme direkt am Pluspol der Batterie hängt – auch dann, wenn der Schlüssel abgezogen ist."
     },
     {
       "frage": "Wofür steht Klemme 31?",
@@ -198,7 +204,8 @@
       "richtig": 0,
       "erklaerung": "Klemme 31 ist die Masse bzw. Rückleitung zum Batterie-Minus.",
       "seite": 1,
-      "id": "LF03-04-F2"
+      "id": "LF03-04-F2",
+      "tipp": "Diese Klemme führt immer ganz unten im Schaltplan zurück zum Minuspol der Batterie."
     },
     {
       "frage": "Ein Verbraucher soll nur bei eingeschalteter Zündung Strom bekommen. An welcher Klemme hängt er?",
@@ -211,7 +218,8 @@
       "richtig": 0,
       "erklaerung": "Klemme 15 ist das über die Zündung geschaltete Plus.",
       "seite": 1,
-      "id": "LF03-04-F3"
+      "id": "LF03-04-F3",
+      "tipp": "30 ist Dauerplus, 31 ist Masse. Welche bekannte Klemme schaltet erst ein, wenn du den Zündschlüssel drehst?"
     },
     {
       "frage": "In welcher Richtung liest du einen Strompfad im Stromlaufplan sinnvoll?",
@@ -224,7 +232,8 @@
       "richtig": 0,
       "erklaerung": "Plus liegt oben, Masse unten. So verfolgst du den Weg des Stroms Bauteil für Bauteil.",
       "seite": 2,
-      "id": "LF03-04-F4"
+      "id": "LF03-04-F4",
+      "tipp": "Überlege, wo im Stromlaufplan die Plusversorgung eingezeichnet ist und wo die Masse."
     },
     {
       "frage": "Was bedeutet die Angabe „1,5 rt/ws“ an einer Leitung?",
@@ -237,7 +246,8 @@
       "richtig": 0,
       "erklaerung": "Die Zahl ist der Querschnitt in mm², danach folgen Grund- und Kennfarbe der Leitung.",
       "seite": 3,
-      "id": "LF03-04-F5"
+      "id": "LF03-04-F5",
+      "tipp": "Die Zahl gibt an, wie dick das Kupfer ist, und die Kürzel dahinter stehen für die deutsche Grund- und Streifenfarbe."
     },
     {
       "frage": "Das Fernlicht rechts funktioniert, links nicht. Was kannst du daraus schließen?",
@@ -250,7 +260,8 @@
       "richtig": 0,
       "erklaerung": "Funktioniert eine Seite, arbeiten Schalter, gemeinsame Relais und gemeinsame Sicherungen. Der Fehler liegt in einem Teil, das nur die linke Seite versorgt.",
       "seite": 4,
-      "id": "LF03-04-F6"
+      "id": "LF03-04-F6",
+      "tipp": "Verfolge den Strompfad: Bis zu welcher Stelle muss der Strom schon gekommen sein, damit rechts überhaupt etwas leuchtet?"
     }
   ]
 }
