@@ -1,0 +1,385 @@
+{
+  "id": "LF07-03",
+  "lernfeld": "LF07",
+  "titel": "Kurbeltrieb, Ventiltrieb und Motorkennlinien",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du die Bauteile von Kurbeltrieb und Ventiltrieb erklären, Lagerspiel, Ringstoß und Ventilspiel prüfen, ein Steuerdiagramm lesen und die Motorleistung aus Drehmoment und Drehzahl berechnen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "einfach": "Im Motor drückt die Verbrennung den **Kolben** nach unten.\nDer Kurbeltrieb macht aus diesem Auf und Ab eine Drehbewegung.\nDer Ventiltrieb öffnet und schließt die Ventile zur richtigen Zeit.\nMit Messwerten findest du heraus, ob diese Teile verschlissen sind.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Kunde klagt: „Der Motor klackert im Kaltlauf, und er zieht nicht mehr so wie früher.“ Das Geräusch kann vom **Ventiltrieb** kommen, zum Beispiel von einem falschen Ventilspiel. Es kann aber auch aus dem **Kurbeltrieb** kommen, etwa von einem ausgeschlagenen Lager."
+        },
+        {
+          "typ": "text",
+          "text": "Damit du nicht rätst, musst du wissen, welche Teile sich im Motor bewegen, wie sie zusammenarbeiten und wie du sie prüfst."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Der **Kurbeltrieb** wandelt die Auf- und Abbewegung des Kolbens in eine Drehbewegung um. Der **Ventiltrieb** steuert, wann frisches Gas hinein und Abgas hinaus kann."
+        }
+      ]
+    },
+    {
+      "titel": "Der Kurbeltrieb",
+      "einfach": "Der Kolben geht im Zylinder auf und ab.\nDas **Pleuel** verbindet ihn mit der Kurbelwelle, die sich dreht.\nZwei Verdichtungsringe dichten den Brennraum ab, der Ölabstreifring streift Öl von der Zylinderwand.\nDas Schwungrad hält den Motor zwischen den Arbeitstakten in Schwung.\nOben schließt der Zylinderkopf den Zylinder ab, dazwischen liegt die Zylinderkopfdichtung.",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "kurbeltrieb.svg",
+          "alt": "Schnitt durch einen Zylinder mit Kurbeltrieb: oben der Zylinderkopf mit Dichtung, darunter der Kolben mit zwei Verdichtungsringen und einem Ölabstreifring. Der Kolbenbolzen verbindet Kolben und Pleuel, das Pleuellager sitzt am Kurbelzapfen, das Hauptlager trägt die Kurbelwelle. Gestrichelt dahinter das Schwungrad."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kolben und Kolbenbolzen",
+              "erklaerung": "Der **Kolben** nimmt den Verbrennungsdruck auf. Der **Kolbenbolzen** verbindet ihn beweglich mit dem Pleuel."
+            },
+            {
+              "begriff": "Kolbenringe",
+              "erklaerung": "Meist drei Stück: Zwei **Verdichtungsringe** dichten den Brennraum ab und leiten Wärme an die Zylinderwand. Der **Ölabstreifring** lässt nur einen dünnen Ölfilm an der Wand. Verschlissene Ringe zeigen sich durch wenig Kompression, blauen Rauch und hohen Ölverbrauch."
+            },
+            {
+              "begriff": "Pleuel und Kurbelwelle",
+              "erklaerung": "Das **Pleuel** überträgt die Kraft vom Kolben auf die **Kurbelwelle**. Die Kurbelwelle läuft in den **Hauptlagern**, das Pleuel sitzt mit dem **Pleuellager** auf dem Kurbelzapfen. Beide Lager sind auf einen Ölfilm angewiesen (siehe LF05-03)."
+            },
+            {
+              "begriff": "Schwungrad",
+              "erklaerung": "Speichert Bewegungsenergie. Beim Viertaktmotor bringt nur einer von vier Takten Kraft – das Schwungrad hilft über die anderen drei hinweg."
+            },
+            {
+              "begriff": "Zylinderkopf, Kopfdichtung, Kurbelgehäuse",
+              "erklaerung": "Der **Zylinderkopf** verschließt die Zylinder und trägt die Ventile. Die **Zylinderkopfdichtung** trennt Brennraum, Öl- und Kühlmittelkanäle. Das **Kurbelgehäuse** (Motorblock) trägt die Kurbelwelle."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Hubverhältnis:** Ist der Hub größer als die Bohrung, spricht man von einem **Langhuber**. Ist der Hub kleiner als die Bohrung, ist es ein **Kurzhuber**."
+        }
+      ]
+    },
+    {
+      "titel": "Kurbeltrieb prüfen: Lagerspiel und Ringstoß",
+      "einfach": "Zwischen Lager und Welle muss ein kleiner Spalt für das Öl sein, das **Lagerspiel**.\nDu misst es mit einem Kunststoffmessfaden (Plastigage).\nJe breiter der Faden gedrückt wird, desto kleiner ist das Spiel.\nDer Ringstoß ist der Spalt zwischen den beiden Enden eines Kolbenrings, du prüfst ihn mit der Fühlerlehre.\nVergleiche jeden Wert mit der Herstellervorgabe.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ist das **Lagerspiel** zu groß, sinkt der Öldruck und das Lager klopft. Ist es zu klein, reißt der Ölfilm ab und das Lager kann fressen."
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Lagerspiel mit dem Kunststoffmessfaden messen",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Pleuellagerspiel mit Plastigage",
+              "schritte": [
+                "**Reinigen:** Zapfen und Lagerschale müssen sauber und ölfrei sein.",
+                "**Faden auflegen:** Ein Stück Messfaden in Längsrichtung der Welle auf den Zapfen legen, nicht über die Ölbohrung.",
+                "**Festziehen:** Lagerdeckel richtig herum aufsetzen und nach Herstellervorgabe anziehen. **Die Welle dabei nicht drehen!**",
+                "**Ablesen:** Deckel abnehmen und die Breite des Fadens mit der Skala auf der Packung vergleichen. **Breit = wenig Spiel, schmal = viel Spiel.**",
+                "**Abschließen:** Fadenreste vollständig entfernen, Lager ölen und nach Vorgabe montieren – Dehnschrauben dabei erneuern, wenn der Hersteller es vorschreibt."
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Den Ringstoß prüfen",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Ringstoß mit der Fühlerlehre",
+              "schritte": [
+                "**Einsetzen:** Kolbenring ohne Kolben in den sauberen Zylinder legen.",
+                "**Ausrichten:** Den Ring mit dem umgedrehten Kolben gerade in die vorgeschriebene Tiefe schieben.",
+                "**Messen:** Spalt zwischen den Ringenden mit der Fühlerlehre prüfen (Umgang siehe LF02-08).",
+                "**Bewerten:** Zu groß = Gas bläst durch. Zu klein = die Enden stoßen bei Wärme zusammen, der Ring kann brechen oder fressen."
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Beim Drehen des Motors von Hand können Finger zwischen Kurbelwelle und Gehäuse eingeklemmt werden. Sprich dich mit Kollegen ab, bevor jemand dreht, und sichere den Motor am Montagebock."
+        }
+      ]
+    },
+    {
+      "titel": "Ventiltrieb und Ventilspiel",
+      "einfach": "Die **Nockenwelle** drückt mit ihren Nocken die Ventile auf.\nDie Ventilfedern schließen sie wieder.\nDie Kurbelwelle dreht doppelt so schnell wie die Nockenwelle.\nVentile werden heiß und dehnen sich aus, deshalb brauchen sie etwas Ventilspiel oder einen automatischen Ausgleich.\nBei zu kleinem Spiel schließt das Ventil nicht mehr dicht und kann verbrennen.",
+      "bloecke": [
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Nockenwelle",
+              "erklaerung": "Liegt heute meist oben im Zylinderkopf. Viele Motoren haben **zwei Nockenwellen je Zylinderreihe**: eine für die Einlass-, eine für die Auslassventile. Der Antrieb läuft über Zahnriemen oder Kette (siehe LF07-02)."
+            },
+            {
+              "begriff": "Übersetzung 2 : 1",
+              "erklaerung": "Ein Arbeitsspiel aus vier Takten dauert **zwei Kurbelwellenumdrehungen**. Jedes Ventil öffnet dabei einmal, also dreht sich die Nockenwelle nur **einmal**."
+            },
+            {
+              "begriff": "Ventile und Ventilfedern",
+              "erklaerung": "Einlassventile lassen Frischgas hinein, Auslassventile lassen Abgas hinaus. Die Federn ziehen sie zurück auf den Ventilsitz."
+            },
+            {
+              "begriff": "Tassenstößel, Schlepphebel und Hydroausgleich",
+              "erklaerung": "Sie übertragen die Nockenbewegung auf das Ventil. Ein **hydraulischer Ventilspielausgleich** hält das Spiel mit Öldruck automatisch bei nahezu null."
+            },
+            {
+              "begriff": "Verstellbare Nockenwelle",
+              "erklaerung": "Viele Motoren verdrehen die Nockenwelle im Betrieb. So passen die Steuerzeiten bei niedriger und bei hoher Drehzahl."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "**Warum Ventilspiel?** Metall dehnt sich bei Wärme aus. Ohne Hydroausgleich muss deshalb ein kleiner Spalt eingestellt sein. Der Hersteller gibt den Wert vor – und ob du bei **kaltem oder warmem** Motor misst."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Spiel zu klein",
+              "erklaerung": "Das Ventil schließt bei heißem Motor nicht mehr ganz. Folge: weniger Kompression, und das Ventil gibt seine Wärme nicht mehr an den Sitz ab – es kann **verbrennen**."
+            },
+            {
+              "begriff": "Spiel zu groß",
+              "erklaerung": "Der Motor **klappert**. Das Ventil öffnet später, schließt früher und öffnet weniger weit. Folge: schlechtere Füllung und mehr Verschleiß."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Ventilspiel prüfen",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Ventilspiel ohne Hydroausgleich prüfen",
+              "schritte": [
+                "**Vorbereiten:** Zündung aus, Ventildeckel ab. Vorgeschriebene Motortemperatur einhalten.",
+                "**Stellung suchen:** Motor an der Kurbelwelle in Laufrichtung drehen, bis der Nocken vom Ventil **weg** zeigt. Das Ventil ist dann ganz geschlossen.",
+                "**Messen:** Fühlerlehre zwischen Nocken und Stößel schieben. Sie muss sich mit leichtem Widerstand bewegen lassen.",
+                "**Vergleichen und einstellen:** Wert mit der Vorgabe vergleichen – **Einlass und Auslass haben oft unterschiedliche Werte**. Danach einstellen, noch einmal messen und dokumentieren."
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "art": "fehler",
+          "titel": "Typischer Azubi-Fehler: Hydrostößel vorschnell getauscht",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Klappert ein Motor mit Hydroausgleich kurz nach dem Kaltstart, ist nicht gleich der Stößel kaputt. Prüfe zuerst **Ölstand, Ölsorte und Öldruck**: Ohne genug Öldruck kann der Ausgleich nicht arbeiten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Steuerdiagramm und Zündfolge",
+      "einfach": "Das **Steuerdiagramm** zeigt, wann die Ventile öffnen und schließen.\nOT ist der oberste Punkt des Kolbens, UT der unterste.\nDie Ventile öffnen etwas früher und schließen etwas später, damit mehr Gas durchströmt.\nRund um OT sind beide Ventile kurz gleichzeitig offen, das heißt Ventilüberschneidung.\nDie Zündfolge sagt, in welcher Reihenfolge die Zylinder zünden, beim Vierzylinder meist 1-3-4-2.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Gas ist träge: Es braucht einen Moment, bis es losströmt, und strömt danach noch etwas weiter. Deshalb öffnen die Ventile **einige Grad früher** und schließen **einige Grad später**, als man denkt."
+        },
+        {
+          "typ": "grafik",
+          "datei": "steuerdiagramm.svg",
+          "alt": "Kreisdiagramm der Kurbelwellenstellung mit OT oben und UT unten. Blauer Bogen: Einlassventil öffnet kurz vor OT und schließt nach UT. Roter Bogen: Auslassventil öffnet vor UT und schließt kurz nach OT. Gelb markiert ist der Bereich um OT, in dem beide Ventile offen sind."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Einlassventil",
+              "erklaerung": "Öffnet **vor OT**, schließt **nach UT**. So strömt durch den Schwung noch Frischgas nach, obwohl der Kolben schon wieder steigt."
+            },
+            {
+              "begriff": "Auslassventil",
+              "erklaerung": "Öffnet **vor UT**, schließt **nach OT**. Der Restdruck schiebt das Abgas schon hinaus, bevor der Kolben hochgeht."
+            },
+            {
+              "begriff": "Ventilüberschneidung",
+              "erklaerung": "Am Übergang vom Ausstoßen zum Ansaugen sind beide Ventile kurz offen. Das ausströmende Abgas hilft, Frischgas anzusaugen."
+            },
+            {
+              "begriff": "Zündfolge",
+              "erklaerung": "Beim Reihenvierzylinder meist **1-3-4-2**. Zylinder 1 liegt meist auf der Steuerseite (Riemen- oder Kettenseite). Es gibt Ausnahmen: Schau immer in die **Herstellerangaben**."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Es gibt zwei OT: Im **Zünd-OT** sind beide Ventile **zu**. Im **Überschneidungs-OT** sind beide **leicht offen**. Beim Einstellen der Steuerzeiten darfst du die beiden nicht verwechseln."
+        }
+      ]
+    },
+    {
+      "titel": "Motorkennlinien: Drehmoment und Leistung",
+      "einfach": "Das **Drehmoment** sagt, wie stark der Motor dreht.\nDie Leistung hängt vom Drehmoment und von der Drehzahl ab: {{P = M · n / 9550}}.\nDas höchste Drehmoment liegt bei niedrigerer Drehzahl als die höchste Leistung.\nIm Diagramm liest du beide Werte über der Drehzahl ab.",
+      "bloecke": [
+        {
+          "typ": "grafik",
+          "datei": "motorkennlinien.svg",
+          "alt": "Diagramm mit der Drehzahl von 0 bis 7000 1/min auf der waagerechten Achse. Die blaue Drehmomentkurve steigt bis 200 Newtonmeter bei 4000 1/min und fällt danach. Die rote gestrichelte Leistungskurve steigt bis rund 102 Kilowatt bei etwa 5500 1/min und fällt danach leicht."
+        },
+        {
+          "typ": "text",
+          "text": "Die Kurven zeigen einen Beispielmotor. Beide fallen am Ende ab, weil sich die Zylinder bei sehr hoher Drehzahl nicht mehr gut füllen. Bei Turbomotoren ist die Drehmomentkurve oft über einen weiten Bereich fast waagerecht."
+        },
+        {
+          "typ": "formel",
+          "titel": "Motorleistung berechnen",
+          "formel": "P = M · n / 9550",
+          "umstellungen": [
+            "M = P · 9550 / n",
+            "n = P · 9550 / M"
+          ],
+          "groessen": [
+            {
+              "zeichen": "P",
+              "bedeutung": "Leistung",
+              "einheit": "kW"
+            },
+            {
+              "zeichen": "M",
+              "bedeutung": "Drehmoment",
+              "einheit": "N·m"
+            },
+            {
+              "zeichen": "n",
+              "bedeutung": "Drehzahl",
+              "einheit": "1/min"
+            }
+          ],
+          "hinweis": "Die Zahl 9550 passt nur, wenn du M in N·m und n in 1/min einsetzt. Das Ergebnis ist dann in kW."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Rechenbeispiel: Leistung beim höchsten Drehmoment",
+          "schritte": [
+            "**Gegeben:** {{M = 200 N·m}}, {{n = 4000 1/min}}",
+            "**Formel:** {{P = M · n / 9550}}",
+            "**Einsetzen:** {{P = 200 · 4000 / 9550}}",
+            "**Ergebnis:** {{P ≈ 83,8 kW}}"
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Was sagt der spezifische Verbrauch?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Er gibt an, wie viel Gramm Kraftstoff der Motor für eine Kilowattstunde Arbeit braucht (g/kWh). Je **kleiner** der Wert, desto sparsamer. Am günstigsten ist er meist bei mittlerer Drehzahl und recht hoher Last. Deshalb spart früheres Hochschalten Kraftstoff."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "einfach": "",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "**Kurbeltrieb:** Kolben, Pleuel und Kurbelwelle machen aus Auf und Ab eine Drehbewegung. **Lagerspiel** prüfst du mit dem Kunststoffmessfaden, den **Ringstoß** mit der Fühlerlehre."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Ventiltrieb:** Die Kurbelwelle dreht doppelt so schnell wie die Nockenwelle. **Ventilspiel zu klein** = Ventil kann verbrennen, **zu groß** = Klappern und schlechtere Füllung."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Steuerdiagramm:** Ventile öffnen früher und schließen später. Bei der **Ventilüberschneidung** sind beide kurz offen. **Leistung:** {{P = M · n / 9550}}."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "LF07-03-F1",
+      "frage": "Ein Motor verbraucht viel Öl, raucht blau und hat wenig Kompression. Welche Bauteile des Kurbeltriebs sind am ehesten verschlissen?",
+      "optionen": [
+        "Die Hauptlager der Kurbelwelle",
+        "Der Zahnkranz am Schwungrad",
+        "Die Ventilfedern",
+        "Die Kolbenringe"
+      ],
+      "richtig": 3,
+      "erklaerung": "Verschlissene Verdichtungsringe dichten schlecht ab (wenig Kompression). Ein verschlissener Ölabstreifring lässt Öl in den Brennraum, es verbrennt mit blauem Rauch.",
+      "seite": 1,
+      "tipp": "Welches Teil muss den Brennraum nach unten abdichten und gleichzeitig das Öl fernhalten?"
+    },
+    {
+      "id": "LF07-03-F2",
+      "frage": "Du misst das Pleuellagerspiel mit einem Kunststoffmessfaden. Der Faden ist nach dem Anziehen sehr breit gedrückt. Was bedeutet das?",
+      "optionen": [
+        "Das Lagerspiel ist groß.",
+        "Das Lagerspiel ist klein.",
+        "Die Messung ist ungültig, der Faden muss immer rund bleiben.",
+        "Der Öldruck ist zu hoch."
+      ],
+      "richtig": 1,
+      "erklaerung": "Je enger der Spalt, desto stärker wird der Faden plattgedrückt. Breiter Faden = wenig Spiel, schmaler Faden = viel Spiel. Den genauen Wert liest du an der Skala ab.",
+      "seite": 2,
+      "tipp": "Stell dir Knete zwischen zwei Platten vor. Was passiert mit ihr, wenn der Abstand kleiner wird?"
+    },
+    {
+      "id": "LF07-03-F3",
+      "frage": "Die Kurbelwelle dreht mit 3000 1/min. Wie schnell dreht die Nockenwelle eines Viertaktmotors?",
+      "optionen": [
+        "1500 1/min",
+        "3000 1/min",
+        "6000 1/min",
+        "750 1/min"
+      ],
+      "richtig": 0,
+      "erklaerung": "Vier Takte dauern zwei Kurbelwellenumdrehungen, die Ventile müssen dabei nur einmal öffnen. Die Nockenwelle dreht deshalb halb so schnell: 3000 : 2 = 1500 1/min.",
+      "seite": 3,
+      "tipp": "Überlege, wie viele Kurbelwellenumdrehungen vier Takte brauchen und wie oft jedes Ventil dabei öffnet."
+    },
+    {
+      "id": "LF07-03-F4",
+      "frage": "In welcher Stellung sind Einlass- und Auslassventil eines Zylinders kurz gleichzeitig offen?",
+      "optionen": [
+        "Im UT nach dem Arbeitstakt",
+        "Im OT beim Zünden",
+        "Im OT zwischen Ausstoßen und Ansaugen",
+        "In der Mitte des Verdichtungstakts"
+      ],
+      "richtig": 2,
+      "erklaerung": "Das Einlassventil öffnet schon vor OT, das Auslassventil schließt erst nach OT. Im Übergang vom Ausstoßen zum Ansaugen überschneiden sich beide. Im Zünd-OT sind dagegen beide geschlossen.",
+      "seite": 4,
+      "tipp": "Suche den Übergang, an dem das Abgas gerade noch hinausströmt und das Frischgas schon hineinwill."
+    },
+    {
+      "id": "LF07-03-F5",
+      "frage": "Ein Motor liefert bei {{n = 2000 1/min}} ein Drehmoment von {{M = 300 N·m}}. Wie groß ist seine Leistung bei dieser Drehzahl?",
+      "optionen": [
+        "etwa 31,4 kW",
+        "etwa 143,3 kW",
+        "etwa 6,3 kW",
+        "etwa 62,8 kW"
+      ],
+      "richtig": 3,
+      "erklaerung": "{{P = M · n / 9550 = 300 · 2000 / 9550 ≈ 62,8 kW}}",
+      "seite": 5,
+      "tipp": "Nimm die Formel mit der Zahl 9550: erst Drehmoment mal Drehzahl rechnen, dann teilen."
+    }
+  ]
+}

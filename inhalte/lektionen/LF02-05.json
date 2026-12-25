@@ -189,7 +189,8 @@
               "typ": "text",
               "text": "Viele Azubis drücken nach dem ersten „Klick“ zur Sicherheit noch ein zweites Mal kräftig nach. Genau dadurch wird die Schraube aber **zu fest** angezogen, weil du mit dem Schwung jedes Mal über den eingestellten Wert hinausdrückst."
             }
-          ]
+          ],
+          "art": "fehler"
         }
       ],
       "einfach": "Der **Drehmomentschlüssel** ist ein empfindliches Messwerkzeug, kein grober Hebel.\n1. Stelle das Drehmoment nach Herstellervorgabe ein und verriegele die Skala.\n2. Fasse in der Mitte des Griffs an und ziehe langsam und gleichmäßig.\n3. Beim ersten „Klick“ sofort stoppen! Zweites Nachdrücken zieht die Schraube zu fest an.\n4. Entspanne den Schlüssel danach nach Herstellerangabe.\nSicherheit: Nutze ihn nie zum Lösen, stecke nie eine Verlängerung auf und achte auf die regelmäßige Prüfung."

@@ -1,0 +1,366 @@
+{
+  "id": "LF08-03",
+  "lernfeld": "LF08",
+  "titel": "Gemischbildung, Einspritzung und Zündung",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du das Luftverhältnis Lambda erklären, Benzin- und Common-Rail-Einspritzsysteme sowie die Zündanlage unterscheiden und wichtige Prüfungen unter Einhaltung der Hochdruck- und Hochspannungssicherheit durchführen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "einfach": "Ein Verbrennungsmotor läuft nur sauber, wenn Luft, Kraftstoff und Zündung perfekt zusammenpassen.\nDas Motorsteuergerät berechnet für jeden Takt exakt die richtige **Einspritzmenge**.\nModerne Benzin- und Dieselmotoren spritzen den Kraftstoff oft unter sehr hohem Druck ein.\nBeim Ottomotor entzündet die Zündanlage das Gemisch genau im richtigen Moment.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Kunde bringt seinen Benziner in die Werkstatt: „Der Motor ruckelt beim Beschleunigen, verbraucht mehr als sonst und die gelbe Motorkontrollleuchte brennt.“ Eine Stunde später steht ein Diesel auf dem Hof, der morgens gar nicht mehr anspringt."
+        },
+        {
+          "typ": "text",
+          "text": "Hinter solchen Fehlern stecken oft **Gemischbildung**, **Einspritzung** oder **Zündung**. Damit ein Motor kraftvoll, sparsam und sauber läuft, muss das Motorsteuergerät genau die passende Menge Kraftstoff zum richtigen Zeitpunkt einspritzen – und beim Ottomotor exakt im richtigen Moment zünden."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Stimmen **Kraftstoffdruck**, **Luft-Kraftstoff-Verhältnis** oder **Zündfunke** nicht, entstehen sofort Ruckeln, Startprobleme, schlechte Abgaswerte oder sogar teure Schäden an Katalysator und Motor."
+        }
+      ]
+    },
+    {
+      "titel": "Ottomotor: Luftverhältnis Lambda und Sensoren",
+      "einfach": "Für eine saubere Verbrennung braucht der Ottomotor das richtige Verhältnis aus Luft und Benzin.\nDas **Luftverhältnis** {{λ = 1}} bedeutet genau die ideale Luftmenge, damit der Dreiwegekatalysator richtig arbeitet.\nBei {{λ < 1}} ist das Gemisch fett (Kraftstoffüberschuss), bei {{λ > 1}} ist es mager (Luftüberschuss).\nDas Motorsteuergerät berechnet die Einspritzmenge aus wichtigen Sensoren.\nDazu zählen Luftmassenmesser oder Saugrohrdrucksensor, Drehzahl-, Temperatur- und Lambdasondensignal.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Im Ottomotor muss das Verhältnis zwischen angesaugter Luft und eingespritztem Kraftstoff sehr genau stimmen. Dieses Verhältnis beschreibt das **Luftverhältnis Lambda ({{λ}})**. Es vergleicht die tatsächlich vorhandene Luftmenge mit der Luftmenge, die theoretisch für eine vollständige Verbrennung nötig ist (etwa 14,7 kg Luft auf 1 kg Benzin)."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Stöchiometrisches Gemisch ({{λ = 1}})",
+              "erklaerung": "Genau so viel Luft wie nötig. Nur rund um {{λ = 1}} kann der **Dreiwegekatalysator** (siehe Lektion LF12-02) die Schadstoffe im Abgas optimal umwandeln."
+            },
+            {
+              "begriff": "Fettes Gemisch ({{λ < 1}})",
+              "erklaerung": "**Luftmangel** bzw. Kraftstoffüberschuss. Es entsteht mehr unverbrannter Kraftstoff und Kohlenmonoxid (CO); kurzzeitig beim Kaltstart oder bei starker Beschleunigung nötig."
+            },
+            {
+              "begriff": "Mageres Gemisch ({{λ > 1}})",
+              "erklaerung": "**Luftüberschuss** bzw. Kraftstoffmangel. Typische Fehlerursache ist **Falschluft** im Ansaugtrakt – der Motor läuft dann oft unrund, wird heißer und stößt mehr Stickoxide aus."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "Damit das Motorsteuergerät die richtige **Einspritzmenge** für {{λ = 1}} berechnen kann, wertet es laufend die Daten mehrerer Sensoren aus:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Luftmassenmesser oder Saugrohrdrucksensor",
+              "erklaerung": "Erfasst, wie viel Luft der Motor gerade ansaugt – die wichtigste Grundgröße für die passende Kraftstoffmenge."
+            },
+            {
+              "begriff": "Drehzahlsensor (Kurbelwellensensor)",
+              "erklaerung": "Meldet Motordrehzahl und genaue Kolbenstellung, damit das Steuergerät weiß, wann eingespritzt und gezündet wird."
+            },
+            {
+              "begriff": "Temperatursensoren (Kühlmittel und Ansaugluft)",
+              "erklaerung": "Melden, ob der Motor kalt oder warm ist – ein kalter Motor braucht vorübergehend etwas mehr Kraftstoff (Anreicherung)."
+            },
+            {
+              "begriff": "Lambdasonde",
+              "erklaerung": "Misst den Restsauerstoff im Abgas und meldet dem Steuergerät sofort, ob das Gemisch zu fett oder zu mager war – so regelt das System laufend nach."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Benzineinspritzung: Saugrohr und Direkteinspritzung",
+      "einfach": "Eine elektrische Kraftstoffpumpe im Tank fördert das Benzin durch den Kraftstofffilter nach vorn.\nBei der Saugrohreinspritzung spritzen die Ventile den Kraftstoff mit niedrigem Druck vor die Einlassventile.\nBei der **Benzin-Direkteinspritzung** erzeugt eine mechanische Hochdruckpumpe sehr hohen Druck im Rail.\nDie Hochdruck-Einspritzventile spritzen den Kraftstoff dann direkt in den Brennraum ein.\nSicherheit: Öffne das Kraftstoffsystem wegen hohem Druck und Brandgefahr nur nach Herstellervorgabe ohne Funken!",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bei modernen Ottomotoren gibt es zwei Bauarten der Kraftstoffeinspritzung: die klassische **Saugrohreinspritzung** (äußere Gemischbildung) und die heute weit verbreitete **Benzin-Direkteinspritzung** (innere Gemischbildung). Manche Motoren kombinieren sogar beide Systeme."
+        },
+        {
+          "typ": "grafik",
+          "datei": "einspritzung-otto.svg",
+          "alt": "Gegenüberstellung von Saugrohreinspritzung und Benzin-Direkteinspritzung: Aus dem Kraftstofftank fördert die elektrische Kraftstoffpumpe den Kraftstoff über den Kraftstofffilter im Niederdruckbereich nach vorn. Links spritzen die Einspritzventile im Saugrohr vor das Einlassventil. Rechts verdichtet eine mechanische Hochdruckpumpe den Kraftstoff stark und speichert ihn im Rail, von wo die Hochdruck-Einspritzventile direkt in den Brennraum einspritzen."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kraftstoffpumpe im Tank",
+              "erklaerung": "Elektrische Pumpe, die den Kraftstoff aus dem Tank ansaugt und mit **Niederdruck** (Wert nach Herstellervorgabe) nach vorn zum Motor fördert."
+            },
+            {
+              "begriff": "Kraftstofffilter",
+              "erklaerung": "Hält feine Schmutzpartikel zuverlässig zurück, damit empfindliche Pumpen und feine Einspritzdüsen nicht verstopfen oder verschleißen."
+            },
+            {
+              "begriff": "Saugrohreinspritzung (Niederdruck)",
+              "erklaerung": "Die **Einspritzventile** sitzen im Ansaugrohr direkt vor den Einlassventilen. Sie arbeiten mit vergleichsweise niedrigem Druck und zerstäuben das Benzin in die einströmende Luft."
+            },
+            {
+              "begriff": "Benzin-Direkteinspritzung (Hochdruckpumpe und Rail)",
+              "erklaerung": "Zusätzlich zum Niederdruckkreis sitzt am Motor eine (meist von der Nockenwelle angetriebene) **Hochdruckpumpe**. Sie verdichtet das Benzin auf **sehr hohen Druck** in eine gemeinsame Verteilerleiste (**Rail**). Die Einspritzventile spritzen direkt in den Brennraum ein – das ermöglicht bessere Kühlung im Zylinder und niedrigeren Verbrauch."
+            },
+            {
+              "begriff": "Einspritzventile",
+              "erklaerung": "Elektrisch vom Motorsteuergerät angesteuerte Ventile. Über die genaue Öffnungsdauer und den Kraftstoffdruck bestimmt das Steuergerät exakt die eingespritzte Menge."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "**Hoher Kraftstoffdruck und akute Brandgefahr!** Das Kraftstoffsystem steht auch nach dem Abstellen des Motors unter Druck – bei der Benzin-Direkteinspritzung unter sehr hohem Druck. Öffne Leitungen nur **nach Herstellervorgabe** (Druckabbau und Wartezeit einhalten), halte Funken, Flammen und heiße Bauteile fern, trage Schutzbrille und Handschuhe und fange austretenden Kraftstoff sicher auf!"
+        }
+      ]
+    },
+    {
+      "titel": "Dieselmotor: Common-Rail-Einspritzung",
+      "einfach": "Moderne Dieselmotoren nutzen fast immer eine **Common-Rail-Einspritzung**.\nEine Vorförderpumpe liefert Diesel über den Kraftstofffilter mit Wasserabscheider zur Hochdruckpumpe.\nDie Hochdruckpumpe baut extrem hohen Druck im Rail (Druckspeicher) auf, überwacht von Raildrucksensor und Druckregelventil.\nVom Rail spritzen elektrisch gesteuerte Injektoren den Diesel in den Brennraum; überschüssiger Kraftstoff läuft über den Rücklauf ab.\nMehrere Einspritzungen pro Takt (Vor-, Haupt- und Nacheinspritzung) machen den Diesel leiser, kräftiger und sauberer.\nSicherheit: Öffne Common-Rail-Hochdruckleitungen niemals unter Druck – Lebensgefahr durch Hautverletzung!",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Beim Dieselmotor wird reine Luft stark verdichtet, bis sie extrem heiß ist. Erst kurz vor dem oberen Totpunkt wird der Diesel sehr fein in den Brennraum gespritzt und entzündet sich selbst. Heute ist dafür das **Common-Rail-System** (übersetzt „gemeinsame Druckleitung“) der Standard."
+        },
+        {
+          "typ": "grafik",
+          "datei": "common-rail.svg",
+          "alt": "Schematischer Aufbau einer Diesel-Common-Rail-Anlage: Vom Tank fördert die Vorförderpumpe Diesel durch den Kraftstofffilter mit Wasserabscheider im Niederdruckkreis zur Hochdruckpumpe. Von dort geht eine Hochdruckleitung in das gemeinsame Rail mit Raildrucksensor und Druckregelventil. Vom Rail führen Hochdruckleitungen zu den vier Injektoren, deren überschüssiger Kraftstoff über die Rücklaufleitung zurück in den Tank fließt."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Vorförderpumpe",
+              "erklaerung": "Fördert den Dieselkraftstoff aus dem Tank im Niederdruckbereich zuverlässig zur Hochdruckpumpe."
+            },
+            {
+              "begriff": "Kraftstofffilter mit Wasserabscheider",
+              "erklaerung": "Filtert feinste Schmutzteilchen und trennt **Wasser** aus dem Diesel ab. Wasser im Diesel zerstört die extrem genau gefertigten Bauteile von Hochdruckpumpe und Injektoren sofort."
+            },
+            {
+              "begriff": "Hochdruckpumpe",
+              "erklaerung": "Vom Motor angetriebene Pumpe, die den Diesel auf **extrem hohen Einspritzdruck** verdichtet und ins Rail fördert."
+            },
+            {
+              "begriff": "Rail mit Raildrucksensor und Druckregelventil",
+              "erklaerung": "Das **Rail** ist ein dickwandiges Hochdruckrohr als gemeinsamer Druckspeicher für alle Zylinder. Der **Raildrucksensor** meldet dem Steuergerät den aktuellen Druck, das **Druckregelventil** (und ggf. eine Zumesseinheit) hält genau den berechneten Solldruck."
+            },
+            {
+              "begriff": "Injektoren und Rücklauf",
+              "erklaerung": "Schnelle Magnetventil- oder Piezo-**Injektoren** spritzen den Diesel exakt nach Befehl des Steuergeräts in den Brennraum. Überschüssiger Kraftstoff aus Injektoren und Pumpe fließt über den **Rücklauf** (Leckölleitung) zurück zum Tank."
+            },
+            {
+              "begriff": "Vor-, Haupt- und Nacheinspritzung",
+              "erklaerung": "Dank der schnellen Injektoren spritzt ein Common-Rail-Motor pro Arbeitstakt mehrfach ein: Die **Voreinspritzung** erwärmt den Brennraum sanft und macht den Diesel deutlich leiser (weniger Nageln). Die **Haupteinspritzung** liefert die eigentliche Leistung. Die **Nacheinspritzung** senkt Ruß oder erhitzt das Abgas für die Regeneration des Partikelfilters."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "**Lebensgefahr durch extremen Hochdruck im Common-Rail-System!** Ein feiner Dieselstrahl unter Hochdruck durchschlägt Haut und Gewebe und führt zu schweren Blutvergiftungen. Öffne Hochdruckleitungen **niemals** bei laufendem Motor oder direkt nach dem Abstellen! Halte zwingend **Wartezeit und Druckabbau nach Herstellervorgabe** ein (Raildruck im Tester prüfen), trage Schutzbrille und Handschuhe und suche Lecks niemals mit der bloßen Hand!"
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler beim Dieselfilter-Wechsel",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Läuft eine Common-Rail-Hochdruckpumpe nach einem Filterwechsel trocken, weil das System nicht entlüftet wurde, reißt der Schmierfilm des Diesels ab – feine Metallspäne zerstören dann Pumpe, Rail und alle Injektoren! Deshalb das Kraftstoffsystem nach dem Filterwechsel **immer nach Herstellervorgabe entlüften** (oft über den Diagnosetester, der die Vorförderpumpe ansteuert)."
+            }
+          ],
+          "art": "fehler"
+        }
+      ]
+    },
+    {
+      "titel": "Zündanlage, Zündkerze und Klopfsensor",
+      "einfach": "Beim Ottomotor erzeugt die **Zündanlage** über eine Einzelfunken- oder Stabzündspule die nötige Hochspannung.\nDas Motorsteuergerät schaltet den Strom durch die Primärwicklung ein und im Zündmoment blitzschnell wieder ab.\nDurch das zusammenbrechende Magnetfeld entsteht per Induktion in der Sekundärwicklung eine sehr hohe Spannung für den Funken an der Zündkerze.\nDer Elektrodenabstand und der passende Wärmewert der Zündkerze richten sich immer nach der Herstellervorgabe.\nEin Klopfsensor erkennt schädliche klopfende Verbrennung und das Steuergerät verstellt den Zündzeitpunkt Richtung spät.\nSicherheit: Zündanlagen führen lebensgefährliche Hochspannung – niemals bei laufendem Motor anfassen!",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Im Gegensatz zum Diesel zündet das Gemisch im Ottomotor nicht von selbst – es braucht einen kräftigen elektrischen Funken an der **Zündkerze**. Heute sitzen meist eigene **Einzelfunken- bzw. Stabzündspulen** direkt oben auf jeder einzelnen Zündkerze."
+        },
+        {
+          "typ": "grafik",
+          "datei": "zuendanlage.svg",
+          "alt": "Schematischer Aufbau einer Einzelfunkenzündanlage: Das Motorsteuergerät schaltet den 12-V-Primärstrom durch die Primärwicklung (wenige Windungen) der Stabzündspule. Um denselben Eisenkern liegt die Sekundärwicklung (sehr viele feine Windungen), die direkt mit der Zündkerze im Zylinderkopf verbunden ist. Am Motorblock sitzt zusätzlich ein Klopfsensor mit Leitung zum Steuergerät."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Einzelfunken- / Stabzündspule",
+              "erklaerung": "Besteht aus einer **Primärwicklung** (wenige dicke Windungen für 12 V) und einer **Sekundärwicklung** (sehr viele dünne Windungen) auf einem gemeinsamen Eisenkern – so werden anfällige Hochspannungs-Zündkabel komplett eingespart."
+            },
+            {
+              "begriff": "Induktion erzeugt Hochspannung",
+              "erklaerung": "Das Motorsteuergerät schaltet den **Primärstrom** ein – ein starkes Magnetfeld baut sich auf. Genau im Zündmoment schaltet es den Primärstrom blitzschnell ab. Durch das schlagartig zusammenbrechende Magnetfeld wird per **Induktion** in der Sekundärwicklung eine sehr hohe Zündspannung (viele tausend Volt) erzeugt, die als Funke an der Zündkerze überspringt."
+            },
+            {
+              "begriff": "Zündkerze und Elektrodenabstand",
+              "erklaerung": "Führt die Hochspannung isoliert in den Brennraum, wo der Funke zwischen Mittelelektrode und Masseelektrode überspringt. Der **Elektrodenabstand** muss exakt **nach Herstellervorgabe** stimmen – zu groß führt zu Zündaussetzern, zu klein zu einem kurzen, schwachen Funken, der das Gemisch schlecht entflammt."
+            },
+            {
+              "begriff": "Wärmewert der Zündkerze",
+              "erklaerung": "Gibt an, wie gut die Zündkerze Wärme aus dem Brennraum an den Zylinderkopf ableitet. Baue immer genau die **nach Herstellervorgabe** freigegebene Zündkerze ein – ein falscher Wärmewert führt zum Verrußen oder zu gefährlichen Glühzündungen."
+            },
+            {
+              "begriff": "Zündzeitpunkt und Klopfsensor",
+              "erklaerung": "Gezündet wird meist etwas **vor dem oberen Totpunkt (OT)**, damit der höchste Verbrennungsdruck kurz nach OT wirkt. Entzündet sich nach dem Zündfunken ein Teil des Restgemischs unkontrolliert von selbst (**Klopfen**, hörbar als „Klingeln“), erkennt der **Klopfsensor** am Motorblock die typischen Vibrationen und das Steuergerät verstellt den Zündzeitpunkt sofort Richtung „spät“, um Motorschäden zu verhindern."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "**Achtung Hochspannung!** An Zündspulen, Zündleitungen und Zündkerzen entstehen im Betrieb Spannungen von vielen tausend Volt. **Fasse Bauteile der Zündanlage niemals bei laufendem Motor oder eingeschalteter Zündung an!** Zündung immer ausschalten, bevor du Stecker oder Spulen abziehst – das gilt besonders für Personen mit Herzschrittmacher."
+        }
+      ]
+    },
+    {
+      "titel": "Prüfen in der Werkstatt: Druck, Kerzenbild und Quertausch",
+      "einfach": "Bei Startproblemen oder Ruckeln prüfst du Kraftstoffsystem und Zündung Schritt für Schritt.\nDen **Kraftstoffdruck** prüfst du im Niederdruckbereich mit einem Manometer und im Hochdruckbereich sicher über den Diagnosetester nach Herstellervorgabe.\nDas Zündkerzenbild verrät dir viel über Verbrennung, Öl- oder Kraftstoffüberschuss.\nBei Zündaussetzern an einem einzelnen Zylinder hilft dir der Zündspulen-Quertausch ohne Neuteil.\nHalte bei jeder Prüfung die strengen Sicherheitsregeln für Kraftstoffdruck, Brandgefahr und Hochspannung ein!",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Läuft ein Motor unrund oder springt schlecht an, tauschst du niemals blind teure Pumpen, Injektoren oder Zündspulen. Mit drei klassischen Werkstattprüfungen grenzt du Fehler an Einspritzung und Zündung schnell und sicher ein:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Kraftstoffdruck prüfen (nach Herstellervorgabe)",
+              "erklaerung": "Den **Niederdruck** misst du nach Herstellervorgabe mit einem geeigneten Kraftstoffdruck-Manometer (Vor- und Haltedruck beachten). Den **Hochdruck** bei Benzin-Direkteinspritzung und Common-Rail prüfst du im Betrieb **immer sicher über die Istwerte des Diagnosetesters** (Soll-Ist-Vergleich nach Herstellervorgabe) – niemals direkt mit einem einfachen Niederdruck-Manometer!"
+            },
+            {
+              "begriff": "Zündkerzenbild beurteilen",
+              "erklaerung": "Ausgebaute Zündkerzen liefern wertvolle Hinweise: **rehbraun/hellgrau** = Verbrennung in Ordnung; **trocken schwarz verrußt** = zu fettes Gemisch, Kurzstrecke oder Zündfehler; **ölig-feucht** = Motoröl im Brennraum; **stark abgebrannte oder geschmolzene Elektroden** = Überhitzung, Klopfen oder falscher Wärmewert."
+            },
+            {
+              "begriff": "Zündspulen-Quertausch",
+              "erklaerung": "Ein schneller und kostenloser Test bei Verbrennungsaussetzern auf einem einzelnen Zylinder (übe den genauen Prüfer-Dialog dazu auch im Bereich **Fachgespräch**, Szenario FG-16)."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Zündspulen-Quertausch bei Aussetzern richtig durchführen",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Fehler an Zylinder 3 eindeutig eingrenzen",
+              "schritte": [
+                "**Fehlerspeicher auslesen:** Aussetzer auf einem Zylinder feststellen (z. B. Zylinder 3) und Fehlerspeicher sichern.",
+                "**Zündung ausschalten:** Motor aus, Zündung sicher ausgeschaltet (Hochspannungsschutz!).",
+                "**Nur EIN Bauteil tauschen:** Zündspule von Zylinder 3 mit der Zündspule eines intakten Zylinders (z. B. Zylinder 1) tauschen – **Zündkerze dabei auf Zylinder 3 belassen**, damit du weißt, welches Teil den Fehler auslöst!",
+                "**Fehlerspeicher löschen und testen:** Motor mit Abgasabsaugung laufen lassen bzw. Probefahrt durchführen und Fehlerspeicher erneut auslesen.",
+                "**Auswerten:** Wandert der Aussetzer auf **Zylinder 1**, ist die **Zündspule defekt**. Bleibt er auf **Zylinder 3**, ist die Zündspule in Ordnung – dann Zündkerze, Leitungen, Einspritzventil und Mechanik prüfen."
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Beachte bei allen Prüfungen am Motor: **Kraftstoffsystem** wegen Druck und **Brandgefahr** nur nach Herstellervorgabe öffnen (Druckabbau, keine Funken, Schutzbrille, Handschuhe). **Zündanlage** nie bei laufendem Motor anfassen. Beim Probelauf in der Halle immer die **Abgasabsaugung** anschließen und neue Zündkerzen mit **Drehmoment nach Herstellervorgabe** anziehen."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "einfach": "",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Beim **Ottomotor** sorgt das Luftverhältnis **{{λ = 1}}** für optimalen Katalysatorbetrieb ({{λ < 1}} = fett, {{λ > 1}} = mager). Bei der **Benzin-Direkteinspritzung** liefern Hochdruckpumpe und Rail hohen Druck direkt in den Brennraum; Sensoren (Luftmasse/Druck, Drehzahl, Temperatur, Lambda) steuern die Einspritzmenge."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Beim **Diesel-Common-Rail** fördert die Vorförderpumpe über Filter/Wasserabscheider zur Hochdruckpumpe ins **Rail** (mit Raildrucksensor und Druckregelventil) und zu den **Injektoren** (Vor-, Haupt-, Nacheinspritzung). **Hochdrucksysteme niemals unter Druck öffnen** – immer Wartezeit/Druckabbau nach Herstellervorgabe und Brandschutz einhalten!"
+        },
+        {
+          "typ": "merksatz",
+          "text": "Bei der **Zündanlage** erzeugt das Abschalten des Primärstroms per **Induktion** Hochspannung in der Sekundärwicklung der Stabzündspule (**nicht im Lauf anfassen!**). **Klopfsensor**, **Zündkerzenbild**, **Kraftstoffdruckprüfung** nach Vorgabe und **Zündspulen-Quertausch** helfen dir bei der sicheren Diagnose."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "LF08-03-F1",
+      "frage": "Was bedeutet ein Luftverhältnis von {{λ = 1}} beim Ottomotor, und warum regelt das Motorsteuergerät diesen Wert so genau ein?",
+      "optionen": [
+        "Es liegt starker Kraftstoffüberschuss vor, damit der Motor schneller abkühlt.",
+        "Es liegt reiner Luftüberschuss ohne Kraftstoff vor.",
+        "Die Luftmenge entspricht genau dem theoretischen Bedarf für vollständige Verbrennung – nur so arbeitet der Dreiwegekatalysator optimal.",
+        "Die Zündkerze erzeugt genau 1 V Zündspannung."
+      ],
+      "richtig": 2,
+      "erklaerung": "Bei {{λ = 1}} (stöchiometrisches Gemisch) stimmt das Luft-Kraftstoff-Verhältnis genau. Nur in diesem engen Fenster um {{λ = 1}} kann der Dreiwegekatalysator CO, HC und NOx gleichzeitig wirksam umwandeln.",
+      "seite": 1,
+      "tipp": "Vergleiche die echte Luftmenge mit der idealen Luftmenge: Bei genau 1 passt es perfekt – mehr Luft heißt über 1, weniger Luft unter 1."
+    },
+    {
+      "id": "LF08-03-F2",
+      "frage": "Wodurch unterscheidet sich die Benzin-Direkteinspritzung im Aufbau von einer klassischen Saugrohreinspritzung?",
+      "optionen": [
+        "Sie besitzt zusätzlich eine Hochdruckpumpe und ein Rail, um den Kraftstoff mit sehr hohem Druck direkt in den Brennraum einzuspritzen.",
+        "Sie benötigt weder eine Kraftstoffpumpe im Tank noch einen Kraftstofffilter.",
+        "Sie arbeitet ganz ohne Einspritzventile und nutzt stattdessen einen Vergaser.",
+        "Sie kommt beim Ottomotor vollständig ohne Zündkerzen und Zündspulen aus."
+      ],
+      "richtig": 0,
+      "erklaerung": "Während die Saugrohreinspritzung mit niedrigem Druck vor die Einlassventile spritzt, verdichtet bei der Direkteinspritzung eine mechanische Hochdruckpumpe den Kraftstoff ins Rail für die direkte Einspritzung in den Brennraum.",
+      "seite": 2,
+      "tipp": "Bei der Direkteinspritzung muss der Kraftstoff direkt gegen den Druck im Brennraum eingespritzt werden. Welche zusätzlichen Bauteile braucht es dafür?"
+    },
+    {
+      "id": "LF08-03-F3",
+      "frage": "Welche Sicherheitsregel gilt unbedingt, wenn du an Hochdruckleitungen einer Diesel-Common-Rail-Anlage oder einer Benzin-Direkteinspritzung arbeitest?",
+      "optionen": [
+        "Hochdruckleitungen am besten bei laufendem Motor kurz anlösen, um die Luft herauszulassen.",
+        "Undichte Stellen im Hochdruckbereich vorsichtig mit der bloßen Hand abtasten, um den Dieselstrahl zu spüren.",
+        "Nach dem Filterwechsel den Motor sofort ohne Entlüften lange orgeln lassen, bis die Pumpe trocken ansaugt.",
+        "Niemals unter Druck öffnen – Wartezeit und Druckabbau streng nach Herstellervorgabe einhalten, Schutzbrille/Handschuhe tragen und Funken vermeiden."
+      ],
+      "richtig": 3,
+      "erklaerung": "In Common-Rail- und Direkteinspritzsystemen herrscht extrem hoher Druck, der Haut und Gewebe schwer verletzen kann; bei Benzin besteht zudem akute Brandgefahr. Leitungen dürfen erst nach Druckabbau und Wartezeit nach Herstellervorgabe geöffnet werden.",
+      "seite": 3,
+      "tipp": "Im Rail herrscht extrem hoher Druck, der sogar die Haut durchdringen kann. Überlege, wann und wie du eine Leitung überhaupt lösen darfst."
+    },
+    {
+      "id": "LF08-03-F4",
+      "frage": "Wie entsteht in einer Einzelfunken- bzw. Stabzündspule die sehr hohe Zündspannung für die Zündkerze?",
+      "optionen": [
+        "Die Starterbatterie wird kurzzeitig direkt auf mehrere tausend Volt umgeschaltet.",
+        "Das Steuergerät schaltet den Primärstrom blitzschnell ab – das zusammenbrechende Magnetfeld erzeugt per Induktion in der Sekundärwicklung die Hochspannung.",
+        "Der Klopfsensor erzeugt den Zündfunken mechanisch durch Vibrationen am Motorblock.",
+        "Die Kraftstoffpumpe baut den Druck auf, der die Zündspannung erzeugt."
+      ],
+      "richtig": 1,
+      "erklaerung": "Das Steuergerät bestromt die Primärwicklung zum Aufbau des Magnetfelds und schaltet den Strom im Zündmoment abrupt ab. Durch Induktion entsteht in der vielwindigen Sekundärwicklung die sehr hohe Zündspannung.",
+      "seite": 4,
+      "tipp": "Das Steuergerät schaltet erst einen kleinen Strom an und dann blitzschnell wieder ab. Welcher physikalische Effekt erzeugt dabei die Hochspannung?"
+    },
+    {
+      "id": "LF08-03-F5",
+      "frage": "Ein 4-Zylinder-Benziner hat Verbrennungsaussetzer auf Zylinder 3. Du tauschst nur die Zündspule von Zylinder 3 mit der von Zylinder 1 (die Zündkerzen bleiben an ihrem Platz). Danach meldet der Fehlerspeicher Aussetzer auf Zylinder 1. Was beweist das?",
+      "optionen": [
+        "Die Zündkerze in Zylinder 3 ist eindeutig die einzige Fehlerquelle.",
+        "Die Kraftstoffpumpe im Tank liefert überhaupt keinen Druck mehr.",
+        "Die getauschte Zündspule ist defekt, weil der Fehler mit ihr auf Zylinder 1 mitgewandert ist.",
+        "Der Klopfsensor am Motorblock wurde verkehrt herum montiert."
+      ],
+      "richtig": 2,
+      "erklaerung": "Da nur die Zündspule getauscht wurde und der Aussetzer mit ihr auf Zylinder 1 gewandert ist, ist eindeutig diese Zündspule defekt. Wäre der Fehler auf Zylinder 3 geblieben, läge die Ursache nicht an der Spule.",
+      "seite": 5,
+      "tipp": "Du tauschst nur ein einzelnes verdächtiges Bauteil auf einen anderen Zylinder. Woran siehst du im Tester sofort, ob genau dieses Teil kaputt ist?"
+    }
+  ]
+}

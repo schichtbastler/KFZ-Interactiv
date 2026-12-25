@@ -1,6 +1,6 @@
 // app/sw.js
 // WICHTIG: Bei jeder neuen Version VERSION erhöhen, sonst bekommt das iPhone die Änderungen nicht.
-const VERSION = "v0.14.1";
+const VERSION = "v0.15.0";
 const CACHE_NAME = `kfz-interactiv-${VERSION}`;
 
 // Alle Kern-Dateien der App für das Vorab-Caching

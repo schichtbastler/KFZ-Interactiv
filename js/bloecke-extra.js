@@ -311,14 +311,22 @@ export function erstelleVertiefung(block, erstelleBlock) {
   const summary = document.createElement("summary");
   summary.className = "vertiefung-kopf";
 
+  // art: "anleitung" = Hilfe zum Aufklappen für alle (z. B. Messschema), kein Profi-Stern (v0.14.2)
+  const istAnleitung = block && block.art === "anleitung";
+  if (istAnleitung) details.classList.add("vertiefung-anleitung");
+  // art: "fehler" = typischer Anfängerfehler, Titel ohne Vorsatz (v0.15.0)
+  const istFehler = block && block.art === "fehler";
+  if (istFehler) details.classList.add("vertiefung-fehler");
+
   const titelGruppe = document.createElement("span");
   titelGruppe.className = "vertiefung-titel-gruppe";
-  titelGruppe.append(erstelleProfiSymbol());
+  if (!istAnleitung && !istFehler) titelGruppe.append(erstelleProfiSymbol());
 
   const titelText = document.createElement("span");
   titelText.className = "vertiefung-titel";
   const zusatz = block && block.titel ? String(block.titel) : "Vertiefung";
-  titelText.textContent = `Für Profis: ${zusatz}`;
+  if (istFehler) titelText.textContent = zusatz;
+  else titelText.textContent = istAnleitung ? `Zeig mir, wie: ${zusatz}` : `Für Profis: ${zusatz}`;
   titelGruppe.append(titelText);
 
   const pfeil = document.createElement("span");

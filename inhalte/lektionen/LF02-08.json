@@ -1,0 +1,365 @@
+{
+  "id": "LF02-08",
+  "lernfeld": "LF02",
+  "titel": "Toleranzen, Passungen und Lehren",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kannst du Grenzmaße und Toleranzen berechnen, Spiel-, Übergangs- und Übermaßpassungen unterscheiden, Messen von Lehren abgrenzen und typische Messfehler in der Werkstatt sicher vermeiden.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "einfach": "Kein Metallteil lässt sich in der Fabrik auf den tausendstel Millimeter genau gleich herstellen.\nDeshalb legt der Hersteller kleine erlaubte Abweichungen fest – das sind **Toleranzen**.\nPassungen sorgen dafür, dass zwei Teile sich leicht bewegen oder bombenfest sitzen.\nMit Lehren prüfst du in der Werkstatt blitzschnell, ob ein Maß oder Spalt noch gut ist.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Du willst ein neues **Radlager** in ein Radlagergehäuse einpressen – doch es fällt fast von selbst hinein und wackelt. Oder ein neuer Kolbenbolzen klemmt so stark, dass er sich kaum bewegen lässt. In beiden Fällen stimmt das Maß nicht mehr innerhalb der erlaubten Grenzen."
+        },
+        {
+          "typ": "text",
+          "text": "In der Fertigung ist es unmöglich, zwei Bauteile absolut exakt auf denselben Wert herzustellen. Deshalb legt der Konstrukteur für jedes wichtige Maß einen genauen Spielraum fest: die **Toleranz**. So passen Ersatzteile aus der ganzen Welt trotzdem perfekt in dein Kundenfahrzeug."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ohne **Toleranzen und Passungen** würden Motoren fressen, Lager klappern und Ersatzteile nicht passen. In der Werkstatt entscheidest du mit Messgeräten und Lehren, ob ein Bauteil noch brauchbar oder verschlissen ist."
+        }
+      ]
+    },
+    {
+      "titel": "Nennmaß, Abmaße, Grenzmaße und Toleranz",
+      "einfach": "Das Nennmaß ist das Grundmaß auf der Zeichnung, zum Beispiel 20,00 mm.\nAbmaße zeigen an, wie viel das Teil größer oder kleiner sein darf.\nDaraus entstehen das obere Grenzmaß {{G_o}} und das untere Grenzmaß {{G_u}}.\nDer gesamte erlaubte Bereich dazwischen ist die **Toleranz**: {{T = G_o − G_u}}.\nLiegt dein gemessenes Istmaß zwischen {{G_u}} und {{G_o}}, ist das Bauteil in Ordnung.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Damit du Zeichnungen, Werkstattdaten und Prüfungsaufgaben sicher lesen kannst, brauchst du fünf Grundbegriffe. Sie gehören zu den Klassikern in der **Prüfung Teil 1**."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Nennmaß",
+              "erklaerung": "Das angegebene Grundmaß in der Zeichnung (z. B. 20,00 mm), von dem aus die Abweichungen gerechnet werden."
+            },
+            {
+              "begriff": "Oberes und unteres Abmaß",
+              "erklaerung": "Zeigen an, wie viel ein Bauteil vom Nennmaß nach oben (z. B. +0,03 mm) oder nach unten (z. B. −0,01 mm) abweichen darf."
+            },
+            {
+              "begriff": "Oberes und unteres Grenzmaß",
+              "erklaerung": "Das größte erlaubte Maß heißt **oberes Grenzmaß** ({{G_o}}), das kleinste erlaubte Maß heißt **unteres Grenzmaß** ({{G_u}})."
+            },
+            {
+              "begriff": "Toleranz T",
+              "erklaerung": "Der Unterschied zwischen oberem und unterem Grenzmaß – also die gesamte Breite des erlaubten Bereichs."
+            },
+            {
+              "begriff": "Istmaß",
+              "erklaerung": "Das tatsächliche Maß, das du am echten Bauteil mit Messschieber oder Bügelmessschraube misst."
+            }
+          ]
+        },
+        {
+          "typ": "formel",
+          "titel": "Toleranz berechnen",
+          "formel": "T = G_o − G_u",
+          "umstellungen": [
+            "G_o = G_u + T",
+            "G_u = G_o − T"
+          ],
+          "groessen": [
+            {
+              "zeichen": "T",
+              "bedeutung": "Toleranz",
+              "einheit": "mm"
+            },
+            {
+              "zeichen": "G_o",
+              "bedeutung": "oberes Grenzmaß",
+              "einheit": "mm"
+            },
+            {
+              "zeichen": "G_u",
+              "bedeutung": "unteres Grenzmaß",
+              "einheit": "mm"
+            }
+          ],
+          "hinweis": "Die Toleranz ist immer eine positive Zahl ohne Plus- oder Minuszeichen. Beispiel: {{T = 20,03 mm − 19,99 mm = 0,04 mm}}"
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Rechenbeispiel 1: Grenzmaße und Toleranz bestimmen",
+          "schritte": [
+            "**Gegeben:** Eine Welle hat das Nennmaß 20,00 mm, das obere Abmaß +0,03 mm und das untere Abmaß −0,01 mm.",
+            "**Oberes Grenzmaß:** {{G_o = 20,00 mm + 0,03 mm = 20,03 mm}}",
+            "**Unteres Grenzmaß:** {{G_u = 20,00 mm − 0,01 mm = 19,99 mm}}",
+            "**Toleranz:** {{T = G_o − G_u = 20,03 mm − 19,99 mm = 0,04 mm}}"
+          ]
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Rechenbeispiel 2: Prüfen, ob ein Istmaß in der Toleranz liegt",
+          "schritte": [
+            "**Gegeben:** Ein Lagersitz hat das Nennmaß 40,00 mm mit den Abmaßen +0,02 mm und −0,02 mm.",
+            "**Grenzmaße:** {{G_o = 40,02 mm}} und {{G_u = 39,98 mm}}.",
+            "**Messung 1 (Istmaß 40,01 mm):** Liegt zwischen 39,98 mm und 40,02 mm → **in Ordnung**.",
+            "**Messung 2 (Istmaß 39,95 mm):** Liegt unter {{G_u = 39,98 mm}} → **außerhalb der Toleranz (nicht in Ordnung)**."
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Passungen: Spiel, Übergang und Übermaß",
+      "einfach": "Steckt eine Welle in einer Bohrung, nennt man das Zusammenspiel eine **Passung**.\nBei der Spielpassung ist die Bohrung immer größer als die Welle – die Teile bewegen sich leicht (z. B. Kolbenbolzen).\nBei der Übergangspassung kann je nach genauem Maß leichtes Spiel oder leichtes Klemmen entstehen (z. B. manche Lager auf einer Welle).\nBei der Übermaßpassung ist die Welle größer als die Bohrung und muss eingepresst werden (z. B. Radlager).\nBei ISO-Angaben wie H7/g6 steht der Großbuchstabe für die Bohrung und der Kleinbuchstabe für die Welle.\nSicherheit: Nutze beim Einpressen eine geeignete Presse, passende Druckstücke und eine Schutzbrille.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Wenn zwei Bauteile ineinandergefügt werden – meistens eine **Welle** in einer **Bohrung** –, entsteht eine **Passung**. Je nachdem, ob sich die Teile drehen oder bombenfest sitzen sollen, gibt es drei Passungsarten."
+        },
+        {
+          "typ": "grafik",
+          "datei": "passungen.svg",
+          "alt": "Schematischer Vergleich der drei Passungsarten zwischen Bohrung und Welle: Links die Spielpassung (Bohrung ist immer größer als die Welle, deutlicher Spalt sichtbar), in der Mitte die Übergangspassung (Toleranzfelder von Bohrung und Welle überschneiden sich) und rechts die Übermaßpassung (Welle ist immer größer als die Bohrung, muss eingepresst werden)."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Spielpassung",
+              "erklaerung": "Die Bohrung ist immer **größer** als die Welle – es bleibt immer ein kleiner Spalt (Spiel) für Bewegung und Schmieröl. Kfz-Beispiel: **Kolbenbolzen** im Pleuelauge oder Ventilschaft in der Ventilführung."
+            },
+            {
+              "begriff": "Übergangspassung",
+              "erklaerung": "Die Toleranzfelder von Bohrung und Welle überschneiden sich. Je nach Istmaß entsteht ein sehr kleines Spiel oder ein leichtes Klemmen – Teile lassen sich meist noch von Hand oder mit leichtem Druck fügen. Kfz-Beispiel: manche **Lager auf einer Welle** oder Passstifte."
+            },
+            {
+              "begriff": "Übermaßpassung (Presspassung)",
+              "erklaerung": "Die Welle ist immer **größer** als die Bohrung. Die Teile halten ohne zusätzliche Schrauben sehr fest, müssen aber mit einer Presse oder durch Erwärmen/Abkühlen gefügt werden. Kfz-Beispiel: **Radlager einpressen** oder Buchsen im Querlenker."
+            },
+            {
+              "begriff": "ISO-Kurzzeichen (z. B. H7/g6)",
+              "erklaerung": "Kurzschreibweise für genormte Toleranzfelder. Wichtigste Regel für die Prüfung: **Großbuchstabe** steht immer für die **Bohrung** (hier H7), **Kleinbuchstabe** immer für die **Welle** (hier g6). Die Zahl dahinter gibt die Genauigkeit an – je kleiner die Zahl, desto enger die Toleranz. Die genauen Millimeterwerte stehen im Tabellenbuch."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Beim Ein- und Auspressen von Übermaßpassungen (z. B. Radlager) wirken extrem hohe Kräfte! Nutze immer eine geeignete **Werkstattpresse**, exakt passende **Druckstücke** nach Herstellervorgabe und trage eine **Schutzbrille**. Ein verkantetes oder abgesprungenes Druckstück kann wie ein Geschoss wegfliegen."
+        }
+      ]
+    },
+    {
+      "titel": "Messen oder Lehren? Wichtige Lehren in der Werkstatt",
+      "einfach": "Beim Messen bekommst du eine genaue Zahl mit Einheit, zum Beispiel 22,4 mm.\nBeim **Lehren** prüfst du schnell nur auf „gut“ oder „schlecht“, ohne ein genaues Maß abzulesen.\nEin Grenzlehrdorn prüft Bohrungen: Die Gutseite muss leicht passen, die rote Ausschussseite darf nicht passen.\nMit der Fühlerlehre prüfst du schmale Spalte wie Elektrodenabstand, Ventilspiel oder Kolbenringstoß.\nGewindelehre und Radiuslehre vergleichen Formen; der Profiltiefenmesser misst die Reifenprofiltiefe direkt in Millimetern.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "In der Werkstatt prüfst du Bauteile auf zwei verschiedene Arten: Beim **Messen** ermittelst du einen exakten **Zahlenwert mit Einheit** (z. B. 22,4 mm mit dem Messschieber). Beim **Lehren** vergleichst du das Bauteil mit einem festen Prüfstück und stellst nur fest: **„gut“ oder „schlecht“** (passt oder passt nicht)."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Fühlerlehre",
+              "erklaerung": "Fächer aus dünnen, genau geschliffenen Metallblättern (z. B. 0,05 mm bis 1,00 mm). Damit prüfst du schmale Spalte wie den **Elektrodenabstand** an Zündkerzen, das **Ventilspiel** oder den **Kolbenringstoß**."
+            },
+            {
+              "begriff": "Grenzlehrdorn und Grenzrachenlehre",
+              "erklaerung": "Prüfen Bohrungen (Lehrdorn) bzw. Wellen (Rachenlehre) auf Einhaltung der Toleranz. Die **Gutseite** muss durch eigenes Gewicht leicht passen; die rot markierte **Ausschussseite** darf **nicht** passen – sonst ist das Teil Ausschuss."
+            },
+            {
+              "begriff": "Gewindelehre (Gewindeschablone)",
+              "erklaerung": "Metallkamm mit verschiedenen Zahnprofilen. Damit erkennst du sofort die genaue **Gewindesteigung** (z. B. Regelgewinde oder Feingewinde), indem du prüfst, welcher Kamm ohne Lichtspalt anliegt."
+            },
+            {
+              "begriff": "Radiuslehre",
+              "erklaerung": "Prüft Innen- und Außenrundungen (Radien) an Werkstücken im Lichtspaltverfahren."
+            },
+            {
+              "begriff": "Profiltiefenmesser",
+              "erklaerung": "Wichtiges Prüfmittel beim Reifenservice: Er **misst** die Profiltiefe in den Hauptrillen direkt als Zahlenwert in Millimetern (gesetzlich mindestens 1,6 mm)."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Mit der Fühlerlehre richtig prüfen",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Spaltmaß sauber mit der Fühlerlehre prüfen",
+              "schritte": [
+                "**Reinigen:** Prüfstelle (z. B. Ventilschaft, Zündkerze oder Kolbenring) und Fühlerlehrenblatt von Öl, Ruß und Schmutz befreien.",
+                "**Sollwert nachsehen:** Vorgeschriebenes Maß (z. B. Elektrodenabstand oder Ventilspiel kalt/warm) **nach Herstellervorgabe** heraussuchen.",
+                "**Blatt einführen:** Passendes Blatt gerade und ohne Gewalt in den Spalt schieben – es muss sich **leicht saugend** (mit ganz leichtem Widerstand) bewegen lassen.",
+                "**Gegenprobe:** Das nächstdickere Blatt darf nicht mehr hineingehen. Niemals ein Blatt mit Gewalt durchdrücken oder knicken – sonst wird die Lehre sofort unbrauchbar."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Einbaumaß, Verschleißgrenze und Dokumentation",
+      "einfach": "Das Einbaumaß gilt für neue Teile direkt aus dem Werk.\nDie **Verschleißgrenze** zeigt an, ab wann ein gebrauchtes Teil aus Sicherheitsgründen erneuert werden muss.\nEin Beispiel ist die Mindestdicke einer Bremsscheibe oder das größte erlaubte Lagerspiel.\nVergleiche jeden Messwert immer direkt mit der Herstellervorgabe.\nSchreibe im Protokoll immer Messwert, Einheit, Sollwert und Bewertung sauber auf.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "In den Herstellerunterlagen stehen für viele Bauteile zwei verschiedene Angaben – verwechsle sie niemals:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Einbaumaß (Neumaß)",
+              "erklaerung": "Das Maß bzw. Spiel, das ein **fabrikneues Bauteil** beim Einbau haben muss (liegt innerhalb der engen Fertigungstoleranz)."
+            },
+            {
+              "begriff": "Verschleißgrenze",
+              "erklaerung": "Der äußerste noch zulässige Wert im laufenden Betrieb (z. B. die Mindestdicke einer Bremsscheibe oder ein maximales Lagerspiel). Ist diese Grenze erreicht oder überschritten, muss das Teil erneuert werden."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler in Tabellen und Prüfprotokollen",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Manche schauen nur in die erste Spalte der Herstellerdaten und verwechseln das **Neumaß** mit der **Verschleißgrenze** – dann wird eine noch völlig brauchbare Bremsscheibe oder ein gutes Teil unnötig getauscht. Genauso häufig fehlt im Protokoll die **Einheit** oder der Vergleich mit dem Sollwert. Schreibe immer vollständig, z. B.: „Bremsscheibe vorn links: Istwert 22,6 mm, Verschleißgrenze 22,0 mm nach Herstellervorgabe → in Ordnung.“"
+            }
+          ],
+          "art": "fehler"
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein gemessener Wert allein sagt noch nichts aus: Vergleiche jedes **Istmaß** direkt mit der **Herstellervorgabe** (Einbaumaß oder Verschleißgrenze) und dokumentiere Istwert, Sollwert, Einheit und Bewertung."
+        }
+      ]
+    },
+    {
+      "titel": "Typische Messfehler sicher vermeiden",
+      "einfach": "Selbst das beste Messgerät zeigt Unsinn an, wenn du nicht sauber misst.\n**Messfehler** entstehen vor allem durch falsche Temperatur, Schmutz, schräges Ablesen oder zu viel Druck.\nMetalle dehnen sich bei Hitze aus – genaue Messungen gelten deshalb meist bei etwa 20 °C.\nSchau immer genau senkrecht auf eine Skala, sonst entsteht ein Ablesefehler (Parallaxe).\nNutze bei der Bügelmessschraube immer die Ratsche und halte Messwerkzeuge sauber und geprüft.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Wenn du an einer Bremsscheibe, einem Kolben oder einer Welle auf das Hundertstel genau misst, machen schon kleine Unachtsamkeiten das gesamte Ergebnis falsch. Diese vier Fehlerquellen musst du im Griff haben:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Temperatureinfluss",
+              "erklaerung": "Metalle dehnen sich bei Wärme aus und ziehen sich bei Kälte zusammen. Genaue Maße beziehen sich deshalb meist auf eine Bezugstemperatur von **etwa 20 °C**. Ein heiß gefahrener Motor oder eine heiße Bremsscheibe liefern andere Maße als kalte Teile."
+            },
+            {
+              "begriff": "Schmutz, Öl und Grat",
+              "erklaerung": "Schon ein feines Sandkorn, Rost oder ein Metallgrat auf der Messfläche trägt mehrere Hundertstel Millimeter auf. Werkstück und Messflächen vor jeder Messung gründlich reinigen und entgraten."
+            },
+            {
+              "begriff": "Ablesefehler (Parallaxe)",
+              "erklaerung": "Schaust du **schräg** auf eine analoge Skala (z. B. Nonius am Messschieber oder Zeiger der Messuhr), scheint der Strich verschoben zu sein. Immer genau **senkrecht** von oben ablesen!"
+            },
+            {
+              "begriff": "Zu hohe Messkraft und Verkanten",
+              "erklaerung": "Drückst du den Messschieber zu stark zu oder drehst an der Trommel der Bügelmessschraube statt an der **Ratsche**, verbiegt sich das Messgerät leicht und zeigt zu wenig an. Messgerät immer gerade ansetzen."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Behandle Messgeräte und Lehren wie empfindliche Präzisionswerkzeuge: Niemals fallen lassen, nicht zusammen mit Hämmern oder Feilen in die Schublade werfen, nach Gebrauch reinigen und auf gültige Prüf- bzw. Kalibrierfristen achten."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "einfach": "",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Die **Toleranz** ist der Bereich zwischen oberem und unterem Grenzmaß: {{T = G_o − G_u}}. Ein Bauteil ist in Ordnung, wenn das gemessene **Istmaß** zwischen {{G_u}} und {{G_o}} liegt."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Bei **Passungen** unterscheidet man **Spielpassung**, **Übergangspassung** und **Übermaßpassung** (z. B. Radlager einpressen – Presse und Schutzbrille nutzen!). Bei ISO-Angaben wie H7/g6 steht der **Großbuchstabe** für die Bohrung und der **Kleinbuchstabe** für die Welle."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Messen** liefert einen Zahlenwert mit Einheit, **Lehren** prüft auf gut oder schlecht (z. B. Grenzlehrdorn, Fühlerlehre). Vermeide Messfehler durch **Temperatur, Schmutz, Parallaxe und zu hohe Messkraft** und vergleiche jeden Wert mit der **Herstellervorgabe**."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "LF02-08-F1",
+      "frage": "Ein Bolzen hat das Nennmaß 25,00 mm mit dem oberen Abmaß +0,03 mm und dem unteren Abmaß −0,02 mm. Wie groß sind oberes Grenzmaß, unteres Grenzmaß und Toleranz?",
+      "optionen": [
+        "{{G_o = 25,05 mm}}, {{G_u = 24,95 mm}}, {{T = 0,10 mm}}",
+        "{{G_o = 25,03 mm}}, {{G_u = 24,98 mm}}, {{T = 0,05 mm}}",
+        "{{G_o = 25,02 mm}}, {{G_u = 24,97 mm}}, {{T = 0,01 mm}}",
+        "{{G_o = 25,03 mm}}, {{G_u = 25,02 mm}}, {{T = 0,01 mm}}"
+      ],
+      "richtig": 1,
+      "erklaerung": "Das obere Grenzmaß ist {{G_o = 25,00 mm + 0,03 mm = 25,03 mm}}, das untere {{G_u = 25,00 mm − 0,02 mm = 24,98 mm}}. Daraus folgt die Toleranz {{T = G_o − G_u = 25,03 mm − 24,98 mm = 0,05 mm}}.",
+      "seite": 1,
+      "tipp": "Rechne zuerst {{G_o}} (plus oberes Abmaß) und {{G_u}} (minus unteres Abmaß) aus. Ziehe dann für {{T = G_o − G_u}} beide voneinander ab."
+    },
+    {
+      "id": "LF02-08-F2",
+      "frage": "In einer Zeichnung steht die ISO-Passungsangabe „H7/g6“. Wofür stehen der Großbuchstabe und der Kleinbuchstabe?",
+      "optionen": [
+        "Großbuchstabe steht für Stahl, Kleinbuchstabe für Aluminium.",
+        "Großbuchstabe steht für die Mindestdicke, Kleinbuchstabe für die Verschleißgrenze.",
+        "Großbuchstabe steht für die Welle, Kleinbuchstabe für die Bohrung.",
+        "Großbuchstabe steht für die Bohrung (hier H7) und Kleinbuchstabe für die Welle (hier g6)."
+      ],
+      "richtig": 3,
+      "erklaerung": "Im ISO-Passungssystem werden Toleranzfelder für Bohrungen immer mit Großbuchstaben (z. B. H7) und für Wellen immer mit Kleinbuchstaben (z. B. g6) gekennzeichnet.",
+      "seite": 2,
+      "tipp": "Überlege, welches der beiden Teile das andere umschließt – und welche Buchstaben in der Angabe „größer“ geschrieben sind."
+    },
+    {
+      "id": "LF02-08-F3",
+      "frage": "Worin besteht der grundlegende Unterschied zwischen Messen und Lehren, und wann ist eine Bohrung bei der Prüfung mit dem Grenzlehrdorn in Ordnung?",
+      "optionen": [
+        "Messen liefert einen Zahlenwert mit Einheit, Lehren prüft nur auf gut oder schlecht; beim Grenzlehrdorn muss die Gutseite passen und die rote Ausschussseite darf nicht passen.",
+        "Beim Grenzlehrdorn müssen sowohl die Gutseite als auch die rote Ausschussseite ganz leicht durchfallen.",
+        "Lehren liefert immer einen genaueren Zahlenwert in Hundertstelmillimetern als eine Bügelmessschraube.",
+        "Beim Messen braucht man keine Einheit, beim Lehren muss man immer mit der Presse nachdrücken."
+      ],
+      "richtig": 0,
+      "erklaerung": "Messen ergibt einen Zahlenwert mit Einheit (z. B. mm), Lehren prüft nur die Einhaltung von Grenzen (gut/schlecht). Eine Bohrung ist in Ordnung, wenn die Gutseite des Grenzlehrdorns leicht passt und die Ausschussseite nicht hineingeht.",
+      "seite": 3,
+      "tipp": "Was bekommst du beim Messschieber als Ergebnis, und was darf bei der rot markierten Ausschussseite eines Grenzlehrdorns auf keinen Fall passieren?"
+    },
+    {
+      "id": "LF02-08-F4",
+      "frage": "Wodurch unterscheiden sich das Einbaumaß und die Verschleißgrenze in den Herstellerunterlagen?",
+      "optionen": [
+        "Beide Werte sind immer exakt identisch und dürfen beliebig vertauscht werden.",
+        "Die Verschleißgrenze gilt nur für nagelneue Teile aus dem Lager, das Einbaumaß nur für gebrauchte Teile.",
+        "Das Einbaumaß gilt für ein neues Bauteil beim Einbau, die Verschleißgrenze nennt den äußersten noch zulässigen Wert im Betrieb vor dem Austausch.",
+        "Die Verschleißgrenze wird nur bei der Hauptuntersuchung für die Reifenfarbe verwendet."
+      ],
+      "richtig": 2,
+      "erklaerung": "Neue Bauteile müssen im engeren Einbaumaß (Neumaß) liegen. Im Betrieb nutzen sie sich ab – erst wenn die Verschleißgrenze nach Herstellervorgabe erreicht oder überschritten ist, muss das Teil erneuert werden.",
+      "seite": 4,
+      "tipp": "Überlege: Welcher Wert gilt für ein fabrikneues Ersatzteil und welcher Wert sagt dir nach vielen tausend Kilometern, dass jetzt Schluss ist?"
+    },
+    {
+      "id": "LF02-08-F5",
+      "frage": "Was versteht man beim Ablesen einer analogen Skala (z. B. Messschieber oder Messuhr) unter einem Parallaxefehler und wie vermeidest du ihn?",
+      "optionen": [
+        "Das Ausdehnen einer heißen Bremsscheibe; vermeidbar durch Eintauchen in kaltes Wasser.",
+        "Ein falscher Ablesewert durch schräges Draufschauen auf die Skala; vermeidbar, indem du genau senkrecht auf die Skala blickst.",
+        "Das Verschmutzen der Messflächen mit Öl; vermeidbar durch Fetten der Messschnäbel.",
+        "Das Verkanten einer Übermaßpassung beim Einpressen eines Radlagers."
+      ],
+      "richtig": 1,
+      "erklaerung": "Bei schrägem Blickwinkel auf eine Skala scheinen Zeiger oder Nonius-Strich gegen die Hauptskala verschoben zu sein (Parallaxe). Du vermeidest diesen Fehler, indem du immer genau senkrecht auf die Ablesestelle schaust.",
+      "seite": 5,
+      "tipp": "Stell dir vor, du liest vom Beifahrersitz den analogen Tacho des Fahrers ab – warum siehst du dort ein anderes Tempo als der Fahrer?"
+    }
+  ]
+}

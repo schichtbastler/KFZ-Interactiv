@@ -160,6 +160,48 @@
         },
         {
           "typ": "vertiefung",
+          "titel": "Messen am Lampenstecker – mit Schaltbild",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Schalte das Licht **ein** und lass den Stecker aufgesteckt – nur unter Last zeigt sich ein schlechter Kontakt. Stell das Multimeter auf Gleichspannung (V ⎓). Die rote Leitung steckt in der V-Buchse, die schwarze in COM."
+            },
+            {
+              "typ": "grafik",
+              "datei": "messung-leuchte-1-stecker.svg",
+              "alt": "Schaltbild Batterie, Sicherung, Lichtschalter, Lampenstecker, Lampe und Massepunkt. Messung 1: rote Messspitze am Plus-Kontakt des Lampensteckers, schwarze am Masse-Kontakt. Anzeige 12,2 Volt – fast volle Bordspannung, in Ordnung."
+            },
+            {
+              "typ": "text",
+              "text": "**Messung 1 – Spannung am Stecker:** Kommt fast die volle Batteriespannung an, sind Plus- und Masseseite zusammen in Ordnung. Ist sie deutlich niedriger, misst du die beiden Seiten einzeln."
+            },
+            {
+              "typ": "grafik",
+              "datei": "messung-leuchte-2-plusseite.svg",
+              "alt": "Messung 2: rote Messspitze am Pluspol der Batterie, schwarze am Plus-Kontakt des Lampensteckers. Anzeige 0,15 Volt – nur wenige Zehntel Volt Spannungsfall, Plusleitung in Ordnung."
+            },
+            {
+              "typ": "text",
+              "text": "**Messung 2 – Spannungsfall Plusseite:** Beide Spitzen liegen auf der Plusleitung. Das Messgerät zeigt, wie viel Spannung auf dem Weg von der Batterie bis zum Stecker verloren geht – über Sicherung, Schalter oder Relais und Kabel."
+            },
+            {
+              "typ": "grafik",
+              "datei": "messung-leuchte-3-masseseite.svg",
+              "alt": "Messung 3: rote Messspitze am Masse-Kontakt des Lampensteckers, schwarze am Minuspol der Batterie. Anzeige 1,80 Volt – viel zu hoch, Übergangswiderstand auf der Masseseite, zum Beispiel ein rostiger Massepunkt."
+            },
+            {
+              "typ": "text",
+              "text": "**Messung 3 – Spannungsfall Masseseite:** Hier zeigt das Beispiel 1,80 V – viel zu viel. Irgendwo zwischen Stecker und Batterie-Minus sitzt ein Übergangswiderstand. Miss Stück für Stück weiter: Stecker → Massepunkt → Karosserie → Batterie-Minus. Wo die Spannung „springt“, liegt der Fehler."
+            },
+            {
+              "typ": "merksatz",
+              "text": "Gute Leitungen verlieren nur wenige Zehntel Volt. Grenzwerte immer nach Herstellervorgabe – und immer bei eingeschaltetem Verbraucher messen."
+            }
+          ],
+          "art": "anleitung"
+        },
+        {
+          "typ": "vertiefung",
           "titel": "Warum zeigt das Auto „Lampe defekt“, obwohl sie leuchtet?",
           "bloecke": [
             {

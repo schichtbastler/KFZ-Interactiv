@@ -127,7 +127,8 @@
               "typ": "text",
               "text": "Wenn ein Kunde über hakelige Gänge klagt, vermuten manche sofort einen teuren Getriebeschaden. Prüfe aber immer zuerst die einfachen Dinge außen am Getriebe: trennt die **Kupplung** vollständig, ist der **Getriebeölstand** in Ordnung und laufen **Schaltgestänge bzw. Schaltseile** leicht und ohne Spiel?"
             }
-          ]
+          ],
+          "art": "fehler"
         }
       ],
       "einfach": "Im **Schaltgetriebe** verhindert die Synchronisierung lautes Krachen beim Gangwechsel.\nDer Synchronring bremst oder beschleunigt das Zahnrad sanft auf genau dieselbe Drehzahl, bevor die Schiebemuffe einrastet.\nKratzt es beim Schalten, sind oft Synchronringe abgenutzt, das Öl falsch oder die Kupplung trennt nicht sauber.\nSpringt ein Gang raus, sind meist Schaltmuffen, Arretierungen, Schaltseile oder Lager verschlissen.\nPrüfe bei schwerem Schalten immer zuerst die einfachen Dinge außen: Kupplung, Ölstand und Schaltseile."
@@ -246,7 +247,8 @@
               "typ": "text",
               "text": "Manche prüfen Achsmanschetten nur mit einem flüchtigen Blick von unten. Drehe das Rad bzw. lenke ganz ein und drücke die Falten der Manschette vorsichtig auseinander – feine Risse sitzen oft tief in den Falten, und kleine Fettspritzer an der Felgeninnenseite oder am Querlenker sind das erste Warnzeichen."
             }
-          ]
+          ],
+          "art": "fehler"
         }
       ],
       "einfach": "**Antriebswellen** bringen die Kraft vom Differenzial zu den Rädern. Bewegliche Gleichlaufgelenke gleichen Lenken und Federn aus.\nGummimanschetten (Achsmanschetten) halten das Fett drinnen und Schmutz draußen. Drücke Falten beim Prüfen leicht auseinander, um Risse zu finden.\nReißt eine Manschette, geht das Gelenk schnell kaputt – du hörst dann ein deutliches Knacken in engen Kurven.\nBei Allradautos brauchen alle vier Reifen fast denselben Abrollumfang (nach Herstellervorgabe), sonst überhitzt der Allradantrieb.\nSicherheit: Sichere das Auto gegen Wegrollen. Erneuere Einmalschrauben und ziehe alles nach Herstellervorgabe fest."

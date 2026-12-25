@@ -1,0 +1,302 @@
+{
+  "id": "LF09-03",
+  "lernfeld": "LF09",
+  "titel": "Komfortsysteme, Funkschlüssel und Wegfahrsperre",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du Zentralverriegelung, Funkschlüssel, Keyless-Systeme, Wegfahrsperre, Fensterheber und Heizungen erklären, typische Fehler systematisch prüfen und die rechtlichen Regeln beim Schlüssel-Anlernen einhalten.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "einfach": "Kunden nutzen Komfortsysteme wie Zentralverriegelung, Funkschlüssel und Fensterheber jeden Tag.\nFallen sie aus, ist der Ärger groß – und bei der **Wegfahrsperre** springt das Auto gar nicht erst an.\nViele Komfortfunktionen laufen heute über Steuergeräte und den Datenbus.\nIn dieser Lektion lernst du, wie diese Systeme arbeiten und wie du Fehler sicher findest.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Kunde steht ratlos an der Annahme: „Mit meinem Zweitschlüssel geht das Auto zwar auf, aber der Motor geht nach zwei Sekunden sofort wieder aus. Außerdem fährt mein Fenster links seit dem Batteriewechsel nicht mehr automatisch hoch.“"
+        },
+        {
+          "typ": "text",
+          "text": "**Komfortsysteme** wie Zentralverriegelung, schlüsselloser Zugang, elektrische Fensterheber und Sitzheizung machen das Fahren bequem. Gleichzeitig hängt an vielen dieser Systeme auch die **Diebstahlsicherung** (Wegfahrsperre) – und fast alle sind heute über Steuergeräte und Bussysteme miteinander vernetzt."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Wenn Komfortsysteme spinnen, stecken oft einfache Ursachen dahinter: eine leere Schlüsselbatterie, ein nicht angelerntes Fenster, ein Kabelbruch in der Türdurchführung oder ein Steuergerät, das nicht in die **Busruhe** geht."
+        }
+      ]
+    },
+    {
+      "titel": "Zentralverriegelung, Funkschlüssel und Keyless",
+      "einfach": "Die **Zentralverriegelung** sperrt alle Türen und Klappen über kleine elektrische Stellmotoren gleichzeitig auf und zu.\nEin Komfort- oder Bordnetzsteuergerät steuert die Schlösser meist über den Datenbus.\nEin Funkschlüssel sendet per Knopfdruck ein verschlüsseltes Funksignal und braucht dafür eine eigene Knopfzelle.\nBei Keyless Entry und Keyless Go erkennen Antennen im Auto den Schlüssel direkt in deiner Tasche.\nAchtung Risiko: Diebe können das Funksignal mit einer Reichweitenverlängerung abfangen und weiterleiten.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Früher musste man jede Autotür einzeln mit dem Schlüssel aufsperren. Heute drückst du auf eine Taste oder fasst einfach an den Türgriff – dahinter steckt ein Zusammenspiel aus Funktechnik, Antennen, Steuergeräten und kleinen Elektromotoren."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Zentralverriegelung",
+              "erklaerung": "In jeder Tür, der Heckklappe und oft an der Tankklappe sitzt ein elektrischer **Stellmotor** im Schloss. Die Steuerung übernimmt das **Komfort- bzw. Bordnetzsteuergerät**, das die Befehle über den **Datenbus** (oft CAN- oder LIN-Bus) an die Türsteuergeräte weitergibt."
+            },
+            {
+              "begriff": "Funkschlüssel (Funkfernbedienung)",
+              "erklaerung": "Sendet beim Tastendruck ein codiertes Funksignal an den Empfänger im Fahrzeug. Dafür enthält der Schlüssel eine kleine **Batterie** (Knopfzelle) – ist sie leer, lässt sich das Auto meist noch über den mechanischen Notschlüssel öffnen."
+            },
+            {
+              "begriff": "Keyless Entry / Keyless Go",
+              "erklaerung": "Schlüsselloses Öffnen und Starten: Mehrere **Antennen** im Fahrzeug (außen an den Griffen und im Innenraum) erkennen, ob der gültige Schlüssel in unmittelbarer Nähe bzw. im Fahrzeug liegt. So öffnet die Tür beim Anfassen des Griffs, und der Motor startet per Startknopf."
+            },
+            {
+              "begriff": "Sicherheitsrisiko Reichweitenverlängerung",
+              "erklaerung": "Bei manchen Keyless-Systemen können Diebe das schwache Funksignal eines Schlüssels (z. B. nahe der Haustür) mit speziellen Funkverstärkern auffangen und bis zum geparkten Auto verlängern. Moderne Systeme nutzen dagegen inzwischen laufzeitbasierte Techniken (z. B. Ultrabreitband) oder schalten den Schlüssel im Ruhezustand ab."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler beim Funkschlüssel",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Geht die Funkfernbedienung nicht mehr, vermuten manche sofort ein defektes Steuergerät. Prüfe immer zuerst die **Schlüsselbatterie** (Spannung unter Last bzw. frische Batterie nach Herstellervorgabe testen) und teste den **Zweitschlüssel** des Kunden – funktioniert der Zweitschlüssel, liegt das Problem fast immer am ersten Schlüssel."
+            }
+          ],
+          "art": "fehler"
+        }
+      ]
+    },
+    {
+      "titel": "Wegfahrsperre, Schlüssel anlernen und Recht",
+      "einfach": "Die elektronische **Wegfahrsperre** schützt das Auto vor Diebstahl.\nIm Schlüssel steckt ein kleiner Chip (Transponder), den eine Ringantenne am Zündschloss oder Startknopf abfragt.\nStimmt der Code, gibt das System das Motorsteuergerät frei – sonst geht der Motor sofort wieder aus.\nNeue Schlüssel darfst du nur mit Herstellerzugang nach Herstellervorgabe anlernen.\nSicherheit und Recht: Lerne Schlüssel nur für berechtigte Eigentümer mit Ausweis und Fahrzeugpapieren nach Betriebsvorgabe an und beachte den Datenschutz!",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die elektronische **Wegfahrsperre** verhindert, dass ein Fahrzeug einfach durch Kurzschließen oder mit einem nachgemachten mechanischen Bart gestartet werden kann. Deshalb springt ein Auto mit falschem oder defektem Schlüssel gar nicht an – oder geht nach ein bis zwei Sekunden sofort wieder aus, während das **Schlüsselsymbol** im Kombiinstrument blinkt."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Transponder im Schlüssel",
+              "erklaerung": "Ein winziger elektronischer Chip im Schlüsselgehäuse. Er funktioniert meist auch ohne Schlüsselbatterie (wird kurzzeitig drahtlos mit Energie versorgt) – deshalb lässt sich das Auto oft selbst mit leerer Funkbatterie starten, wenn man den Schlüssel nach Herstellervorgabe an die Notstart-Stelle hält."
+            },
+            {
+              "begriff": "Ringantenne (Lesespule)",
+              "erklaerung": "Sitzt rund um das Zündschloss bzw. nahe dem Startknopf oder an einer markierten Stelle an der Lenksäule. Sie liest den Code des Transponders aus und meldet ihn an das Wegfahrsperren-Steuergerät."
+            },
+            {
+              "begriff": "Freigabe für das Motorsteuergerät",
+              "erklaerung": "Prüft die Wegfahrsperre den Schlüssel als gültig, sendet sie eine verschlüsselte **Startfreigabe** an das Motorsteuergerät. Fehlt diese Freigabe, werden Einspritzung und Zündung gesperrt."
+            },
+            {
+              "begriff": "Schlüssel anlernen mit Herstellerzugang",
+              "erklaerung": "Neue oder verlorene Schlüssel müssen per Diagnosetester im System angelernt (und verlorene Schlüssel gesperrt) werden. Bei modernen Fahrzeugen ist dafür fast immer eine gesicherte **Online-Verbindung mit Herstellerzugang** nötig."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "**Recht und Sicherheit beim Schlüssel-Anlernen:** Du darfst Fahrzeugschlüssel ausschließlich für **berechtigte Eigentümer** (oder schriftlich bevollmächtigte Personen) anlernen! Prüfe vorher streng nach **Betriebsvorgabe** den **Personalausweis** und die **Fahrzeugpapiere** (Zulassungsbescheinigung), dokumentiere den Vorgang und schütze alle Kunden- und Fahrzeugdaten nach den Regeln des **Datenschutzes**."
+        }
+      ]
+    },
+    {
+      "titel": "Fensterheber, Einklemmschutz und Heizungen",
+      "einfach": "Elektrische **Fensterheber** bewegen die Scheibe über Gleichstrommotoren mit eingebautem Einklemmschutz.\nKlemmt etwas im Fenster, steigt der Motorstrom oder die Drehzahl bremst ab – dann fährt die Scheibe sofort zurück.\nNach dem Abklemmen der Batterie vergisst das Türsteuergerät oft die Endlagen und muss neu angelernt werden.\nSitz-, Spiegel- und Heckscheibenheizungen sind starke elektrische Verbraucher mit Heizdrähten oder Heizmatten.\nSicherheit: Greife beim Prüfen von Fensterhebern niemals in den Schließbereich der Scheibe!",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Elektrische **Fensterheber** besitzen heute fast immer einen automatischen Hoch- und Tieflauf (Komfortfunktion). Damit sich dabei niemand verletzt, ist ein **Einklemmschutz** vorgeschrieben: Erkennt das Türsteuergerät beim Schließen einen plötzlichen Widerstand (über steigenden Motorstrom oder einen Drehzahlsensor im Motor), stoppt es sofort und fährt die Scheibe wieder ein Stück herunter."
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Elektrische Fensterheber nach Batterietausch anlernen (normieren)",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Grundablauf der Normierung (genaue Schritte immer nach Herstellervorgabe)",
+              "schritte": [
+                "**Ausgangslage:** Zündung einschalten, Türen schließen. Nach dem Abklemmen der Batterie funktionieren Komfortlauf und Einklemmschutz oft nicht mehr, weil die Endlagen gelöscht wurden.",
+                "**Oberen Anschlag lernen:** Fensterheberschalter gedrückt bzw. gezogen halten, bis die Scheibe komplett geschlossen ist, und den Schalter noch einige Sekunden **nach Herstellervorgabe** weiter festhalten.",
+                "**Unteren Anschlag lernen:** Je nach Fahrzeug die Scheibe ebenso komplett herunterfahren und den Schalter kurz am unteren Anschlag halten (oder Vorgang einmal wiederholen).",
+                "**Funktionsprüfung:** Kurzes Antippen testen – fährt die Scheibe automatisch hoch und runter, ist die Normierung erfolgreich abgeschlossen."
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Sitzheizung",
+              "erklaerung": "Dünne Heizdrähte oder Carbon-Heizmatten unter dem Sitzbezug, geregelt über einen Temperatursensor (NTC) und ein Steuergerät. Typischer Fehler: gebrochene Heizmatte durch starkes Knien auf der Sitzfläche."
+            },
+            {
+              "begriff": "Spiegelheizung",
+              "erklaerung": "Kleine Heizfolie direkt hinter dem Spiegelglas. Oft zusammen mit der Heckscheibenheizung oder über den Spiegelschalter geschaltet, damit Spiegel im Winter eisfrei bleiben."
+            },
+            {
+              "begriff": "Scheibenheizung (Heck- und Frontscheibe)",
+              "erklaerung": "Aufgedruckte Heizleiter (Heckscheibe) oder hauchdünne Drähte bzw. leitfähige Schichten (Frontscheibe). Sie ziehen sehr hohe Ströme – deshalb schaltet das Bordnetzmanagement sie nach einiger Zeit oder bei schwacher Batterie automatisch ab."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Greife beim Prüfen von Fensterhebern niemals mit den Fingern in den oberen Fensterrahmen – besonders solange der **Einklemmschutz** nach dem Abklemmen der Batterie noch nicht wieder angelernt ist! Knie dich außerdem niemals mit dem vollen Körpergewicht auf Fahrzeugsitze, sonst brechen Sitzheizungsmatten und Sitzbelegungssensoren."
+        }
+      ]
+    },
+    {
+      "titel": "Diagnose an Komfortsystemen und Ruhestrom",
+      "einfach": "Bei Fehlern an Zentralverriegelung, Schlüsseln oder Fensterhebern liest du zuerst den **Fehlerspeicher** des Komfortsteuergeräts aus.\nDanach prüfst du im Tester die Istwerte, zum Beispiel ob Türkontakte oder der Schlüssel richtig erkannt werden.\nBei klemmenden Schlössern oder Fensterhebern hilft dir die Stromaufnahme des Stellmotors weiter.\nHäufig sind auch gebrochene Kabel in der Gummitülle zwischen Karosserie und Tür schuld.\nSchläft ein Komfortsteuergerät nicht ein, zieht es zu viel Ruhestrom und macht die Batterie über Nacht leer.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Komfortfehler wirken oft rätselhaft: Das Innenlicht bleibt an, eine Tür sperrt nicht mit oder die Starterbatterie ist jeden Morgen leer. Mit systematischer Diagnose über Tester und Multimeter findest du die Ursache schnell."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Fehlerspeicher des Komfortsteuergeräts",
+              "erklaerung": "Zeigt dir sofort, ob ein Stellmotor klemmt, ein Türschloss nicht verriegelt, eine Antenne unterbrochen ist oder ein Busfehler vorliegt."
+            },
+            {
+              "begriff": "Istwerte im Diagnosetester",
+              "erklaerung": "Damit prüfst du Schalter und Sensoren ohne Ausbau: Meldet der **Türkontaktschalter** beim Öffnen sauber „offen“ und beim Schließen „zu“? Wird der **Schlüsseltransponder** erkannt? Kommt das Signal des Fensterheberschalters im Steuergerät an?"
+            },
+            {
+              "begriff": "Stromaufnahme von Stellmotoren",
+              "erklaerung": "Mit der **Strommesszange** (oder per Stellgliedtest) prüfst du, ob ein Türschloss- oder Fensterhebermotor überhaupt Strom zieht (0 A = Unterbrechung/Kabelbruch) oder viel zu viel Strom zieht (Mechanik klemmt)."
+            },
+            {
+              "begriff": "Ruhestromproblem durch Komfortsteuergeräte",
+              "erklaerung": "Ein klemmender Türkontaktschalter, ein defektes Türsteuergerät oder ein feuchter Keyless-Türgriff kann verhindern, dass das Fahrzeug in die **Busruhe** geht. Der dauerhaft erhöhte **Ruhestrom** entlädt dann die Batterie über Nacht (genaue Ruhestrom- und Busruhe-Prüfung siehe Lektionen LF06-01 und LF11-01)."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Fehler an einer nicht reagierenden Tür eingrenzen",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Systematische Prüfung bei Ausfall von Schloss oder Fensterheber",
+              "schritte": [
+                "**Fehlerspeicher und Istwerte lesen:** Komfort- und Türsteuergerät auslesen. Prüfen, ob Taster-Signale und Türkontakt-Zustände im Tester ankommen.",
+                "**Stellgliedtest starten:** Stellmotor über den Diagnosetester gezielt ansteuern, um Schalter und Bedienfehler auszuschließen.",
+                "**Kabeldurchführung prüfen:** Die Gummitülle zwischen A- oder B-Säule und Tür vorsichtig lösen – durch das ständige Öffnen der Tür entstehen genau dort extrem oft **Kabelbrüche** oder brüchige Isolierungen.",
+                "**Spannung und Stromaufnahme messen:** Nach Stromlaufplan Spannung unter Last, Masse und Stromaufnahme des Stellmotors messen und erst danach Bauteile ersetzen."
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler bei der Heckscheibenheizung",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Fallen nur einzelne Heizlinien aus, ist meist nicht die Elektrik schuld, sondern ein unterbrochener Heizleiter auf dem Glas – zum Beispiel durch Kratzer beim Eiskratzen innen oder durch scharfkantiges Ladegut. Fällt dagegen die gesamte Heizung aus, prüfe Sicherung, Relais, Masse, den Kabelübergang zur Heckklappe und ob das Bordnetzmanagement sie wegen schwacher Batterie abgeschaltet hat."
+            }
+          ],
+          "art": "fehler"
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "einfach": "",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "**Zentralverriegelung** (Stellmotoren über Steuergerät/Bus), **Funkschlüssel** und **Keyless Entry/Go** (Antennen, Risiko Reichweitenverlängerung) sind vernetzte Komfortsysteme. Bei der **Wegfahrsperre** liest die Ringantenne den **Transponder** im Schlüssel aus und gibt das Motorsteuergerät frei."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Nach dem Abklemmen der Batterie müssen **elektrische Fensterheber** oft nach Herstellervorgabe neu **angelernt (normiert)** werden, damit Komfortlauf und **Einklemmschutz** wieder arbeiten. Bei **Sitz-, Spiegel- und Scheibenheizungen** auf hohe Ströme und empfindliche Heizmatten achten."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Prüfe Komfortfehler über **Fehlerspeicher**, **Istwerte** (Türkontakte, Schlüsselerkennung), **Stromaufnahme** und **Ruhestrom/Busruhe** (LF06-01/LF11-01). **Schlüssel anlernen** erfolgt nur mit Herstellerzugang und ausschließlich für **berechtigte Eigentümer** mit Ausweis- und Papierenachweis nach Betriebsvorgabe (Datenschutz!)."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "LF09-03-F1",
+      "frage": "Wie funktioniert ein Keyless-Entry-/Keyless-Go-System und welches typische Sicherheitsrisiko besteht bei älteren Systemen?",
+      "optionen": [
+        "Es funktioniert ohne jede Antenne rein mechanisch; das Risiko ist ein gebrochener Schlüsselbart.",
+        "Die Türen öffnen über einen Fingerabdruck an der Bremsscheibe; das Risiko ist Rost.",
+        "Antennen im Fahrzeug erkennen den Schlüssel in unmittelbarer Nähe; ältere Systeme sind anfällig für Diebstahl durch Funk-Reichweitenverlängerung.",
+        "Der Schlüssel wird dauerhaft über ein 12-V-Kabel an den Türgriff angeschlossen; das Risiko ist ein Kurzschluss."
+      ],
+      "richtig": 2,
+      "erklaerung": "Bei Keyless-Systemen prüfen Antennen am und im Fahrzeug, ob sich der gültige Schlüssel in der Nähe befindet. Bei ungeschützten Systemen können Diebe das Funksignal per Reichweitenverlängerung abfangen und zum Fahrzeug weiterleiten.",
+      "seite": 1,
+      "tipp": "Überlege, wie das Auto merkt, dass der Schlüssel in deiner Jackentasche steckt – und wie Diebe genau dieses Funksignal austricksen können."
+    },
+    {
+      "id": "LF09-03-F2",
+      "frage": "Nach dem Startversuch mit dem Zweitschlüssel läuft der Motor kurz an, geht nach zwei Sekunden wieder aus und im Kombiinstrument blinkt das Schlüsselsymbol. Welche Ursache ist am wahrscheinlichsten?",
+      "optionen": [
+        "Die elektronische Wegfahrsperre gibt das Motorsteuergerät nicht frei, weil der Transponder im Zweitschlüssel defekt oder nicht angelernt ist.",
+        "Die Knopfzelle der Funkfernbedienung für die Heckklappe ist zu 50 % entladen.",
+        "Der Einklemmschutz des linken Fensterhebers wurde nicht normiert.",
+        "Die Spiegelheizung ist auf der Beifahrerseite ausgefallen."
+      ],
+      "richtig": 0,
+      "erklaerung": "Erkennt die Ringantenne den Transponder im Schlüssel nicht als gültig, verweigert die Wegfahrsperre dem Motorsteuergerät die Freigabe – der Motor geht sofort wieder aus und das Schlüsselsymbol blinkt.",
+      "seite": 2,
+      "tipp": "Überlege, welches System beim Start prüft, ob der Schlüssel „echt“ ist – und was das blinkende Symbol im Kombiinstrument dir sagen will."
+    },
+    {
+      "id": "LF09-03-F3",
+      "frage": "Ein fremder Kunde möchte einen neuen Fahrzeugschlüssel an ein Auto anlernen lassen. Welche rechtlichen und betrieblichen Vorgaben musst du unbedingt beachten?",
+      "optionen": [
+        "Jeder, der das Auto vorfährt, darf ohne Prüfung sofort beliebig viele neue Schlüssel erhalten.",
+        "Man darf neue Schlüssel einfach mit einem freien Universalgerät ohne Herstellerzugang kopieren und bar ohne Rechnung übergeben.",
+        "Es genügt, sich mündlich den Namen des Kunden zu merken – Ausweis und Fahrzeugpapiere werden nicht benötigt.",
+        "Schlüssel dürfen nur für berechtigte Eigentümer nach Prüfung von Ausweis und Fahrzeugpapieren (Betriebsvorgabe), unter Beachtung des Datenschutzes und mit Herstellerzugang angelernt werden."
+      ],
+      "richtig": 3,
+      "erklaerung": "Das Anlernen von Schlüsseln ist extrem sicherheitsrelevant. Deshalb sind Eigentümernachweis (Ausweis/Papiere nach Betriebsvorgabe), Dokumentation, Datenschutz und in der Regel ein gesicherter Herstellerzugang Pflicht.",
+      "seite": 2,
+      "tipp": "Stell dir vor, jemand bringt ein geliehenes oder gestohlenes Auto vorbei – was muss die Werkstatt vorher unbedingt prüfen und schützen?"
+    },
+    {
+      "id": "LF09-03-F4",
+      "frage": "Nach dem Ab- und Anklemmen der Starterbatterie funktioniert beim elektrischen Fensterheber der automatische Hochlauf nicht mehr. Was musst du tun?",
+      "optionen": [
+        "Sofort den Fensterhebermotor und das Türsteuergerät komplett austauschen.",
+        "Die Endlagen des Fensterhebers nach Herstellervorgabe neu anlernen (normieren), damit Komfortlauf und Einklemmschutz wieder arbeiten.",
+        "Die Sicherung durch eine doppelt so starke Sicherung ersetzen.",
+        "Einen neuen Fahrzeugschlüssel beim Hersteller bestellen."
+      ],
+      "richtig": 1,
+      "erklaerung": "Durch die Stromunterbrechung verliert das Türsteuergerät oft die gespeicherten Endanschläge. Nach der Normierung (Anlernen nach Herstellervorgabe) funktionieren automatischer Lauf und Einklemmschutz wieder einwandfrei.",
+      "seite": 3,
+      "tipp": "Das Türsteuergerät weiß nach dem Stromausfall nicht mehr genau, wo ganz oben und ganz unten ist. Welcher kurze Schritt hilft?"
+    },
+    {
+      "id": "LF09-03-F5",
+      "frage": "Bei einem Kundenfahrzeug geht das Innenlicht nicht aus und die Starterbatterie ist morgens oft leer. Wie gehst du bei der Diagnose am Komfortsystem sinnvoll vor?",
+      "optionen": [
+        "Du baust einfach die Glühlampe des Innenlichts aus und gibst das Fahrzeug sofort zurück.",
+        "Du klemmst das Komfortsteuergerät dauerhaft ab, damit kein Strom mehr fließt.",
+        "Du liest Fehlerspeicher und Istwerte (z. B. Türkontaktschalter) im Komfortsteuergerät aus und prüfst nach der Einschlafzeit Ruhestrom und Busruhe.",
+        "Du ersetzt auf Verdacht zuerst die Sitzheizung und die Heckscheibe."
+      ],
+      "richtig": 2,
+      "erklaerung": "Ein klemmender Türkontaktschalter oder ein gestörtes Komfortsteuergerät hält oft den Datenbus wach und verursacht zu hohen Ruhestrom. Fehlerspeicher, Istwerte der Türkontakte und eine Ruhestromprüfung klären die Ursache sauber.",
+      "seite": 4,
+      "tipp": "Wenn das Innenlicht anbleibt, glaubt das Auto vielleicht, eine Tür sei offen – wo kannst du das im Tester direkt nachsehen, und was prüfst du wegen der leeren Batterie?"
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "id": "LF06-04",
+  "lernfeld": "LF06",
+  "titel": "Elektronische Bauteile, Elektromotoren und Bordnetzmanagement",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kannst du wichtige Halbleiter und Kondensatoren erklären, einen LED-Vorwiderstand berechnen, Gleichstrommotoren prüfen und das Bordnetzmanagement im Fahrzeug sicher beurteilen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "einfach": "In jedem modernen Pkw stecken unzählige elektronische Bauteile und kleine Elektromotoren.\nDioden, LEDs und Transistoren schalten und steuern den Strom im ganzen Fahrzeug.\nElektromotoren bewegen zum Beispiel Fensterheber, Spiegel und die Drosselklappe.\nDas **Bordnetzmanagement** überwacht die Batterie und schaltet bei Strommangel unwichtige Verbraucher ab.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Kunde kommt mit gleich zwei Fragen in die Werkstatt: „Mein elektrischer Fensterheber links läuft ganz langsam, und seit ich selbst eine neue Batterie eingebaut habe, funktioniert die **Start-Stopp-Automatik** nicht mehr.“"
+        },
+        {
+          "typ": "text",
+          "text": "Im modernen Pkw arbeiten Mechanik und **Elektronik** eng zusammen. **Halbleiter** wie Dioden, LEDs und Transistoren steuern Ströme lautlos und blitzschnell, kleine **Elektromotoren** übernehmen Verstellaufgaben, und das **Bordnetzmanagement** sorgt dafür, dass immer genug Energie zum Starten bleibt."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Wer die Grundlagen von **Halbleitern**, **Elektromotoren** und **Bordnetzmanagement** kennt, versteht Schaltpläne viel schneller und findet Elektrikfehler systematisch statt durch Raten."
+        }
+      ]
+    },
+    {
+      "titel": "Diode, LED und Zenerdiode",
+      "einfach": "Eine **Diode** lässt Strom nur in einer Richtung durch – wie ein Rückschlagventil in einer Wasserleitung.\nEine Silizium-Diode braucht dafür etwa 0,7 V Durchlassspannung.\nDioden sitzen im Gleichrichter des Generators und als Freilaufdiode an Relais.\nEine LED leuchtet nur bei richtiger Polung und braucht immer einen Vorwiderstand ({{R_V = (U − U_LED) / I}}).\nEine Zenerdiode leitet ab einer festen Spannung gezielt rückwärts, um Spannungen zu begrenzen.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Halbleiter-Bauteile steuern den elektrischen Strom ohne bewegliche Kontakte. Das einfachste und wichtigste Halbleiterbauteil im Auto ist die **Diode**."
+        },
+        {
+          "typ": "grafik",
+          "datei": "halbleiter.svg",
+          "alt": "Übersicht wichtiger elektronischer Bauteile mit ihren Schaltzeichen: Diode mit Anode und Kathode (Pfeil in Durchlassrichtung), Leuchtdiode (LED) mit zwei Lichtpfeilen nach außen, Zenerdiode mit abgewinkeltem Sperrstrich, NPN-Transistor mit Basis, Kollektor und Emitter sowie Kondensator mit zwei parallelen Platten."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Diode (Anode und Kathode)",
+              "erklaerung": "Wirkt wie ein elektrisches **Rückschlagventil**: In **Durchlassrichtung** (Plus an Anode, Minus an Kathode) leitet sie ab etwa **0,7 V** (bei Silizium). In **Sperrrichtung** blockiert sie den Strom. Einsatz im Auto: **Gleichrichter** im Generator und **Freilaufdiode** an Relaisspulen (baut schädliche Induktionsspannung beim Abschalten ab)."
+            },
+            {
+              "begriff": "Leuchtdiode (LED)",
+              "erklaerung": "Eine besondere Diode, die in Durchlassrichtung Licht abgibt. Sie ist sehr sparsam und langlebig, achtet aber streng auf die richtige **Polung** und braucht im 12-V-Netz immer einen **Vorwiderstand** oder eine Elektronik zur Strombegrenzung – sonst brennt sie sofort durch."
+            },
+            {
+              "begriff": "Zenerdiode (Z-Diode)",
+              "erklaerung": "Eine spezielle Diode, die ab einer genau festgelegten **Zenerspannung** bewusst auch in Sperrrichtung leitet, ohne kaputtzugehen. Sie dient in Steuergeräten zur **Spannungsbegrenzung** und Stabilisierung."
+            }
+          ]
+        },
+        {
+          "typ": "formel",
+          "titel": "Vorwiderstand einer LED berechnen",
+          "formel": "R_V = (U − U_LED) / I",
+          "umstellungen": [
+            "U_V = U − U_LED",
+            "I = (U − U_LED) / R_V"
+          ],
+          "groessen": [
+            {
+              "zeichen": "R_V",
+              "bedeutung": "Vorwiderstand",
+              "einheit": "Ω"
+            },
+            {
+              "zeichen": "U",
+              "bedeutung": "Versorgungs- bzw. Bordspannung",
+              "einheit": "V"
+            },
+            {
+              "zeichen": "U_LED",
+              "bedeutung": "Durchlassspannung der LED",
+              "einheit": "V"
+            },
+            {
+              "zeichen": "I",
+              "bedeutung": "Betriebsstrom der LED",
+              "einheit": "A"
+            }
+          ],
+          "hinweis": "Strom immer in Ampere einsetzen: {{20 mA = 0,02 A}}. Beispiel: {{R_V = (12 V − 2 V) / 0,02 A = 500 Ω}}. In der Praxis nimmst du den nächstgrößeren Normwert, z. B. 560 Ω – dann fließt etwas weniger Strom und die LED ist sicher."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Rechenbeispiel: Vorwiderstand für eine Kontroll-LED",
+          "schritte": [
+            "Gegeben: Bordspannung {{U = 12 V}}, Durchlassspannung der LED {{U_LED = 2,0 V}}, zulässiger Strom {{I = 20 mA = 0,02 A}}.",
+            "Formel: {{R_V = (U − U_LED) / I}}",
+            "Einsetzen: {{R_V = (12 V − 2,0 V) / 0,02 A}}",
+            "Ergebnis: {{R_V = 500 Ω}} → gewählt wird der Normwert 560 Ω"
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Transistor, Kondensator und Diodentest",
+      "einfach": "Ein **Transistor** arbeitet wie ein Relais ohne bewegliche Teile: Ein winziger Steuerstrom an der Basis schaltet einen großen Strom am Kollektor.\nEin Kondensator speichert kurzzeitig elektrische Ladung, glättet Spannungen und unterdrückt Funkstörungen.\nAchtung Sicherheit: Große Kondensatoren – zum Beispiel im Airbag-Steuergerät – halten nach dem Abklemmen noch Restspannung!\nEine ausgebaute Diode prüfst du stromlos mit dem Diodentest am Multimeter.\nIn Durchlassrichtung zeigt das Gerät meist etwa 0,5 V bis 0,7 V an, in Sperrrichtung „OL“.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "In jedem Steuergerät sitzen tausende winzige Schalter und kleine Energiespeicher – vor allem **Transistoren** und **Kondensatoren**."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Transistor als elektronischer Schalter",
+              "erklaerung": "Hat drei Anschlüsse: **Basis (B)**, **Kollektor (C)** und **Emitter (E)**. Ein sehr kleiner Steuerstrom an der Basis schaltet einen viel größeren Arbeitsstrom zwischen Kollektor und Emitter – genau wie ein **Relais ohne Mechanik**, nur viel schneller und verschleißfrei (z. B. zum Ansteuern von Einspritzventilen oder Zündspulen)."
+            },
+            {
+              "begriff": "Kondensator",
+              "erklaerung": "Besteht aus zwei leitfähigen Flächen mit einem Isolator dazwischen. Er **speichert kurzzeitig elektrische Ladung**, **glättet** pulsierende Spannungen und dient zur **Entstörung** (damit das Radio nicht brummt)."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Eine Diode mit dem Multimeter prüfen",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Diodentest am ausgebauten Bauteil",
+              "schritte": [
+                "**Stromlos machen:** Bauteil ausbauen oder mindestens einseitig vom Stromkreis trennen (Fremdspannung und parallele Bauteile verfälschen sonst das Ergebnis).",
+                "**Multimeter einstellen:** Drehschalter auf das **Diodensymbol** stellen (rote Leitung in V/Ω, schwarze in COM).",
+                "**Durchlassrichtung messen:** Rote Spitze an die Anode, schwarze an die Kathode (Seite mit Ring). Bei einer intakten Silizium-Diode zeigt das Gerät meist etwa **0,5 V bis 0,7 V** an.",
+                "**Sperrrichtung messen:** Messspitzen vertauschen (rot an Kathode, schwarz an Anode). Das Gerät muss **OL** (unendlich / kein Durchgang) anzeigen.",
+                "**Bewerten:** Zeigt das Gerät in **beiden** Richtungen nahe 0 V, hat die Diode einen **Kurzschluss**. Zeigt es in **beiden** Richtungen OL, ist sie innerlich **unterbrochen**."
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Kondensatoren speichern Energie! Besonders in **Airbag-Steuergeräten** oder bei **Xenon-Vorschaltgeräten** bleibt nach dem Abschalten noch eine Zeit lang Spannung gespeichert. Halte deshalb nach dem Abklemmen der Batterie immer die **Wartezeit nach Herstellervorgabe** ein."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler beim Diodentest",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Manche messen eine Diode im normalen **Ohm-Bereich** statt im Diodentest. Viele Multimeter nutzen beim einfachen Widerstandsmessen aber eine zu kleine Prüfspannung unter 0,7 V – dann öffnet die Diode gar nicht und wirkt scheinbar kaputt, obwohl sie in Ordnung ist!"
+            }
+          ],
+          "art": "fehler"
+        }
+      ]
+    },
+    {
+      "titel": "Gleichstrommotor und Stellmotoren",
+      "einfach": "Im **Gleichstrommotor** entsteht eine Drehbewegung, weil sich zwei Magnetfelder gegenseitig abstoßen und anziehen.\nStrom fließt über Kohlebürsten und den Kommutator (Stromwender) in die Spule des drehbaren Ankers.\nVertauschst du Plus und Minus am Motor (Umpolen), dreht er sich einfach genau andersherum.\nIm Auto stecken viele solche Stellmotoren, zum Beispiel für Fensterheber, Spiegel, Drosselklappe und Leuchtweitenregulierung.\nFür besonders genaue Positionen nutzt man Schrittmotoren, und bürstenlose Motoren arbeiten verschleißfrei ohne Kohlebürsten.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ob Scheibenwischer, Fensterheber, Sitzverstellung oder Kühlerlüfter: Ein moderner Pkw hat oft dutzende **Elektromotoren**. Am häufigsten begegnet dir der klassische **Gleichstrommotor**."
+        },
+        {
+          "typ": "grafik",
+          "datei": "gleichstrommotor.svg",
+          "alt": "Schematischer Aufbau eines Gleichstrommotors: Außen liegen ein magnetischer Nord- und Südpol (Stator). In der Mitte dreht sich der Anker mit seiner Spulenwicklung. Am Wellenende sitzt der geteilte Kommutator, auf dem zwei federbelastete Kohlebürsten schleifen und den Gleichstrom zuführen."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Prinzip des Gleichstrommotors",
+              "erklaerung": "Im Inneren wirkt ein festes **Magnetfeld** (meist Dauermagnete im Gehäuse). Fließt Gleichstrom durch die Spule im drehbaren **Anker**, entsteht ein zweites Magnetfeld – beide stoßen sich ab bzw. ziehen sich an und der Anker dreht sich."
+            },
+            {
+              "begriff": "Kommutator und Kohlebürsten",
+              "erklaerung": "Der **Kommutator** (Stromwender) sitzt auf der Ankerwelle, und federbelastete **Kohlebürsten** leiten den Strom auf ihn. Nach jeder halben Umdrehung polt der Kommutator den Strom im Anker um, damit der Motor immer weiter in dieselbe Richtung dreht."
+            },
+            {
+              "begriff": "Drehrichtung durch Umpolen",
+              "erklaerung": "Vertauschst du außen am Motor **Plus und Minus**, dreht sich das Magnetfeld im Anker um – und der Motor läuft sofort **rückwärts** (genau so fährt ein elektrischer Fensterheber hoch und runter)."
+            },
+            {
+              "begriff": "Stellmotoren im Fahrzeug",
+              "erklaerung": "Kleine Elektromotoren mit Getriebe für genaue Bewegungen: **Fensterheber**, **Außenspiegel**, elektrische **Drosselklappe**, **Leuchtweitenregulierung**, Lüftungsklappen oder Zentralverriegelung."
+            },
+            {
+              "begriff": "Schrittmotor und bürstenloser Motor (BLDC)",
+              "erklaerung": "**Schrittmotoren** drehen sich auf Steuerimpulse in winzigen, exakten Winkelschritten (z. B. für Zeiger im Tacho oder Klappen). **Bürstenlose Motoren** kommen ohne verschleißende Kohlebürsten aus; ihre Elektronik schaltet das Magnetfeld um – ideal für langlebige Kraftstoffpumpen, Kühlerlüfter oder elektrische Wasserpumpen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Elektromotoren in der Werkstatt prüfen",
+      "einfach": "Wenn ein **Elektromotor** langsam läuft oder gar nicht mehr geht, prüfst du zuerst die Spannung unter Last direkt am Stecker.\nFehlt Spannung oder ist der Spannungsfall hoch, liegt der Fehler in Sicherung, Schalter, Kabel oder Masse.\nMit der Strommesszange prüfst du die Stromaufnahme: Zu hoher Strom zeigt oft eine klemmende Mechanik an.\nEin Blockierschutz schaltet Motoren wie Fensterheber ab, sobald der Strom stark ansteigt.\nSicherheit: Achte bei Fensterhebern und Scheibenwischern immer auf akute Quetschgefahr für deine Finger!",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Läuft ein Fensterheber sehr gequält oder bleibt ein Gebläse stehen, ist nicht immer der Motor selbst defekt. Oft bremst eine trockene, klemmende Mechanik den Motor aus – oder ein Übergangswiderstand in der Zuleitung nimmt ihm die Spannung weg."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Spannung unter Last prüfen",
+              "erklaerung": "Miss direkt am Stecker des Motors, während du ihn einschaltest. Kommt dort kaum Spannung an, suche nach Sicherung, Relais, Schalter oder einem **Übergangswiderstand** (Spannungsfall auf Plus- und Masseseite messen)."
+            },
+            {
+              "begriff": "Stromaufnahme messen",
+              "erklaerung": "Mit der **Strommesszange** (oder geeignetem Amperemeter) misst du den Betriebsstrom und vergleichst ihn mit dem Sollwert **nach Herstellervorgabe** (oder mit der gesunden anderen Fahrzeugseite). **Strom = 0 A** trotz voller Spannung → Motor (z. B. Kohlebürsten) unterbrochen. **Strom deutlich zu hoch** → Mechanik klemmt oder Motor hat Windungsschluss."
+            },
+            {
+              "begriff": "Blockierschutz",
+              "erklaerung": "Wenn ein Fenster am oberen Anschlag ansteht oder etwas eingeklemmt wird, steigt der Motorstrom schlagartig an. Ein Steuergerät (oder ein Überlastschutz) erkennt diesen Stromanstieg und **schaltet den Motor sofort ab** bzw. fährt das Fenster wieder zurück (**Einklemmschutz**)."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "**Quetsch- und Verletzungsgefahr!** Greife beim Prüfen von Fensterhebern, Scheibenwischern, Schiebedächern oder elektrischen Kühlerlüftern niemals in bewegliche Gestänge oder den Schließbereich. Beachte bei der Strommessung unbedingt den zulässigen Messbereich deines Messgeräts – für starke Motoren immer eine **Strommesszange** nutzen."
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler bei schwergängigen Fensterhebern",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Manche tauschen sofort den Fensterhebermotor, weil die Scheibe stockt und das Steuergerät wegen Blockierschutz abschaltet. Prüfe aber immer erst die **Stromaufnahme** und die **Scheibenführung**: Oft ist nur eine veraltete, klemmende Dichtung oder ein schwergängiger Seilzug schuld – der neue Motor hätte genau dasselbe Problem."
+            }
+          ],
+          "art": "fehler"
+        }
+      ]
+    },
+    {
+      "titel": "Bordnetzmanagement und 48-V-Bordnetz",
+      "einfach": "Moderne Autos haben sehr viele elektrische Verbraucher, deshalb überwacht das **Bordnetzmanagement** ständig die Energie.\nEin Batteriesensor am Minuspol misst genau Strom, Spannung und Temperatur der Batterie.\nWird die Batterie schwach, schaltet das System Komfortverbraucher wie Sitz- oder Heckscheibenheizung ab und sperrt Start-Stopp.\nEs regelt auch die Ladespannung des Generators – deshalb musst du eine neue Batterie nach dem Tausch immer nach Herstellervorgabe anmelden.\nEin 48-V-Bordnetz (z. B. beim Mild-Hybrid) liegt unter 60 V Gleichspannung und gilt nicht als Hochvolt, birgt aber hohe Kurzschlussgefahr.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Sitzheizung, beheizte Scheiben, Infotainment, Assistenzsysteme und Start-Stopp-Automatik verlangen der Starterbatterie viel ab. Damit das Auto morgens trotzdem sicher anspringt, steuert ein intelligentes **Bordnetzmanagement** (Energiemanagement) Stromerzeugung und Verbrauch."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Batteriesensor (IBS) am Minuspol",
+              "erklaerung": "Sitzt direkt an der **Minusklemme** der Starterbatterie und misst laufend **Batteriestrom**, **Spannung** und **Temperatur**. Daraus berechnet das Steuergerät Ladezustand und Alterungszustand der Batterie."
+            },
+            {
+              "begriff": "Abschalten von Komfortverbrauchern",
+              "erklaerung": "Sinkt der Ladezustand zu stark ab, schaltet das Energiemanagement stufenweise stromhungrige **Komfortverbraucher** (z. B. Heckscheibenheizung, Sitzheizung, Gebläseleistung) ab oder hebt die Leerlaufdrehzahl an, damit sicherheitswichtige Systeme und die Startfähigkeit erhalten bleiben."
+            },
+            {
+              "begriff": "Start-Stopp-Freigabe und geregelte Ladespannung",
+              "erklaerung": "Nur wenn Ladezustand, Temperatur und Zustand der Batterie stimmen, gibt das Management **Start-Stopp** frei. Gleichzeitig regelt es die **Ladespannung** des Generators bedarfsgerecht (z. B. stärker laden beim Ausrollen/Bremsen)."
+            },
+            {
+              "begriff": "Batterie anmelden nach dem Tausch",
+              "erklaerung": "Baust du eine neue Batterie ein, ohne sie per Diagnosetester **anzumelden** (siehe auch Lektion LF06-01), rechnet das Steuergerät mit den alten, schlechten Werten weiter – dann bleiben Start-Stopp gesperrt und die neue Batterie wird falsch geladen."
+            },
+            {
+              "begriff": "48-V-Bordnetz (Mild-Hybrid)",
+              "erklaerung": "Viele neuere Fahrzeuge ergänzen das 12-V-Netz durch ein **48-V-Teilbordnetz** (z. B. für Riemen-Starter-Generator oder aktive Wankstabilisierung). Durch die vierfache Spannung fließt bei gleicher Leistung nur ein Viertel des Stroms – Leitungen bleiben dünner. Da 48 V unter 60 V Gleichspannung liegen, gilt es **nicht als Hochvolt**; trotzdem gelten hohe Kurzschlussgefahr und die **Herstellervorgaben**."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Schließe beim Fremdstarten oder Laden von Fahrzeugen mit **Batteriesensor am Minuspol** das Massekabel **niemals direkt an den Minuspol**, sondern immer an den vorgeschriebenen Massepunkt an der Karosserie (nach Herstellervorgabe). Sonst fließt der Ladestrom am Sensor vorbei und das Bordnetzmanagement erfasst den falschen Ladezustand!"
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "einfach": "",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "**Dioden** lassen Strom nur in eine Richtung durch (Silizium ab ca. 0,7 V), **LEDs** brauchen Polung und Vorwiderstand ({{R_V = (U − U_LED) / I}}), **Transistoren** schalten große Ströme mit kleinem Steuerstrom und **Kondensatoren** speichern kurzzeitig Ladung."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein **Gleichstrommotor** dreht durch Magnetfeld, Anker, Kommutator und Kohlebürsten; Umpolen kehrt die Drehrichtung um. Prüfe Motoren immer über **Spannung unter Last**, **Stromaufnahme** (Strommesszange) und **Leichtgängigkeit der Mechanik**."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Das **Bordnetzmanagement** nutzt den **Batteriesensor am Minuspol**, regelt die Ladespannung, gibt Start-Stopp frei und schaltet bei Bedarf Komfortverbraucher ab – neue Batterien immer **nach Herstellervorgabe anmelden**. Ein **48-V-Bordnetz** gilt unter 60 V Gleichspannung nicht als Hochvolt."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "LF06-04-F1",
+      "frage": "Wofür wird eine normale Silizium-Diode (Durchlassspannung etwa 0,7 V) im Kraftfahrzeug typischerweise eingesetzt?",
+      "optionen": [
+        "Zum Einstellen der Scheinwerfer-Neigung im Abblendlicht",
+        "Als Gleichrichter im Generator oder als Freilaufdiode parallel zur Spule eines Relais",
+        "Als Ersatz für die Hauptsicherung an Klemme 30 des Starters",
+        "Zum mechanischen Auskuppeln der Mitnehmerscheibe"
+      ],
+      "richtig": 1,
+      "erklaerung": "Dioden leiten den Strom nur in eine Richtung. Im Generator wandeln sie Drehstrom in Gleichstrom um, und als Freilaufdiode an Relaisspulen bauen sie schädliche Abschalt-Induktionsspannungen ab.",
+      "seite": 1,
+      "tipp": "Eine Diode wirkt wie ein Rückschlagventil für Strom – überlege, wo im Auto Wechselstrom gleichgerichtet oder Spannungsspitzen abgebaut werden."
+    },
+    {
+      "id": "LF06-04-F2",
+      "frage": "Du prüfst eine ausgebaute Silizium-Diode mit dem Multimeter im Diodentest. In Durchlassrichtung zeigt das Gerät 0,62 V an, in Sperrrichtung „OL“. Wie bewertest du die Diode?",
+      "optionen": [
+        "Die Diode hat einen inneren Kurzschluss und muss erneuert werden.",
+        "Die Diode ist innerlich komplett unterbrochen.",
+        "Das Multimeter ist defekt, weil der Wert immer bei 12 V liegen muss.",
+        "Die Diode ist in Ordnung: Sie leitet in Durchlassrichtung mit typischer Durchlassspannung und sperrt in Gegenrichtung."
+      ],
+      "richtig": 3,
+      "erklaerung": "Eine intakte Silizium-Diode zeigt im Diodentest in Durchlassrichtung meist etwa 0,5 V bis 0,7 V an und in Sperrrichtung OL (kein Durchgang).",
+      "seite": 2,
+      "tipp": "Denk an das Rückschlagventil: In eine Richtung soll Strom ab etwa 0,7 V fließen, in der anderen Richtung muss komplett gesperrt sein."
+    },
+    {
+      "id": "LF06-04-F3",
+      "frage": "Wie kehrt ein Fensterheber-Steuergerät die Drehrichtung eines klassischen Gleichstrommotors um, damit die Scheibe statt nach oben wieder nach unten fährt?",
+      "optionen": [
+        "Es polt Plus und Minus an den beiden Motoranschlüssen um.",
+        "Es schaltet die Starterbatterie komplett vom Bordnetz ab.",
+        "Es erhöht die Bordspannung auf über 60 V.",
+        "Es entfernt mechanisch eine der beiden Kohlebürsten vom Kommutator."
+      ],
+      "richtig": 0,
+      "erklaerung": "Bei einem Gleichstrommotor mit Dauermagneten reicht das Vertauschen von Plus und Minus (Umpolen) am Anker, um die Drehrichtung sofort umzukehren.",
+      "seite": 3,
+      "tipp": "Wenn der Strom genau andersherum durch die Spule im Anker fließt, dreht sich auch das Magnetfeld um."
+    },
+    {
+      "id": "LF06-04-F4",
+      "frage": "Ein elektrischer Fensterheber läuft auffällig langsam und schaltet in der Mitte ab. Du misst am Stecker volle Bordspannung, aber mit der Strommesszange eine deutlich zu hohe Stromaufnahme. Was ist am wahrscheinlichsten?",
+      "optionen": [
+        "Die Sicherung des Fensterhebers ist durchgebrannt.",
+        "Eine der beiden Kohlebürsten hat überhaupt keinen Kontakt mehr.",
+        "Die Fensterheber-Mechanik klemmt oder geht sehr schwer (oder der Motor hat einen inneren Schluss), weshalb der Blockierschutz abschaltet.",
+        "Der Batteriesensor am Minuspol ist nicht angelernt."
+      ],
+      "richtig": 2,
+      "erklaerung": "Bei voller Spannung und stark erhöhtem Strom muss der Motor gegen großen Widerstand arbeiten (schwergängige Scheibenführung/Mechanik) oder hat einen Windungsschluss – der Blockierschutz greift ein.",
+      "seite": 4,
+      "tipp": "Bei Unterbrechung wäre der Strom 0 A. Überlege, warum ein Elektromotor plötzlich viel mehr Ampere zieht als normal."
+    },
+    {
+      "id": "LF06-04-F5",
+      "frage": "Welche Aufgaben erfüllt das Bordnetzmanagement mithilfe des Batteriesensors am Minuspol – und wie ist ein 48-V-Bordnetz rechtlich beim Thema Hochvolt einzuordnen?",
+      "optionen": [
+        "Der Sensor misst nur den Reifendruck; ein 48-V-Netz ist immer ein Hochvoltsystem.",
+        "Es erfasst Strom, Spannung und Temperatur der Batterie, regelt Ladung/Start-Stopp, schaltet bei Bedarf Komfortverbraucher ab; 48 V Gleichspannung gelten nicht als Hochvolt.",
+        "Es macht das Anmelden einer neuen Batterie überflüssig; 48 V dürfen nur mit HV-Qualifikation angefasst werden.",
+        "Es schaltet bei voller Batterie zuerst ABS und Bremslicht ab, um Energie zu sparen."
+      ],
+      "richtig": 1,
+      "erklaerung": "Der Batteriesensor am Minuspol misst Strom, Spannung und Temperatur für das Energiemanagement (Laderegelung, Start-Stopp, Verbraucherabschaltung). Da Hochvolt im Kfz erst über 60 V Gleichspannung beginnt, gilt ein 48-V-Netz nicht als Hochvolt.",
+      "seite": 5,
+      "tipp": "Denk an die drei Messgrößen am Minuspol – und ab welcher Gleichspannung im Kfz „Hochvolt“ beginnt."
+    }
+  ]
+}

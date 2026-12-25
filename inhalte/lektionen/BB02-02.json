@@ -1,0 +1,330 @@
+{
+  "id": "BB02-02",
+  "lernfeld": "BB02",
+  "titel": "Hochvolt-Fahrzeuge: Aufbau, Laden und sicher arbeiten",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du Hybrid- und Elektrofahrzeuge sowie ihre Hochvolt-Bauteile unterscheiden, AC- und DC-Laden erklären, die wichtigsten Gefahren erkennen und die Sicherheits- sowie Qualifikationsregeln in der Werkstatt sicher einhalten.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "einfach": "Immer mehr Hybrid- und Elektroautos kommen ganz normal zur Inspektion in die Werkstatt.\nIm Auto spricht man ab über 30 V Wechselspannung oder über 60 V Gleichspannung von **Hochvolt**.\nDiese Spannungen sind für Menschen lebensgefährlich.\nEin Hochvolt-Auto kann mit „READY“ im Tacho völlig lautlos und trotzdem sofort fahrbereit sein.\nFasse ohne passende Hochvolt-Qualifikation niemals orange Leitungen oder Hochvolt-Bauteile an!",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Kollege fährt ein Elektroauto in die Halle, steigt aus und ruft dir zu: „Kannst du eben das Wischwasser nachfüllen?“ Du hörst überhaupt kein Motorgeräusch – aber im Kombiinstrument leuchtet noch **„READY“**. Das Fahrzeug ist also noch **fahrbereit** und könnte sich bei einem falschen Tritt aufs Pedal sofort bewegen!"
+        },
+        {
+          "typ": "text",
+          "text": "Immer mehr Kunden fahren Hybrid- oder Elektrofahrzeuge. Im Kraftfahrzeug spricht man von **Hochvolt (HV)**, sobald die elektrische Spannung **über 30 V Wechselspannung** oder **über 60 V Gleichspannung** liegt. Ab diesen Grenzwerten besteht akute Lebensgefahr durch elektrischen Strom."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Hochvolt im Kfz** beginnt ab **über 30 V Wechselspannung** bzw. **über 60 V Gleichspannung**. Auch wenn du nur Reifen wechselst oder eine Inspektion machst, musst du Aufbau, Kennzeichnung und Gefahren sicher kennen."
+        }
+      ]
+    },
+    {
+      "titel": "Hybridarten und Elektrofahrzeug",
+      "einfach": "Es gibt drei wichtige Hybridarten und das reine **Elektrofahrzeug**.\nEin Mild-Hybrid hilft dem Verbrennungsmotor mit einer kleinen E-Maschine beim Anfahren und spart Sprit, fährt aber kaum rein elektrisch.\nEin Voll-Hybrid kann kurze Strecken rein elektrisch fahren und lädt seine Batterie nur beim Fahren und Bremsen.\nEin Plug-in-Hybrid hat eine größere Batterie, die du zusätzlich an der Steckdose oder Ladesäule auflädst.\nEin reines Elektrofahrzeug fährt komplett ohne Verbrennungsmotor und Auspuff.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Nicht jedes Fahrzeug mit elektrischer Unterstützung ist gleich aufgebaut. In der Werkstatt begegnen dir vor allem drei **Hybridarten** (Kombination aus Verbrennungsmotor und Elektromotor) sowie das reine **Elektrofahrzeug**."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Mild-Hybrid (MHEV)",
+              "erklaerung": "Eine kleine elektrische Maschine unterstützt den Verbrennungsmotor beim Anfahren und gewinnt beim Ausrollen Energie zurück. Rein elektrisches Fahren ist nicht oder nur minimal möglich; viele arbeiten unterhalb der Hochvolt-Grenze, manche aber auch mit Hochvolt – immer prüfen!"
+            },
+            {
+              "begriff": "Voll-Hybrid (HEV)",
+              "erklaerung": "Kann kurze Strecken (z. B. im Stadtverkehr oder beim Rangieren) rein elektrisch fahren. Die Hochvolt-Batterie wird nicht über ein Kabel geladen, sondern ausschließlich durch den Verbrennungsmotor und beim Bremsen."
+            },
+            {
+              "begriff": "Plug-in-Hybrid (PHEV)",
+              "erklaerung": "Besitzt eine deutlich größere Hochvolt-Batterie für längere rein elektrische Strecken und hat eine **Ladebuchse** zum Aufladen an der Ladesäule oder Wallbox. Für lange Fahrten schaltet sich der Verbrennungsmotor zu."
+            },
+            {
+              "begriff": "Elektrofahrzeug (BEV)",
+              "erklaerung": "Wird ausschließlich von einer oder mehreren **E-Maschinen** angetrieben und bezieht seine Energie komplett aus der großen Hochvolt-Batterie – kein Verbrennungsmotor, kein Kraftstofftank, keine Abgasanlage."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler: „Sieht aus wie ein normaler Benziner“",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Manche Hybridfahrzeuge sehen von außen völlig unauffällig aus und haben sogar kein „E“ am Ende des Kennzeichens. Schau deshalb vor jeder Arbeit in die **Fahrzeugdaten** und in den Motorraum – entdeckst du **orange Leitungen** oder gelbe Hochvolt-Warnzeichen, handelt es sich um ein Hochvolt-Fahrzeug."
+            }
+          ],
+          "art": "fehler"
+        }
+      ]
+    },
+    {
+      "titel": "Aufbau eines Hochvolt-Fahrzeugs",
+      "einfach": "Die **HV-Batterie** (meist Lithium-Ionen) speichert die elektrische Energie als Gleichspannung.\nOrange Leitungen verbinden alle Hochvolt-Bauteile gut sichtbar miteinander.\nDie Leistungselektronik mit Wechselrichter wandelt Gleichspannung für die E-Maschine in Wechselspannung um.\nDie E-Maschine treibt die Räder an und bremst als Generator, um Energie zurückzugewinnen (Rekuperation).\nEin DC/DC-Wandler versorgt das normale 12-V-Bordnetz, und der Onboard-Lader sitzt hinter dem Ladeanschluss.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Damit ein Elektro- oder Hybridfahrzeug fährt, bremst und gleichzeitig das normale 12-V-Licht betreibt, greifen mehrere **Hochvolt-Komponenten** genau ineinander."
+        },
+        {
+          "typ": "grafik",
+          "datei": "hv-aufbau.svg",
+          "alt": "Schematischer Aufbau eines Hochvolt-Fahrzeugs: Im Unterboden sitzt die Lithium-Ionen-HV-Batterie. Orange Hochvolt-Leitungen verbinden sie mit der Leistungselektronik (Wechselrichter), die wiederum die E-Maschine an der Antriebsachse speist. Vom Hochvolt-System zweigen ein DC/DC-Wandler zum 12-V-Bordnetz mit 12-V-Batterie sowie der Onboard-Lader zum äußeren Ladeanschluss ab."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "HV-Batterie (Lithium-Ionen)",
+              "erklaerung": "Meist flach im Fahrzeugboden eingebaut. Sie besteht aus vielen zusammengeschalteten **Lithium-Ionen-Zellen**, speichert Gleichspannung (DC) und wird über ein eigenes Batteriemanagementsystem (BMS) überwacht und temperiert."
+            },
+            {
+              "begriff": "Leistungselektronik / Wechselrichter",
+              "erklaerung": "Das Bindeglied zwischen HV-Batterie und E-Maschine. Der **Wechselrichter (Inverter)** wandelt die Gleichspannung der Batterie in passende Wechselspannung für die E-Maschine um und steuert Drehzahl sowie Drehmoment."
+            },
+            {
+              "begriff": "E-Maschine und Rekuperation",
+              "erklaerung": "Arbeitet beim Beschleunigen als **Elektromotor** und beim Ausrollen oder Bremsen als **Generator**. Dabei wird Bewegungsenergie in elektrische Energie zurückgewandelt und in die HV-Batterie gespeist – das heißt **Rekuperation**."
+            },
+            {
+              "begriff": "DC/DC-Wandler zum 12-V-Bordnetz",
+              "erklaerung": "Einen klassischen Generator am Keilriemen gibt es beim E-Auto nicht. Stattdessen wandelt der **DC/DC-Wandler** die hohe Gleichspannung der HV-Batterie herunter, um das **12-V-Bordnetz** zu versorgen und die 12-V-Batterie zu laden."
+            },
+            {
+              "begriff": "HV-Leitungen (orange)",
+              "erklaerung": "Alle Hochvolt-Leitungen sind weltweit einheitlich **leuchtend orange** ummantelt, damit jeder sofort die Lebensgefahr erkennt."
+            },
+            {
+              "begriff": "Ladeanschluss und Onboard-Lader",
+              "erklaerung": "Über die Ladebuchse wird das Fahrzeug geladen. Beim Laden mit Wechselstrom wandelt das eingebaute Ladegerät (**Onboard-Lader**) den Wechselstrom aus der Ladesäule in Gleichstrom für die HV-Batterie um."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum haben E-Autos immer noch eine 12-V-Batterie?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Beleuchtung, Steuergeräte, Zentralverriegelung und vor allem die **Schütze** (starke Relais), die die HV-Batterie beim Starten erst zuschalten, laufen weiterhin mit **12 V**. Ist die 12-V-Batterie tiefentladen, schließen die Schütze nicht mehr – dann springt selbst ein voll geladenes Elektroauto nicht an!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Laden: Wechselstrom (AC) und Gleichstrom (DC)",
+      "einfach": "Eine HV-Batterie kann Energie immer nur als Gleichstrom speichern.\nBeim **AC-Laden** (Wechselstrom) nutzt du meist den Typ-2-Stecker, und der Onboard-Lader im Auto wandelt den Strom um.\nBeim DC-Laden (Gleichstrom-Schnellladen) nutzt du den CCS-Stecker, und die Ladesäule wandelt den Strom selbst um.\nDabei fließt Gleichstrom direkt und viel schneller in die HV-Batterie.\nPrüfe Ladekabel und Stecker immer auf Schäden und lade niemals mit defekten Kabeln.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Eine Lithium-Ionen-Batterie speichert elektrische Energie immer als **Gleichstrom (DC)**. Aus dem normalen Stromnetz zu Hause oder an einer Wallbox kommt aber **Wechselstrom (AC)**. Genau daraus ergeben sich zwei Ladearten, die du in der Werkstatt kennen musst:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Wechselstromladen (AC) mit Typ-2-Stecker",
+              "erklaerung": "Standard an Wallboxen und vielen öffentlichen Ladesäulen. Über den **Typ-2-Stecker** fließt Wechselstrom ins Fahrzeug. Dort wandelt der eingebaute **Onboard-Lader** den Wechselstrom in passenden Gleichstrom für die HV-Batterie um."
+            },
+            {
+              "begriff": "Gleichstromladen (DC / Schnellladen) mit CCS-Stecker",
+              "erklaerung": "An Schnellladesäulen (z. B. an der Autobahn) steckt der große Umrichter bereits in der Ladesäule selbst. Über den erweiterten **CCS-Stecker** (Typ-2-Buchse plus zwei dicke DC-Kontakte darunter) fließt der Gleichstrom am Onboard-Lader vorbei **direkt in die HV-Batterie** – dadurch lädt das Fahrzeug deutlich schneller."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Prüfe vor jedem Ladevorgang in der Werkstatt **Ladekabel, Stecker und Ladebuchse** auf Risse, angeschmorte Kontakte oder Feuchtigkeit. **Beschädigte Ladekabel niemals verwenden!** Halte dich beim Laden stets an die **Herstellervorgabe** des Fahrzeugs und der Ladestation und nutze keine ungeeigneten Verlängerungskabel oder aufgewickelte Kabeltrommeln."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**AC-Laden** (Typ 2) wandelt im **Onboard-Lader** des Fahrzeugs von Wechsel- auf Gleichstrom. **DC-Schnellladen** (CCS) liefert Gleichstrom direkt aus der Ladesäule in die HV-Batterie."
+        }
+      ]
+    },
+    {
+      "titel": "Gefahren, Kennzeichnung und Abschleppen",
+      "einfach": "Hochvolt birgt vier große **Gefahren**: tödlicher Stromschlag (Körperdurchströmung), heißer Lichtbogen, Batteriebrand und lautloses Anfahren bei „READY“.\nHochvolt-Teile erkennst du an orangen Leitungen und gelben Warnzeichen vor elektrischer Spannung.\nVor jeder Arbeit schaltest du das Auto komplett aus, sicherst es gegen Wegrollen und legst den Schlüssel weg.\nBeim Abschleppen musst du die Herstellervorgabe beachten, weil eine mitdrehende E-Maschine sonst Spannung erzeugen kann.\nUnfallfahrzeuge mit möglicher Batterieschädigung werden abgesichert und nach Vorgabe weit abseits abgestellt.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bei einem normalen 12-V-Bordnetz spürst du keinen Stromschlag. Bei einem **Hochvolt-System** reichen dagegen schon winzige Fehler für lebensgefährliche Verletzungen."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Körperdurchströmung (Stromschlag)",
+              "erklaerung": "Fließt bei Berührung spannungsführender HV-Teile Strom durch den Körper, drohen sofortige **Muskelverkrampfung, Herzkammerflimmern und Herzstillstand**."
+            },
+            {
+              "begriff": "Störlichtbogen",
+              "erklaerung": "Entsteht bei einem Kurzschluss im HV-System: ein extrem greller, blitzartiger Energieausbruch mit enormer Hitze, Druckwelle und spritzendem Metall – schwere **Verbrennungen** und Augenschäden drohen."
+            },
+            {
+              "begriff": "Brand der HV-Batterie",
+              "erklaerung": "Wird eine Lithium-Ionen-Batterie stark beschädigt (z. B. nach Unfall oder tiefem Aufsetzen am Unterboden), kann sie sich stark erhitzen und in Brand geraten – oft sogar erst zeitverzögert! Dabei entstehen sehr giftige Gase."
+            },
+            {
+              "begriff": "„READY“ = lautlos fahrbereit",
+              "erklaerung": "Leuchtet **„READY“** im Display, ist der Antrieb aktiv – auch wenn du nichts hörst! Ein Hybrid kann zudem plötzlich selbstständig den Verbrennungsmotor starten. Fahrzeug vor jeder Arbeit ausschalten, Schlüssel (auch Keyless!) außer Reichweite bringen und gegen Wegrollen sichern."
+            }
+          ]
+        },
+        {
+          "typ": "text",
+          "text": "**Kennzeichnung sowie Abschleppen und Bergen:** Hochvolt-Komponenten sind durch **orange Leitungen** und das gelbe Dreieck **„Warnung vor elektrischer Spannung“** (oft mit Hinweis „Hochvolt“) gekennzeichnet. Beim **Abschleppen** gilt zwingend die **Herstellervorgabe**: Werden Räder einer mit der E-Maschine gekoppelten Achse einfach über die Straße gezogen, wirkt die E-Maschine als Generator und erzeugt gefährliche Spannung oder zerstört die Leistungselektronik – meist ist ein Abschleppen nur mit angehobener Antriebsachse oder auf einem **Plateau-Abschleppwagen** zulässig. Unfallfahrzeuge mit Verdacht auf beschädigte HV-Batterie werden abgesperrt, gekennzeichnet und im Freien mit Sicherheitsabstand abgestellt."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Nimmst du an einem Hochvolt-Fahrzeug **Zischen, Rauch, stechenden Geruch oder ungewöhnliche Hitze** aus dem Unterboden wahr, sofort Abstand halten, Werkstatt räumen, Vorgesetzte warnen und die **Feuerwehr (Notruf 112)** mit dem klaren Hinweis „Hochvolt-Fahrzeug“ rufen!"
+        }
+      ]
+    },
+    {
+      "titel": "Qualifikation und die fünf Sicherheitsregeln",
+      "einfach": "Arbeiten direkt am Hochvolt-System darf nur eine Person mit passender **HV-Qualifikation** durchführen.\nOhne HV-Qualifikation darfst du nach einer Unterweisung nur allgemeine Arbeiten abseits des HV-Systems machen, wie Reifen wechseln oder Wischwasser auffüllen.\nDabei gilt streng: Nichts Oranges anfassen, beschädigen oder trennen!\nAus der Elektrotechnik kennst du die fünf Sicherheitsregeln für spannungsfreies Arbeiten.\nAm Kraftfahrzeug gilt immer die Herstellervorgabe, und meist sind nur die ersten drei Regeln anwendbar: Freischalten, gegen Wiedereinschalten sichern und Spannungsfreiheit feststellen.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Nicht jeder in der Werkstatt darf an einem Hochvolt-Fahrzeug alles machen. Der Gesetzgeber und die Berufsgenossenschaft (DGUV) teilen die Aufgaben klar nach der **Qualifikation** auf:"
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Allgemeine Arbeiten – Stufe 1S (Fachkundig unterwiesene Person, FuP)",
+              "erklaerung": "Nach einer entsprechenden **Unterweisung** darfst du allgemeine, nicht-elektrotechnische Arbeiten durchführen, die das HV-System nicht berühren – z. B. Radwechsel, Ölwechsel am Verbrenner, Scheibenwischer oder Bremse (sofern laut Hersteller kein HV-Bezug besteht). **Strenge Grenze:** Niemals orange Leitungen oder HV-Komponenten anfassen, trennen, beschädigen oder in deren Nähe bohren, schleifen oder schweißen!"
+            },
+            {
+              "begriff": "Arbeiten am HV-System – Stufe 2S oder 3S (Fachkundige Person, FHV)",
+              "erklaerung": "Sobald das HV-System freigeschaltet, geprüft, repariert oder daran gearbeitet werden muss, ist zwingend eine **passende HV-Qualifikation** erforderlich. Diese Fachkraft arbeitet streng **nach Herstellervorgabe** und dokumentiert das Freischalten."
+            },
+            {
+              "begriff": "Die Stufen im Überblick (DGUV Information 209-093)",
+              "erklaerung": "**S** – sensibilisiert: Fahrzeug nur bedienen, z. B. rangieren. **1S** – unterwiesen: allgemeine Arbeiten, die das HV-System nicht betreffen. **2S** – Arbeiten am HV-System im **spannungsfreien** Zustand. **3S** – Arbeiten an HV-Teilen, die **unter Spannung** stehen. Frag im Betrieb nach, welche Stufe bei dir dokumentiert ist."
+            }
+          ]
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Die fünf Sicherheitsregeln der Elektrotechnik – und was am Kfz gilt",
+          "schritte": [
+            "**Freischalten:** Das HV-System wird nach Herstellervorgabe allpolig von der Energiequelle getrennt (nur durch Personen mit passender HV-Qualifikation).",
+            "**Gegen Wiedereinschalten sichern:** Sicherstellen, dass niemand das System versehentlich wieder einschalten kann (z. B. Schloss am Trennelement, Schlüssel wegschließen, Warnschild anbringen).",
+            "**Spannungsfreiheit feststellen:** Mit geeignetem, vorher und nachher geprüftem Spannungsprüfer nach Herstellervorgabe messen, dass wirklich keine Spannung mehr anliegt.",
+            "**Erden und Kurzschließen:** Gehört allgemein zu den fünf Regeln der Elektrotechnik, ist an normalen Kfz-Hochvoltsystemen aber in der Regel **nicht anwendbar**.",
+            "**Benachbarte, unter Spannung stehende Teile abdecken oder abschranken:** Kommt im Kfz nur in besonderen Ausnahmefällen zum Einsatz (z. B. Arbeiten im Inneren einer geöffneten HV-Batterie durch speziell qualifizierte Fachkräfte)."
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Merke dir alle **fünf Sicherheitsregeln der Elektrotechnik** für die Prüfung – und merke dir genauso wichtig: Am Kfz gilt immer die **Herstellervorgabe**, und bei normalen Werkstattarbeiten sind meist **nur die ersten drei Regeln** anwendbar."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Versuche **niemals ohne passende HV-Qualifikation**, ein Hochvolt-Fahrzeug selbst freizuschalten oder orange Stecker zu ziehen! Schon beim Abstecken unter Last drohen lebensgefährliche Lichtbögen und Stromschläge."
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "einfach": "",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "**Hochvolt** beginnt im Kfz ab **über 30 V Wechselspannung** bzw. **über 60 V Gleichspannung**. Wichtige Bauteile sind **HV-Batterie**, **Leistungselektronik/Wechselrichter**, **E-Maschine** (mit Rekuperation), **DC/DC-Wandler** (12-V-Netz), **Onboard-Lader** und **orange Leitungen**."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Beim **AC-Laden** (Typ 2) wandelt der Onboard-Lader im Fahrzeug den Strom um; beim **DC-Schnellladen** (CCS) fließt Gleichstrom direkt in die HV-Batterie. Große Gefahren sind **Stromschlag**, **Lichtbogen**, **Batteriebrand** und lautlose Fahrbereitschaft (**„READY“**)."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Arbeiten am HV-System nur mit **passender HV-Qualifikation**! Ohne Qualifikation nach Unterweisung nur allgemeine Arbeiten – **nichts Oranges anfassen oder trennen**. Von den **fünf Sicherheitsregeln** sind am Kfz nach Herstellervorgabe meist die **ersten drei** anwendbar."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "BB02-02-F1",
+      "frage": "Ab welchen Spannungsgrenzen spricht man im Kraftfahrzeug von einem Hochvolt-System (HV)?",
+      "optionen": [
+        "Ab über 12 V Gleichspannung oder über 12 V Wechselspannung",
+        "Ab über 30 V Wechselspannung oder über 60 V Gleichspannung",
+        "Erst ab über 230 V Wechselspannung oder über 400 V Gleichspannung",
+        "Nur bei rein elektrischen Fahrzeugen, unabhängig von der Spannung"
+      ],
+      "richtig": 1,
+      "erklaerung": "Im Kraftfahrzeug liegt Hochvolt vor, sobald die Spannung über 30 V Wechselspannung oder über 60 V Gleichspannung beträgt. Ab diesen Grenzen besteht Lebensgefahr durch elektrischen Strom.",
+      "seite": 0,
+      "tipp": "Für Wechselspannung liegt die Grenze niedriger als für Gleichspannung – und beide Werte liegen deutlich über den 12 V im normalen Bordnetz."
+    },
+    {
+      "id": "BB02-02-F2",
+      "frage": "Welche Aufgabe übernimmt der DC/DC-Wandler in einem Elektrofahrzeug?",
+      "optionen": [
+        "Er wandelt den Gleichstrom der HV-Batterie in Wechselstrom für die E-Maschine um.",
+        "Er bremst die Vorderräder mechanisch ab, wenn die Rekuperation ausfällt.",
+        "Er ersetzt beim Gleichstrom-Schnellladen den CCS-Stecker.",
+        "Er wandelt die hohe Gleichspannung der HV-Batterie herunter, um das 12-V-Bordnetz zu versorgen und die 12-V-Batterie zu laden."
+      ],
+      "richtig": 3,
+      "erklaerung": "Da ein Elektroauto keinen riemengetriebenen Generator hat, übernimmt der DC/DC-Wandler die Versorgung des 12-V-Bordnetzes und das Nachladen der 12-V-Batterie aus der HV-Batterie.",
+      "seite": 2,
+      "tipp": "„DC“ steht für Gleichspannung. Überlege, welches zweite Gleichspannungsnetz im E-Auto für Licht und Steuergeräte versorgt werden muss."
+    },
+    {
+      "id": "BB02-02-F3",
+      "frage": "Worin unterscheiden sich AC-Laden (Typ 2) und DC-Schnellladen (CCS) bei einem Elektrofahrzeug?",
+      "optionen": [
+        "Beim AC-Laden wandelt der Onboard-Lader im Fahrzeug den Wechselstrom in Gleichstrom um; beim DC-Laden fließt Gleichstrom direkt aus der Schnellladesäule in die HV-Batterie.",
+        "Beim AC-Laden wird direkt die 12-V-Batterie geladen, beim DC-Laden nur der Scheibenwischermotor.",
+        "Beim DC-Laden wird ausschließlich der Typ-2-Stecker ohne zusätzliche Kontakte benutzt.",
+        "Beim AC-Laden braucht das Fahrzeug überhaupt keinen Onboard-Lader."
+      ],
+      "richtig": 0,
+      "erklaerung": "Die HV-Batterie speichert nur Gleichstrom. Beim AC-Laden über Typ 2 übernimmt der Onboard-Lader im Auto die Umwandlung; beim DC-Schnellladen über CCS wandelt die Ladesäule selbst um und lädt direkt die Batterie.",
+      "seite": 3,
+      "tipp": "Überlege, wo die Umwandlung von Wechselstrom (AC) in Gleichstrom (DC) stattfindet – einmal im Auto und einmal direkt in der Säule."
+    },
+    {
+      "id": "BB02-02-F4",
+      "frage": "Ein Hybridfahrzeug steht völlig geräuschlos in der Werkstatt, im Kombiinstrument leuchtet aber „READY“. Was bedeutet das für dich?",
+      "optionen": [
+        "Das Fahrzeug ist sicher spannungsfrei geschaltet und darf sofort an den orangen Leitungen repariert werden.",
+        "Die HV-Batterie ist vollständig leer und muss abgeschleppt werden.",
+        "Das Fahrzeug ist aktiv und fahrbereit – es kann sofort lautlos losfahren oder der Verbrennungsmotor kann plötzlich anspringen.",
+        "Nur das Radio befindet sich im Bereitschaftsmodus."
+      ],
+      "richtig": 2,
+      "erklaerung": "„READY“ zeigt die aktive Fahrbereitschaft an, auch wenn kein Motorgeräusch hörbar ist. Vor jeder Arbeit muss das Fahrzeug ausgeschaltet, der Schlüssel entfernt und das Auto gegen Wegrollen gesichert werden.",
+      "seite": 4,
+      "tipp": "Ein E-Motor macht im Stand kein Geräusch. Überlege, was die Anzeige über den Zustand des Antriebs aussagt."
+    },
+    {
+      "id": "BB02-02-F5",
+      "frage": "Welche Regel gilt für dich ohne HV-Qualifikation bei der Arbeit an einem Hochvolt-Fahrzeug, und welche der fünf Sicherheitsregeln sind am Kfz meist anwendbar?",
+      "optionen": [
+        "Du darfst nach Unterweisung nur allgemeine Arbeiten abseits des HV-Systems machen und nichts Oranges anfassen oder trennen; am Kfz sind nach Herstellervorgabe meist die ersten drei Sicherheitsregeln anwendbar.",
+        "Du darfst orange Stecker kurz abziehen, solange die Zündung ausgeschaltet ist; am Kfz gilt immer nur Regel 4 (Erden).",
+        "Du darfst die HV-Batterie ausbauen, wenn du einfache Lederhandschuhe trägst; die fünf Sicherheitsregeln gelten nur für Häuser.",
+        "Du darfst an einem Hochvolt-Fahrzeug nicht einmal den Reifendruck prüfen oder Scheibenwischer wechseln."
+      ],
+      "richtig": 0,
+      "erklaerung": "Ohne HV-Qualifikation sind nach Unterweisung nur allgemeine Arbeiten erlaubt, bei denen das HV-System nicht berührt wird. Arbeiten am HV-System und das Freischalten (meist die ersten drei der fünf Sicherheitsregeln nach Herstellervorgabe) darf nur Personal mit passender HV-Qualifikation.",
+      "seite": 5,
+      "tipp": "Trenne allgemeine Servicearbeiten streng von Arbeiten an orangen HV-Teilen – und zähle die ersten drei Sicherheitsregeln (Freischalten, Sichern, Messen)."
+    }
+  ]
+}

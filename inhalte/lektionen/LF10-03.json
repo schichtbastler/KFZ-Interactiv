@@ -1,0 +1,324 @@
+{
+  "id": "LF10-03",
+  "lernfeld": "LF10",
+  "titel": "Lenkung, Radaufhängung, Federung und Dämpfung",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du den Aufbau von Zahnstangenlenkung, Radaufhängung, Federung und Dämpfung erklären, typische Verschleißschäden sicher prüfen und bei Reparaturen am Fahrwerk sicher arbeiten.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "einfach": "Kunden klagen oft über Poltern auf Kopfsteinpflaster oder ein schwammiges Fahrgefühl.\nDafür sind meistens Verschleißteile an Lenkung, Radaufhängung, Federn oder Stoßdämpfern verantwortlich.\nDas **Fahrwerk** sorgt dafür, dass alle vier Reifen jederzeit sicheren Kontakt zur Straße behalten.\nNur mit intaktem Fahrwerk kannst du sauber lenken und kurz bremsen.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Kunde kommt in die Werkstatt: „Auf schlechten Straßen poltert es vorn rechts, und das Auto fühlt sich in Kurven irgendwie schwammig an.“ Solche Beanstandungen gehören zum Werkstattalltag – und sie betreffen direkt die **Fahrsicherheit**."
+        },
+        {
+          "typ": "text",
+          "text": "Lenkung, Radaufhängung, Federung und Dämpfung bilden zusammen das **Fahrwerk**. Sie halten das Auto auf Kurs, schlucken Schlaglöcher und drücken die Reifen zuverlässig auf den Asphalt. Erst wenn hier alles spielfrei und dicht ist, arbeiten Bremsen, ABS und ESP richtig."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ein sicheres **Fahrwerk** ist die Grundlage für Lenkbarkeit und kurzen Bremsweg. Defekte Gelenke, gebrochene Federn oder undichte Stoßdämpfer sind sicherheitsrelevant und verhindern auch das Bestehen der Hauptuntersuchung."
+        }
+      ]
+    },
+    {
+      "titel": "Zahnstangenlenkung und Hilfskraftlenkung",
+      "einfach": "Die **Zahnstangenlenkung** wandelt das Drehen am Lenkrad in eine Bewegung nach links oder rechts um.\nÜber die Lenksäule treibt ein Ritzel die Zahnstange an, die über Spurstangen und Spurstangenköpfe die Räder bewegt.\nLenkmanschetten schützen das Lenkgetriebe vor Schmutz und Wasser.\nModerne Pkw nutzen meist eine elektromechanische Lenkung (EPS) mit Elektromotor statt einer Hydraulikpumpe.\nDrehmomentsensor und Lenkwinkelsensor melden dem Steuergerät, wie stark und wohin du lenkst.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Fast alle modernen Pkw haben eine **Zahnstangenlenkung**. Sie ist kompakt, direkt und braucht wenig Platz im Motorraum. Damit du beim Einparken nicht mit voller Kraft am Lenkrad kurbeln musst, unterstützt dich eine **Hilfskraftlenkung** (Servolenkung)."
+        },
+        {
+          "typ": "grafik",
+          "datei": "lenkung-zahnstange.svg",
+          "alt": "Schematische Darstellung einer Zahnstangenlenkung: Vom Lenkrad führt die Lenksäule zum Lenkritzel, das in die waagerechte Zahnstange greift. Links und rechts schützen geriffelte Lenkmanschetten die inneren Gelenke. Nach außen führen die beiden Spurstangen mit den Spurstangenköpfen zu den Achsschenkeln der Vorderräder."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Lenksäule und Zahnstangenlenkgetriebe",
+              "erklaerung": "Die **Lenksäule** überträgt deine Drehbewegung vom Lenkrad auf ein kleines Zahnrad (Ritzel) im Lenkgetriebe. Dieses schiebt die **Zahnstange** nach links oder rechts."
+            },
+            {
+              "begriff": "Spurstangen und Spurstangenköpfe",
+              "erklaerung": "Verbinden die Zahnstange über innere **Axialgelenke** und äußere **Spurstangenköpfe** (Kugelgelenke) mit den Achsschenkeln der Räder. Über das Gewinde der Spurstange wird auch die Spur eingestellt."
+            },
+            {
+              "begriff": "Lenkmanschetten (Faltenbälge)",
+              "erklaerung": "Gummibälge an beiden Seiten des Lenkgetriebes. Sie halten Schmutz und Spritzwasser von Zahnstange und Axialgelenken fern."
+            },
+            {
+              "begriff": "Hydraulische Hilfskraftlenkung",
+              "erklaerung": "Ältere Bauart: Eine vom Motor oder elektrisch angetriebene Pumpe fördert Hydrauliköl und unterstützt die Lenkbewegung über einen Druckkolben."
+            },
+            {
+              "begriff": "Elektromechanische Lenkung (EPS)",
+              "erklaerung": "Heutiger Standard: Ein **Elektromotor** unterstützt direkt an der Lenksäule oder Zahnstange – nur dann, wenn wirklich gelenkt wird (spart Kraftstoff). Ein **Drehmomentsensor** misst deine Handkraft, ein **Lenkwinkelsensor** die genaue Lenkradstellung."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Was kann eine EPS-Lenkung noch?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Weil die elektromechanische Lenkung (EPS) über ein Steuergerät im Datenbus hängt, kann sie geschwindigkeitsabhängig unterstützen (leicht beim Parken, straff auf der Autobahn). Außerdem ermöglicht sie erst moderne Assistenzfunktionen wie den **Spurhalteassistenten** oder den **Parklenkassistenten**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Lenkung in der Werkstatt prüfen",
+      "einfach": "Du prüfst die Lenkung zuerst auf **Lenkspiel** und ungewöhnliche Geräusche.\nAuf der Hebebühne wackelst du an den Vorderrädern, um Spiel an Spurstangenköpfen und Axialgelenken zu spüren.\nPrüfe alle Lenkmanschetten genau auf Risse, denn Wasser zerstört das Lenkgetriebe schnell.\nNach Reparaturen an Lenkung oder Spurstangen musst du immer eine Achsvermessung machen.\nOft muss danach auch der Lenkwinkelsensor nach Herstellervorgabe neu angelernt werden.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ausgeschlagene Gelenke an der Lenkung sorgen für schwammiges Fahren, Poltern und starken Reifenverschleiß. Bei jeder Inspektion und vor der Hauptuntersuchung prüfst du deshalb die gesamte Lenkanlage sorgfältig auf **Spiel** und **Dichtheit**."
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Lenkung auf Spiel und Schäden prüfen",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Prüfung auf der Hebebühne",
+              "schritte": [
+                "**Lenkspiel prüfen:** Am Lenkrad kurz hin- und herbewegen und beobachten, ob sich die Vorderräder sofort mitbewegen. Ein spürbares Spiel weist auf verschlissene Gelenke oder ein defektes Lenkgetriebe hin.",
+                "**Spurstangenköpfe und Axialgelenke prüfen:** Vorderrad links und rechts an den Seiten (9-Uhr- und 3-Uhr-Stellung) fassen und kurz, kräftig hin- und herdrücken. Eine zweite Person fasst dabei vorsichtig an den Spurstangenkopf bzw. durch die Manschette an das Axialgelenk – Spiel spürst du sofort in den Fingern.",
+                "**Lenkmanschetten kontrollieren:** Manschetten rundum auf Risse, poröse Stellen und feste Schellen prüfen. Bei gerissener Manschette dringt Wasser ein und die Zahnstange rostet fest.",
+                "**Nach Arbeiten an der Lenkung:** Nach dem Tausch von Spurstangenkopf, Axialgelenk oder Lenkgetriebe immer eine **Achsvermessung** durchführen und je nach Fahrzeug den **Lenkwinkelsensor nach Herstellervorgabe anlernen** (wichtig für das **ESP**, siehe auch Lektion LF10-01)."
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler: Spiel falsch gefühlt",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Manche rütteln so wild am Rad, dass sich die ganze Lenkung bewegt, und halten das für ein defektes Gelenk. Besser sind **kurze, leichte Rucke**, während du direkt mit der Hand am Übergang zwischen Spurstangenkopf und Achsschenkel fühlst – so spürst du selbst kleinstes Spiel exakt."
+            }
+          ],
+          "art": "fehler"
+        }
+      ]
+    },
+    {
+      "titel": "Radaufhängung und McPherson-Federbein",
+      "einfach": "Die **Radaufhängung** verbindet die Räder beweglich mit der Karosserie und hält sie in der Spur.\nVorn nutzen fast alle Pkw das McPherson-Federbein aus Schraubenfeder, Stoßdämpfer und Domlager.\nUnten führen Querlenker und Traggelenk das Rad, während der Stabilisator mit Koppelstangen Seitenneigung in Kurven mindert.\nGummilager dämpfen Stöße und Geräusche – werden sie rissig, poltert das Fahrwerk.\nVerschlissene Radlager erkennst du an Spiel am Rad oder einem Brummen, das sich in Kurven ändert.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Die **Radaufhängung** führt das Rad beim Ein- und Ausfedern und überträgt alle Antriebs-, Brems- und Seitenkräfte sicher auf die Karosserie. An der Vorderachse von Pkw triffst du am häufigsten auf das **McPherson-Federbein**."
+        },
+        {
+          "typ": "grafik",
+          "datei": "federbein.svg",
+          "alt": "Schematische Darstellung einer Vorderradaufhängung mit McPherson-Federbein: Oben sitzt das Domlager an der Karosserie, darunter die Schraubenfeder um den Stoßdämpfer. Unten ist das Federbein mit dem Achsschenkel verbunden, der unten über das Traggelenk am Querlenker sitzt. Ein Stabilisator ist über eine senkrechte Koppelstange mit dem Federbein verbunden."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "McPherson-Federbein (Feder, Dämpfer, Domlager)",
+              "erklaerung": "**Schraubenfeder** und **Stoßdämpfer** bilden eine kompakte Einheit und drehen beim Lenken oben im **Domlager** (Federbeinstützlager) mit."
+            },
+            {
+              "begriff": "Querlenker und Traggelenk",
+              "erklaerung": "Der **Querlenker** stützt das Rad unten gegen die Karosserie ab und nimmt Querkräfte auf. Das **Traggelenk** (Kugelgelenk) verbindet Querlenker und Achsschenkel beweglich."
+            },
+            {
+              "begriff": "Stabilisator mit Koppelstange",
+              "erklaerung": "Eine drehbare Stahlstange, die beide Seiten einer Achse über **Koppelstangen** (Pendelstützen) verbindet. Sie verringert das starke Neigen der Karosserie in Kurven. Ausgeschlagene Koppelstangen sind eine sehr häufige Ursache für Poltern!"
+            },
+            {
+              "begriff": "Gummilager / Buchsen",
+              "erklaerung": "Verbinden Querlenker und Achsteile elastisch mit der Karosserie, damit nicht jedes Abrollgeräusch nach innen dröhnt. Rissige oder ausgerissene Buchsen führen zu unruhigem Geradeauslauf."
+            },
+            {
+              "begriff": "Hinterachsen (Verbundlenker- und Mehrlenkerachse)",
+              "erklaerung": "Kompakte Pkw nutzen hinten oft eine einfache, robuste **Verbundlenkerachse** (beide Seiten über ein verdrehbares Profil verbunden). Mittel- und Oberklasse-Pkw nutzen meist eine aufwendigere **Mehrlenkerachse** mit mehreren einzelnen Lenkern für mehr Komfort und bessere Spurführung."
+            },
+            {
+              "begriff": "Radlager",
+              "erklaerung": "Trägt das drehende Rad in der Radnabe. Typische Schäden erkennst du durch **Lagerspiel** beim Rütteln oben und unten am Rad (12- und 6-Uhr-Stellung) oder ein geschwindigkeitsabhängiges **Brummen**, das sich in Kurven verändert."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Federung, Dämpfung und Stoßdämpferprüfung",
+      "einfach": "Die Feder fängt Stöße von Schlaglöchern weich auf.\nDer **Stoßdämpfer** bremst das Nachschwingen der Feder ab, damit das Rad nicht von der Straße abhebt.\nDu prüfst sie per Sichtprüfung auf Ölverlust und Federbruch sowie auf dem Stoßdämpferprüfstand (immer links und rechts vergleichen).\nDefekte Stoßdämpfer verlängern den Bremsweg, fahren Reifen ungleichmäßig ab und stören ABS und ESP.\nErneuere Federn und Stoßdämpfer aus Sicherheitsgründen immer achsweise auf beiden Seiten.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Viele Kunden verwechseln Feder und Stoßdämpfer – dabei haben beide ganz unterschiedliche Aufgaben: Die **Feder** (meist eine Schraubenfeder) nimmt Stöße durch Bodenwellen auf und verhindert, dass sie hart in die Karosserie schlagen. Ohne Dämpfer würde das Auto danach aber ewig auf und ab hüpfen. Genau das bremst der **Stoßdämpfer** (Schwingungsdämpfer) ab, indem er Bewegungsenergie über Öl und Ventile in Wärme umwandelt."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Zweirohr- und Einrohrdämpfer",
+              "erklaerung": "**Zweirohrdämpfer** sind günstig, kurz gebaut und sehr verbreitet (Arbeitszylinder plus Ausgleichsraum). **Einrohrdämpfer** (meist Gasdruck) kühlen Wärme besser ab und arbeiten auch bei starker Belastung sehr stabil."
+            },
+            {
+              "begriff": "Luftfederung und adaptive Dämpfer",
+              "erklaerung": "Bei der **Luftfederung** ersetzen Luftbälge die Stahlfedern und halten das Fahrzeugniveau auch bei Beladung gleich. **Adaptive Dämpfer** verstellen ihre Härte blitzschnell elektrisch je nach Straße und Fahrmodus."
+            },
+            {
+              "begriff": "Sichtprüfung (Öl und Federbruch)",
+              "erklaerung": "Prüfe Stoßdämpfer auf **Ölaustritt** (feuchter Ölfilm am Gehäuse, nicht mit leichtem Staubnebel verwechseln) und beschädigte Staubschutzkappen. Prüfe Schraubenfedern genau an den untersten und obersten Windungen auf **Federbruch** – abgebrochene Spitzen bleiben oft im Federteller liegen!"
+            },
+            {
+              "begriff": "Stoßdämpferprüfstand und Probefahrt",
+              "erklaerung": "Auf dem **Stoßdämpferprüfstand** wird jedes Rad in Schwingung versetzt. Beurteile das Ergebnis **immer im Vergleich links zu rechts** auf derselben Achse (nach Geräte- und Herstellervorgabe). Eine Probefahrt über Bodenwellen zeigt Nachschwingen und Poltern direkt."
+            }
+          ]
+        },
+        {
+          "typ": "merksatz",
+          "text": "Defekte Stoßdämpfer sind gefährlich: Das Rad hebt auf Unebenheiten kurz ab. Dadurch wird der **Bremsweg deutlich länger**, die Reifen bekommen typische **Auswaschungen**, und **ABS sowie ESP** können nicht mehr sauber regeln."
+        },
+        {
+          "typ": "text",
+          "text": "Wichtige Werkstattregel: **Federn und Stoßdämpfer werden immer achsweise (beide Seiten einer Achse) erneuert.** Ein neuer Dämpfer links und ein müder Dämpfer rechts sorgen für gefährliches, ungleichmäßiges Fahr- und Bremsverhalten."
+        }
+      ]
+    },
+    {
+      "titel": "Sicher arbeiten am Fahrwerk",
+      "einfach": "Eine gespannte Schraubenfeder speichert gewaltige Energie und ist lebensgefährlich.\nNutze zum Zerlegen eines Federbeins immer nur einen geeigneten, geprüften **Federspanner** nach Anleitung.\nErneuere selbstsichernde Muttern und Einmalschrauben immer nach Herstellervorgabe.\nZiehe Gummilager an Querlenkern und Achsen erst im belasteten Zustand (Konstruktionslage) nach Herstellervorgabe fest.\nNach dem Tausch von Fahrwerks- oder Lenkungsteilen folgt immer eine Achsvermessung.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Arbeiten an Federbeinen, Querlenkern und Lenkung verlangen größte Sorgfalt. Hier wirken hohe Kräfte – kleine Montagefehler können sich erst Wochen später durch ausgerissene Lager oder einen Unfall rächen."
+        },
+        {
+          "typ": "sicherheit",
+          "text": "**Lebensgefahr bei gespannten Federn!** Eine vorgespannte Schraubenfeder speichert enorme Energie. Löse niemals die zentrale Mutter oben am Domlager, bevor die Feder sicher entlastet ist! Verwende ausschließlich einen **geeigneten, geprüften Federspanner** genau nach Hersteller- und Geräteanleitung und stelle dich beim Spannen niemals in die Schussrichtung der Feder."
+        },
+        {
+          "typ": "beispiel",
+          "titel": "Wichtige Montieregeln am Fahrwerk",
+          "schritte": [
+            "**Befestigungsteile erneuern:** Selbstsichernde Muttern, Dehnschrauben und Klemmbolzen immer **nach Herstellervorgabe erneuern** und mit dem vorgeschriebenen Drehmoment bzw. Drehwinkel anziehen.",
+            "**Gummilager in Konstruktionslage anziehen:** Schrauben an Gummimetalllagern (z. B. Querlenkerbuchsen, Stoßdämpferaugen) erst dann endgültig festziehen, wenn das Fahrzeug **im belasteten Zustand** (auf den Rädern bzw. Achse nach Herstellervorgabe auf normale Fahrhöhe angehoben) steht.",
+            "**Achsvermessung und Abgleich:** Nach dem Erneuern von Spurstangenköpfen, Querlenkern, Traggelenken, Federbeinen oder Lenkgetriebe immer eine **Achsvermessung** durchführen und bei Bedarf Lenkwinkelsensor sowie Assistenzsysteme nach Herstellervorgabe abgleichen.",
+            "**Abschluss:** Vier-Augen-Prinzip bei sicherheitsrelevanten Verschraubungen nutzen, Probefahrt durchführen und alle Arbeiten sowie Messwerte sauber dokumentieren."
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler: Gummilager ausgefedert festgezogen",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Ziehst du die Schrauben der Gummilager fest, während das Auto noch auf der Hebebühne hängt und die Räder ganz nach unten hängen, verdreht sich der Gummi beim Herablassen stark. Schon nach wenigen tausend Kilometern reißt das nagelneue Gummilager wieder ab. Deshalb gilt: Gummilager immer erst in **Konstruktionslage** (belasteter Zustand nach Herstellervorgabe) endgültig anziehen!"
+            }
+          ],
+          "art": "fehler"
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "einfach": "",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Die **Zahnstangenlenkung** (heute meist mit elektrischer **EPS**-Unterstützung) überträgt Lenkbefehle über Spurstangen und Gelenke an die Räder. Prüfe regelmäßig **Lenkspiel**, **Gelenkspiel** und **Manschetten** – nach Arbeiten folgen Achsvermessung und ggf. Lenkwinkelsensor-Anlernen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Federn** nehmen Stöße auf, **Stoßdämpfer** bauen Schwingungen ab. Defekte Dämpfer verlängern den Bremsweg, schädigen Reifen und stören ABS/ESP – Federn und Dämpfer immer **achsweise** tauschen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Arbeite am Federbein nur mit geeignetem **Federspanner** nach Anleitung, erneuere selbstsichernde Muttern/Schrauben nach Vorgabe und ziehe **Gummilager erst im belasteten Zustand** (Konstruktionslage) nach Herstellervorgabe fest."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "LF10-03-F1",
+      "frage": "Welchen großen Vorteil bietet eine elektromechanische Hilfskraftlenkung (EPS) gegenüber einer klassischen hydraulischen Servolenkung?",
+      "optionen": [
+        "Sie benötigt überhaupt keine Spurstangen und Spurstangenköpfe mehr.",
+        "Der Elektromotor verbraucht nur beim Lenken Energie und ermöglicht zusätzlich Assistenzfunktionen wie den Spurhalteassistenten.",
+        "Nach dem Tausch eines Lenkgetriebes ist keine Achsvermessung mehr nötig.",
+        "Sie kommt vollständig ohne Lenkwinkel- und Drehmomentsensor aus."
+      ],
+      "richtig": 1,
+      "erklaerung": "Bei der EPS läuft keine Hydraulikpumpe dauerhaft mit, was Kraftstoff spart. Über Drehmoment- und Lenkwinkelsensor kann sie die Lenkkraft anpassen und Assistenzsysteme wie Spurhalte- oder Parklenkassistenten ermöglichen.",
+      "seite": 1,
+      "tipp": "Überlege, wann der Elektromotor einer EPS arbeiten muss und wie das Steuergerät mit Fahrerassistenzsystemen zusammenspielt."
+    },
+    {
+      "id": "LF10-03-F2",
+      "frage": "Du hast an der Vorderachse einen ausgeschlagenen Spurstangenkopf erneuert. Welche beiden Schritte sind danach in der Regel erforderlich?",
+      "optionen": [
+        "Nur der Wechsel der Bremsflüssigkeit und das Entlüften der Hinterachse.",
+        "Nur das Nachfüllen von Hydrauliköl im Ausgleichsbehälter.",
+        "Keine weiteren Schritte, wenn der neue Kopf genauso weit aufgedreht wurde wie der alte.",
+        "Eine Achsvermessung nach Herstellervorgabe und je nach Fahrzeug das Anlernen bzw. Abgleichen des Lenkwinkelsensors."
+      ],
+      "richtig": 3,
+      "erklaerung": "Schon winzige Abweichungen an der Spurstange verstellen die Spur. Nach der Achsvermessung muss der Lenkwinkelsensor oft neu abgeglichen werden, damit ESP und EPS wieder exakt geradeaus erkennen.",
+      "seite": 2,
+      "tipp": "Die Spurstange bestimmt die Spurstellung des Rades – und welches System braucht danach wieder einen exakten Nullpunkt für Geradeausfahrt?"
+    },
+    {
+      "id": "LF10-03-F3",
+      "frage": "Welche Aufgabe übernimmt der Stabilisator mit seinen Koppelstangen in der Radaufhängung?",
+      "optionen": [
+        "Er verbindet beide Seiten einer Achse und verringert das starke seitliche Neigen der Karosserie bei Kurvenfahrt.",
+        "Er bremst bei einer Vollbremsung die Vorderräder einzeln ab.",
+        "Er ersetzt beim McPherson-Federbein vollständig die Schraubenfeder.",
+        "Er überträgt das Motordrehmoment vom Getriebe an die Antriebswellen."
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Stabilisator koppelt linke und rechte Radaufhängung über eine drehbare Stahlstange und Koppelstangen. Bei Kurvenfahrt wirkt er dem Wanken (Seitenneigung) des Aufbaus entgegen.",
+      "seite": 3,
+      "tipp": "Denk daran, was die Karosserie in einer schnellen Kurve macht – und welches Bauteil die linke und rechte Seite einer Achse verbindet."
+    },
+    {
+      "id": "LF10-03-F4",
+      "frage": "Auf dem Stoßdämpferprüfstand fällt ein deutlich schwacher Stoßdämpfer vorn rechts auf. Welche Folge hat ein defekter Dämpfer und wie reparierst du fachgerecht?",
+      "optionen": [
+        "Das Auto bremst kürzer; es genügt, nur den einzelnen Dämpfer vorn rechts zu erneuern.",
+        "Der Kraftstofftank entleert sich schneller; der Dämpfer wird mit Motoröl nachgefüllt.",
+        "Der Bremsweg wird länger, Reifen verschleißen ungleichmäßig und ABS/ESP arbeiten schlechter – Stoßdämpfer werden immer achsweise erneuert.",
+        "Es gibt keine Auswirkung auf die Sicherheit, solange die Schraubenfeder nicht gebrochen ist."
+      ],
+      "richtig": 2,
+      "erklaerung": "Ohne ausreichende Dämpfung verliert das Rad auf Unebenheiten kurz den Bodenkontakt, was Bremsweg, Reifen und ABS/ESP stark verschlechtert. Dämpfer und Federn werden aus Sicherheitsgründen immer paarweise (achsweise) ersetzt.",
+      "seite": 4,
+      "tipp": "Überlege, was passiert, wenn ein Rad auf Bodenwellen kurz abhebt – und ob du bei Fahrwerksteilen nur eine Seite tauschen darfst."
+    },
+    {
+      "id": "LF10-03-F5",
+      "frage": "Warum musst du die Befestigungsschrauben von Querlenker-Gummilagern erst im belasteten Zustand (Konstruktionslage) nach Herstellervorgabe endgültig festziehen?",
+      "optionen": [
+        "Weil der Drehmomentschlüssel auf der Hebebühne nicht funktioniert.",
+        "Damit sich der Gummi der Lager beim Herablassen des Fahrzeugs nicht stark verdreht und vorzeitig einreißt.",
+        "Damit die Schraubenfeder nicht gespannt werden muss.",
+        "Weil die selbstsichernden Muttern sonst beim Fahren nicht mehr gelöst werden können."
+      ],
+      "richtig": 1,
+      "erklaerung": "Werden Gummimetalllager im voll ausgefederten Zustand festgezogen, stehen sie im normalen Stand dauerhaft unter starker Verdrehspannung und reißen nach kurzer Zeit wieder ein.",
+      "seite": 5,
+      "tipp": "Stell dir vor, was mit einem fest eingeklemmten Gummiring passiert, wenn der Querlenker beim Ablassen des Autos weit nach oben schwenkt."
+    }
+  ]
+}

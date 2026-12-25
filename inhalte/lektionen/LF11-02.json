@@ -184,7 +184,8 @@
               "typ": "text",
               "text": "Steht im Kofferraum noch schweres Gepäck oder stimmt der Luftdruck auf einer Seite nicht, steht das Auto minimal schief. Die Frontkamera wird dann auf eine falsche Höhe kalibriert – und später erkennt der Spurhalteassistent Linien schlecht oder der Fernlichtassistent blendet zu spät ab."
             }
-          ]
+          ],
+          "art": "fehler"
         }
       ],
       "einfach": "Es gibt zwei Arten der **Kalibrierung** – welche nötig ist, steht in der Herstellervorgabe.\nBei der statischen Kalibrierung steht das Auto auf ebenem Boden bei gleichmäßigem Licht vor genauen Tafeln oder Spiegeln.\nBei der dynamischen Kalibrierung fährst du mit dem Diagnosetester eine festgelegte Strecke nach Herstellervorgabe.\nWichtige Vorbereitung vor jeder Kalibrierung: Fahrwerk vermessen, Luftdruck, Beladung und Tank nach Herstellervorgabe prüfen, Scheibe reinigen und Fehlerspeicher lesen.\nSteht das Auto durch Gepäck im Kofferraum schief, stimmt die gesamte Kalibrierung nicht."

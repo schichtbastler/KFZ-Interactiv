@@ -154,7 +154,8 @@
               "typ": "text",
               "text": "Manche ziehen ein neues Kabel einfach neben einer vorhandenen Gummitülle vorbei oder schneiden die Tülle zu groß auf, ohne sie danach wieder abzudichten. Beim nächsten starken Regen läuft das Wasser an der Leitung entlang direkt in den Fußraum oder in ein darunter liegendes Steuergerät."
             }
-          ]
+          ],
+          "art": "fehler"
         }
       ],
       "einfach": "Unsaubere **Elektrik** führt zu Störungen, Wasser im Auto oder sogar Kabelbrand. Lies immer zuerst den Stromlaufplan!\nWähle den passenden Kabelquerschnitt (nach Herstellervorgabe) und baue die Sicherung so nah wie möglich an der Stromquelle ein.\nVerlege Kabel scheuerfrei weg von Auspuff und Pedalen. Setze bei Blechdurchgängen Gummitüllen ein und dichte sie gegen Regen ab.\nSicherheit: Zweige niemals Strom an Airbag-, ABS-, ESP- oder Hochvoltleitungen ab! Nutze auch keine „Stromdiebe“ an fremden Kabeln."

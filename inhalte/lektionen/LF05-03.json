@@ -1,0 +1,375 @@
+{
+  "id": "LF05-03",
+  "lernfeld": "LF05",
+  "titel": "Motorschmierung, Kühlsystem und Heizung",
+  "dauerMin": 15,
+  "teil1": false,
+  "ziel": "Nach dieser Lektion kannst du den Öl- und Kühlkreislauf erklären, Öldruck sowie Kühlsystem fachgerecht prüfen und typische Fehler an Schmierung, Kühlung und Innenraumheizung sicher erkennen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "einfach": "In einem Verbrennungsmotor reiben viele Metallteile sehr schnell aneinander und es entsteht große Hitze.\nDie **Motorschmierung** trennt die Metallteile mit einem dünnen Ölfilm.\nDas Kühlsystem leitet überschüssige Wärme ab, damit der Motor nicht überhitzt.\nGleichzeitig nutzt die Innenraumheizung diese Motorwärme für warme Luft im Auto.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Ein Kunde ruft besorgt in der Werkstatt an: „Kurz nach dem Losfahren ging die **rote Öldrucklampe** an, und letzte Woche wurde die **Heizung** im Auto kaum noch warm.“ Beides klingt nach Kleinigkeiten – kann aber für den Motor lebensgefährlich sein."
+        },
+        {
+          "typ": "text",
+          "text": "Wie du schon aus der Ölwechsel-Lektion weißt, schmiert, kühlt, dichtet und reinigt das **Motoröl** alle bewegten Teile. Gleichzeitig sorgt das **Kühlsystem** dafür, dass der Motor schnell seine Betriebstemperatur erreicht, nicht überhitzt und den Innenraum zuverlässig heizt."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Ohne ausreichenden **Öldruck** oder bei **Überhitzung** kann ein Verbrennungsmotor in wenigen Minuten schwer beschädigt werden. Leuchtet eine rote Warnleuchte für Öldruck oder Kühlmittel, muss der Motor sofort abgestellt werden."
+        }
+      ]
+    },
+    {
+      "titel": "Der Ölkreislauf im Motor",
+      "einfach": "Die Ölpumpe saugt das Motoröl über ein Sieb aus der Ölwanne an.\nEin Überdruckventil begrenzt den höchsten Druck, damit keine Dichtungen platzen.\nDas Öl fließt durch den Ölfilter in den **Hauptölkanal** zu Kurbelwelle, Pleueln, Nockenwelle und Turbolader.\nIst der Filter verstopft, öffnet ein Umgehungsventil als Notlauf.\nEin Öldruckschalter oder Sensor überwacht den Druck für die rote Kontrollleuchte im Tacho.\nDanach tropft das Öl einfach wieder zurück in die Ölwanne.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Moderne Pkw-Motoren arbeiten mit einer **Druckumlaufschmierung**. Das bedeutet: Eine Pumpe drückt das Öl mit Druck genau dorthin, wo die höchste Belastung herrscht – vor allem an die Lager von Kurbelwelle, Pleueln, Nockenwelle und an den **Turbolader**."
+        },
+        {
+          "typ": "grafik",
+          "datei": "oelkreislauf.svg",
+          "alt": "Schematische Darstellung eines Motor-Ölkreislaufs: Aus der Ölwanne saugt die Ölpumpe das Öl über ein Ansaugsieb an. Hinter der Pumpe sitzen ein Überdruckventil und der Ölfilter mit Umgehungsventil. Von dort gelangt das Öl in den Hauptölkanal und versorgt Kurbelwellenlager, Pleuellager, Nockenwelle und Ventiltrieb sowie den Turbolader. Ein Öldruckschalter überwacht den Hauptölkanal. Danach fließt das Öl drucklos zurück in die Ölwanne."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Ölwanne und Ansaugsieb",
+              "erklaerung": "Die Ölwanne sammelt und kühlt das Öl. Das grobe **Ansaugsieb** hält größere Schmutz- oder Metallteile von der Pumpe fern."
+            },
+            {
+              "begriff": "Ölpumpe (Zahnrad- oder Sichelpumpe)",
+              "erklaerung": "Saugt das Öl an und fördert es unter Druck in den Kreislauf. Moderne Motoren nutzen oft eine **geregelte Ölpumpe**, die nur so viel Druck aufbaut, wie gerade nötig ist – das spart Kraftstoff."
+            },
+            {
+              "begriff": "Überdruck- / Regelventil",
+              "erklaerung": "Begrenzt den maximalen Öldruck (z. B. bei kaltem, zähem Öl und hoher Drehzahl), indem es überschüssiges Öl zurück in die Ölwanne ablässt."
+            },
+            {
+              "begriff": "Ölfilter mit Umgehungsventil",
+              "erklaerung": "Filtert feinen Ruß und Abrieb heraus. Ist der Filter verstopft oder das Öl bei strengem Frost extrem zäh, öffnet das **Umgehungsventil** (Bypass), damit der Motor lieber kurz ungefiltertes Öl als gar kein Öl bekommt."
+            },
+            {
+              "begriff": "Hauptölkanal und Schmierstellen",
+              "erklaerung": "Verteilt das Öl unter Druck an **Kurbel- und Pleuellager**, **Nockenwelle/Ventiltrieb** (z. B. Hydrostößel, Kettenspanner) und den **Turbolader**."
+            },
+            {
+              "begriff": "Öldruckschalter / Öldrucksensor",
+              "erklaerung": "Überwacht den Druck im Hauptölkanal. Fällt der Druck zu tief ab, schaltet er die rote **Öldruckkontrollleuchte** im Kombiinstrument ein."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Warum ist der Turbolader so empfindlich?",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Die Welle eines Abgasturboladers dreht sich extrem schnell und wird durch die Abgase sehr heiß. Sie schwimmt auf einem hauchdünnen Ölfilm. Schon wenige Sekunden ohne Öldruck oder mit verkokten Ölkanälen durch überzogene Ölwechselintervalle zerstören die Lagerung sofort."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Öldruck prüfen und Fehler finden",
+      "einfach": "Leuchtet die rote **Öldrucklampe**, musst du den Motor sofort abstellen.\nPrüfe zuerst einfach den Ölstand und schaue nach Ölverlust.\nDanach misst du den echten Öldruck mit einem Manometer direkt am Motor nach Herstellervorgabe.\nStimmt der echte Druck, war oft nur der Öldruckschalter oder sein Kabel kaputt.\nIst der Druck wirklich zu niedrig, können Verschleiß an Lagern, eine schwache Ölpumpe oder ein verstopftes Sieb schuld sein.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bleibt die rote **Öldruckkontrollleuchte** nach dem Starten an oder flackert sie im warmen Leerlauf, darfst du niemals einfach auf Verdacht einen neuen Schalter einbauen. Erst eine echte **Öldruckprüfung** mit dem Manometer zeigt dir, ob der Motor wirklich zu wenig Druck hat oder nur die Elektrik spinnt."
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Öldruck mit dem Manometer prüfen",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Ablauf nach Herstellervorgabe",
+              "schritte": [
+                "**Vorbereitung:** Ölstand und Ölzustand prüfen (riecht das Öl nach Kraftstoff? Ist es stark verdünnt?). Bei zu wenig Öl erst nach Herstellervorgabe auffüllen.",
+                "**Anschluss:** Öldruckschalter bzw. -sensor ausbauen und das passende **Öldruckmanometer** mit dem richtigen Gewindeadapter einschrauben.",
+                "**Messen bei Betriebstemperatur:** Motor starten (Abgasabsaugung anschließen!) und Öl auf vorgeschriebene **Öltemperatur nach Herstellervorgabe** bringen. Bei starkem Druckmangel sofort abstellen!",
+                "**Soll-Ist-Vergleich:** Öldruck im Leerlauf und bei der vorgeschriebenen Prüfdrehzahl (z. B. 2000 1/min) ablesen und mit den Sollwerten **nach Herstellervorgabe** vergleichen.",
+                "**Abschluss:** Manometer abbauen, Öldruckschalter mit neuer Dichtung und Drehmoment nach Herstellervorgabe einbauen, Probelauf und Dichtheitsprüfung durchführen."
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Zu wenig Öl oder Ölverdünnung",
+              "erklaerung": "Bei zu niedrigem Ölstand saugt die Pumpe Luft an. Kraftstoff im Öl (z. B. durch viel Kurzstrecke) macht das Öl zu dünnflüssig, sodass der Druck im warmen Zustand abfällt."
+            },
+            {
+              "begriff": "Verstopftes Ansaugsieb",
+              "erklaerung": "Ölschlamm, abgebrochene Kunststoffteile von Gleitschienen oder Reste von Dichtmasse verstopfen das Sieb – die Pumpe bekommt nicht genug Öl."
+            },
+            {
+              "begriff": "Defekte Ölpumpe oder klemmendes Regelventil",
+              "erklaerung": "Eine verschlissene Pumpe fördert zu wenig, und ein in offener Stellung klemmendes Überdruckventil lässt den Druck ständig zurück in die Ölwanne entweichen."
+            },
+            {
+              "begriff": "Verschlissene Motorlager",
+              "erklaerung": "Sind Kurbel- oder Pleuellager stark abgenutzt, ist der Lagerspalt zu groß – das Öl läuft zu schnell ab, der Druck bricht vor allem bei warmem Motor im Leerlauf ein."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Schließe bei jedem Probelauf in der Werkstatt unbedingt die **Abgasabsaugung** an (giftiges Kohlenmonoxid) und achte auf heißes Öl sowie drehende Riemen und Lüfter. Zeigt das Manometer beim Starten gar keinen Druck an, stelle den Motor sofort ab!"
+        }
+      ]
+    },
+    {
+      "titel": "Das Kühlsystem und seine Bauteile",
+      "einfach": "Die Wasserpumpe pumpt das Kühlmittel durch den Motor.\nBeim kalten Motor bleibt der **Thermostat** zu, damit der Motor im kleinen Kreislauf schnell warm wird.\nBei Betriebstemperatur öffnet der Thermostat den großen Kreislauf über den Kühler vorn im Fahrtwind.\nEin elektrischer Lüfter hilft im Stand, und der Druckverschluss im Ausgleichsbehälter erhöht den Siedepunkt.\nÖffne den Behälter niemals bei heißem Motor, sonst drohen schwere Verbrühungen!\nAchtung: Elektrische Kühlerlüfter können sogar bei ausgeschalteter Zündung plötzlich anlaufen.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bei der Verbrennung im Motor entsteht enorm viel Wärme. Etwa ein Drittel der Energie treibt das Auto an, ein großer Teil muss über das **Kühlsystem** abgeführt werden – sonst verziehen sich Zylinderkopf und Motorblock."
+        },
+        {
+          "typ": "grafik",
+          "datei": "kuehlkreislauf.svg",
+          "alt": "Schematische Darstellung eines Pkw-Kühlkreislaufs: Die Wasserpumpe fördert Kühlmittel durch den Motorblock und Zylinderkopf. Im kleinen Kreislauf fließt es über den Heizungswärmetauscher direkt zurück zur Pumpe. Öffnet der Thermostat bei Betriebstemperatur, fließt das heiße Kühlmittel zusätzlich im großen Kreislauf durch den Kühler vorn am Fahrzeug mit elektrischem Kühlerlüfter. Oben ist der Ausgleichsbehälter mit Druckverschluss angeschlossen."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Wasserpumpe (Kühlmittelpumpe)",
+              "erklaerung": "Hält das Kühlmittel ständig in Bewegung. Sie wird über Zahnriemen, Keilrippenriemen oder bei modernen Motoren elektrisch angetrieben."
+            },
+            {
+              "begriff": "Kleiner und großer Kühlkreislauf",
+              "erklaerung": "Beim Kaltstart läuft das Kühlmittel nur im **kleinen Kreislauf** (Motor und Heizungswärmetauscher), damit der Motor schnell warm wird. Erst bei Betriebstemperatur öffnet der Weg in den **großen Kreislauf** durch den Kühler."
+            },
+            {
+              "begriff": "Thermostat",
+              "erklaerung": "Regelt den Übergang zwischen kleinem und großem Kreislauf – klassisch über ein **Dehnstoffelement** (Wachs dehnt sich bei Wärme aus), bei modernen Motoren oft zusätzlich **kennfeldgesteuert** über ein kleines elektrisches Heizelement."
+            },
+            {
+              "begriff": "Kühler und elektrischer Lüfter",
+              "erklaerung": "Der Kühler gibt die Wärme an den Fahrtwind ab. Im Stau oder Stand zieht der **elektrische Kühlerlüfter** die nötige Luft durch die Lamellen."
+            },
+            {
+              "begriff": "Ausgleichsbehälter mit Druckverschluss",
+              "erklaerung": "Nimmt das sich erwärmende Kühlmittel auf. Der **Druckverschluss** (Überdruck- und Unterdruckventil) hält das System im Betrieb unter Überdruck – dadurch steigt der **Siedepunkt** über 100 °C, und das Kühlmittel kocht nicht sofort."
+            },
+            {
+              "begriff": "Heizungswärmetauscher",
+              "erklaerung": "Kleiner Kühler im Innenraum, der ständig vom heißen Kühlmittel des kleinen Kreislaufs durchströmt wird und die Luft für die Heizung erwärmt."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "**Öffne das Kühlsystem niemals bei heißem Motor!** Durch den Überdruck schießt kochend heißes Kühlmittel heraus – es besteht akute Verbrühungsgefahr für Gesicht und Hände. Achte außerdem auf den **elektrischen Kühlerlüfter**: Er kann auch bei ausgeschalteter Zündung plötzlich anlaufen!"
+        }
+      ]
+    },
+    {
+      "titel": "Kühlmittel prüfen, abdrücken und Fehler erkennen",
+      "einfach": "Kühlmittel ist eine Mischung aus Wasser und **Frostschutz** nach Herstellerfreigabe.\nMische niemals verschiedene Sorten, weil sie sonst verklumpen oder Rost zulassen.\nPrüfe den Frostschutz mit einem Refraktometer und suche Lecks im kalten Zustand mit dem Druckprüfgerät.\nKlemmt der Thermostat offen, bleibt der Motor kalt – klemmt er zu, überhitzt er sofort.\nEntlüfte das Kühlsystem nach Reparaturen immer nach Herstellervorgabe.\nKühlmittel ist giftig: Fange es immer sauber auf und entsorge es getrennt als Sonderabfall.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Kühlmittel besteht nicht einfach aus Wasser, sondern aus einer genau abgestimmten Mischung aus **Wasser und Kühlmittelzusatz** nach Herstellerfreigabe. Der Zusatz schützt vor **Frost**, verhindert **Korrosion** im Motor, schmiert die Wasserpumpe und hebt den Siedepunkt an."
+        },
+        {
+          "typ": "text",
+          "text": "Typischer Azubi-Fehler: Einfach irgendeinen bunten Frostschutz nachkippen, weil die Farbe ähnlich aussieht. **Mische niemals unterschiedliche Kühlmittelsorten!** Die Farbe allein sagt nichts Sicheres über die Chemie aus – falsches Mischen kann zu Ausflockungen führen, die feine Kanäle und den Heizungswärmetauscher verstopfen."
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Frostschutz prüfen und Kühlsystem abdrücken",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Prüfung am kalten Fahrzeug",
+              "schritte": [
+                "**Frostschutz messen:** Einen Tropfen Kühlmittel auf die Glasfläche des **Refraktometers** geben, Deckel schließen und durch das Okular die Gefrierpunkt-Skala ablesen. Wert mit der Herstellervorgabe vergleichen (oft etwa −25 °C bis −35 °C).",
+                "**Kühlsystem abdrücken:** Bei **kaltem** Motor das **Druckprüfgerät** mit passendem Adapter auf den Ausgleichsbehälter schrauben und den Prüfdruck exakt **nach Herstellervorgabe** aufpumpen (nicht zu hoch, sonst platzen Schläuche oder Kühler!).",
+                "**Druckabfall und Lecks prüfen:** Manometer beobachten. Fällt der Druck ab, alle Schläuche, Schellen, Kühler, Ausgleichsbehälter und die **Wasserpumpe** nach austretendem Kühlmittel oder weißen/farbigen Krusten absuchen.",
+                "**Nach Reparatur entlüften:** Neues Kühlmittel nach Herstellervorgabe einfüllen und das System **nach Herstellervorgabe entlüften** (oft mit Vakuumbefüllgerät oder Tester-Routine), da Luftblasen Überhitzung oder kalte Heizung verursachen."
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Thermostat klemmt offen",
+              "erklaerung": "Der große Kreislauf läuft immer mit. Der Motor wird kaum warm, der Verbrauch steigt und die Innenraumheizung bleibt lau."
+            },
+            {
+              "begriff": "Thermostat klemmt zu",
+              "erklaerung": "Das Kühlmittel gelangt nicht zum Kühler vorn. Der Motor **überhitzt** sehr schnell, während der untere Kühlerschlauch kalt bleibt."
+            },
+            {
+              "begriff": "Kühlerlüfter läuft nicht",
+              "erklaerung": "Auf der Landstraße reicht der Fahrtwind, aber im Stau steigt die Temperatur stark an. Sicherung, Relais, Lüftermotor, Temperatursensor und Ansteuerung prüfen."
+            },
+            {
+              "begriff": "Undichte Wasserpumpe oder Schläuche",
+              "erklaerung": "Führt zu schleichendem **Kühlmittelverlust** und oft zu feuchten Laufspuren oder farbigen Kalk-/Kühlmittelkrusten rund um die Pumpe."
+            },
+            {
+              "begriff": "Innerer Kühlmittelverlust",
+              "erklaerung": "Fällt der Druck beim Abdrücken ab, ohne dass außen etwas tropft, liegt oft eine defekte **Zylinderkopfdichtung** oder ein Riss vor (Details dazu findest du in Lektion LF13-01)."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Kühlmittel (Glykol) ist **giftig** und umweltgefährdend. Fange abgelassenes Kühlmittel immer vollständig in einer sauberen Wanne auf, wische Reste auf und entsorge es getrennt als **gefährlichen Abfall** – niemals in den Abfluss oder ins Altöl!"
+        }
+      ]
+    },
+    {
+      "titel": "Heizung und Lüftung im Innenraum",
+      "einfach": "Die **Heizung** nutzt das heiße Kühlmittel des Motors in einem kleinen Wärmetauscher.\nDas Innenraumgebläse bläst Luft durch den Innenraumfilter und über diesen Wärmetauscher ins Auto.\nDie Gebläsedrehzahl steuert ein Vorwiderstand oder eine elektronische Endstufe.\nÜber die Umluftklappe kannst du bei schlechter Außenluft kurz die Innenluft umwälzen.\nBleibt die Heizung kalt, prüfe immer zuerst den Kühlmittelstand und ob Luft im System ist.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Damit es im Winter im Auto warm wird und die Scheiben frei bleiben, leitet das System einen Teil des warmen Kühlmittels durch den **Heizungswärmetauscher** im Armaturenbrett. Ein Gebläse drückt die Luft hindurch und über Klappen zu Scheibe, Gesicht oder Fußraum."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Heizungswärmetauscher",
+              "erklaerung": "Überträgt die Wärme vom Kühlmittel an die Innenraumluft. Ist er verkalkt/verstopft oder sitzt Luft darin, kommt trotz warmem Motor nur kalte Luft."
+            },
+            {
+              "begriff": "Gebläse mit Vorwiderstand oder Endstufe",
+              "erklaerung": "Der Gebläsemotor sorgt für den Luftstrom. Bei manuellen Anlagen regelt ein **Vorwiderstand** die Stufen – ist er defekt, läuft das Gebläse oft nur noch auf der **höchsten Stufe** (direkt ohne Widerstand). Moderne Klimaautomatiken nutzen eine elektronische **Gebläseendstufe**."
+            },
+            {
+              "begriff": "Frischluft und Umluft",
+              "erklaerung": "Normalerweise saugt die Lüftung **Frischluft** von außen an. Im **Umluftbetrieb** schließt eine Klappe den Außenweg (z. B. im Tunnel) – dauerhaft auf Umluft beschlagen aber die Scheiben."
+            },
+            {
+              "begriff": "Innenraumfilter (Pollenfilter)",
+              "erklaerung": "Filtert Staub, Pollen und (mit Aktivkohle) Gerüche aus der Frischluft. Ist er stark zugesetzt, kommt kaum noch Luft aus den Düsen und die Scheiben beschlagen schnell."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Kalte Heizung richtig eingrenzen",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Klagt ein Kunde über eine kalte Heizung, denken manche sofort an eine defekte Temperaturklappe. Prüfe aber immer zuerst ganz einfach den **Kühlmittelstand** (kalt!), die **Motortemperatur** (Thermostat offen?) und ob beide Schläuche zum Wärmetauscher warm werden – schon etwas Luft im Kühlsystem legt die Heizung lahm."
+            }
+          ],
+          "art": "anleitung"
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "einfach": "",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Im **Ölkreislauf** fördert die Ölpumpe das Öl über Filter (mit Umgehungsventil) und Hauptölkanal an Lager, Ventiltrieb und Turbolader. Bei leuchtender roter Öldrucklampe Motor sofort abstellen und den Druck mit dem **Manometer nach Herstellervorgabe** prüfen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Der **Thermostat** schaltet zwischen kleinem und großem Kühlkreislauf um; der **Druckverschluss** erhöht den Siedepunkt. Kühlsystem **niemals heiß öffnen**, Kühlmittel **nicht mischen**, nach Vorgabe abdrücken und entlüften sowie giftiges Alt-Kühlmittel getrennt entsorgen."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Die **Heizung** arbeitet mit dem Heizungswärmetauscher im kleinen Kühlkreislauf, Innenraumfilter und Gebläse (mit Vorwiderstand oder Endstufe). Bei kalter Heizung immer zuerst Kühlmittelstand, Entlüftung und Thermostat prüfen."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "LF05-03-F1",
+      "frage": "Welche Aufgabe hat das Umgehungsventil (Bypassventil) im Ölfilter des Motors?",
+      "optionen": [
+        "Es pumpt das Motoröl bei ausgeschaltetem Motor zurück in die Ölwanne.",
+        "Es trennt im Winter das Kühlmittel vom Motoröl.",
+        "Es öffnet bei verstopftem Filter oder extrem zähem kaltem Öl, damit die Schmierstellen weiter Öl bekommen.",
+        "Es erhöht den Öldruck im Turbolader auf das Doppelte."
+      ],
+      "richtig": 2,
+      "erklaerung": "Ist der Ölfilter zugesetzt oder das Öl bei strengem Frost sehr zäh, öffnet das Umgehungsventil. So wird der Motor lieber kurz ungefiltert geschmiert, statt ohne Öldruck sofort einen Motorschaden zu erleiden.",
+      "seite": 1,
+      "tipp": "Überlege, was für den Motor schlimmer ist: kurzzeitig ungefiltertes Öl oder gar kein Öldruck an den Lagern."
+    },
+    {
+      "id": "LF05-03-F2",
+      "frage": "Bei einem warmen Motor flackert im Leerlauf die rote Öldruckkontrollleuchte. Bei der Messung mit dem Manometer ist der Öldruck tatsächlich deutlich zu niedrig. Was ist eine typische Ursache?",
+      "optionen": [
+        "Ein defekter Öldruckschalter",
+        "Verschlissene Kurbel- und Pleuellager mit zu großem Lagerspiel",
+        "Ein in geschlossener Stellung klemmender Thermostat",
+        "Ein verschmutzter Innenraumfilter"
+      ],
+      "richtig": 1,
+      "erklaerung": "Bei zu großem Lagerspiel läuft das Öl zu schnell aus den Lagern ab – der Druck bricht vor allem warm im Leerlauf ein. Der Öldruckschalter scheidet aus, weil das Manometer den niedrigen Druck ja bestätigt hat. Weitere Ursachen: zu wenig oder verdünntes Öl, verstopftes Ansaugsieb, verschlissene Ölpumpe.",
+      "seite": 2,
+      "tipp": "Das Manometer hat den Druckmangel bestätigt – die Elektrik scheidet also aus. Wo kann das Öl im warmen Motor zu leicht entweichen?"
+    },
+    {
+      "id": "LF05-03-F3",
+      "frage": "Warum besitzt der Kühlmittel-Ausgleichsbehälter einen speziellen Druckverschluss mit Überdruckventil?",
+      "optionen": [
+        "Damit die Wasserpumpe das Kühlmittel nicht mehr umwälzen muss.",
+        "Damit beim Befüllen kein Frostschutzmittel mehr nötig ist.",
+        "Damit der elektrische Kühlerlüfter mechanisch angetrieben wird.",
+        "Damit sich im Betrieb ein Überdruck aufbaut und der Siedepunkt des Kühlmittels über 100 °C steigt."
+      ],
+      "richtig": 3,
+      "erklaerung": "Durch den Überdruck im geschlossenen Kühlsystem steigt der Siedepunkt des Kühlmittels über 100 °C. So kocht das Kühlmittel auch bei hoher Motorbelastung nicht sofort auf – deshalb darf der Deckel niemals heiß geöffnet werden.",
+      "seite": 3,
+      "tipp": "Denk an einen Schnellkochtopf in der Küche: Was passiert mit dem Siedepunkt von Wasser, wenn der Druck steigt?"
+    },
+    {
+      "id": "LF05-03-F4",
+      "frage": "Ein Kundenfahrzeug erreicht auf der Landstraße kaum noch seine Betriebstemperatur und die Innenraumheizung bleibt nur lauwarm. Welcher Defekt im Kühlsystem passt am ehesten?",
+      "optionen": [
+        "Der Thermostat klemmt dauerhaft in geschlossener Stellung.",
+        "Der Thermostat klemmt dauerhaft in geöffneter Stellung, sodass der große Kühlkreislauf ständig mitläuft.",
+        "Der Druckverschluss hält einen zu hohen Druck im Behälter.",
+        "Das Umgehungsventil im Ölfilter ist geschlossen."
+      ],
+      "richtig": 1,
+      "erklaerung": "Klemmt der Thermostat offen, strömt das Kühlmittel schon beim Kaltstart sofort durch den großen Kühler vorn im Fahrtwind. Der Motor wird dadurch nur sehr langsam oder gar nicht betriebswarm.",
+      "seite": 4,
+      "tipp": "Der kleine Kreislauf soll den Motor erst schnell auf Temperatur bringen. Was passiert, wenn der große Kühler immer mitläuft?"
+    },
+    {
+      "id": "LF05-03-F5",
+      "frage": "Bei einer manuellen Heizungsanlage läuft das Innenraumgebläse auf den Stufen 1, 2 und 3 überhaupt nicht mehr, aber auf der höchsten Stufe 4 mit voller Kraft. Was ist die wahrscheinlichste Ursache?",
+      "optionen": [
+        "Die Wasserpumpe fördert kein Kühlmittel mehr.",
+        "Der Innenraumfilter wurde verkehrt herum eingebaut.",
+        "Der Gebläse-Vorwiderstand ist defekt, weil Stufe 4 den Motor direkt ohne Vorwiderstand versorgt.",
+        "Die Umluftklappe steht auf Frischluftbetrieb."
+      ],
+      "richtig": 2,
+      "erklaerung": "Für die unteren Stufen drosselt der Vorwiderstand den Strom zum Gebläsemotor. Auf der höchsten Stufe bekommt der Motor direkten Strom ohne Vorwiderstand – funktioniert nur diese Stufe, ist meist der Vorwiderstand durchgebrannt.",
+      "seite": 5,
+      "tipp": "Auf der höchsten Stufe bekommt der Gebläsemotor direkten Strom. Welches Bauteil bremst ihn auf den niedrigeren Stufen?"
+    }
+  ]
+}

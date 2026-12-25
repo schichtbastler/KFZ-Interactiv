@@ -165,7 +165,8 @@
               "typ": "text",
               "text": "Viele drücken beim Service einfach auf „Reifendruck speichern“, ohne vorher an allen Rädern den Luftdruck einzustellen. Dann lernt das indirekte RDKS den falschen Druck als Sollwert ein und warnt den Kunden nicht rechtzeitig."
             }
-          ]
+          ],
+          "art": "fehler"
         }
       ],
       "einfach": "Prüfe den **Reifendruck** immer an kalten Reifen. Warme Luft dehnt sich aus und täuscht falsche Werte vor.\nDie Sollwerte stehen in der Tankklappe, an der B-Säule oder im Handbuch. Zu wenig Druck frisst Sprit und macht den Reifen heiß.\nEin direktes RDKS (Reifendruck-Kontrollsystem) misst mit Funksensoren am Ventil. Ein indirektes nutzt die ABS-Sensoren, weil platte Räder schneller drehen.\nStelle immer erst den richtigen Druck ein. Danach setzt du das RDKS nach Herstellervorgabe zurück oder lernst es an."

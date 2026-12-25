@@ -1036,3 +1036,19 @@
 @media (prefers-color-scheme: dark) {
   .fehlerbild-stelle:focus .fehlerbild-stelle-ring { stroke: #90caf9; fill: rgba(144, 202, 249, 0.15); }
 }
+
+/* Aufklappbare Anleitung für alle (z. B. Messschema), v0.14.2 */
+.vertiefung-anleitung {
+  border-color: var(--farbe-primaer);
+  border-left-width: 6px;
+}
+.vertiefung-anleitung .vertiefung-titel::before {
+  content: "🔍 ";
+}
+.vertiefung-fehler {
+  border-color: #ef6c00;
+  border-left-width: 6px;
+}
+.vertiefung-fehler .vertiefung-titel::before {
+  content: "⚠️ ";
+}

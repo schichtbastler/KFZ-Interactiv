@@ -1,0 +1,329 @@
+{
+  "id": "LF02-07",
+  "lernfeld": "LF02",
+  "titel": "Werkstoffe, Fügen und Korrosionsschutz",
+  "dauerMin": 15,
+  "teil1": true,
+  "ziel": "Nach dieser Lektion kannst du wichtige Metalle und Kunststoffe am Fahrzeug unterscheiden, lösbare und unlösbare Fügeverfahren sowie sicheres Crimpen und Bohren anwenden und Bauteile zuverlässig vor Korrosion schützen.",
+  "seiten": [
+    {
+      "titel": "Worum geht's?",
+      "einfach": "An einem modernen Auto findest du ganz verschiedene **Werkstoffe** wie Stahl, Aluminium, Kupfer und Kunststoffe.\nJeder Werkstoff hat eigene Stärken und muss anders bearbeitet und verbunden werden.\nIn der Werkstatt musst du Bauteile sicher fügen, Kabel sauber crimpen und manchmal auch bohren oder Gewinde schneiden.\nAußerdem schützt du Metallteile vor Rost, weil Korrosion Bremsleitungen, Massepunkte und die Karosserie gefährdet.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Bei einem Serviceauftrag an einem älteren Pkw siehst du gleich drei Baustellen: eine angerostete **Bremsleitung** am Unterboden, ein durchgescheuertes Kabel am Scheinwerfer und eine gebrochene Kunststoffhalterung am Stoßfänger. Jedes dieser Teile besteht aus einem anderen **Werkstoff** und braucht ein eigenes Reparaturverfahren."
+        },
+        {
+          "typ": "text",
+          "text": "Heute besteht ein Auto längst nicht mehr nur aus normalem Stahlblech. Hersteller kombinieren hochfeste Stähle, **Aluminium**, **Kupfer**, verschiedene **Kunststoffe** und moderne Klebeverbindungen, damit das Fahrzeug gleichzeitig **leicht**, **stabil** und **sicher** bleibt."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Nur wenn du den **Werkstoff** kennst, wählst du das richtige **Fügeverfahren**, das passende Werkzeug und den richtigen **Korrosionsschutz** – und vermeidest teure Folgeschäden."
+        }
+      ]
+    },
+    {
+      "titel": "Werkstoffeigenschaften, Metalle und Karosserie",
+      "einfach": "Werkstoffe unterscheiden sich in wichtigen Eigenschaften wie Festigkeit, Härte, Zähigkeit, Gewicht (Dichte), Wärmeleitung und Rostschutz.\n**Eisenwerkstoffe** sind Stahl (zäh und gut formbar, in der Karosserie oft hochfest) und Gusseisen (hart, aber spröde, z. B. Bremsscheiben).\nNichteisenmetalle sind Aluminium (leicht und gute Wärmeleitung), Kupfer (leitet Strom sehr gut) und Magnesium (sehr leicht).\nModerne Pkw haben eine selbsttragende Karosserie ohne extra Rahmen.\nVorn und hinten nehmen Knautschzonen die Aufprallenergie auf, in der Mitte schützt die steife Fahrgastzelle die Insassen.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Warum baut man Kabel aus Kupfer, Bremsscheiben aus Gusseisen und Motorblöcke oft aus Aluminium? Entscheidend sind die **Werkstoffeigenschaften**: **Festigkeit** (hält großen Kräften stand), **Härte** (widersteht Eindringen und Verschleiß), **Zähigkeit** (verbiegt sich, statt sofort zu brechen), **Dichte** (Gewicht pro Volumen), **Wärmeleitung** (führt Hitze ab) und **Korrosionsbeständigkeit** (widersteht Rost)."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Stahl (Eisenwerkstoff)",
+              "erklaerung": "Sehr fest, zäh und gut schweißbar. In der Karosserie nutzen Hersteller gezielt **hochfeste Stähle**, die dünner und leichter sein können, aber bei der Reparatur nicht einfach mit dem Brenner erwärmt werden dürfen."
+            },
+            {
+              "begriff": "Gusseisen (Eisenwerkstoff)",
+              "erklaerung": "Enthält mehr Kohlenstoff als Stahl. Es lässt sich gut gießen, dämpft Schwingungen und ist verschleißfest, aber spröde (bricht statt sich zu verbiegen) – typisch für **Bremsscheiben** oder ältere Motorblöcke."
+            },
+            {
+              "begriff": "Aluminium (Nichteisenmetall)",
+              "erklaerung": "Geringe Dichte (leicht), gute **Wärmeleitung** und durch eine dünne Oxidschicht recht korrosionsbeständig – typisch für **Zylinderköpfe**, Motorblöcke, Felgen und Karosserieteile."
+            },
+            {
+              "begriff": "Kupfer und Magnesium (Nichteisenmetalle)",
+              "erklaerung": "**Kupfer** leitet elektrischen Strom und Wärme hervorragend (Kabel, Generatorwicklungen, Dichtringe). **Magnesium** ist noch leichter als Aluminium (z. B. für Getriebegehäuse oder Lenkradkerne)."
+            },
+            {
+              "begriff": "Selbsttragende Karosserie",
+              "erklaerung": "Heutige Pkw haben keinen schweren Leiterrahmen mehr – das verschweißte Blechgerüst trägt alles selbst. Vorn und hinten verformen sich **Knautschzonen** gezielt beim Unfall, während die extrem steife **Fahrgastzelle** (oft aus hochfesten Stählen) die Insassen schützt."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler bei Aluminium und hochfestem Stahl",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Aluminium ist deutlich weicher als Stahl: Ziehst du eine Ölablassschraube in einer Aluminium-Ölwanne nach Gefühl „extra fest“ an, reißt das Gewinde sofort aus. Und an **hochfesten Karosseriestählen** darfst du niemals einfach mit Hitze richten – dadurch verliert der Stahl seine schützende Festigkeit!"
+            }
+          ],
+          "art": "fehler"
+        }
+      ]
+    },
+    {
+      "titel": "Kunststoffe und Verbundwerkstoffe",
+      "einfach": "Am Auto gibt es drei große Gruppen von **Kunststoffen**.\nThermoplaste werden bei Wärme weich und lassen sich schweißen (z. B. Stoßfänger und Scheinwerfergehäuse).\nDuroplaste bleiben bei Wärme hart und verkohlen statt zu schmelzen (z. B. Bremsbeläge und manche Steckergehäuse).\nElastomere sind gummiartig und dehnbar (z. B. Reifen, Achsmanschetten und Dichtungen).\nVerbundwerkstoffe wie GFK (Glasfaser) und CFK (Kohlefaser) sind sehr leicht und stabil.\nBeachte bei Klebstoffen und Kunststoffen das Sicherheitsdatenblatt und lüfte gegen schädliche Dämpfe gut.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Kunststoffe sparen enorm viel Gewicht, rosten nicht und lassen sich in fast jede Form bringen. In der Werkstatt musst du drei Gruppen unterscheiden, weil sie sich bei Wärme und bei Reparaturen völlig anders verhalten."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Thermoplaste",
+              "erklaerung": "Werden beim Erwärmen **weich und formbar** und beim Abkühlen wieder fest (oft schweißbar und recycelbar). Beispiele: **Stoßfänger**, Kraftstofftanks, Ausgleichsbehälter, Innenraumverkleidungen."
+            },
+            {
+              "begriff": "Duroplaste",
+              "erklaerung": "Bleiben nach dem Aushärten dauerhaft **hart und formstabil**. Bei großer Hitze schmelzen sie nicht, sondern verkohlen und zerbrechen bei starker Belastung. Beispiele: **Brems- und Kupplungsbeläge** (Bindemittel), Zündverteilerkappen, hitzebeständige Steckergehäuse."
+            },
+            {
+              "begriff": "Elastomere",
+              "erklaerung": "Sind **gummiartig und elastisch** – sie lassen sich dehnen und federn wieder zurück, lassen sich aber nicht einschmelzen. Beispiele: **Reifen**, **Achsmanschetten**, Keilrippenriemen, Dichtringe, Gummilager."
+            },
+            {
+              "begriff": "Verbundwerkstoffe (GFK und CFK)",
+              "erklaerung": "Bestehen aus Kunststoff (Harz) verstärkt mit Fasern: **GFK** nutzt Glasfasern (z. B. Anbauteile, Wohnmobile), **CFK** nutzt extrem leichte und steife Kohlefasern (z. B. Dach, Sportwagenteile). Beide sind leicht, brechen aber bei harten Schlägen ohne sich zu verbiegen."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Beim Kleben, Schleifen oder Erwärmen von Kunststoffen und Verbundwerkstoffen entstehen oft **gesundheitsschädliche Dämpfe** und feine Fasern (besonders bei GFK/CFK). Lies vorab das **Sicherheitsdatenblatt**, sorge für gute Belüftung oder Absaugung und trage die vorgeschriebene persönliche Schutzausrüstung (z. B. Handschuhe, Schutzbrille, ggf. Atemschutz)."
+        }
+      ]
+    },
+    {
+      "titel": "Fügen: lösbare und unlösbare Verbindungen",
+      "einfach": "**Fügen** bedeutet, zwei oder mehr Bauteile miteinander zu verbinden – lösbar oder dauerhaft.\nLösbare Verbindungen kannst du zerstörungsfrei wieder öffnen, zum Beispiel Schrauben, Stifte oder Splinte.\nUnlösbare Verbindungen wie Nieten, Kleben, Löten und Schweißen lassen sich nur durch Zerstören wieder trennen.\nFür elektrische Kabelreparaturen ist im Auto das fachgerechte Crimpen mit passender Zange und Schrumpfschlauch der Werkstattstandard.\nAchte beim Schweißen und Löten immer auf Absaugung gegen Rauch sowie auf strengen Brandschutz.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "In der Metall- und Kfz-Technik nennt man das Verbinden von Bauteilen **Fügen**. Man unterscheidet **lösbare Verbindungen** (lassen sich ohne Zerstörung wieder öffnen) und **unlösbare Verbindungen** (können nur durch Aufbohren, Auftrennen oder Zerstören gelöst werden)."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Lösbare Verbindungen",
+              "erklaerung": "**Schrauben und Muttern** (Details siehe Lektion LF02-05), **Stifte** (z. B. zum Fixieren von Wellen oder Bolzen) sowie **Splinte** (sichern Kronenmuttern oder Bolzen – nach Ausbau immer neuen Splint verwenden)."
+            },
+            {
+              "begriff": "Nieten und Kleben (unlösbar)",
+              "erklaerung": "**Nieten** verbindet Bleche oder Mischwerkstoffe wie Stahl und Aluminium ohne Hitze (z. B. Stanznieten an der Karosserie, Blindnieten für Halter). **Kleben** verteilt Kräfte großflächig, dichtet ab und verbindet auch unterschiedliche Werkstoffe – z. B. beim **Einkleben von Windschutzscheiben** oder Karosserieteilen."
+            },
+            {
+              "begriff": "Löten (Weich- und Hartlöten)",
+              "erklaerung": "Verbindet Metalle mithilfe eines geschmolzenen Zusatzmetalls (Lot), ohne das Grundmetall selbst aufzuschmelzen. **Weichlöten** arbeitet mit niedriger Temperatur (z. B. an elektronischen Bauteilen/Platinen), **Hartlöten** mit höherer Temperatur für festere Rohr- oder Karosserieverbindungen. Im Kfz-Kabelbaum wird wegen Bruchgefahr durch Vibrationen aber meist **gecrimpt statt gelötet**."
+            },
+            {
+              "begriff": "Schweißen (unlösbar)",
+              "erklaerung": "Verbindet Metalle durch Aufschmelzen des Grundwerkstoffs (z. B. Schutzgasschweißen an Karosserieblechen oder Auspuffrohren). Vor Schweißarbeiten am Fahrzeug immer Herstellervorgaben beachten (z. B. Steuergeräte und Batterie schützen)."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "art": "anleitung",
+          "titel": "Kabel fachgerecht crimpen (Werkstattstandard)",
+          "bloecke": [
+            {
+              "typ": "beispiel",
+              "titel": "Sichere Crimpverbindung im Fahrzeugkabelbaum",
+              "schritte": [
+                "**Vorbereiten:** Batterie abklemmen (erst Minus) und defekte Stelle herausschneiden. Ersatzleitung mit gleichem **Querschnitt** wählen.",
+                "**Abisolieren:** Isolierung mit einer geeigneten Abisolierzange auf die passende Länge entfernen – dabei **keine einzelnen Kupferlitzen anschneiden oder abreißen**.",
+                "**Verbinder und Zange wählen:** Passenden **Stoßverbinder** bzw. Kabelschuh für diesen Querschnitt und eine passende **Crimpzange** (mit Zwangssperre, keine normale Kombizange!) wählen.",
+                "**Crimpen und Zugprobe:** Leitung bis zum Anschlag einschieben, Zange ganz durchdrücken, bis sie selbst öffnet. Danach eine kräftige **Zugprobe** von Hand machen – das Kabel darf sich nicht herausziehen lassen.",
+                "**Abdichten:** **Schrumpfschlauch mit Innenkleber** (oder abgedichteten Schrumpf-Stoßverbinder) mit dem Heißluftgebläse sauber rundherum erwärmen, bis er dicht anliegt – besonders im Spritzwasserbereich wichtig!"
+              ]
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Beim Schweißen und Löten entstehen giftige **Schweiß- und Lötrauche** – immer Absaugung einschalten! Wegen Funkenflug und Hitze gilt strenger **Brandschutz**: Bremsenreiniger, Öllappen, Kraftstoffleitungen und brennbare Verkleidungen aus dem Gefahrenbereich entfernen und Feuerlöscher bereithalten."
+        }
+      ]
+    },
+    {
+      "titel": "Bohren und Gewindeschneiden",
+      "einfach": "Manchmal musst du eine abgerissene Schraube ausbohren oder ein Gewinde nachschneiden.\nBeim **Bohren** markierst du die Mitte zuerst mit einem Körner, damit der Bohrer nicht verläuft.\nDie richtige Drehzahl hängt vom Material und Durchmesser ab – kleine Bohrer laufen schneller, große langsamer – und Kühlschmierung verhindert Überhitzen.\nFür ein neues Innengewinde bohrst du zuerst exakt das vorgeschriebene Kernloch.\nSicherheit: Trage beim Bohren immer eine Schutzbrille, spanne das Werkstück fest ein und trage an der Bohrmaschine niemals Handschuhe!",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "Neben dem Fügen gehören auch einfache **spanende Grundfertigkeiten** (Material wird in Spänen abgetragen) zur Prüfung Teil 1 – vor allem **Bohren** und **Gewindeschneiden**, etwa wenn eine Schraube abgerissen ist oder ein Halter angepasst werden muss."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Anreißen und Körnen",
+              "erklaerung": "Bevor du bohrst, markierst du die genaue Bohrungsmitte mit einem **Körner** und Hammer. Diese kleine Vertiefung führt die Bohrerspitze, damit der Bohrer beim Ansetzen nicht wegläuft."
+            },
+            {
+              "begriff": "Drehzahl und Kühlschmierung",
+              "erklaerung": "Die richtige **Drehzahl** richtet sich nach Werkstoff und Bohrerdurchmesser: **kleine Bohrer und weiche Metalle** (z. B. Alu) laufen schneller, **große Bohrer und harter Stahl** deutlich langsamer. Schneidöl bzw. **Kühlschmierung** verhindert, dass der Bohrer ausglüht und stumpf wird."
+            },
+            {
+              "begriff": "Gewindeschneiden (Kernloch)",
+              "erklaerung": "Für ein Innengewinde bohrst du zuerst das kleinere **Kernloch** nach Tabelle (Faustformel: Kernloch ≈ Nenndurchmesser − Steigung, z. B. M8 mit 1,25 mm Steigung → 6,8 mm; so bleibt Material für die Gewindegänge), senkst den Rand leicht an und schneidest gerade mit Schneidöl. Immer wieder kurz zurückdrehen, um den Span zu brechen! (Gewindearten und Gewindeeinsätze siehe Lektion LF02-05)."
+            }
+          ]
+        },
+        {
+          "typ": "sicherheit",
+          "text": "Beim Bohren an der Ständerbohrmaschine immer **Schutzbrille tragen**, das Werkstück fest im **Maschinenschraubstock einspannen** (niemals mit der bloßen Hand festhalten!) und **niemals Schutzhandschuhe tragen** – sie können vom drehenden Bohrer erfasst werden und die Hand mit hineinziehen! Lange Haare zusammenbinden, keine weiten Ärmel."
+        }
+      ]
+    },
+    {
+      "titel": "Korrosion und Korrosionsschutz",
+      "einfach": "**Korrosion** (Rost bei Stahl) entsteht, wenn Metall mit Wasser und Sauerstoff zusammenkommt – Streusalz im Winter beschleunigt das extrem.\nLiegen zwei verschiedene Metalle wie Aluminium und Stahl direkt aufeinander, entsteht bei Feuchtigkeit schnell Kontaktkorrosion.\nHersteller schützen Autos mit Verzinkung, Lack, Hohlraumkonservierung und Unterbodenschutz.\nIn der Werkstatt führt Rost oft zu schlechten Massepunkten, durchgerosteten Bremsleitungen und erheblichen Mängeln bei der Hauptuntersuchung.\nSchütze jede blanke Metallstelle nach einer Reparatur sofort wieder gegen Rost.",
+      "bloecke": [
+        {
+          "typ": "text",
+          "text": "**Korrosion** ist die chemische Zerstörung von Metallen durch ihre Umgebung – bei Eisen und Stahl kennst du sie als braunen **Rost**. Dafür reichen zwei Dinge: **Sauerstoff** und **Wasser**. Kommt im Winter noch **Streusalz** dazu, rostet ungeschütztes Metall in rasender Geschwindigkeit."
+        },
+        {
+          "typ": "text",
+          "text": "Besonders tückisch im modernen Fahrzeugbau ist die **Kontaktkorrosion**: Berühren sich zwei unterschiedliche Metalle (z. B. eine **Stahlschraube in einem Aluminium-Achsschenkel** oder Stahl- und Alublech) und es kommt Feuchtigkeit dazu, entsteht wie in einer kleinen Batterie ein elektrischer Strom. Das unedlere Metall (meist das Aluminium) zersetzt sich dann stark und „blüht“ weiß auf – Schrauben fressen extrem fest."
+        },
+        {
+          "typ": "begriffe",
+          "eintraege": [
+            {
+              "begriff": "Verzinkung",
+              "erklaerung": "Dünne Zinkschicht auf Karosserieblechen. Selbst bei kleinen Kratzern opfert sich das Zink zuerst und schützt das darunterliegende Stahlblech vor Rost."
+            },
+            {
+              "begriff": "Lackaufbau",
+              "erklaerung": "Grundierung (Korrosionsschutz), Füller, Basislack und Klarlack schließen das Blech luft- und wasserdicht ab. Tiefe Steinschläge bis aufs Blech sollten deshalb früh ausgebessert werden."
+            },
+            {
+              "begriff": "Hohlraumkonservierung und Unterbodenschutz",
+              "erklaerung": "Wachs in Schwellern und Trägern (**Hohlraumkonservierung**) verhindert Rost von innen heraus. Elastischer **Unterbodenschutz** schützt den Fahrzeugboden vor Steinschlag und Spritzwasser."
+            },
+            {
+              "begriff": "Folgen von Korrosion in der Werkstatt",
+              "erklaerung": "Rost verursacht Übergangswiderstände an **Massepunkten** (Elektronikfehler), schwächt metallische **Bremsleitungen** (Berstgefahr!) und führt bei Durchrostung tragender Teile zum sofortigen Durchfallen bei der **Hauptuntersuchung (HU)**."
+            }
+          ]
+        },
+        {
+          "typ": "vertiefung",
+          "titel": "Typischer Azubi-Fehler beim Korrosionsschutz",
+          "bloecke": [
+            {
+              "typ": "text",
+              "text": "Manche sprühen bei Roststellen am Unterboden einfach frischen schwarzen Unterbodenschutz direkt über den Rost. Das macht alles noch schlimmer: Unter der dicken Schicht bleibt Feuchtigkeit eingeschlossen, und das Blech rostet unbemerkt weiter durch! Rost muss immer erst gründlich entfernt und das Blech sauber grundiert werden."
+            }
+          ],
+          "art": "fehler"
+        }
+      ]
+    },
+    {
+      "titel": "Das Wichtigste",
+      "einfach": "",
+      "bloecke": [
+        {
+          "typ": "merksatz",
+          "text": "Im Pkw ergänzen sich **Eisenwerkstoffe** (Stahl, hochfeste Stähle, Gusseisen), **Nichteisenmetalle** (Aluminium, Kupfer, Magnesium), **Kunststoffe** (Thermoplaste, Duroplaste, Elastomere) und **Verbundwerkstoffe** (GFK/CFK) je nach benötigter Eigenschaft."
+        },
+        {
+          "typ": "merksatz",
+          "text": "Unterscheide **lösbares** (Schrauben, Stifte, Splinte) und **unlösbares Fügen** (Nieten, Kleben, Löten, Schweißen). Elektrische Kabel werden im Kfz fachgerecht **gecrimpt** (passende Zange, Zugprobe, Schrumpfschlauch). Beim **Bohren**: Schutzbrille tragen, Werkstück fest spannen, **niemals Handschuhe** an der Bohrmaschine!"
+        },
+        {
+          "typ": "merksatz",
+          "text": "**Korrosion** entsteht durch Wasser und Sauerstoff (beschleunigt durch Salz) sowie als **Kontaktkorrosion** zwischen verschiedenen Metallen (z. B. Alu/Stahl). Verzinkung, Lack, Hohlraum- und Unterbodenschutz verhindern teure Schäden an Karosserie, Bremsleitungen und Massepunkten."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "LF02-07-F1",
+      "frage": "Wie schützt eine moderne selbsttragende Pkw-Karosserie die Insassen bei einem schweren Frontalaufprall?",
+      "optionen": [
+        "Sie besteht komplett aus weichem Gummi, das den Aufprall wie ein Ball abfedert.",
+        "Die Knautschzonen vorn und hinten verformen sich gezielt und bauen Aufprallenergie ab, während die steife Fahrgastzelle (oft aus hochfesten Stählen) stabil bleibt.",
+        "Sie hat einen starren Gusseisenrahmen, der sich überhaupt nicht verformen darf.",
+        "Die gesamte Karosserie wird nur mit lösbaren Splinten zusammengehalten."
+      ],
+      "richtig": 1,
+      "erklaerung": "Bei der selbsttragenden Karosserie nehmen definierte Knautschzonen die Aufprallenergie durch gezielte Verformung auf, während die hochfeste Fahrgastzelle den Überlebensraum für die Insassen schützt.",
+      "seite": 1,
+      "tipp": "Denk an den Unterschied zwischen dem weicheren Bereich vorn am Auto und dem extrem stabilen Bereich rund um die Sitze."
+    },
+    {
+      "id": "LF02-07-F2",
+      "frage": "Zu welcher Kunststoffgruppe gehören elastische Bauteile wie Reifen, Achsmanschetten und Gummidichtungen?",
+      "optionen": [
+        "Zu den Duroplasten",
+        "Zu den Thermoplasten",
+        "Zu den Eisenwerkstoffen",
+        "Zu den Elastomeren"
+      ],
+      "richtig": 3,
+      "erklaerung": "Elastomere sind gummiartig elastisch – sie lassen sich dehnen und federn in ihre Ausgangsform zurück. Deshalb werden sie für Reifen, Manschetten, Riemen und Dichtringe eingesetzt.",
+      "seite": 2,
+      "tipp": "Denk daran, wie sich ein Reifen oder eine Manschette verhält, wenn du daran ziehst und wieder loslässt."
+    },
+    {
+      "id": "LF02-07-F3",
+      "frage": "Welche Arbeitsschritte gehören zu einer fachgerechten Crimpverbindung bei der Reparatur eines Fahrzeugkabels?",
+      "optionen": [
+        "Sauber abisolieren ohne Litzen zu verletzen, passenden Verbinder und Crimpzange wählen, crimpen, Zugprobe machen und mit Schrumpfschlauch abdichten.",
+        "Kupferdrähte einfach von Hand zusammendrehen und mit normalem Klebeband umwickeln.",
+        "Den Verbinder mit einer einfachen Wasserpumpenzange flachdrücken und ohne Abdichtung verlegen.",
+        "Zuerst das Kabel komplett mit Fett einschmieren und danach bei angeklemmter Batterie weichlöten."
+      ],
+      "richtig": 0,
+      "erklaerung": "Nur mit unbeschädigten Litzen, passendem Verbinder und richtiger Crimpzange, anschließender Zugprobe und dichtem Schrumpfschlauch hält die Verbindung dauerhaft gegen Vibrationen und Feuchtigkeit.",
+      "seite": 3,
+      "tipp": "Überlege, wie du sicherstellst, dass alle Kupferdrähte fest sitzen, mechanisch halten und kein Wasser eindringen kann."
+    },
+    {
+      "id": "LF02-07-F4",
+      "frage": "Welche Sicherheitsregel gilt unbedingt beim Bohren eines Metallbauteils an einer Ständerbohrmaschine?",
+      "optionen": [
+        "Immer dicke Arbeitshandschuhe tragen und das Werkstück fest mit der linken Hand auf dem Tisch festhalten.",
+        "Schutzbrille weglassen, damit man die Körnermarkierung besser sieht.",
+        "Schutzbrille tragen, Werkstück sicher im Maschinenschraubstock einspannen und keine Handschuhe tragen (Einzugsgefahr).",
+        "Immer mit höchster Drehzahl und ohne Körnen direkt ins blanke Metall bohren."
+      ],
+      "richtig": 2,
+      "erklaerung": "An drehenden Maschinen sind Handschuhe streng verboten, weil sie erfasst werden und die Hand in den Bohrer ziehen können. Werkstücke müssen fest eingespannt sein, und eine Schutzbrille schützt vor Spänen.",
+      "seite": 4,
+      "tipp": "Denk an drehende Werkzeuge: Was schützt deine Augen, was hält das Metall fest – und was darf sich niemals um den Bohrer wickeln?"
+    },
+    {
+      "id": "LF02-07-F5",
+      "frage": "Eine normale Stahlschraube wurde direkt in ein Aluminium-Fahrwerksteil geschraubt und ist nach einem Winter völlig festgegammelt, rundherum zeigt sich weißes Pulver. Welches Phänomen liegt vor?",
+      "optionen": [
+        "Normale Wärmeausdehnung durch den Motor",
+        "Kontaktkorrosion zwischen zwei unterschiedlichen Metallen bei Feuchtigkeit und Streusalz",
+        "Verzinkung durch den Fahrtwind",
+        "Aushärten eines Thermoplasts"
+      ],
+      "richtig": 1,
+      "erklaerung": "Kommen zwei unterschiedliche Metalle wie Stahl und Aluminium zusammen mit Feuchtigkeit und Salz in Kontakt, entsteht Kontaktkorrosion. Das unedlere Aluminium zersetzt sich dabei stark und die Schraube frisst fest.",
+      "seite": 5,
+      "tipp": "Schau genau hin, aus welchen zwei Werkstoffen Schraube und Fahrwerksteil bestehen – und was bei Nässe zwischen ihnen passiert."
+    }
+  ]
+}
